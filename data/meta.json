@@ -1,1 +1,93 @@
-null
+{
+ "last_sync": "2026-11-29T16:37:20.168105+05:30",
+ "new_deals": 37,
+ "week": {
+  "deals": 15,
+  "raised_usd_m": 190.18,
+  "title": "Funding and acquisitions in Indian startups this week [Nov 23- Nov 28]",
+  "link": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-23-nov-28-12848137"
+ },
+ "sources": [
+  {
+   "id": "entrackr",
+   "name": "Entrackr",
+   "kind": "news",
+   "ok": true,
+   "items": 50,
+   "error": null
+  },
+  {
+   "id": "inc42",
+   "name": "Inc42",
+   "kind": "news",
+   "ok": true,
+   "items": 24,
+   "error": null
+  },
+  {
+   "id": "yourstory",
+   "name": "YourStory",
+   "kind": "news",
+   "ok": true,
+   "items": 20,
+   "error": null
+  },
+  {
+   "id": "gn-raises",
+   "name": "Google News · raises",
+   "kind": "news",
+   "ok": true,
+   "items": 58,
+   "error": null
+  },
+  {
+   "id": "gn-ledby",
+   "name": "Google News · led by",
+   "kind": "news",
+   "ok": true,
+   "items": 27,
+   "error": null
+  },
+  {
+   "id": "gn-acq",
+   "name": "Google News · M&A",
+   "kind": "news",
+   "ok": true,
+   "items": 13,
+   "error": null
+  },
+  {
+   "id": "gn-ipo",
+   "name": "Google News · IPO",
+   "kind": "news",
+   "ok": true,
+   "items": 58,
+   "error": null
+  },
+  {
+   "id": "dailybrief",
+   "name": "The Daily Brief by Zerodha",
+   "kind": "newsletter",
+   "ok": true,
+   "items": 20,
+   "error": null
+  },
+  {
+   "id": "tvsweekly",
+   "name": "tvsweekly",
+   "kind": "newsletter",
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "sebi",
+   "name": "SEBI draft offer documents",
+   "kind": "filing",
+   "ok": true,
+   "items": 10,
+   "error": null
+  }
+ ],
+ "inr_per_usd": 88.0
+}

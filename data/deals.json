@@ -1,1 +1,824 @@
-[]
+[
+ {
+  "id": "tamara|undisclosed",
+  "date": "2026-11-28T18:05:21+05:30",
+  "company": "Tamara",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 400.0,
+  "amount_text": "$400M",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Tamara Lands $400M as Africa, Mideast Raise $552.6M",
+  "coverage": [
+   {
+    "source": "shattered.io",
+    "title": "Tamara Lands $400M as Africa, Mideast Raise $552.6M",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2FoaUJHQ0R6c28wb1JHTlg3YnA3em44ZUZWNmUzNFVfV1dhV1BZX1dZb3lOSkdCWkZjWFl0LXVhQTRhQjFGUVZ6WGpmd01vZlgzbFRSY05QTE5OWV9HUEpRdlhNeVVNbTVGYnRyVEdKRTRnVU11VDlobS11TE52NklabWJXMENmZFNVek1uWS1LbUtyM1VfYQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "m|undisclosed",
+  "date": "2026-11-28T14:50:05+05:30",
+  "company": "M",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 9.0,
+  "amount_text": "$9M",
+  "lead": "RTP Global",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Dunzo founder's AI startup M raises $9M to automate the home",
+  "coverage": [
+   {
+    "source": "Dealroom",
+    "title": "Dunzo founder's AI startup M raises $9M to automate the home",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTF6TFBWbnVld2tjcXBrRldxZEg0MGZWd3l2aHZjU3d6Sm5aRm1QSkQ2QmJHaS1XR1FLNmdZTW82UkpSNFluX0c3UWNJZ1hNZ2dENEVDTVA4SU5XQnBhYWltMU5ORWZiMnk3bmJ2Ymt0cVc3bmc2MXo2bW54RzVITmVCeFZka2lKMTl5MnZYeHprbm1vREgxVg?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Dunzo cofounder Kabeer Biswas’s AI startup M raises $9 million led by RTP Global",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZl9zb01iLThmRHY3RzJSTHFZOE9JbENBWnN3b3JWZk5tclNyV1NYRWRlaWR4cy1PQjRfU2ZmUHBuM01VMWEtSkMtR3dKUndYb0lNLU4tTFRtT1Z0WDl0aDlaYnlJaDBDaVlmWGJ6UGc3LUQtb3l4czJQS1drNmxHVW03R1Z2R1Y1czBCcVUzZW00Y0tTSTRZQ1duSkRoY2djUDZ4c2ZLRGlEenpnNEx0N0FQbDdnaEJFNktBNlJoZ2NvSVdIc1ctTDRSS0hxZkFXRHNhd24xRnN3b0R3cnfSAeMBQVVfeXFMTm1WT3cxRlhQYmtMWHZGMG1zUXNPUlkxVjRZR1dOMXBCNVNZbWFKcFRnTmJTaEItdTNienNSNWhIY1F4cEZpeUJsUVRUQWlMWmduVmZJVDlrY0xiYmxDSzB4OTUyVE5ScTVWMkhKZ1JuUmNZbTBEMGg5MXFxMWFxcVlkWUQ3VC01VzRWQnhqc3BjenlrQ0sxUFFLWHdpQlhYSEMtRV9LQ1N0Y0kyN0kwOEt6ZVl2Ny1yd3NuUmZTZGhDTEtpay1BNFlyOW5lWHYtMnAwMy1rTnJPelpmTldOakpLN2s?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Dunzo Co-Founder Kabeer Biswas’ AI Startup M Raises $9 Mn In RTP Global-Led Round",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ3RDbUVCWVZTT05rQW5xeXI2T1pPMXJfZUN4dW16Y05wdWhWREMyZFpUMHNfVkNoUHBQbzh4YWVScmk0cDJlTXNNWGsxODA5OVY1ZDR0Vnc1UkNDS05DVkg5N0JETlZKWGUxclZCeHpKOU50MWR0REdsdXAtTEt2QzZIVGNEZVkzeDEtclJldFpNQnE1TlZaZGdnT0hlVTZlVXJ2eUdlbzRzXzhoMlR4V2JzUklDZWJUcEU0RA?oc=5"
+   },
+   {
+    "source": "Moneycontrol.com",
+    "title": "Dunzo founder Kabeer Biswas' AI startup M raises $9 million in follow-on round led by RTP",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb01fX3dUN2t3VXhNbzJCUy1uY250T1d6cGtWQjVBSDhtbU9UeW1HQUZGZ2dUT1huS2FieEt0VWxxRFdHcWxHWHNOV2ZaaDgtRkRCQkxWZkhMRU9TWU5JbUNPaXFUT2NWN0hTZER5TFhYT05mVFJRMm9qdjl5WGlNRXM5alBMV3FHQmhKMnFYd3U1bHFpam1RMVNfeFBabTNSdDFQRHBZTFZfQ2NDQ0lhOHpnZzNaMENrZXJ4Sk1hMWN1TFJvZkxsdl9NWUVUVkNqNVl5YTI0N3AzTGpqRUt3NTdJVzN1dUE?oc=5"
+   },
+   {
+    "source": "Moneycontrol.com",
+    "title": "Dunzo founder Kabeer Biswas' AI startup M raises $9 million in follow-on round led by RTP",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUENuVFp3ZHp1Y0dDMEVlZXRYZDdaa0EzOW94bk15RWhmd0hqV3pIR0pYdmNpUXZhc0lyV3l5elhFZGNQUGlkZ0ZvdldPNDRMb0llcDFJZXRKSG1qVlo3Y3dWS0M1YlJRYmRsX2RtRTJFSWtldE84ZllVNUtPalJGMElCdHloR0hLeUJlM3NDbGFBa1gwYm0tTmNhWTNfSEdab2ZpTUNQNnRCdHA0cy1BbUdETzZ3a1JhZDFQZThXV0RUeXg0akRFYkNCWmxtN29sdlhKeVZzbnp1LVViZGg0NjZSTmtkdFRybHVuVtIB7AFBVV95cUxNUENuVFp3ZHp1Y0dDMEVlZXRYZDdaa0EzOW94bk15RWhmd0hqV3pIR0pYdmNpUXZhc0lyV3l5elhFZGNQUGlkZ0ZvdldPNDRMb0llcDFJZXRKSG1qVlo3Y3dWS0M1YlJRYmRsX2RtRTJFSWtldE84ZllVNUtPalJGMElCdHloR0hLeUJlM3NDbGFBa1gwYm0tTmNhWTNfSEdab2ZpTUNQNnRCdHA0cy1BbUdETzZ3a1JhZDFQZThXV0RUeXg0akRFYkNCWmxtN29sdlhKeVZzbnp1LVViZGg0NjZSTmtkdFRybHVuVg?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "heinzglasstake|acquisition",
+  "date": "2026-11-28T13:10:04+05:30",
+  "company": "Heinz Glas’ Stake",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Haldyn Glass",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Haldyn Glass",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Haldyn Glass to Acquire Heinz Glas’ Stake in Haldyn Heinz Fine Glass",
+  "coverage": [
+   {
+    "source": "Machine Maker",
+    "title": "Haldyn Glass to Acquire Heinz Glas’ Stake in Haldyn Heinz Fine Glass",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLWZrbG1xQkoxRjRWWDNNcndWMG1aX2VXaEFrSzhkRkpVSFpMOFZWckJ2bkVGZ0VLT3dBVlNvVkM3RURTMkxYanI4bUV2QWZJbng5Vm5QRHhhVElzOHh2WXpuTVVDZ1ZybWxWaWdvUURTTzNiMmFVeFloLWJXX1FQUGhtTTZJSzNzSFdWYUdRUHVBZlpVczNfRHpGdTVOQWc0a2Yw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "100stake|acquisition",
+  "date": "2026-11-28T11:12:26+05:30",
+  "company": "100% Stake",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "JSW Energy Subsidiary",
+  "amount_usd_m": 2.5,
+  "amount_text": "₹22 Crore",
+  "lead": "JSW Energy Subsidiary",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "JSW Energy Subsidiary To Acquire 100% Stake In Sapana Sakar Buildcon For ₹22 Crore",
+  "coverage": [
+   {
+    "source": "Sahi",
+    "title": "JSW Energy Subsidiary To Acquire 100% Stake In Sapana Sakar Buildcon For ₹22 Crore",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWVVrYnQxd3BicTB6cF9PaTMwZGlyUlprWnlZaGF6cmRnbW1Gdk5Yd3hNMzQ1MFYxTVR6eXZfYW9qVkFoSU5abjU2TnNyZFlaUTI2aTNCWWdha2UyLUlGYmo0b1Y5M053VTlQS0tudy02X1h1eFR0UVA1R0NDcko4NXM3UDVibk12ZXU0M25tNnRoUW5XSE9Wd2ZSTDRETVZvWnhNZXhyWHlPUQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "vegapay|seriesa",
+  "date": "2026-11-28T09:33:35+05:30",
+  "company": "Vegapay",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 10.0,
+  "amount_text": "$10 mn",
+  "lead": "Vertex Ventures",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Vegapay raises $10 mn series A funding led by Vertex Ventures, Prosus",
+  "coverage": [
+   {
+    "source": "ET Entrepreneur",
+    "title": "Vegapay raises $10 mn series A funding led by Vertex Ventures, Prosus",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZG1xV0pMZXVIc3NfWHZ1aUVONEZEQ281SnUwRXo0TWdDaUxOQWxEc0pBN2xHQi15OTZZbWJ3ZGNjaXU3WmRGcm91TTFtc3NWeFRxV0hxUmFWN194VWlQSFBrV05aZk54dUlPOFJIQ1diTWxIcEYzZEtqUC0zY1FIMUFwV2dtR2s2TGloU3MzNjQ0OHl5UlZXLUJDTWZhc3RSX1hoTURjUDVINzFZYjJobllodlZGTkI3MnVpNGxHSU1taTRlTVdTay1hZXkxeWZHU0tObjNuTdIB3AFBVV95cUxNb2E3V2dRbmxqbENBdTdXalcwZkpRWVhuWGhyZllIOF8yZXk4bUl4VGlra1d1OC0ydlZMeDR5bUUyUFFyWllicWJsNjUwVmJLTUpDdVh5Y1Z4NWsxSmxRdTZDVGt1TGlGZDRrb01TeElsaGZUUDh1dVVaMWF5SDN5dVBldVZiTEFTMTlLYkpqZkxSM3FrM3NveFBmTldSTFRaUkcxUFVicHdfVFFPMDZ3TUhFcXN5YTJLaDRmUXo1ejBlTFV6ZGpTZ1lYc2w0RFFkQUF4czZhZWpkWko4?oc=5"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "Vegapay raises $10M in Series A round co-led by Vertex Ventures, Prosus",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVEdlM1ctQ3RHc0VBNTRKTnA3TmMzVnBxUjAySHlOM0hqSDF1Tml5UWp1aTJLRlprTGNrV2hIdHduNjhHSGlFMUtaS1FkMHdpUGJGWW1MX2lIZFBPRWdWR0s0SVVkVm5EUDZDU2VDdy02dDRkMDFiVFRUYVJvQnZBTEl0VDlrRUNaeDNjZFMzYnBhLTRyeVI4YU9fQzBtT0Jh?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "fundingalertbloomhotels|undisclosed",
+  "date": "2026-11-27T19:35:46+05:30",
+  "company": "{Funding Alert} Bloom Hotels",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 79.55,
+  "amount_text": "Rs 700 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "{Funding Alert} Bloom Hotels Secures Rs 700 Cr from Kedaara Capital for Expansion",
+  "coverage": [
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Bloom Hotels Secures Rs 700 Cr from Kedaara Capital for Expansion",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRWthVTdMVE9QWDF5dzJjLVh5cEE3ejNQR2RwZHAwM01sa1dSRWNUVk0xS2gycy05elA1R1lRYzhfWG04TldFS2g2ODZMcUtUQThZVFNKX2pCMTNtdzZaMjdsTHBOMGFnanpuM2RLTWJpc1RBcHdxb1ZDVU9UanJ5ZzJjNG03UWY0M3Q2M09fWmhLclpzZXBkeDh6NjlMMk1VN3E5RWVkTURXdw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "lute|undisclosed",
+  "date": "2026-11-27T19:30:01+05:30",
+  "company": "Lute",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 20.0,
+  "amount_text": "$20M",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots",
+  "coverage": [
+   {
+    "source": "AI Insider",
+    "title": "Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlBsT2xtb3BNaHFsaHBKSkRRNVBmQldzbl9QR0NGdDUxWkV4dTY3MnNnQzJBYzRaRVpTZ2g3MDhPNFl2ZHdITldNZGlueHZiRW9ZYTVjbGlCWmliYkljX3ZvMVdTX2JnY25IdENNa2RPeWdBekY2VTIydkc1NE10RXo4NGRIcDFWN3lBSnZleFRPSE9Ja3BQcHlZM3FqVUxwa2paUlNZR0NFVG1E?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "kabeerbiswasm|undisclosed",
+  "date": "2026-11-27T16:03:52+05:30",
+  "company": "Kabeer Biswas’ M",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 9.0,
+  "amount_text": "$9 Mn",
+  "lead": "RTP Global",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Kabeer Biswas’ M Raises $9 Mn Led By RTP Global",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Kabeer Biswas’ M Raises $9 Mn Led By RTP Global",
+    "link": "https://inc42.com/buzz/kabeer-biswas-m-raises-9-mn-led-by-rtp-global/"
+   }
+  ]
+ },
+ {
+  "id": "sukm|preseed",
+  "date": "2026-11-27T15:45:27+05:30",
+  "company": "SUK-M",
+  "type": "Funding",
+  "round": "Pre Seed",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Indian startup SUK-M raises pre-seed funding to develop thorium-based nuclear reactor",
+  "coverage": [
+   {
+    "source": "Indian Chemical News",
+    "title": "Indian startup SUK-M raises pre-seed funding to develop thorium-based nuclear reactor",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVjlGbGhrbC1TOWJXZl9TRE45WEQtUVdkVi1fUnNCMHZDZTJXY1FGODlLR1lheUpMeWNOR25OdlVQZHNmWnBhS0J6U0xWbFZJdXZCZ3VWT1lNcFhKY0UyRkQzcnQ0bUZPMWRyVUlNa2tockJWS21FU2pQMGRoMjBMWENkN2haMnR6NmdHSXQzNTN5dDdpbVpwT1NlOEQ1NElRU05GRm5EUmFwd0xXSEtzamM5SllTeDlzRnhMcVE2aXRGM0pHVHYwQTkyN20zSDUwNWfSAdgBQVVfeXFMTzRCMEltR0J4MV9kVXhPOUZkVlZHQTh5RTR3MVJuOGFDamdMRlphTEo1cHpuWVpJYXVvQmdoejd4M2RfajdOS3piNjBEbFUxRHdoOHlNSHVJVHQ3TDA3MHhfdC1oa1BTRnhLR2s5OUpEWVk1SEQ5M2dhZ2JjVk9lYUJMYkVnR2UwejhTMTg1X3V0c1pJX0d2Y09aMUdnU2dtdHhqUFVmRnFMNjVvRmtTWm9DYW1DS1hvcnd4SUYwZmV1a2dJVk5PQS1uX2dvcHZEd216Mm5CTjha?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "controllingstake|acquisition",
+  "date": "2026-11-27T14:56:03+05:30",
+  "company": "Controlling Stake",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Haleon In Talks",
+  "amount_usd_m": 1400.0,
+  "amount_text": "$1.4 Bn",
+  "lead": "Haleon In Talks",
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Haleon In Talks To Acquire Controlling Stake In HealthKart At $1.4 Bn Valuation: Report",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Haleon In Talks To Acquire Controlling Stake In HealthKart At $1.4 Bn Valuation: Report",
+    "link": "https://inc42.com/buzz/haleon-in-talks-to-acquire-controlling-stake-in-healthkart-at-1-4-bn-valuation-report/"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Haleon In Talks To Acquire Controlling Stake In HealthKart At $1.4 Bn Valuation",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUVdYN042X1psUXVDa1BtNGppN2ZyMmhBc05DaGtMcVpYcEUzeV9DblluT2RGWVBLMTNnaEtnRXdseUtnZ0hrdDZudFRrdHZxRmNXNWl0eXdxLTI3VnhTOElfQUFuc0h5TzF5Ykd4ZDVhSGtud0lEXzdIVVhaVDZsMUtPSFR2bHZXTUZ1OHhpNWxzM1c1Qm80a1VBWXphd0NuS0ZQdDZPNGxwa293UW1xTDl5Sk1KdXUtX3hN?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "Haleon In Talks To Acquire Controlling Stake In HealthKart At $1.4 Bn Valuation: Report",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS3Z2eHBmZjQ0SXJQUTNaZ2Yyb181Si1Kc1YzUE13cnljT25LbEs2dENlX2hiemFNVXM0YjBXR3JZNXBnbXh3VmhQcnRJa0NwY1A5UXZsZmk2clVOeTRDR1dSQ0hTbUhCRzRwVGt1Q29zSU93Z19UMG1BWjZmNTJwSWdRVTR5MkFRSUl4am9qbEkyTmFaaS05WHlod1BxdjJDTThEaU0tRUFrbTZCeXc?oc=5"
+   },
+   {
+    "source": "Adgully",
+    "title": "Haleon in talks to acquire controlling stake in HealthKart",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFhrZndRb1pIZFNvYzhrdGpJaTZRcmRmX1QzdXFUS29xTW1lYm1FNnJHX1RUd05MTFBpLURPRFN3Vlp1Y3JrRjh3V3BYajQtUEgtMEg5ajQtR0c3YkZBcV9lSlpyNHJ2cXNqbTA5dHk1ajhtaFdSd0RmMFZ2YS0wVXJEQ090YUxkNTFMQTZQclExLVlHNzRGMg?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "dlibackedc2isemiconductors|undisclosed",
+  "date": "2026-11-27T12:23:31+05:30",
+  "company": "DLI-backed C2i Semiconductors",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 15.0,
+  "amount_text": "$15 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "DLI-backed C2i Semiconductors raises $15 million from Peak XV, marking largest funding round for Indian chip startup",
+  "coverage": [
+   {
+    "source": "DD News",
+    "title": "DLI-backed C2i Semiconductors raises $15 million from Peak XV, marking largest funding round for Indian chip startup",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFVfSTY2U3hXSXZQLWhPejhWakJWSmw4elV1T01yRWdWR3lGZ0hTVGVxRjVBb09JVFlMQm5taHROaFhWRFViR0dWak1CM2JnQ2tEenl6dzlWSThJSVNoOXZVcWNMMkJCX0xmLXNjZHFJTE5sTGJoU1lBSXdBeTg1UjJLRGdienpvVDhzMDZZZUhSS0xaSENiNm40V1FXdUR6UHc5d2VJYlFGMDVCZEg1Ty1NZm1BMEhZSVQydTQ2eVJfUFRJNTJBVC1XanNZb1owdlFYNEpkVQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "nammayatri|undisclosed",
+  "date": "2026-11-27T12:13:15+05:30",
+  "company": "Namma Yatri",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 3.1,
+  "amount_text": "Rs 27.25 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Namma Yatri Raises Rs 27.25 Cr From Dell Foundation",
+  "coverage": [
+   {
+    "source": "Bharat Fast",
+    "title": "Namma Yatri Raises Rs 27.25 Cr From Dell Foundation",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZDQ2aDUtYTZtR2ZZVDhtbWZUeGI3ZWVDdHFmWWNTQkRyOXhKWVlOWE5iMGRub3RqUkhnQUwxSE8yM2tia25wWFNZVGJhWkZDNDA3dFpCdTJPMEtqaFFxQkEtellHVGhxRHNyZUs0VHhlVWFzWkJKcVhTbXJhOHhYRlBaT2szZy1FNG01ZGIzdzBNZlNkT2tTYw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "wefastandborzoip|acquisition",
+  "date": "2026-11-27T12:06:12+05:30",
+  "company": "WeFast And Borzo IP",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Shadowfax",
+  "amount_usd_m": 2.65,
+  "amount_text": "Rs 23.3 Cr",
+  "lead": "Shadowfax",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Shadowfax Acquires WeFast And Borzo IP For Rs 23.3 Cr",
+  "coverage": [
+   {
+    "source": "Bharat Fast",
+    "title": "Shadowfax Acquires WeFast And Borzo IP For Rs 23.3 Cr",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSjRjS3BMdmRxSGdDMEZRellvM1gxWDdNeWd6OTRKTTNpRG0zUWxzVVVTclJuSDh4WnN3S18zZ2ljYlRtZG9qWV9mWFZRTEtfXzNSYVdaSmdBXzlzdkdRVDlkdXZyOGQxWGNIOEJXbzFINkViMlh1bTVmNU1UenVEeGktTTVHRWRWVTVwUEwzdW5RM0k?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "buddybites|growth",
+  "date": "2026-11-27T11:59:27+05:30",
+  "company": "Buddy Bites",
+  "type": "Funding",
+  "round": "Growth",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Buddy Bites Raises USD 4.2 Million For Regional Pet Food Growth",
+  "coverage": [
+   {
+    "source": "Retail News Asia",
+    "title": "Buddy Bites Raises USD 4.2 Million For Regional Pet Food Growth",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORnBFdHBLZERuNnMtemZObVZXMlVud1VXUElRakh0YnFOdDluZ1dsbEU0Vk1jZ3RmeXNudWpzOVNyQ2V5TFFXRllfcVVZakJVUmFtdHhDOFA4NmxzcFBURUw3UjB3c0tIbEhZSGJDRTM0ZTkzZFg4b2M1aENYOHA0SE9GMXBsZFlyRnZrTDluUGw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "additionalstake|acquisition",
+  "date": "2026-11-27T11:21:10+05:30",
+  "company": "additional stake",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Shyam Metalics",
+  "amount_usd_m": 11.14,
+  "amount_text": "₹98 Crore",
+  "lead": "Shyam Metalics",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Shyam Metalics acquires additional stake in Ramsarup Industries for ₹98 Crore",
+  "coverage": [
+   {
+    "source": "Business Upturn",
+    "title": "Shyam Metalics acquires additional stake in Ramsarup Industries for ₹98 Crore",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYXpqeWFvNjVkTVdpS3JDdTJYR18xc1NjaXVDY2VLUHkwY3Vkd3A3N1cwVGRsb3ZpOENJS0dfckZvNEVEbE1WQnl4YlVieFVCSU9lOW5oQmx3aHRvRGxZZ2JFWE00VXdXWGJpd0lWRlFweUZlR1dzMkk3a29pUURkQVFHTGpQNnVFSjJ3VTdsWjNSaFQ4NkRobHVPeUswUGtORE1GcUM3U25MV1prdHdRZzFQVGppOEdYeUw4?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "nammayatri|preseriesa",
+  "date": "2026-11-27T09:58:42+05:30",
+  "company": "Namma Yatri",
+  "type": "Funding",
+  "round": "Pre Series A",
+  "amount_usd_m": 3.1,
+  "amount_text": "Rs 27.25 Cr",
+  "lead": "Michael & Susan Dell Foundation",
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "Exclusive: Namma Yatri raises Rs 27.25 Cr led by Michael & Susan Dell Foundation",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Exclusive: Namma Yatri raises Rs 27.25 Cr led by Michael & Susan Dell Foundation",
+    "link": "https://entrackr.com/exclusive/exclusive-namma-yatri-raises-rs-2725-cr-led-by-michael-susan-dell-foundation-12844724"
+   }
+  ]
+ },
+ {
+  "id": "70stake|acquisition",
+  "date": "2026-11-27T08:53:31+05:30",
+  "company": "70% Stake",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "CredAble",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "CredAble",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "CredAble Acquires 70% Stake in Reql to Revolutionize AI-Native Regulatory Intelligence",
+  "coverage": [
+   {
+    "source": "FF News",
+    "title": "CredAble Acquires 70% Stake in Reql to Revolutionize AI-Native Regulatory Intelligence",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR2ZtQWs1Y2tmZUx1ZGNDRlJULVc0WE14Tmt6ZV8wSXd1THdxRDRGcEhzZGdBWnFhN29SS1REVzJTblFZTGJfSm1GWnV0WFpKTVlmbkxYWGhIeGQ4dWNfWGU5aU5aZjAycy1pdnlQOW5UVE1TUUduMzlCai1NWGNYVEZVWXpxWlkzZy1HNXlvRDhkT0g1Q1JKdDhIWjFSNWdCY255dEJaQ05RVXF5UDQxYW1BWQ?oc=5"
+   },
+   {
+    "source": "MediaBrief",
+    "title": "CredAble acquires 70% stake in Reql, moves into AI regulatory intelligence",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjAxVl83YUVkajFXbjNqTGJ6WF83TkNWMDhGd3dqTEM2amZNM3BTbmppd2tpU3dpY1I4a29mZ3pfdnh6ZTNWSXY3T080RFVNQmx0cG5IMnhFNTNVMVNudFRKQUhHbmNGNnBWeGp4Y0tMSWlQRHozcDE1TmVCaXZmVEczdXdXLXY0TlE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "greenaero|undisclosed",
+  "date": "2026-11-27T00:16:00+05:30",
+  "company": "Green Aero",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 14.0,
+  "amount_text": "$14 mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Green Aero raises $14 mn",
+  "coverage": [
+   {
+    "source": "The Times of India",
+    "title": "Green Aero raises $14 mn",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOVJzN0hHOG1OeXBXaTJUbHh2bHdlMzBHZEEwSWM3T0ptRUp6REtMR2xWaWlRNFh6Mzk4WlgyZW1mUEhVaXlabXZxV0VFN0NrUzVyc0Vvem9Fdkl3c3ZtRGJ3dXdjX3ZhM1Ytck1yaFo2UDBtMWlhNDNhZzBvUURSdmVUM2NyU2JOU3BmOFFIa2hIaXktSGgwVnpWbzNISHFwa0ZMRW5sbEQxTzNSMmfSAbMBQVVfeXFMUHhiOTIyREVzQzdTN051WktsQUxoakdlVi13T3VVcmJzTG91MjhXQlhaZ0ItOWt1UEY3cUVaYVlhcG5LamR0MlJpSGZqMGlnbFZ4S1VpNTBRVFNVQUVURlBjbm9nYlBsRUhEMmJqcWd6ZGtOaFpJSVB3T29LcjNYUzRObXRIWGZ3THp1aS05MUNUV0pzZVl0MS04M0pWMDk3T1JMM3BUZHRkWXpTYkVyMVlPdlE?oc=5"
+   },
+   {
+    "source": "CXO Digitalpulse",
+    "title": "Green Aero Raises $14 Million to Develop Jet Engines and Autonomous Aircraft",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXdxelJEYWtNaTR0ci1jQVp1Q2tqVW4wMGRVVC16MGJ3R0dLVk5iS0Y4UTBZUmtSNGdEWFRka2E5MURmTmYySF9GSGhGMTFUOEhCb1FmNUFrc1lqelJFVjN3VklPVVNFNGNiM3dtb184Z3Bxak9adEJCSndXQUFLMHdHdFlwWGRTLVFWdXNQbkc0YWREWnNHaVpIVFBHX2NGWGkzWVM2MWdfQ1pu?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "xeboai|seriesa",
+  "date": "2026-11-26T20:39:43+05:30",
+  "company": "XEBO.ai",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 10.5,
+  "amount_text": "$10.5 Million",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "XEBO.ai Raises $10.5 Million in Series A Funding to Expand AI-Powered Customer Experience Platform",
+  "coverage": [
+   {
+    "source": "Indian Startup Times",
+    "title": "XEBO.ai Raises $10.5 Million in Series A Funding to Expand AI-Powered Customer Experience Platform",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQldfV2o4aFE0clBDaU1wSDFtTnBJWm1qQVdNWFp4ZGVHbk5kS2JvTXB0WkRISUhHejZqYWl0T2Z2OEh2SVlLc1F3UTduWmR5U1QwY05yaWRLYzl6ZFR1Y09Wd3JBN0xuYjdodEdLLVg5OE9EV1NsRWVlTDlnZGV4cGEtRElBSlhCV1BRRTB1NC1kSmp4YkFOTEFvSGtLVXk0Rmc0UTFQRWJQUzhicVRmc1J1T1NXVERUUEkxWnp4LUVjMUtUT3ZIUW1SN083MWpJLXpmMQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "giva|undisclosed",
+  "date": "2026-11-26T20:21:35+05:30",
+  "company": "GIVA",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 10.23,
+  "amount_text": "₹90 Crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "GIVA Raises ₹90 Crore from BlackSoil to Support Retail Expansion",
+  "coverage": [
+   {
+    "source": "Indian Startup Times",
+    "title": "GIVA Raises ₹90 Crore from BlackSoil to Support Retail Expansion",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ0I2ZVdLai1nVDNSeFRhMTFOWFlXeDdFMHdsUkpjMTlzemFMMW11a0lRcFFwNkZVbFBzckVaN01wTS1sWHNNc2doSldiRXNNMW1sR3Bib20tSlJuX200WGpjYV82ZHdlaFAxTTh6aW90R0VHaUdMU2J5YXU0emxGNmNBcWlvS1VkLXFGaDRJWTl4eDlScU5hckx1bU5wLTRCWHQyTmhrVWpCeTI5b1dGMkxsTQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "indiasproteinecosystem|undisclosed",
+  "date": "2026-11-26T18:41:10+05:30",
+  "company": "India’s protein ecosystem",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 46.0,
+  "amount_text": "$46 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "India’s protein ecosystem raises $46 million in 2026 so far, Gurugram leads funding",
+  "coverage": [
+   {
+    "source": "Fortune India",
+    "title": "India’s protein ecosystem raises $46 million in 2026 so far, Gurugram leads funding",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWXJ2ZzJFNHhsSVhtOWNERkczaldvZVRZZEhVbVNIWTBTNkhud0NvdWJHMGpGc3dBa2xRS3lYd1pmYThlQkdhaDIxaUtEbnpEN3RjYk1UUzY4SUQwZy1yWkpQWWsxQjF6TS1LSHFQbl9EU00zdzVmY1FKX0lTdDF1enFaN2xNNW9LMkNPN2psWHRuQ0kxZ241YVRPODk1dUVFaDBQVi1SOUVmVS1aM2lsUnl4S0lVTDRKRlpYT2J5aklaYWVySl9fRUh30gHXAUFVX3lxTFBCaktYSkM3aHo1eEJ0YUw0Q21tWjNSQXNlTGdKZXVndVVyNFFTeHJKTER5aWFNMThENzVmVHFXcnhOQkpMdTg4VVctWUFRN3hqbVNlSDZxeUJGS0kxaFM1RjZtR0dXdUJ4WkFGWjBzX1owdk5nYnk5WkRPZEJSVGpZX3BvQXhUV282bHRPU2w0aFdMbEZCbGkwc1hKM3dwei1XQmtVNV9SbDJMajJNaUNLd1NCNWtjTHF6cEpKbUJmMC1jck1xSzY3cGtPTmszOHJqRDdTRUJJ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "goodheat|undisclosed",
+  "date": "2026-11-26T17:48:52+05:30",
+  "company": "Good Heat",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 2.2,
+  "amount_text": "$2.2 Million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Thermal Energy Storage Startup Good Heat Raises $2.2 Million",
+  "coverage": [
+   {
+    "source": "Mercomindia.com",
+    "title": "Thermal Energy Storage Startup Good Heat Raises $2.2 Million",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzM4RzlVSG92TGFObmJFeGduY2hPUXhwT3JkTDE5Z2hFdEFYcUVmNkNxSmtDVmJHaGRONXkxVHZvRFkwT2xfRm0tUUFEa2dlVTlld0tkN0VPRHJSX3hZeEcwMEdXejdodHkxSUxSdlJkLWFzcDRwczlqUWEzbjV3NWdlX20yem5Pb20zNXpBY1Q?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "givadebtfinancingjewellery|debt",
+  "date": "2026-11-26T17:12:18+05:30",
+  "company": "GIVA Debt Financing: Jewellery",
+  "type": "Funding",
+  "round": "Debt",
+  "amount_usd_m": 10.23,
+  "amount_text": "₹90 Crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "GIVA Debt Financing: Jewellery Brand Raises ₹90 Crore From BlackSoil",
+  "coverage": [
+   {
+    "source": "Sahyadri Startups",
+    "title": "GIVA Debt Financing: Jewellery Brand Raises ₹90 Crore From BlackSoil",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQTRzR1JSZjhvRnc0Vmw1eFBPWnVtUk55X2RWVUhlSXMxV1dBUW1SSzl0VkdsdHd4emZVVzZpWGg3ZzFXRmJzbGowc3RJUXZMV3FZak1ZcW5ZS2EtTDhDempicnVTeUdlNWdrRzZRakdiVVE5Q2lIbU9YSXRVOEtzR0JZcUZZZ0NXRnF0eDVRYw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "giva|debt",
+  "date": "2026-11-26T11:09:07+05:30",
+  "company": "GIVA",
+  "type": "Funding",
+  "round": "Debt",
+  "amount_usd_m": 10.23,
+  "amount_text": "Rs 90 Cr",
+  "lead": "Multiples Alternate Asset Management earlier this month",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "GIVA raises Rs 90 Cr from BlackSoil for retail expansion",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "GIVA raises Rs 90 Cr from BlackSoil for retail expansion",
+    "link": "https://entrackr.com/news/giva-raises-rs-90-cr-from-blacksoil-for-retail-expansion-12842327"
+   }
+  ]
+ },
+ {
+  "id": "finnable|seriesc",
+  "date": "2026-11-26T11:07:26+05:30",
+  "company": "Finnable",
+  "type": "Funding",
+  "round": "Series C",
+  "amount_usd_m": 46.02,
+  "amount_text": "Rs 405 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Finnable raises Rs 405 Cr from Bharat Value Fund, Kamath brothers, others",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Finnable raises Rs 405 Cr from Bharat Value Fund, Kamath brothers, others",
+    "link": "https://entrackr.com/news/finnable-raises-rs-405-cr-from-bharat-value-fund-kamath-brothers-others-12842322"
+   },
+   {
+    "source": "Digg",
+    "title": "Finnable raises $43.8 million in Bharat Value Fund-led Series C, Inc42 reports",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1mNVlYQkVYWVhkUW9tdHhSSE1rdk1BLUlrUUpPTkVTdExfNTQ2eDM0cFBQYkhmZ1BSSmUwRzNPZkcteTRD?oc=5"
+   },
+   {
+    "source": "Ventureburn",
+    "title": "Finnable Raises $44 Million Series C to Lend to Salaried Indians Banks Overlook",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVGtONGtzY18tMjZNVUR3eEYwdWNZRzlzdWM1dVV4NDV3TTJQWWhtZ0VsaExIdjhwcmNsQmxUMGhhYnBHTEQzZWd1M3lvcFdieUtDZFZTVzJuUzBlZ05XQmk1SUh1emRwWC11cHJuTmF1YXd2dmxWYVJhaUxFcWpCYzBLcXk0eWNVTnfSAYoBQVVfeXFMTVRrTjRrc2NfLTI2TVVEd3hGMHVjWUc5c3VjNXVVeDQ1d00yUFlobWdFbGhMSHY4cHJjbEJsVDBoYWJwR0xEM2VndTN5b3BXYnlLQ2RWU1cyblMwZWdOV0JpNUlIdXpkcFgtdXBybk5hdWF3dnZsVmFSYWlMRXFqQmMwS3F5NHljVU53?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "greenaero|seriesa",
+  "date": "2026-11-26T10:54:33+05:30",
+  "company": "Green Aero",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 14.0,
+  "amount_text": "$14 Mn",
+  "lead": "Crane Ventures",
+  "advisor": null,
+  "sector": "B2B & Commerce",
+  "headline": "Green Aero raises $14 Mn led by Crane Ventures",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Green Aero raises $14 Mn led by Crane Ventures",
+    "link": "https://entrackr.com/snippets/green-aero-raises-14-mn-led-by-crane-ventures-12842280"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Green Aero Raises $14 Million in Series A Funding to Advance Indigenous Jet Engine Technology",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWFFxVk5EVEhWMEpYSmEwNm1nTGFjODdCcjBHQ04za1hrOUpTR1haVUNIdDA1by1UVHcxVnJVRDZweWJtdnpHVGdKcVRLUno2RFYxd2NPVDA0dFdzaU5PdENRT0FsaHF3Tjlvd0kyOUhwMVk0Sk5tWUYyWGVBS3JGME5ILUQ3VzJqelVaOFNzd1FXUXczVmlicko0eHNnMDd5OHMzalRsX2dIWExpN01OdzFxczJqMDMyMDVISm55OEhrUm9tZnlBWDQwTkdvdw?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Green Aero raises $14 mn series A funding led by Crane Ventures",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQekkxNUpYRnJZNVJhT0tKWGRDYUpGTUZFVkN5TVdsbk05eHdzLTg5V1lfRUpZeGU2SXltY0tEclRFcE5Ya3hVcDRDeWlQODZfN2xYMU5ORnZ3aEM1WlYxM2FPc3NIVlJYTEhZRzZZQk53NmhWZ3RHdW94NWlvRXp0NXpPQVh3UF9kZ2k1bENmbmgtWHBRX1N2VnViSDBjckNYR0V5eG9RTlNLWm9xX0FaajhDT1I4WXB4NnpQaUpaOWJsZXU3Tk96empfQk5oU1ct0gHWAUFVX3lxTFBGN1liMklJMHRhdjhHdEd3SlZxaWZnbDJUNGlfT0doNFUtRjZzRXBxM1B0RWM0TjZ3WV9IX2laWEpWVUNJU0VaR0w5WTdXeXdtcFJTcElEemJpU0x3T28wSGo0d3hzR1RnSGxWVGNwT05nSm9vTlVJUE1DSWZUWUJ2SGtJdlE2X0Q5c09hU2N0YjAtWDhibWUyUFBySnBJUmZYeE5qSUpEMUllMGZJRy1ENGtDa1ZFTWtXRjNXb3JvbDAydmljSjNWSnlQUUJNQUdOcllQR0E?oc=5"
+   },
+   {
+    "source": "NewsAffinity",
+    "title": "Green Aero Raises $14 Million Series A to Develop Indigenous Jet Engines and Autonomous Aircraft",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTjdta1h6ZUJJUHk1ZTRzVHJ5b0RlTnlERkRmcmNGWUw3MXREMnBTRXk1LXRvRnFPemQ0c0ZHRHktWWdTRlFjaVhmMkJrcWdQU1doUG51Y3NrTlZ3YzlRMTNjNTV3ZzNaN05KS2F0RWV2cUYtRnNnelQxMXoydzRoTTB2WUFuT0Fsd3Izd1VyV0pRclRhRlZYdHdEcnpOWmt1VW9MM2Q5bDRjQWFNOVpCN0tsaENqMUpCOTU0cmxB?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "osso|seed",
+  "date": "2026-11-25T17:24:52+05:30",
+  "company": "OSSO",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 0.28,
+  "amount_text": "Rs 2.5 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Orthopaedic healthcare startup OSSO raises Rs 2.5 Cr in extended seed round",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Orthopaedic healthcare startup OSSO raises Rs 2.5 Cr in extended seed round",
+    "link": "https://entrackr.com/snippets/orthopaedic-healthcare-startup-osso-raises-rs-25-cr-in-extended-seed-round-12840772"
+   }
+  ]
+ },
+ {
+  "id": "lakshyaaerotech|seed",
+  "date": "2026-11-25T15:27:18+05:30",
+  "company": "Lakshya Aerotech",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 0.28,
+  "amount_text": "Rs 2.5 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "B2B & Commerce",
+  "headline": "Lakshya Aerotech raises Rs 2.5 Cr seed round from Samkhyaa Group promoter",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Lakshya Aerotech raises Rs 2.5 Cr seed round from Samkhyaa Group promoter",
+    "link": "https://entrackr.com/snippets/lakshya-aerotech-raises-rs-25-cr-seed-round-from-samkhyaa-group-promoter-12840370"
+   }
+  ]
+ },
+ {
+  "id": "wefastindiaassets|acquisition",
+  "date": "2026-11-24T21:50:42+05:30",
+  "company": "WeFast India assets",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Shadowfax",
+  "amount_usd_m": 2.65,
+  "amount_text": "Rs 23.3 Cr",
+  "lead": "Shadowfax",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Shadowfax to acquire WeFast India assets, Borzo IP for Rs 23.3 Cr",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Shadowfax to acquire WeFast India assets, Borzo IP for Rs 23.3 Cr",
+    "link": "https://entrackr.com/news/shadowfax-to-acquire-wefast-india-assets-borzo-ip-for-rs-233-cr-12838574"
+   }
+  ]
+ },
+ {
+  "id": "bloom|growth",
+  "date": "2026-11-24T17:11:49+05:30",
+  "company": "Bloom",
+  "type": "Funding",
+  "round": "Growth",
+  "amount_usd_m": 75.0,
+  "amount_text": "$75 Mn",
+  "lead": "Kedaara Capital",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Hospitality brand Bloom raises $75 Mn in funding round led by Kedaara Capital",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Hospitality brand Bloom raises $75 Mn in funding round led by Kedaara Capital",
+    "link": "https://entrackr.com/snippets/hospitality-brand-bloom-raises-75-mn-in-funding-round-led-by-kedaara-capital-12838049"
+   }
+  ]
+ },
+ {
+  "id": "lawvek|preseed",
+  "date": "2026-11-24T16:55:50+05:30",
+  "company": "Lawvek",
+  "type": "Funding",
+  "round": "Pre Seed",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Neon Fund",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Lawvek raises $550K in pre-seed round led by Neon Fund",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Lawvek raises $550K in pre-seed round led by Neon Fund",
+    "link": "https://entrackr.com/snippets/lawvek-raises-550k-in-pre-seed-round-led-by-neon-fund-12838009"
+   }
+  ]
+ },
+ {
+  "id": "cosinerobots|angel",
+  "date": "2026-11-24T10:13:00+05:30",
+  "company": "Cosine Robots",
+  "type": "Funding",
+  "round": "Angel",
+  "amount_usd_m": 2.54,
+  "amount_text": "Rs 22.36 Cr",
+  "lead": "Avaana Capital",
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "Cosine Robots raises Rs 22.36 Cr led by Avaana Capital",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Cosine Robots raises Rs 22.36 Cr led by Avaana Capital",
+    "link": "https://entrackr.com/snippets/cosine-robots-raises-rs-2236-cr-led-by-avaana-capital-12836692"
+   }
+  ]
+ },
+ {
+  "id": "zavya|preseriesa",
+  "date": "2026-11-23T13:01:46+05:30",
+  "company": "Zavya",
+  "type": "Funding",
+  "round": "Pre Series A",
+  "amount_usd_m": 2.57,
+  "amount_text": "Rs 22.6 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Jewellery brand Zavya raises Rs 22.6 Cr in pre-Series A round",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Jewellery brand Zavya raises Rs 22.6 Cr in pre-Series A round",
+    "link": "https://entrackr.com/snippets/jewellery-brand-zavya-raises-rs-226-cr-in-pre-series-a-round-12833612"
+   }
+  ]
+ },
+ {
+  "id": "ionicwealth|angel",
+  "date": "2026-11-23T12:48:59+05:30",
+  "company": "Ionic Wealth",
+  "type": "Funding",
+  "round": "Angel",
+  "amount_usd_m": 20.11,
+  "amount_text": "Rs 177 Cr",
+  "lead": "Angel One",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Ionic Wealth raises Rs 177 Cr from Angel One, marquee families",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Ionic Wealth raises Rs 177 Cr from Angel One, marquee families",
+    "link": "https://entrackr.com/news/ionic-wealth-raises-rs-177-cr-from-angel-one-marquee-families-12833453"
+   }
+  ]
+ },
+ {
+  "id": "inprimefinserv|seriesb",
+  "date": "2026-11-19T17:11:38+05:30",
+  "company": "InPrime Finserv",
+  "type": "Funding",
+  "round": "Series B",
+  "amount_usd_m": 11.48,
+  "amount_text": "Rs 101 Cr",
+  "lead": "FMO",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "InPrime Finserv raises Rs 101 Cr in Series B round led by FMO",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "InPrime Finserv raises Rs 101 Cr in Series B round led by FMO",
+    "link": "https://entrackr.com/snippets/inprime-finserv-raises-rs-101-cr-in-series-b-round-led-by-fmo-12823682"
+   }
+  ]
+ },
+ {
+  "id": "disseqtai|preseriesa",
+  "date": "2026-11-19T13:56:38+05:30",
+  "company": "Disseqt AI",
+  "type": "Funding",
+  "round": "Pre Series A",
+  "amount_usd_m": 8.0,
+  "amount_text": "$8 Mn",
+  "lead": "Gresham House Ventures",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Disseqt AI raises $8 Mn led by Gresham House Ventures, Rahul Dravid joins round",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Disseqt AI raises $8 Mn led by Gresham House Ventures, Rahul Dravid joins round",
+    "link": "https://entrackr.com/snippets/disseqt-ai-raises-8-mn-led-by-gresham-house-ventures-rahul-dravid-joins-round-12822900"
+   }
+  ]
+ },
+ {
+  "id": "vituscare|seriesb",
+  "date": "2026-11-19T12:25:09+05:30",
+  "company": "VitusCare",
+  "type": "Funding",
+  "round": "Series B",
+  "amount_usd_m": 3.0,
+  "amount_text": "$3 Mn",
+  "lead": "Tomorrow Capital in April 2024",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Dialysis care provider VitusCare raises $3 Mn in Series B round",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Dialysis care provider VitusCare raises $3 Mn in Series B round",
+    "link": "https://entrackr.com/snippets/dialysis-care-provider-vituscare-raises-3-mn-in-series-b-round-12822578"
+   }
+  ]
+ }
+]
