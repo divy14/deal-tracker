@@ -1,6 +1,6 @@
 {
  "parser_version": 2,
- "last_sync": "2026-11-29T19:32:23.767934+05:30",
+ "last_sync": "2026-11-30T03:17:21.036963+05:30",
  "new_deals": 0,
  "week": {
   "deals": 15,
@@ -38,7 +38,7 @@
    "name": "Google News · raises",
    "kind": "news",
    "ok": true,
-   "items": 57,
+   "items": 51,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
    "name": "Google News · led by",
    "kind": "news",
    "ok": true,
-   "items": 27,
+   "items": 55,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
    "name": "Google News · M&A",
    "kind": "news",
    "ok": true,
-   "items": 16,
+   "items": 12,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "name": "Google News · IPO",
    "kind": "news",
    "ok": true,
-   "items": 19,
+   "items": 45,
    "error": null
   },
   {
