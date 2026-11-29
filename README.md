@@ -7,7 +7,7 @@ Everything runs free on GitHub: Pages hosts the app, and a scheduled Action refr
 ## How it works
 
 - `scripts/fetch.py` pulls free RSS feeds (Entrackr, Inc42, YourStory, Google News searches, two Substack newsletters) and SEBI's draft offer documents page. It reads deals out of headlines with simple rules ("X raises $40 Mn Series B led by Y") and writes `data/*.json`. Standard library only.
-- `.github/workflows/update.yml` runs the script at 7 AM, 1 PM and 7 PM IST and commits the new data.
+- `.github/workflows/update.yml` runs the script about every 2 hours (5:47 AM to 11:47 PM IST) and commits the new data.
 - `index.html` is the whole app. It reads `data/*.json`. Your watchlist, notes, saved screens and hidden sources stay on your phone (local storage).
 
 ## One-time setup

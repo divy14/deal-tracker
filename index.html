@@ -286,7 +286,7 @@ function sources() {
   const m = D.meta; const h = hidden();
   const groups = [["news","News"],["newsletter","Newsletters"],["filing","Filings"]];
   const pretty = s => s.kind === "news" && s.id.startsWith("gn-") ? s.name : s.name;
-  return `<div class="top"><div><h1>Sources</h1><div class="meta" style="margin-top:4px">Last sync ${esc(m ? new Date(m.last_sync).toLocaleString("en-IN",{hour:"numeric",minute:"2-digit",day:"numeric",month:"short"}) : "not yet")} · refreshes 7 AM, 1 PM, 7 PM</div></div></div>
+  return `<div class="top"><div><h1>Sources</h1><div class="meta" style="margin-top:4px">Last sync ${esc(m ? new Date(m.last_sync).toLocaleString("en-IN",{hour:"numeric",minute:"2-digit",day:"numeric",month:"short"}) : "not yet")} · refreshes about every 2 hours</div></div></div>
   ${m ? groups.map(([k,l]) => { const ss = m.sources.filter(s => s.kind === k); if (!ss.length) return "";
     return `<div class="section">${l}</div><div class="compact">${ss.map(s => `<label class="crow" style="cursor:pointer"><div class="grow"><div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap"><span style="font-weight:700;font-size:14px">${esc(pretty(s))}</span>${s.ok ? `<span class="tag ok">${s.items} items</span>` : `<span class="tag bad">Error</span>`}</div>${s.error ? `<div class="meta" style="white-space:normal">${esc(s.error)}</div>` : ""}</div><input type="checkbox" class="toggle" data-src="${esc(s.name)}" ${h.includes(s.name) ? "" : "checked"} aria-label="Show ${esc(s.name)} in the app"></label>`).join("")}</div>`; }).join("")
     : `<div class="empty">No sync has run yet.</div>`}
