@@ -20,6 +20,26 @@
   ]
  },
  {
+  "id": "mreportedly|undisclosed|2026-11-28",
+  "date": "2026-11-28T16:17:10+05:30",
+  "company": "M reportedly",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 9.0,
+  "amount_text": "$9 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Dunzo co-founder Kabeer Biswas’s AI startup M reportedly raises $9 million",
+  "coverage": [
+   {
+    "source": "CXO Digitalpulse",
+    "title": "Dunzo co-founder Kabeer Biswas’s AI startup M reportedly raises $9 million",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQzlGQ3g5SDVkLURBWmhaQ3VjaTNFM290bFdvYmJ3M3kwUGswNnBwQUhUNjdVdTdER2lycjlzT1J2QjNnOVhLVUVJS3BZSzh2bnVTZ0M1MG1lV1VZS0Q4NWpGeTI4eC1aaVNueVA1eU82RWJST1pxemxqcWNNRDdwQnBZUFk1LWJLczlnZU1oTHFTY2FudlZhVDVtckdoSHR4SVB3NDladFo?oc=5"
+   }
+  ]
+ },
+ {
   "id": "healthkart|acquisition|2026-11-28",
   "date": "2026-11-28T11:44:00+05:30",
   "company": "HealthKart",
@@ -66,6 +86,26 @@
   ]
  },
  {
+  "id": "mattersai|preseriesa|2026-11-27",
+  "date": "2026-11-27T21:45:05+05:30",
+  "company": "Matters.AI",
+  "type": "Funding",
+  "round": "Pre Series A",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round",
+  "coverage": [
+   {
+    "source": "Dark Reading",
+    "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTElseHVOU19KbkVsTVlfTVVzMXh6N1FySElESHg1UVo0bWVsdWFzajJndVRiVDNKaGlJTHg1NDhGdHR6TUxLcFdQU2thN1NKbHZmcS1qN3pHUVRGaEdCOHhWVmRSTTJlX0ZfaDR0azVWWjBoYXN1UDNHdERybjFGXzZYTDhJWXgzOVZmYl9PckZ6MXRLMHc?oc=5"
+   }
+  ]
+ },
+ {
   "id": "bloomhotels|undisclosed|2026-11-27",
   "date": "2026-11-27T19:35:46+05:30",
   "company": "Bloom Hotels",
@@ -102,6 +142,26 @@
     "source": "AI Insider",
     "title": "Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlBsT2xtb3BNaHFsaHBKSkRRNVBmQldzbl9QR0NGdDUxWkV4dTY3MnNnQzJBYzRaRVpTZ2g3MDhPNFl2ZHdITldNZGlueHZiRW9ZYTVjbGlCWmliYkljX3ZvMVdTX2JnY25IdENNa2RPeWdBekY2VTIydkc1NE10RXo4NGRIcDFWN3lBSnZleFRPSE9Ja3BQcHlZM3FqVUxwa2paUlNZR0NFVG1E?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "dunzocofounder|undisclosed|2026-11-27",
+  "date": "2026-11-27T17:10:53+05:30",
+  "company": "Dunzo co-founder",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 9.0,
+  "amount_text": "$9M",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Dunzo co-founder raises $9M for AI start-up M",
+  "coverage": [
+   {
+    "source": "NewsBytes",
+    "title": "Dunzo co-founder raises $9M for AI start-up M",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTBJUEFPTFl5aklmS0F2Q21TRnExUTlha0VlUlJTWUVYNUY0aURHeXBkYkVlajF1U0NrSmRuRDlkU2xjU2h5Z2l2R04wNzViNlg5aF9Wdm9STWxqc3JOUEl0Z2labnMtZldHbWg1dVlrYlVIM0hfenlLOTM5Tm83UTQwN3RkdXRnTElEcmdRRmVFeFJGTEE?oc=5"
    }
   ]
  },
@@ -229,6 +289,26 @@
     "source": "Bharat Fast",
     "title": "Namma Yatri Raises Rs 27.25 Cr From Dell Foundation",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZDQ2aDUtYTZtR2ZZVDhtbWZUeGI3ZWVDdHFmWWNTQkRyOXhKWVlOWE5iMGRub3RqUkhnQUwxSE8yM2tia25wWFNZVGJhWkZDNDA3dFpCdTJPMEtqaFFxQkEtellHVGhxRHNyZUs0VHhlVWFzWkJKcVhTbXJhOHhYRlBaT2szZy1FNG01ZGIzdzBNZlNkT2tTYw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "altairsemiconductor|seriesa|2026-11-27",
+  "date": "2026-11-27T09:26:48+05:30",
+  "company": "Altair Semiconductor",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 100.0,
+  "amount_text": "$100 Million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Altair Semiconductor Raises $100 Million in Series A",
+  "coverage": [
+   {
+    "source": "Wisevoter",
+    "title": "Altair Semiconductor Raises $100 Million in Series A",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWElmLXFORmpmWDc0dW5hcDZSZUFiekFZVFVIZGZ5dEdxcEVqX2hZT3RkVkk1d3lWU3ZsaXBabzhGNnhKX2RyWm1CZkxrLTYtallpWk4yVk1ZMkZTTUt1b2ZkajB4bjFZTnVqOVRqcTducjJpLWZLRXNfT25rTHZqZzFTSV9uek90WVNoTzBuT20?oc=5"
    }
   ]
  },
@@ -491,6 +571,11 @@
     "source": "Entrackr",
     "title": "Hospitality brand Bloom raises $75 Mn in funding round led by Kedaara Capital",
     "link": "https://entrackr.com/snippets/hospitality-brand-bloom-raises-75-mn-in-funding-round-led-by-kedaara-capital-12838049"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Bloom Raises Rs 700 Cr From Kedaara Capital",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQek5VdDQ4bHBQLUVZNTgxdkwwdF91ODVlY09UOHB0OUMxNDJZTTdDWkUzeF9DakNnS1RxLU1OM1NISzYwWjg3UW1lOWQzNXFvOXF1REltem91WnlzbXBYU2hrNUJnLS04RVRQWk9lTDNkeGpFQXlhYTFram1Qd0hOQmRWaw?oc=5"
    }
   ]
  },
