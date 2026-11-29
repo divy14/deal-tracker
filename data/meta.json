@@ -1,6 +1,7 @@
 {
- "last_sync": "2026-11-29T16:37:20.168105+05:30",
- "new_deals": 37,
+ "parser_version": 2,
+ "last_sync": "2026-11-29T16:40:44.104764+05:30",
+ "new_deals": 29,
  "week": {
   "deals": 15,
   "raised_usd_m": 190.18,
@@ -53,7 +54,7 @@
    "name": "Google News · M&A",
    "kind": "news",
    "ok": true,
-   "items": 13,
+   "items": 10,
    "error": null
   },
   {
