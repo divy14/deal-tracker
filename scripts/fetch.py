@@ -29,7 +29,9 @@ DATA = os.path.join(ROOT, "data")
 IST = timezone(timedelta(hours=5, minutes=30))
 KEEP_DAYS = 180
 INR_PER_USD = 88.0  # rough conversion so INR rounds can be filtered with USD ones
-UA = "Mozilla/5.0 (DealTracker personal RSS reader; +https://github.com/divy14/deal-tracker)"
+UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) "
+      "Chrome/124.0 Safari/537.36 DealTracker/1.1")
+PARSER_VERSION = 2
 
 
 def gnews(q):
@@ -144,10 +146,10 @@ SECTORS = [
     ("Fintech", r"fintech|lending|lender|payments?|nbfc|insurtech|insurance|wealth|broking|brokerage|neobank|credit|upi|investment platform|stock"),
     ("EV & Climate", r"\bev\b|electric|battery|batteries|solar|climate|clean ?energy|charging|renewable|carbon|mobility"),
     ("Consumer", r"d2c|\bbrand\b|fashion|apparel|food|beverage|coffee|beauty|skincare|personal care|snack|restaurant|retail|jewell?ery|footwear"),
-    ("SaaS & AI", r"saas|\bai\b|artificial intelligence|software|cloud|cybersecurity|developer|enterprise tech|genai"),
     ("Health", r"health|medtech|pharma|hospital|diagnostic|clinic|wellness"),
     ("Logistics", r"logistics|supply chain|delivery|freight|warehous|shipping"),
     ("Edtech", r"edtech|education|learning|upskilling|school|test prep"),
+    ("SaaS & AI", r"saas|\bai\b|artificial intelligence|software|cloud|cybersecurity|developer|enterprise tech|genai"),
     ("B2B & Commerce", r"b2b|commerce|marketplace|manufactur|industrial|construction"),
 ]
 
@@ -186,13 +188,32 @@ def round_of(text):
     return " ".join(w.upper() if len(w) == 1 else w.capitalize() for w in r.split()).replace("Ipo", "IPO")
 
 
+STOP_START = re.compile(r"^(?:the|a|an|navigating|how|why|what|india|indian|this|these|top|watch)\b", re.I)
+
+
 def tidy_company(s):
+    s = re.sub(r"^[\[{(][^\]})]*[\]})]\s*", "", s.strip())          # {Funding Alert} / [Exclusive]
     s = LEADING_JUNK.sub("", s.strip(" '\"‘’“”"))
+    if ":" in s:                                                      # "GIVA Debt Financing: Jewellery brand..."
+        head, _, tail = s.partition(":")
+        if re.search(r"\b(?:listing|ipo|alert|update|news)$", head.strip(), re.I):
+            s = re.sub(r"\s+\w+$", "", head.strip())
+        else:
+            s = tail.strip() if DESCRIPTORS.sub("", tail.strip()).strip() else head
+    s = re.sub(r"^(?:[\w.&]+\s){0,3}?[\w.&]+-(?:backed|led|owned|based)\s+", "", s, flags=re.I)  # "DLI-backed X", "Birla-led X"
+    m = re.search(r"[’']s?\s+(?!(?:Rs|INR|₹|\$|\d))(.+)$", s)                              # "Kabeer Biswas’ X" -> X
+    if m:
+        s = m.group(1)
+    s = re.sub(r"[’'].*$", "", s)                                      # "Swara Baby Products' Rs 800-cr"
+    s = re.sub(r"\s+(?:listing|ipo|shares?)$", "", s, flags=re.I)
     s = DESCRIPTORS.sub("", s).strip(" ,:-'\"‘’“”")
     s = re.sub(r"\s*\(.*?\)\s*$", "", s)
     s = re.sub(r"\s+(?:startup|start-up|platform|brand|company|firm)$", "", s, flags=re.I)
+    s = s.strip(" ,:-")
     words = s.split()
-    if not words or len(words) > 6:
+    if not words or len(words) > 6 or len(s) < 2:
+        return None
+    if not re.match(r"[A-Z0-9]", s) or STOP_START.match(s) or re.search(r"\bstake\b|%", s, re.I):
         return None
     return s
 
@@ -230,6 +251,9 @@ def extract(item):
     acq = ACQ.search(title)
     if acq:
         buyer, target = tidy_company(acq.group(1)), tidy_company(acq.group(2))
+        sm = re.search(r"\bstake in ([A-Z][\w.&'’\- ]{1,60}?)(?:\s+for\b|\s+from\b|,|;|$)", title)
+        if sm:
+            target = tidy_company(sm.group(1))
         if buyer and target:
             amt, amt_text = amount_of(title)
             return "deal", {"company": target, "type": "M&A", "round": "Acquisition",
@@ -292,7 +316,7 @@ def parse_sebi(text):
         name = clean(name)
         if not re.search(r"\bDRHP\b", name, re.I):
             continue
-        company = re.sub(r"\s*[-–]\s*DRHP.*$", "", name, flags=re.I).strip()
+        company = re.sub(r"\s*[-–_]\s*(?:addendum|corrigendum|drhp|draft).*$", "", name, flags=re.I).strip()
         if company:
             link = urllib.parse.urljoin("https://www.sebi.gov.in/", href)
             out.append({"company": company.title() if company.isupper() else company,
@@ -303,8 +327,11 @@ def parse_sebi(text):
 
 # ---------------------------------------------------------------- merging
 
+CORP = re.compile(r"\b(?:limited|ltd|private|pvt|india|technologies|technology|tech|solutions|services|labs)\b\.?", re.I)
+
+
 def key(s):
-    return re.sub(r"[^a-z0-9]", "", (s or "").lower())
+    return re.sub(r"[^a-z0-9]", "", CORP.sub("", (s or "").lower()))
 
 
 def load(name, default):
@@ -321,11 +348,26 @@ def save(name, obj):
         json.dump(obj, f, ensure_ascii=False, indent=1)
 
 
+def close_in_time(a, b, days=21):
+    try:
+        return abs((datetime.fromisoformat(a) - datetime.fromisoformat(b)).days) <= days
+    except ValueError:
+        return False
+
+
 def merge_deal(deals, rec, src_name, link, date):
-    dkey = key(rec["company"]) + "|" + key(rec["round"])
+    ck = key(rec["company"])
+    dkey = ck + "|" + key(rec["round"]) + "|" + date[:10]
     cov = {"source": rec.get("publisher") or src_name, "title": rec["headline"], "link": link}
     for d in deals:
-        if d["id"] == dkey:
+        same = d["id"] == dkey or (d["id"].split("|")[0] == ck and d["type"] == rec["type"] and close_in_time(d["date"], date))
+        if same:
+            if d.get("round") in (None, "Undisclosed") and rec.get("round") not in (None, "Undisclosed"):
+                d["round"] = rec["round"]
+            if d.get("sector") == "Other" and rec.get("sector") != "Other":
+                d["sector"] = rec["sector"]
+            if rec.get("publisher") in ("Entrackr", "Inc42", "YourStory") or src_name in ("Entrackr", "Inc42", "YourStory"):
+                d["company"] = rec["company"]
             if all(c["link"] != link for c in d["coverage"]):
                 d["coverage"].append(cov)
             for f in ("amount_usd_m", "amount_text", "lead", "advisor"):
@@ -364,7 +406,9 @@ def main():
     deals = [d for d in load("deals.json", []) if d.get("date", "") >= cutoff]
     ipos = [i for i in load("ipos.json", []) if i.get("updated", "") >= cutoff]
     reads = load("reads.json", [])
-    meta = load("meta.json", {})
+    meta = load("meta.json", {}) or {}
+    if meta.get("parser_version") != PARSER_VERSION:
+        deals, ipos = [], []
     status = []
     new_deals = 0
     all_items = []
@@ -407,7 +451,7 @@ def main():
     reads = reads[:40]
 
     week = weekly_stats(all_items) or meta.get("week")
-    meta = {"last_sync": now.isoformat(), "new_deals": new_deals, "week": week, "sources": status,
+    meta = {"parser_version": PARSER_VERSION, "last_sync": now.isoformat(), "new_deals": new_deals, "week": week, "sources": status,
             "inr_per_usd": INR_PER_USD}
     save("deals.json", deals)
     save("ipos.json", ipos)
