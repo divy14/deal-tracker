@@ -1,5 +1,127 @@
 [
  {
+  "id": "shortgungames|acquisition|2026-11-30",
+  "date": "2026-11-30T20:48:39+05:30",
+  "company": "Shortgun Games",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Entrepreneur Vinod Dugar",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Entrepreneur Vinod Dugar",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Entrepreneur Vinod Dugar acquires stake in Shortgun Games",
+  "coverage": [
+   {
+    "source": "GamesBeat",
+    "title": "Entrepreneur Vinod Dugar acquires stake in Shortgun Games",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNUFNcHRJYmNWM0lPNmdoaEhLZE55MERPMWlZdE5vZzFHU3p5bEZxQm5sdXB6bHA4STJrNUZlallrX3JmRGlyV1hOaXhJV1NBS19zY253YzZuUzNoLW5IaFF2UU1rUDVySkJhemZELXg5ZnV6eEZLY2I4eVN4R2NVdVFJZVp3bG8?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "ezstays|undisclosed|2026-11-30",
+  "date": "2026-11-30T19:56:00+05:30",
+  "company": "EZStays",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 2.0,
+  "amount_text": "$2 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "EZStays raises $2 million from Wavemaker Pacific ahead of proposed IPO",
+  "coverage": [
+   {
+    "source": "The Economic Times",
+    "title": "EZStays raises $2 million from Wavemaker Pacific ahead of proposed IPO",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQblhjMnM3U0FpbzZ6QnlPMk9JS3pNTDJBbDZPaVRvbG1CT2N1djdvUGkwem54VjRGWXZILURlb3YxcUJvckZvMVJTZGZXcW1Ea2NzcllKVWJaWVRCV2U4SGNIdHBvV3AtZGIxT3BPLU9WOWZlVEtZR1ctdWZqYjh6ODR0TlB2S3JRZ2puZUVQSVd4QjJESUppb1JOcDFsczIwREk5M1NpNFN1R3dkRWUybm8xNk10d2ZkNThKNUZZenNsNllDZWZrcFVTN3NzeHo0bzRreThEdHVNa2NSaUHSAd4BQVVfeXFMUG5YYzJzN1NBaW82ekJ5TzJPSUt6TUwyQWw2T2lUb2xtQk9jdXY3b1BpMHpueFY0Rll2SC1EZW92MXFCb3JGbzFSU2RmV3FtRGtjc3JZSlViWllUQldlOEhjSHRwb1dwLWRiMU9wTy1PVjlmZVRLWUdXLXVmamI4ejg0dE5QdktyUWdqbmVFUElXeEIyRElKaW9STnAxbHMyMERJOTNTaTRTdUd3ZEVlMm5vMTZNdHdmZDU4SjVGWXpzbDZZQ2Vma3BVUzdzc3h6NG80a3k4RHR1TWtjUmlB?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "razorcapital|growth|2026-11-30",
+  "date": "2026-11-30T19:12:03+05:30",
+  "company": "Razor Capital",
+  "type": "Funding",
+  "round": "Growth",
+  "amount_usd_m": 75.0,
+  "amount_text": "$75M",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Razor Capital raises $75M second fund for India's growth-stage startups",
+  "coverage": [
+   {
+    "source": "Dealroom",
+    "title": "Razor Capital raises $75M second fund for India's growth-stage startups",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN0c3ZXdoZWU2ZUFPRlNBdzdCMDBaMzl2bUUzSWJrRUJ3aXBRazlwMFhqaklMSXZXSEJMdzhwZ0IzYlM5OFhTc25raWluMUhoeVlHdVo3UDNUX2Zid1pyYUVaQ0lwZ2J1NTRjRGhrYlp1ZUVaXzFLMkV1X214aW5kT1pmOTRCXzE4bWVYbDlwRzNyUGtndWR2Ni1zUnZzSjltQzZ5WW1Xaw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "nuvacore|undisclosed|2026-11-30",
+  "date": "2026-11-30T18:41:00+05:30",
+  "company": "Nuvacore",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 200.0,
+  "amount_text": "$200 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU",
+  "coverage": [
+   {
+    "source": "The Economic Times",
+    "title": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZktIOC1MalBWRWJkeUc5V09SMzBaUE9IcllOQkwtZkxRSG90SEhrbXd5c3lidWVKaXJZbTZTeWFld2xwU0R6RkJuaUFvZHR0aU85MTZPaHNiTmtMay1EYWp4ZEV2TXQwdHphdTlxSmI5MkpoQXE4NjBwTUozbFk4dlRIeWloaDZKMGlsRzJacGVkS3E0c1Z3VGtxaFJHd2lhM3RYcjkzN1dnVkpEQUptVjNQekdvYldCY3Q2R2hpd1pkcFp3aUVONDAzNEZVRnVUdUt3R3Qtc20zQWFQR190WW5qNXM3MkRKdmRiLV9od1JZUnlLTmU4QTh30gH6AUFVX3lxTE9mS0g4LUxqUFZFYmR5RzlXT1IzMFpQT0hyWU5CTC1mTFFIb3RISGttd3lzeWJ1ZUppclltNlN5YWV3bHBTRHpGQm5pQW9kdHRpTzkxNk9oc2JOa0xrLURhanhkRXZNdDB0emF1OXFKYjkySmhBcTg2MHBNSjNsWTh2VEh5aWhoNkowaWxHMlpwZWRLcTRzVndUa3FoUkd3aWEzdFhyOTM3V2dWSkRBSm1WM1B6R29iV0JjdDZHaGl3WmRwWndpRU40MDM0RlVGdVR1S3dHdC1zbTNBYVBHX3RZbmo1czcyREp2ZGItX2h3UllSeUtOZThBOHc?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "furrmate|undisclosed|2026-11-30",
+  "date": "2026-11-30T18:38:18+05:30",
+  "company": "FURRMATE",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 0.11,
+  "amount_text": "Rs 1 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "{Funding Alert} Indian Pet Nutrition Startup FURRMATE Raises Rs 1 Cr to Drive Expansion",
+  "coverage": [
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Indian Pet Nutrition Startup FURRMATE Raises Rs 1 Cr to Drive Expansion",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa1hYc04zVzVJOUhXVlF2Z1NraXowVW5JU1pGMTNuZnJhd2h4UDR5cDA1d1VNOUdsa3pFS2dsSXE1a1JGWnNobldzVFhlcVI1VGMzUEU1MldocUs1b3p4RUFqb011dk1MdHZNdnQ3TkxodGZtVVN4TFQ5Y3NNS2NUV0hQZDhLNjktbk9UQW1TdzlxanF0Vm5DdEw1dWY4SFhaeDRadWFRM1BSd2k0NDZEWWllbC0xQUpzT1E?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "deephospital|acquisition|2026-11-30",
+  "date": "2026-11-30T17:06:53+05:30",
+  "company": "Deep Hospital",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Ujala Cygnus",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Ujala Cygnus",
+  "advisor": null,
+  "sector": "Health",
+  "headline": "General Atlantic-backed Ujala Cygnus acquires majority stake in Deep Hospital",
+  "coverage": [
+   {
+    "source": "Livemint",
+    "title": "General Atlantic-backed Ujala Cygnus acquires majority stake in Deep Hospital",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcXVCdnp0cnNxOEVEV0FBLWl6UjlkMU0yR0xPZE4ydmNGVnFjX05IN3RBZFNZaFVieW1pX0g2MUl1bVB2Um1PT0JrUjdWV1hIZG9WSC1YcnNiR0gwUmVVU3NQZXNOZU9YSFdxb1U3OTVzMDZxY3FWelBCT2VsRi1QQTJmSGhxcWl3ZU13YkdhQTRhVjVXZ29LcTBHNXh4TnZWRTI2RnVLTW9zRktFS1VMNlAwdTJiTVk1NGZESllTYjJOWnI4b0NMcmp6d2JvVWM1Z1HSAdIBQVVfeXFMT3F1QnZ6dHJzcThFRFdBQS1pelI5ZDFNMkdMT2ROMnZjRlZxY19OSDd0QWRTWWhVYnltaV9INjFJdW1QdlJtT09Ca1I3VldYSGRvVkgtWHJzYkdIMFJlVVNzUGVzTmVPWEhXcW9VNzk1czA2cWNxVnpQQk9lbEYtUEEyZkhocXFpd2VNd2JHYUE0YVY1V2dvS3EwRzV4eE52VkUyNkZ1S01vc0ZLRUtVTDZQMHUyYk1ZNTRmREpZU2IyTlpyOG9DTHJqendib1VjNWdR?oc=5"
+   }
+  ]
+ },
+ {
   "id": "adityabirlacapital|acquisition|2026-11-30",
   "date": "2026-11-30T16:19:57+05:30",
   "company": "Aditya Birla Capital",
@@ -224,6 +346,21 @@
     "source": "ET Entrepreneur",
     "title": "Ripik.ai raises $14 mn series B funding led by Gaja Capital",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeGZTeW1VTm5rekE4ZkJDbi1fMFoxajNRTzNJOHc0QlJBaUxBQkRpTUhReXA0SXdNVFQ2QlhISy1xTGxLdHJ0UzZpN0VGekE0ODh5RHNIR1NtSi05RUhUTXFIOVVXeU1fXzhKWEtKdkw1UU9SSEhxNzJRT0xDNlc3ZUUtbTBzcFpaRGxEWHB3Y2tVLU9VUkFhZ0NUWHZIUExDN0xSZlpja3R0ZUZPbTMzVkU1NFNoanVSRFUzaGhhZXRVQ0JaSXltRzlxVGs0TF810gHQAUFVX3lxTE14ZlN5bVVObmt6QThmQkNuLV8wWjFqM1FPM0k4dzRCUkFpTEFCRGlNSFF5cDRJd01UVDZCWEhLLXFMbEt0cnRTNmk3RUZ6QTQ4OHlEc0hHU21KLTlFSFRNcUg5VVd5TV9fOEpYS0p2TDVRT1JISHE3MlFPTEM2VzdlRS1tMHNwWlpEbERYcHdja1UtT1VSQWFnQ1RYdkhQTEM3TFJmWmNrdHRlRk9tMzNWRTU0U2hqdVJEVTNoaGFldFVDQlpJeW1HOXFUazRMXzU?oc=5"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Ripik.ai Raises $14 Million in Series B Round Led by Gaja Capital",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX0VHMmh0NzhyYjBSTkUzaFRWWVM4OTRJOGtteTlXd0ZuMkxEenBvNUFidC04TGU4emN3TFFaUmoyRmRTbkNhbXBjOG1JTTlieW5LNmNRQTFqRF9pRDZURlgwTFR0b1EzQTFBQWV6SDZTazVMclRKZThlUVVIaXZyd1FnSzREelEza3RHalA3aXBabTBoRFVKZjNSSWtjZ1BO?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Ripik.ai raises $14 mn series B funding led by Gaja Capital",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcGlENTdaUEtWOE4zRnhvNy12WEhTRjFyeUFDeGNsc3g4V09jbzNZcTlrM1FlVFMyRlNjV3dFVktKbXZpQ1V1eXZueFVwZ3NHeWp2WUJ3X19LNkdrcUxlTkRYSFdiaV95TUJWb0psckU2LUpvOFRPS0FZb1diUGhBcUlKYm11cWVHMWFsS2R2TnN1aXZSNnRkY1VNWTJxaXJ3MVNsUDUxYVVZc0NsdHBWc1V1V0Jma0ZCLUloeEVBZ0tLRzNSM1MyZGJ1TdIB0AFBVV95cUxNeGZTeW1VTm5rekE4ZkJDbi1fMFoxajNRTzNJOHc0QlJBaUxBQkRpTUhReXA0SXdNVFQ2QlhISy1xTGxLdHJ0UzZpN0VGekE0ODh5RHNIR1NtSi05RUhUTXFIOVVXeU1fXzhKWEtKdkw1UU9SSEhxNzJRT0xDNlc3ZUUtbTBzcFpaRGxEWHB3Y2tVLU9VUkFhZ0NUWHZIUExDN0xSZlpja3R0ZUZPbTMzVkU1NFNoanVSRFUzaGhhZXRVQ0JaSXltRzlxVGs0TF81?oc=5"
+   },
+   {
+    "source": "Next Unicorn Ventures",
+    "title": "Ripik.ai raises $14M Series B led by Gaja Capital to take factory vision AI into robotics",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc3FSdkhya2NMQjFhWUY3cUZsR2xmU1RXazkzZUpFTzNMUVM3YWhPYXZRcjBXMExsVFpVa0ZGNFhuMkF2OHdpdjVaaHBIeUlOWUpiSE4yelAwNDJnN3J5YmFiX2dKMmd0aFY2cDk2Y2FYc0VwMThrTDY1b2Q4U05MUnNLaExJT0k3MzBzUE0wVjZNOFNPX2Ew?oc=5"
    }
   ]
  },
@@ -364,6 +501,46 @@
     "source": "ET Now",
     "title": "Astrobase raises $75 million from Peak XV to take India's reusable rocket ambitions global",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHdhOFktT3ZyOW1JV2RuT2Qtak04SFg1aWxfTVoxR29OWXUzVlMxZHdSMzdMTUd3MkRxUWlCSU5Qc2ZGWmhtSXNNNXB3MzJZZENoQlNaYzVJRTZZNzkxajZMeUdnN3RBa0d6a29uNWhQVU5DNmhScC1tREdpcS1GTEpMektNM0NXcmR3enFkM242aWFkSEZBdE8wY0ViSExSc3VpdGZVZW93U2lIbHY5M0FNaDdtWEJwMnZUYzFqaFdQMi1UbnVIa3pRTEFHMjA0czl3ay14RVPSAd4BQVVfeXFMTi1sQXh6cmc2ZzB0S05BQWktQ3MyUnhmOEFuTjZGSUoxaERQa1RLd3hmUGhuaGlDVi01YnI4YTB2TE5EVW1wSkFubmVtM3V1M3pPTnUwMjJWNW5tZ2gyMDhhQU5DZ3JJalZNbVIyRDJhRTdoOHY3VzdwZ1BMNlJsREVucDdsaTFLYjcwSlpnOHB4UTJPNGlCaUVQd2Z4SFF5c1A5OWNuRVVBRkxrUnNHeHFlNm9Hc2J6QWxReUJJZk5LRlFMN1BLMk0yWmFtc29tcWZod2h1QUpVOGR5X19B?oc=5"
+   },
+   {
+    "source": "jawlah.co",
+    "title": "India's Astrobase raises $75 million in Series A round with Abu Dhabi Investment Authority participation",
+    "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFB0bUJjSFE3X293eVhoZnZMOVhxN2tmc1A0YXFrYjJBc2lqdTVFbzNuTklEZndrVTVDSkJTa1Q3VQ?oc=5"
+   },
+   {
+    "source": "Moneycontrol.com",
+    "title": "Astrobase raises $75 million in Series A led by Peak XV, ADIA to build reusable rockets in India",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWGhOQUx0LWI3WHJtMnhocDhMOTYzNW5Za0F6bW1XT3pHQmJxQTNMOHFxUHY4UVZBbmcyY0xabXAtVkNvenhGQkhQeVQ0UXB2a192YVFoUEpXOHVNNFJFdFpUYUdhenBYUzBwNVBTZnJsZHpId3FadWlKd2c0N09SdTZnVFV6ZWt5dGJvNWN1UjNEeENRR0VHeHgxX016aE5teGtrUDNfRnJWeGcxSmVXMlhhcWZyUUxFcjJNRWUxWkFySXBveF9tcmowQWNqQU1GNm1QSGVMN3ZEd2tRUGl2Ui1na1hwTFp6TkxSZnpReEHSAfYBQVVfeXFMTzlyZGxOYlJ3TmhDYkE2dnZ4SEdfUW5lNjJJeXRQb2hRZlJvMkg5Mm9UY1ctRmxyZnBhOUdvNlM0SnFBdVJFYXBHQ2wwaWV0cUo0UkRhN0xxbWlFVXlMZmRUVVg3a0dyMlh5TU9YVVN1Mlk1MWdITTgwM2hjdDdYcDhxNHduZG12ZWFta0tJbDhHSGwtOUFrbU9ETElnNGV5TzlZZ040TFZndDlOemgxV0xnMWdrbmQxUGxvYmFGNTNyY19FQ0Z1bmdhbS1pTXdKRUczOWR5LTlLOTBkeXBLYmRpcEFOQzZUZ3IxXzVVeWhuc19EbThn?oc=5"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Astrobase Raises $75 Million in Series A Led by Peak XV Partners",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMGxLTDZTelFWWXBjeVFQamhiN01tOWF5WXpvZDhCd0c4NFd2X2tEM29ZeDJ5T0hsb2JDa0M3M05KeWlBX19oaE52Y2VuMUt4el9HS3JfZ2VHc0JzYXJ1clktR0xOaU1ldkd0VlZhRDE1djFoSDAtMlRUQ2RZX0RRUzZVZDJKRWhCOFpsaDBpcVFLTUFDV3ZTUlVNbW41Nms?oc=5"
+   },
+   {
+    "source": "Equitypandit",
+    "title": "Astrobase Raises $75 Million to Build India’s Reusable Rockets",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeXEwY3NMT0hiLURHSF84N0ZkREJwc2RtZk5JbTZQMTMxdW40dWhIOTlKVVlrYi05TFZjbnVUY05vbFdaV25VTGtqNDhrZDRPR1U2TDZCT1F1QUgzVVJ3cjRWU1ZEU2s5Y3EtYTlPRE1DV3JBRDNNd3VBUnN0WWNNQ2RpaHdGbFdVNEg3WkJHMVNWTXBp?oc=5"
+   },
+   {
+    "source": "Universe Space Tech",
+    "title": "Startup Astrobase raised $75 million for rockets similar to SpaceX's",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUp5aW5sQUNaMTNBQ1Y1UGEtSlRteE12bmg1LVhVYUliRE5rcTUxUkF0WUxhZnliV0paSGRXZktsbnA4YVoycVA3QVRuNzhjVXRTVlhEUERFRU9tUmh3MElnZ3BRY3FnbmhyREoxdm5IQndMY18xUEs3VGc1Tzd3aE5qWFpYU2Zsb2VKa1llclY4YVlv?oc=5"
+   },
+   {
+    "source": "Trak.in",
+    "title": "Indian Startup Astrobase Raises Rs 700 Crore To Build SpaceX-Style Reusable Rockets",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLVBRQkNnc0hYemh2RF9Kb09xVk5pYzA4Z21HRWtyZnRTMVdDcXg2bXpxanVQN002Zl9TckVBUzJRX0t2NHE4d3IzVnBOeFhuWWtfSUxoYy03bVhRZlZ4cDhIRHRGbUNFdGFjZE5MU0dDUlF4eDhkbl9uV2ZtQThObW1CNHJTbjRvMmZhYWZFazVWWExIV2pIdU56WTVhZFpBYmxGQ3JmQzYyQnZP?oc=5"
+   },
+   {
+    "source": "Ventureburn",
+    "title": "Astrobase Raises $75M to Develop Reusable Rockets for Orbital Launch",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wQTN1VG56Q2pDVGxQenlOV2tRN3ZjZEtSUXpfc3NsV1ZBUVVRUTVhOW9pblQtQUtObmVZaHNuR3R4RWxqZ2xjZGcyNlFMYlR3bFZxZkdxMFpabk5JdV9QalNaOVJ6Vjc1bmpwYnFMQdIBb0FVX3lxTE4wQTN1VG56Q2pDVGxQenlOV2tRN3ZjZEtSUXpfc3NsV1ZBUVVRUTVhOW9pblQtQUtObmVZaHNuR3R4RWxqZ2xjZGcyNlFMYlR3bFZxZkdxMFpabk5JdV9QalNaOVJ6Vjc1bmpwYnFMQQ?oc=5"
+   },
+   {
+    "source": "TechStory",
+    "title": "Indian Space Start-up Astrobase Raises $75 Mn, Plans Reusable Rockets to Challenge SpaceX",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcWZtNEJoMjZPaWROWmw2bnVPdFBaVlVhZzF3TEFFdE9zZERyeE9OcWRVOWRmUGo0alNCUDNBXzJ5TXF3dk0wOXkySEFyeEtFb00tZm5hNkdYalg0Wkg5YkVQS1Fkc2FBWV94OFo0UUNURTF3QVpacUF4UGxEV2JpaUYtN2VXRVdsbUdaWDNTclFDYkVELVlDNDM4ZzVBZEg5cDdrSlJ5Ym5JRnZwMkE?oc=5"
    }
   ]
  },
