@@ -315,6 +315,20 @@
   ]
  },
  {
+  "id": "travelstack",
+  "company": "Travelstack Tech",
+  "stage": "Open",
+  "size_text": null,
+  "updated": "2026-11-28T10:36:26+05:30",
+  "coverage": [
+   {
+    "source": "IPO Watch",
+    "title": "Travelstack Tech IPO Date, Price Band, Issue Size",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBISHlDN1k4ak10ZlAtZFdJQTJFTVFqWXd4clNod3hnbDZSY24tZVp2RWIzR2pEUmZRYkZPQ2pWbUdrTnBtbXhvQW11UTE0Nnk2N1dXZHFYczFHVHM0OGc?oc=5"
+   }
+  ]
+ },
+ {
   "id": "mahanadicoalfields",
   "company": "Mahanadi Coalfields",
   "stage": "Listed",

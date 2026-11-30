@@ -1,5 +1,46 @@
 [
  {
+  "id": "spacesectorasastrobase|undisclosed|2026-11-30",
+  "date": "2026-11-30T13:19:45+05:30",
+  "company": "Space Sector as Astrobase",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 75.0,
+  "amount_text": "$75M",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Foreign Investors Bet Big on India’s Space Sector as Astrobase Raises $75M",
+  "coverage": [
+   {
+    "source": "Coin Edition",
+    "title": "Foreign Investors Bet Big on India’s Space Sector as Astrobase Raises $75M",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTm92OXUtai1QZ1lzUF9xZFBuV2QxbTRseEFXeFUyLXJXVmQxX3BKbEk0bk9FcGNoaUxtQ0hpY1JmNHBIMlJxYnJOeU1GaEFYVXdiMVoycjFta2lfaUIzbEI0ZmJubmYwTFQ3SFcyYUJHdGJMTEktT2RfNi1vb29NRUkyN0RoMGpyXzlFXzBadUY0eUM2NkFZTHpkd1ZvQQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "cosmixwellness|acquisition|2026-11-30",
+  "date": "2026-11-30T11:40:15+05:30",
+  "company": "Cosmix Wellness",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Marico",
+  "amount_usd_m": 12.91,
+  "amount_text": "Rs 113.65 Cr",
+  "lead": "Marico",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Marico acquires additional 20% stake in Cosmix Wellness for Rs 113.65 Cr",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Marico acquires additional 20% stake in Cosmix Wellness for Rs 113.65 Cr",
+    "link": "https://entrackr.com/news/marico-acquires-additional-20-stake-in-cosmix-wellness-for-rs-11365-cr-12852584"
+   }
+  ]
+ },
+ {
   "id": "astrobasespace|seriesa|2026-11-30",
   "date": "2026-11-30T10:36:28+05:30",
   "company": "Astrobase Space Technologies",
@@ -31,6 +72,11 @@
     "source": "BW Businessworld",
     "title": "Astrobase Space Technologies Raises $75 Mn In Series A",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQmVXU01FVTZWZnV6RVUyWTFIelRVUmNFcjF5d09RRmUzdTl4ZnlueUxlOXlwUHppejdMTWxSNHRDZDB1VFpVQWx3dkd0aFoweGZZY0Y4LVhic3BOenpfU3IxaDBtM0tIUGhHRGRXUXFvMDZHcmZJT2JzMEdyVUdNTFJ3QnBmT2hDWlcwc3BYZ2tMR0RsXzV5YzBtZW5zQQ?oc=5"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQmk1dlJEc1c1YXJ2WG10SUw0aHcxWFhES1EtR2QxZnpOMGxjV2c1SDFrdVYzLW9lcFNoQVR5REtIZV9uZnlsN2xua1o4LVg3WWJkVzllYVhld2FwNEJSSjlqUTdaSUZnaFJnTkIySGVxdDBEYkdOYnRCelhZbTExc0JpcVpfT1doQ1pZd0hUWFg3ODBLRW5ycQ?oc=5"
    }
   ]
  },
@@ -56,6 +102,26 @@
     "source": "Business Standard",
     "title": "Ripik.ai raises $14 mn to take its factory vision AI into robotics",
     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxON1hQcjVDLXFCWHN6YVZkcTdsTjZnUHNoTGc1SUtwdkRTb0FNdmN3eTltb1FkaFNnb2RieDFUN3NzYUx5MHUwQktKWWdYcktvd0tvQk0wckNSTzgxcktpXzBvbFB1amRnS2ZicDVMcGEwMzRmODhpQlRuTEVnenN0Rkx2YVFsTDdpaTZkMEJ0SXprYWJVS2hPRFRhSm5GZFg2eURadDY4LTAtZ0pxNEhDbWJacmRtemlsUjYzNTNpTFNjUjUxY0xybTg0aXNUX0M5dFRzRVBxNHBadVlGcHhHTkowTXlFVWF0TDVnMVVIZm5oaFFpTDV3Q9IB_gFBVV95cUxNSnNpdHZ4N19qVm9sT0UwelZwRTIwa1paaGhVYnIwYWdiMy11VVdMU2tSM1BsOWZtOUFSQ1Q1UWkxdU9LcXctSTY0c0xpX3RQMXNtUTJmano2aUpNRHdRSTlTeDJNM1AwYkZYbHZsNnN5T1NlLXdfTm9SSFZhWUNfUUI4SUxaYWdVLVBfWXgtcFhEdjRLeEViNENfZjhGazROcU5ERDVqQVJCb3JBT3c5WVB1dFJKd19GVVo3SFE1ampRaHMtR014RUpqV18wNEVDN0RFb1JBcUlmOEgtSS1kZllQUUY2UHIwRTJaQ1p1eUIyTjJId2t3ZXlrbV95dw?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Ripik.ai raises $14 Mn in Series B round led by Gaja Capital",
+    "link": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578"
+   },
+   {
+    "source": "YourStory",
+    "title": "Physical AI startup Ripik.ai raises $14M led by Gaja Capital",
+    "link": "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "Physical AI startup Ripik.ai raises $14M led by Gaja Capital",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVkR6TWxQSlB0UkxfckM2bkdaZVJFREo3QTBRYWhrV2xFMnBubjZEQ1U4em95SW01TV9kbzlqazFkZWJac0NvNkMwNjFfdWJlRnlFOWVjUGdUN1BfOHBETHdhUmN1ZFZPaW5icmpIN2UtNGJ0eWN1SUpka1hKNDVmR1A5RkcxSHlBUnRjQVVFR2plSlhCdk42NW1acWVuaHJ1NEZZTUVqLUlRU2RhemJZZlhKR3I5SnNaUWd1U1UtVlNxM0tjTEVTTTNMRXMxbHJGaGJ1aUxEUTNDUnBk?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Ripik.ai raises $14 Mn in Series B round led by Gaja Capital",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZVY3aTJ4WXg2VWUwdzBSeTljeDJSZ2t6eUxHZWdjWE52SVR4OTJRWVZ1a3UzbGlPVXZtVVdEMDJ0Rnp4c29jNndjcm5mNE1zLWdiLTlVZlV3cHFZbGhFR2xLSFU0WWdOMHNUTjlDTXluSzRoZkpCb0txeWRiOFhvNGVCMk03V2JIUE5MRE05cDJGWlVFZ3VvadIBmAFBVV95cUxNZVY3aTJ4WXg2VWUwdzBSeTljeDJSZ2t6eUxHZWdjWE52SVR4OTJRWVZ1a3UzbGlPVXZtVVdEMDJ0Rnp4c29jNndjcm5mNE1zLWdiLTlVZlV3cHFZbGhFR2xLSFU0WWdOMHNUTjlDTXluSzRoZkpCb0txeWRiOFhvNGVCMk03V2JIUE5MRE05cDJGWlVFZ3VvaQ?oc=5"
    }
   ]
  },
@@ -69,7 +135,7 @@
   "amount_text": "$75 Mn",
   "lead": "Peak XV",
   "advisor": null,
-  "sector": "Other",
+  "sector": "B2B & Commerce",
   "headline": "CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets",
   "coverage": [
    {
@@ -136,6 +202,51 @@
     "source": "The Pioneer",
     "title": "Astrobase raises $75 million for reusable rocket development, targets 2029 launch",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ01yODRtU0dvRDJLVk44bVZjRk1nRnRrMGRQb1Q2Tk41eTczWmdRSVNCTmtmbTl5RTNSWFNKaG1DLWVlcVZTT0VDRmhacThMTnk1V3JXMzRvU1o0SmNCQU9nek8tdXFHQmNBZndyc1FyaEd6N0JBTHJNMVptTTVtdTNoUTdtc2ZlbnhMY3lpN3paN3A3aVZydlVqMExFX1dpbk81WUFJb053aGt5SzZITlpn0gG_AUFVX3lxTE8yMmhPUEhvUmw4VjM3aGJ4QVN4Z2RiRmo4VlZ1Xzl5ek94X19jbVQxTkhPbm4xczVPUDJsMTFkNWZOZkszSHVzSkRrN2U2d2l5MFd5RlJvVVJlNE9LTEE5MVJScUZMWU41UEFJY2NFQWxKNURSZTVOYXI2UG1rdXNERW1Ra1RQSXRXaUZxY0gwNDVLVnJweFpidHI2Y01ZcjNsNjJ2Q0x0RU9CbXdNQU8zUXF6MU9wbjhYeXhJa1U4?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Astrobase raises $75 Mn in Series A led by Peak XV",
+    "link": "https://entrackr.com/news/astrobase-raises-75-mn-in-series-a-led-by-peak-xv-12852460"
+   },
+   {
+    "source": "DealStreetAsia",
+    "title": "India: Spacetech startup Astrobase raises $75m funding led by Peak XV Partners",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yNm90ZkwxTVhyOVZEeThqSUkzLXh5Q01KVEd5VUJrMmUzYTc1SzFkeG9IZnRqZGsxWnlDejZCcDc4eHRMakQya2h0ZVVrVkdQdy1XUks5b0FxWjYwb1oyZ2ZtdU5HdWh0RFp2TlFJUlNwYVJoZzBFY2ZoY3I?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Astrobase raises $75 Mn in Series A led by Peak XV",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaEQzYlo0QVlQSURSOU4tVVk4RzhZUjV0ekNBLU5Vck1kMUxSNXY5WmFpRGdhc2EzMFlxTWV0SG5XUTNscTRSMHZ0VS1KNmpVcUZBN0xWajBSVkdISkhVbWdtVDFSZkdSTzRxUm5PeFRGSnp1UGVma0puTzItNVNmeTVkU1VTcG1Tbm5xbtIBjAFBVV95cUxOaEQzYlo0QVlQSURSOU4tVVk4RzhZUjV0ekNBLU5Vck1kMUxSNXY5WmFpRGdhc2EzMFlxTWV0SG5XUTNscTRSMHZ0VS1KNmpVcUZBN0xWajBSVkdISkhVbWdtVDFSZkdSTzRxUm5PeFRGSnp1UGVma0puTzItNVNmeTVkU1VTcG1Tbm5xbg?oc=5"
+   },
+   {
+    "source": "MLQ.ai",
+    "title": "India's Astrobase raises $75 million for a Raptor-style reusable rocket",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbmlGb25GbkthTW9xNkg3dXpnQVVlN1NhT2JOVnhRZC00MExRamZSWHRsNWZwVGlnb3lKV0hnRURnLTkzMjBXZk1Sd3ZJZUlLc3ZQcFBHRG11dW9PWnJTanUyMVdjXzJ0M1F2akFGbnBjQmtidTNjX1FVWkNiZ08zbWctbEZuMWt2TkFmTU1MdVk3MWpB?oc=5"
+   },
+   {
+    "source": "디지털투데이",
+    "title": "India's Astrobase raises $75 million to develop reusable rocket using engine combustion technology similar to SpaceX",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMnFlb083X3lUcEtSNEs4QmVTN3A1Y3BINU1lNTlLMFFtNWlMR3dQQzl1T0paVFpaNGVYa2RvRnhUYXl5MFJRSGw5cW16UGEyel8yYUU0SDhVQnM5Z2hzeUNQeER2cHU4ckRwZng2em03SzdIUDRSZUU2SmJLbHdqVm0wZkFKcTBjZjF0VXFDTGtRMkFPeEQwelpRd1dVRFR3aVR5NVZMeDJKT3FsbHFSekx1ZndSR04zTFV2eHFuWXpXVFJmNFJGQnBVY21XSUJxTlNSR3FnMlp2UmdVeGwwVl9JeEE3M3BicEp0STluMlIwQQ?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "CoinDCX co-founder's rocket startup Astrobase raises $75 million to build reusable rockets",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2VON3ZMUW5wbFBtM3JUd3lzREZUNGF1dnZSS2pVV2hCYnduSjk4S1JkOHA3SEhxWGY4LTltY2RMUXlsVmg5Umo0NUI0Njk3bk1oSmxjSkVWN2tfamxNekw4eTZrTmZQaHN2Wk40bkJrak5xc2pSTkhNZkZha1hYdUxnem9fLWdDbTdZNzNwUm1POV9ETDVkT2FhXzlYWTl2X2lVZkJKazgzZzZzQ01PcTdQOEFVeG9WdTZTb0VRM2R0ZERHTnN0UkZDUXZZcjFB0gHQAUFVX3lxTE5TZU43dkxRbnBsUG0zclR3eXNERlQ0YXV2dlJLalVXaEJid25KOThLUmQ4cDdISHFYZjgtOW1jZExReWxWaDlSajQ1QjQ2OTduTWhKbGNKRVY3a19qbE16TDh5NmtOZlBoc3ZaTjRuQmtqTnFzalJOSE1mRmFrWFh1TGd6b18tZ0NtN1k3M3BSbU85X0RMNWRPYWFfOVhZOXZfaVVmQkprODNnNnNDTU9xN1A4QVV4b1Z1NlNvRVEzZHRkREdOc3RSRkNRdllyMUE?oc=5"
+   },
+   {
+    "source": "Analytics India Magazine",
+    "title": "Astrobase Raises $75 Million in Series A Funding Led by Peak XV",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQUMtb05sNDVld2VzdjJ1T29xT3dRYThlMk9MeEZ0bmNLOHl3cEN1Skg1RVZLMTdKZmh2RzhLYUNKdlF3TjJaZFVqMTZSR3dLWnJETDlySC14anhSV3gzMFNITG9qanQ2ckVaSHJRdXk3b1BKeExyVVVxcDJWSWRSc014dU1kMEhrQ19ENG9sb1NRWTlaeGVDS3lVa1lQZmRNeHc?oc=5"
+   },
+   {
+    "source": "Next Unicorn Ventures",
+    "title": "India’s Astrobase raises $75M Series A led by Peak XV to build reusable rockets",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS18wdjJsdVY4QVZfYlN6Z0VlWFF6RDFkV0NhN3U0VkJFWUg2VTFaak1feGtkcTZYTW1xYUVXNUIwVEpDRkFKbDRnR2pYZmtybDAyVHlSVi1MWHRDRWpkalJkT05OZVZ2LUpHZm53ckhRenh2djVNMlhjNmFqMGtsdW1JS0s5NFhva3NyOA?oc=5"
+   },
+   {
+    "source": "NewsBytes",
+    "title": "Indian start-up Astrobase raises $75M to develop SpaceX-like reusable rockets",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbWR6WjBLNi15RmlCRUdCSzZZWWY0ODdXRVRlNldxXzV0MlVHeFRZckQ5V3ltbTU0WUJEY0lPMDdrcTBONHlrR1YzOWhzOE9sYThGMTFNTThkX0lqYjBBdmF3azBsWjdzelFVc2NGMWtLSXFRR3RxbHE3cmFUdVlvZzhOR1hiYWhiSWJpci1acHdSYUJRal9uNWc3X2dJQWdRam90R3lnRkFNZ3ZQSkJMSzM0aHI?oc=5"
    }
   ]
  },
@@ -429,6 +540,11 @@
     "source": "Bharat Fast",
     "title": "Namma Yatri Raises Rs 27.25 Cr From Dell Foundation",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZDQ2aDUtYTZtR2ZZVDhtbWZUeGI3ZWVDdHFmWWNTQkRyOXhKWVlOWE5iMGRub3RqUkhnQUwxSE8yM2tia25wWFNZVGJhWkZDNDA3dFpCdTJPMEtqaFFxQkEtellHVGhxRHNyZUs0VHhlVWFzWkJKcVhTbXJhOHhYRlBaT2szZy1FNG01ZGIzdzBNZlNkT2tTYw?oc=5"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Namma Yatri Raises Rs 27.25 Cr, Led by Michael & Susan Dell Foundation",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOelJneGozcFFDU3JrV2E3aXU4aTQwY2l1MVJSUE9ReG9RSU9iVjVnZWFTSXZrTV9DTDkyVFgyUDBHUnJZVEdhVVFUOGMzdnNjaldNOVNPNmMwdVEtS1lzYmFXOUJjdldBcGxaeXBvcnFTbnpBVUNvV0ZIM0dKNFlUT3I0bXd0RDhUV2xRWE1RVUxyMUlRUVE2WXZtOUlnMjRyMzVObndOUGk0SXItNU9icWlLVQ?oc=5"
    }
   ]
  },
