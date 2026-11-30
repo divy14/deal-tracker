@@ -1,5 +1,145 @@
 [
  {
+  "id": "astrobasespace|seriesa|2026-11-30",
+  "date": "2026-11-30T10:36:28+05:30",
+  "company": "Astrobase Space Technologies",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 75.0,
+  "amount_text": "$75M",
+  "lead": "Peak XV",
+  "advisor": null,
+  "sector": "B2B & Commerce",
+  "headline": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
+    "link": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv"
+   },
+   {
+    "source": "Business Standard",
+    "title": "Astrobase Space Technologies raises $75 million in Series A funding",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVJyclVuVGVGSFNwMzJ5Z3RMVGZpdlVOLW0xcXNzUjZrUjRpRENzNXo5TVptQ0hSTnBrdE1Id2MwQWFoZ3I0YVFYd2RNSmZoUDBrTklPWDlmRjVuTkF0ODhaUnI5RnVrdFBDWVNhaHdhZkhXM1FqbEtVZ2lFRFFJZm9UUU84a1dKaVVadkdJZkk1N0RTWjNGcVN0ZEpUczhzZTVIR08yejZ4TUJ3c1pZZVlTZUlaWU94bk9URk5lQjZGd1doVTEwZ2NrUmZmZEVHVHJITi1QUdIB3AFBVV95cUxQNENXYUNtT1M0N1VBaHNjRzRTUW12MnBNVzBkNDNpTXdDd0kzalhzTFBSVmx6YzJxQ1pKV3IyRUxFdU1GaGNRTmluMDVka2taeGQxTzRSN01JYUp3N21iaHl1TnphQWNiUmt2QWpHdFVEekFNcEdpYlpQV0NwaXRMWC1Qc2NDaHZTS043c0N5eUZFQlFrbnY2YndsOW1sSExhOTVUenF0ZGRmUVpuRHA0b2JWYUR0M3UxSG81LWpJQUpteXU2dGx1MDhlNENiNWdmc00xeTVLY1drdFo3?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Astrobase Space Technologies Raises $75 Mn In Series A Funding",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVFqUl83N2FRaG9kaVFwdXhmdUVHREJKeEd2QWhWM2ZteGFlQXA5Wm4teXdCbW5nU2Q2Ui1ZSTVlMFBORjZtUUZDTXBmbDMwaURycUJVUmZiU2Q4VmhrRlljNG0zWDNnNHRteXBaR1RSdVphaWl6eU5YVmhydHY1QXNFM0xJbU5jYk9RNi1MWWJ4cVZVbkl6OE9QQXpuanRFbnZIbw?oc=5"
+   },
+   {
+    "source": "BW Businessworld",
+    "title": "Astrobase Space Technologies Raises $75 Mn In Series A",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQmVXU01FVTZWZnV6RVUyWTFIelRVUmNFcjF5d09RRmUzdTl4ZnlueUxlOXlwUHppejdMTWxSNHRDZDB1VFpVQWx3dkd0aFoweGZZY0Y4LVhic3BOenpfU3IxaDBtM0tIUGhHRGRXUXFvMDZHcmZJT2JzMEdyVUdNTFJ3QnBmT2hDWlcwc3BYZ2tMR0RsXzV5YzBtZW5zQQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "ripikai|seriesb|2026-11-30",
+  "date": "2026-11-30T09:44:41+05:30",
+  "company": "Ripik.ai",
+  "type": "Funding",
+  "round": "Series B",
+  "amount_usd_m": 14.0,
+  "amount_text": "$14 Mn",
+  "lead": "Gaja Capital",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Ripik.ai Raises $14 Mn In Series B Funding Led By Gaja Capital",
+  "coverage": [
+   {
+    "source": "BW Disrupt",
+    "title": "Ripik.ai Raises $14 Mn In Series B Funding Led By Gaja Capital",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmJsRXRwQVI5MVdsNGhpZC1odDRQblNwTHk3YmI5emNJVzA5bnVobGhaVlhaYjJjQ2o3RHItbmg2djd5TUU3UG90Smx0SU9VRi1BVGIyS0hpbWtDY2tIMGRfZVJlY2Y3OWJqLUtyZGduWFhSdk1qaXN6VmZKRm1qLXk3d1ZOaTJSbnNjQkFyNllabUtKaDg4aXJSTWJrUEpOTXdtaA?oc=5"
+   },
+   {
+    "source": "Business Standard",
+    "title": "Ripik.ai raises $14 mn to take its factory vision AI into robotics",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxON1hQcjVDLXFCWHN6YVZkcTdsTjZnUHNoTGc1SUtwdkRTb0FNdmN3eTltb1FkaFNnb2RieDFUN3NzYUx5MHUwQktKWWdYcktvd0tvQk0wckNSTzgxcktpXzBvbFB1amRnS2ZicDVMcGEwMzRmODhpQlRuTEVnenN0Rkx2YVFsTDdpaTZkMEJ0SXprYWJVS2hPRFRhSm5GZFg2eURadDY4LTAtZ0pxNEhDbWJacmRtemlsUjYzNTNpTFNjUjUxY0xybTg0aXNUX0M5dFRzRVBxNHBadVlGcHhHTkowTXlFVWF0TDVnMVVIZm5oaFFpTDV3Q9IB_gFBVV95cUxNSnNpdHZ4N19qVm9sT0UwelZwRTIwa1paaGhVYnIwYWdiMy11VVdMU2tSM1BsOWZtOUFSQ1Q1UWkxdU9LcXctSTY0c0xpX3RQMXNtUTJmano2aUpNRHdRSTlTeDJNM1AwYkZYbHZsNnN5T1NlLXdfTm9SSFZhWUNfUUI4SUxaYWdVLVBfWXgtcFhEdjRLeEViNENfZjhGazROcU5ERDVqQVJCb3JBT3c5WVB1dFJKd19GVVo3SFE1ampRaHMtR014RUpqV18wNEVDN0RFb1JBcUlmOEgtSS1kZllQUUY2UHIwRTJaQ1p1eUIyTjJId2t3ZXlrbV95dw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "astrobase|seriesa|2026-11-30",
+  "date": "2026-11-30T09:43:48+05:30",
+  "company": "Astrobase",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 75.0,
+  "amount_text": "$75 Mn",
+  "lead": "Peak XV",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets",
+    "link": "https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/"
+   },
+   {
+    "source": "TechCrunch",
+    "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWi1uc2I3eTdOOTJ5MzNGNU80QmRaX0tiRXhSb2U4ekgtR09iWk5Yb2FVcFMzdDFRVHRRQ0d1QmZxQ0lSeFMySVN2b1M2b29PY1lPUkRJc3dOV0tRSWpSQm95OEw2Nmh1eUR4WTctZnN2cXF4bGpQN3hLZjV2Z0FFMlB2aDB0OGw3UV9ySmhPNUM2QTdpRThnakN6SkZSR1lYQnI0?oc=5"
+   },
+   {
+    "source": "Moneycontrol.com",
+    "title": "Astrobase raises $75 million in Series A led by Peak XV, ADIA to build reusable rockets in India",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWGhOQUx0LWI3WHJtMnhocDhMOTYzNW5Za0F6bW1XT3pHQmJxQTNMOHFxUHY4UVZBbmcyY0xabXAtVkNvenhGQkhQeVQ0UXB2a192YVFoUEpXOHVNNFJFdFpUYUdhenBYUzBwNVBTZnJsZHpId3FadWlKd2c0N09SdTZnVFV6ZWt5dGJvNWN1UjNEeENRR0VHeHgxX016aE5teGtrUDNfRnJWeGcxSmVXMlhhcWZyUUxFcjJNRWUxWkFySXBveF9tcmowQWNqQU1GNm1QSGVMN3ZEd2tRUGl2Ui1na1hwTFp6TkxSZnpReEE?oc=5"
+   },
+   {
+    "source": "Dealroom",
+    "title": "India's Astrobase raises $75M to build reusable rockets",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY0s1cFlvOXg0eUh6UEZ6Y0RXVlpHVFc3S0gxcUUyN1VMeHdKNmc0dGZjTnRYdWtaZElvWUhTSzkzQ3FaTGRTS0RhTTJDY3A2dnJXMExiYXAwUFA4TUZyRzFvdGJ0bG95UE5meUtFMUJING41Z0JyZ2wyWl9oVzlaTUZoem5BRjRVR256Q0NhR1BlZw?oc=5"
+   },
+   {
+    "source": "BigGo Finance",
+    "title": "Astrobase Lands $75 Million Series A to Build Reusable Rockets in India",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UNkxNUC1WMGk3ZGdFUEhvaEY3c2NvdEVydVk1MzRwdXQ0VUthaXE5cE1jTHpzQkY4RDUtZWdsa3BpWTZmdG1pdUdYV1F4dnpLNWtTTk9PcGVQaEMyTHE1eHJkc3hfaEFPNUNjSm9aVUFDNXZRQnc?oc=5"
+   },
+   {
+    "source": "Mezha.net",
+    "title": "Astrobase raises $75M to develop reusable rockets",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONjNKNnlNUVRUcFZab2lKZlZsRFlobmN1UGx5QjBmTVMyZjQtZExPTmhwRjZBVkNLYnNuSENxUzVyMkRnVmFPZ1NoOHFvbzJLeXFzcnJVNGtCbTRWWXBySk1sNjREM2lwYjlyemNZMDZfb01PRkFXajY5WkNxNTdfSTdVOEVXWkE?oc=5"
+   },
+   {
+    "source": "UA.NEWS",
+    "title": "Indian startup Astrobase raises $75 million for reusable rockets — TechCrunch",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYkhrdmZBU3ptS0dBYXFJUVZZUWJvV0lpUHMyUEhDQkZkS1R4TXdIaW4xWm5BYzNXSl9LLUZqQXczN2Y1c1lIeHFEdHo0VE9Oei1TUEtFQWJsRWxJbk9aSVVuSDRqVEhGMktHWWx2V19IX1ZRVjhyblV6UjM4eHEtOURXNmU0VVBTTEo5ckhBck02dUxPOUY0R2hxQjJRU3JKam40NDdyLTUwZkU4QVdv?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcU54WW1wRVduNTE0LTgwM0FJQzJZVm9RNFFOUEZqa2VXbThRcHBuN1RFNF94dnBlM19yTGx1NDVOdTBVb0IyYTNiZlFVVFFJYV9wdUdKbGNGUkVzMlNHZEx1WTZHSFZZSjBuekktQXlNOUtxU0JyUnlTWXNCNW9aXzBabFdUMkxlN2ROanZrajBJbmlubFE?oc=5"
+   },
+   {
+    "source": "FlipItMoney",
+    "title": "Astrobase secures $75M Series A from Peak XV, ADIA for India-made rockets",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZUZiaGJWSHdaUDZNdjVKbUJ4ZFpTUGJuMDVrRmVUbTN0SS1wYlN4cmtFT1NXMkU3ckpqS0puVUx0THc5NWZTNkt4NldmS2pSS21aT2kxOGVXdkQ1dlJZQVA4NGk3N0VnMW5nc0duT3NpUnVsMnJzUE1IUkFOU0VBbFVveWtSV3o4QTVRbFl3QThuZWphVTlzZF9fM25zTEU?oc=5"
+   },
+   {
+    "source": "FourWeekMBA",
+    "title": "India’s Astrobase Raises $75M for SpaceX-Style Rockets",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGgyeEEtZzl2SVRUWHlSZTA4Tnl0VEVOZF9tMzZpb0dOdjZoZkloZE9mOF8xb0twclJzT2hLc2wwODQ0NXZSd2RkVHlZYUZPYnd3LU44SncxN09JZVd1MTZsRlJRcU1VZ2JzMFcwUnJYamJjR1BKR2ZzU25WWktxc28yNDdIak0?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Spacetech startup Astrobase raises $75 million in funding round led by Peak XV Partners",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdkNSODZ6eDlwM2RvQVpFbk9OTG9QODA1dF9NeTVaMGtyb3BpSVctOV9EMHc3Tkx1dGQtSWhtRTJtbWFNdjhHY3Jmcmd2ajlfOEZkNUZiSC1US2pYdkdqNFktU3lNN240UzV6dFp2aE0wbmRDNk91T3YyZktUT3M1VHpNY2Vhc3lZRDVtaTRuVWhQb2s3c19QVm1aNC1WaTgxM2hwYmxkNGRGNDluSERUQjVPd3NFWHRGMzdDOUJOZURJY2xuMUlxRjJlZHF3RmxLSnJpV0JmenJ3YlpiZ0lCV09SNFRFeHVG0gHuAUFVX3lxTE91MjlpZWdjR3FKQVdsZXRqV0JFck1EQWFBMGdBNV84YWZSNkR6UVNEX09ma2pFQnZENmJZTVpMQ3Z4eXd2cXhFWWtaMlEyM0VxdWpEVmE3VlU4ZmVaUXRqaGxGZXRTUGxPbl8xSVZkZXNzNmRFOU5wdzhaTjNrSDZoMzNseXVabF8yeTR4UXRrczFrYXd2Sk9uOEV6WDFSc0pkakVmNHVVZm1SWVdFVlJVZGNrRzYxWWpVUXZWeDRtcEFyaV93eTRiOXF3cXlPUlI0LVNwTjBNd1QyQVpoYkgyZlAxSm9JQ0YwVXpkRlE?oc=5"
+   },
+   {
+    "source": "OfficeChai",
+    "title": "Bengaluru-Based Astrobase Raises $75 Million Series A To Build Reusable Rockets",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeWUyZmMzQXI5eE1XNmFsUy1HenlPQWNxSVl2ZjNaeEoxLVVaTFotcndfWkFIa2doeER0dHpNZ3NvU1ZMc2NlOGtOM1JGcWMzNzI3dFkxdkItWEFLMDR1aGl2eEVULVlwZDU1cllyR2FNNmUtTFVOZjIwMnpxaDc0ME9aYXNDb2RCdWlCOGZOU0dXT0FrckFKX3FVTFFfc2VMUmZCRDNmLTJRTU1YRFYxVg?oc=5"
+   },
+   {
+    "source": "The Pioneer",
+    "title": "Astrobase raises $75 million for reusable rocket development, targets 2029 launch",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ01yODRtU0dvRDJLVk44bVZjRk1nRnRrMGRQb1Q2Tk41eTczWmdRSVNCTmtmbTl5RTNSWFNKaG1DLWVlcVZTT0VDRmhacThMTnk1V3JXMzRvU1o0SmNCQU9nek8tdXFHQmNBZndyc1FyaEd6N0JBTHJNMVptTTVtdTNoUTdtc2ZlbnhMY3lpN3paN3A3aVZydlVqMExFX1dpbk81WUFJb053aGt5SzZITlpn0gG_AUFVX3lxTE8yMmhPUEhvUmw4VjM3aGJ4QVN4Z2RiRmo4VlZ1Xzl5ek94X19jbVQxTkhPbm4xczVPUDJsMTFkNWZOZkszSHVzSkRrN2U2d2l5MFd5RlJvVVJlNE9LTEE5MVJScUZMWU41UEFJY2NFQWxKNURSZTVOYXI2UG1rdXNERW1Ra1RQSXRXaUZxY0gwNDVLVnJweFpidHI2Y01ZcjNsNjJ2Q0x0RU9CbXdNQU8zUXF6MU9wbjhYeXhJa1U4?oc=5"
+   }
+  ]
+ },
+ {
   "id": "tamara|undisclosed|2026-11-28",
   "date": "2026-11-28T18:05:21+05:30",
   "company": "Tamara",
