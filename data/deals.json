@@ -1,5 +1,282 @@
 [
  {
+  "id": "freyrenergy|undisclosed|2026-12-01",
+  "date": "2026-12-01T21:17:12+05:30",
+  "company": "Freyr Energy",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 10.0,
+  "amount_text": "$10M",
+  "lead": null,
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "Freyr Energy secures $10M from Mirova",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "Freyr Energy secures $10M from Mirova",
+    "link": "https://yourstory.com/2026/12/freyr-energy-secures-usd-10m-from-mirova"
+   }
+  ]
+ },
+ {
+  "id": "austriansolarheatingspecialistmypv|acquisition|2026-12-01",
+  "date": "2026-12-01T20:47:46+05:30",
+  "company": "Austrian solar heating specialist my-PV",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Exovolt Energy",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Exovolt Energy",
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "India's Exovolt Energy acquires majority stake in Austrian solar heating specialist my-PV",
+  "coverage": [
+   {
+    "source": "Tech.eu",
+    "title": "India's Exovolt Energy acquires majority stake in Austrian solar heating specialist my-PV",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNelh2SVAwUGt2SWw2amhCMlVuektObTF5a2QxWmpBSVFpWFg3YzN0UFpfVnVZbkJpWFozLVFDZFdmajJldm5tcnl1LWtwS2lLVVRmUU1aRXVIZU0zdGQwNEZZWjdTMV9tdGE0Q0pqOTFxUHdjYnZMYzFPcXp3d2hYREhyQjFFa2RFVU4tb1lPZ1VUa0RNeHp5SEVqdWtyOVdkdWpqcThTUDJia09aX1ZmYVhMVEpDUHc?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "ixana|undisclosed|2026-12-01",
+  "date": "2026-12-01T18:24:29+05:30",
+  "company": "Ixana",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 16.0,
+  "amount_text": "$16 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Ixana Nets $16 Mn To Build A New Wireless Layer For Wearables",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Ixana Nets $16 Mn To Build A New Wireless Layer For Wearables",
+    "link": "https://inc42.com/buzz/ixana-nets-16-mn-to-build-a-new-wireless-layer-for-wearables/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Ixana raises $16M to power the next generation of AI wearables",
+    "link": "https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables"
+   }
+  ]
+ },
+ {
+  "id": "shadowfax|acquisition|2026-12-01",
+  "date": "2026-12-01T17:36:22+05:30",
+  "company": "Shadowfax",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "BlackRock",
+  "amount_usd_m": 13.98,
+  "amount_text": "Rs 123 crore",
+  "lead": "BlackRock",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "BlackRock buys 0.67% stake in Shadowfax for Rs 123 crore",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "BlackRock buys 0.67% stake in Shadowfax for Rs 123 crore",
+    "link": "https://yourstory.com/2026/12/-blackrock-buys-067-stake-in-shadowfax-for-rs-123-crore"
+   }
+  ]
+ },
+ {
+  "id": "soketai|seed|2026-12-01",
+  "date": "2026-12-01T16:23:13+05:30",
+  "company": "SoketAI",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 27.0,
+  "amount_text": "$27 Mn",
+  "lead": "IndiaAI Mission",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Soket AI raises $27 Mn seed round",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Soket AI raises $27 Mn seed round",
+    "link": "https://entrackr.com/news/soket-ai-raises-27-mn-seed-round-12856725"
+   },
+   {
+    "source": "Inc42",
+    "title": "Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model",
+    "link": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/"
+   },
+   {
+    "source": "YourStory",
+    "title": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission",
+    "link": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Bengaluru's Soket AI Raises $27 Mn In Seed Round Led By IndiaAI Mission",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMENhS1lWYUh0RW5qZGVuUm5iYk1UNllscW5PeGNxNng2NC1WSllVcVJMTHhHLXhtdW0yOVV4QUd0UnRIZU5KaEhYTzA2cmZmSnFGT0l5Rl96U1dmSU90Q19zSlhlNU1wMm1teDg5X1JGRDhwcm4ydkxIV2JwOEhxcHBQeG0ySFhOaVdIdk43Nk5MQW5NOGxmYTRHSzVJUVdwRW15S1dndzVnMFd5ZWw4Zg?oc=5"
+   },
+   {
+    "source": "Moneycontrol.com",
+    "title": "Soket AI lands $27 million financing from India AI mission, Bajaj and others to scale AI research lab",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWkRjX210YTNVZ2MyRkJ1RTAtZk1FT1d0aXJwaEp5Yk9iZnBEd3htaUVlVnFzdnE1VXRjYkcwVGFOQmtaYnBYSnMzMXZPRlBnM0hqUVVGeUtrX2JKczluM3o0OXhiOWM3X2JjRW56aWpYOGFJT01Wam53dzJ0a3F2UjI0TzVOZjBYemprZW1zM183Qzh0OHJqZnJpQnY0TGxPRldzNFFQMkltLWpFUFp6MVlSdno5QzFqVEwtRlJEajhETGh2TGFkc0RiU2MzdG5GajF6clhJMTZuMExrVElYSXF5Y29xMVhJLVRwUU8zTVZBNmhVaWk00gH8AUFVX3lxTE8xOW5najB1SERYQm90clRrS3pTMGJNRG83dGNFSWV2TFNYUjcwM0pjcmFONWFBcVpwUW1lR1BoME50aWdSMUM5VW5pUW9Zc3M1SFNfVDZOdUYtelo5a0JsYk5ieF9wS2RYOW9NdnBQTVRqTGNRemJfSmpyRkRRcnRRTGt3SDEzWnlobEZZb3pkcVI1X2dQb0l4YnJyUG45ZE9rdktlQzc3Nl9acHVBUEg0WlpfZHdMN0hVZHI4Z2w5MGN2cUVtLWR3V2VIY2N2bnRfZGVOcDdVaFJKTUJhZHg3eFdIZEZmeTB2emxpdjQzbTNCVW0yYkJwclRxZQ?oc=5"
+   },
+   {
+    "source": "OfficeChai",
+    "title": "Soket AI Raises $27 Million In Round Led By Govt's IndiaAI Mission As It Looks To Build A Trillion-Parameter Model",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oeGR5T2VtTGNaNXVVejdVSi1LMmtObXFwNWlrNmhzaHNtZHhNMkJCZGFNN3p2NHdhaXpRaTktLWVjU25MNUtNZ09NMjd4eDA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "qua|seed|2026-12-01",
+  "date": "2026-12-01T14:42:54+05:30",
+  "company": "QUA",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 0.8,
+  "amount_text": "Rs 7 Cr",
+  "lead": "Spotlight Strategic Partners",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "QUA raises Rs 7 Cr in seed round led by Spotlight Strategic Partners",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "QUA raises Rs 7 Cr in seed round led by Spotlight Strategic Partners",
+    "link": "https://entrackr.com/snippets/qua-raises-rs-7-cr-in-seed-round-led-by-spotlight-strategic-partners-12856291"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "QUA Raises Rs 7 Crore in First External Funding Round Led by Spotlight Strategic Partners",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ2RTdnM2UmZHak00eFJXWTJuLTljZEw2Y3p5blpIeGFDVEtUeGp6azRLV1pxVGFscThXSnNXUEluZ3lXMkdoRl91SGZHbnNXQnlIMkM3Y1ZrVHVHRlY5bjhqbHpKc1JDSEtDbG9UeFQ2NlRpNVptR3BFOTA2X1Qwekp6a3dSVTM0MzhMV2VsRDJQY2NYcFVlMjdIbTBDbjYyUGZ0Q2pBLVYwZTZSalprNy1GTkd2R05TdzVjbzIxUTY2V21tQVJ6V2l3?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "awayai|seed|2026-12-01",
+  "date": "2026-12-01T11:57:35+05:30",
+  "company": "Away AI",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 1.1,
+  "amount_text": "$1.1 Mn",
+  "lead": "IndiaQuotient",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Away AI raises $1.1 Mn seed round led by IndiaQuotient",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Away AI raises $1.1 Mn seed round led by IndiaQuotient",
+    "link": "https://entrackr.com/snippets/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855630"
+   },
+   {
+    "source": "Tech in Asia",
+    "title": "Indian travel startup Away AI raises $1.1m in seed round",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55Yko4T0ZiaGpkLURWYk5yUFM2c096dnl5NmwtZ1RZZXN2dUE0WnJJYkNUeklmWl9lLUZGdnptcXVac0FPUEZUeHBNNFJaUnM3SDBTMVRoTGNsWHNvMGNzNDlSOFE3RU9KcUE1ckU5NDNzdEp5Y3pPNzV3R2Q?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "neuralgarage|seriesa|2026-12-01",
+  "date": "2026-12-01T11:00:59+05:30",
+  "company": "NeuralGarage",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 3.0,
+  "amount_text": "$3 Mn",
+  "lead": "Navam Capital",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios",
+    "link": "https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/"
+   },
+   {
+    "source": "Analytics India Magazine",
+    "title": "NeuralGarage Raises $3 Million in Series A to Scale AI Models for Film Production",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONG5jMDlWbHFOanFrUTBkQW1XUl9JTDE4VWczNjhHMVlUNWR0Yk1KVmxBSTllWTZpRjZtQmVsRU9uNlZYWUV3VmxZdWt1aV9DMVZ3MG9IS3R4RHRuZXdTbS0zQkJHMzJkMUVkdC1XMEpJenpLbkpSajlULTJxRHN6SzhGWjJudC1keHZVZF9FZkdCOHh2bjlOVFFmNmNZUkIxdFlQX1hNNG9EMHNBYU5Dazl2TDJfZXg5S3c?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "NeuralGarage raises $3 mn in series A round led by Navam Capital, Exfinity Ventures",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlhUcjIwbHNHU0ZYd2VLTEpOZTU0c1FxQWFaQzNmNG5wTzhRS0ZlaXZpNjFVMWs3MTRjWjZiVjVCdEpsWUhlSllpbmYwb2UxTnVqRTVTR1dSUlVmZlBFaDhxSjBHWkJwYXY0a2dCZEF4RWswZ2VEbmNMSkpHd2NHUnR5cEVxVWpiMXN2ZXU0aUl5aldwUlBWVTZvVXo1MzVkTC1FQmNzQUVPQVk0dGZlVlNvVmw5ajJjUUkzV3FfV1VWUm1mcGR6WlJReFNHUmdNUTN5c2dwYVNDX3c3OHgxaXVnelRuSHZvU0HSAe8BQVVfeXFMUDBuRVAzcDFkb1loeEVwSEptWmhqYjlMVFoyNkpHa3VLUmxOcmhfM1kzeWIxOTR4Q1FsNlo3S3NrLWxtWlY2WXN5SEtPcm9rNVlNbTBISmprM1RWRktPYU5aWEczNk1pakRYb0dEQWRlX3ByR2l4NTRteG00ZFQ4YnNsTHBhVEItR0JSdWxKRE1fREFrRHhtejUyM2JFVzhUeGdPOXoxSlYycHZzM196bVROVGlITUFyVVp1aUVBNDBNQi1DdUVHQWg3Z0x6VzFXZ1Z1TU90bFdwTnAxTl85UFRkTjZ5N3lwX0VnUzIwNjQ?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "NeuralGarage Raises $3 Mn In Series A Funding Led By Navam Capital, Exfinity Ventures",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd2c3LUxYNldBejdEOVd5WVM3dTVacUszaDlNX0xaMEF0U2VCQVo2QUtxRkJtVEVsRVg5d0RQZXI0T0laQWlRcjlBOUtVZ1hRVUNnLVBKRll4Y1I1NElmME9Cd1hBQmpDTC1VUkJIYXJqVlBHS0Rva1lCeUNMOUdoNHRoQUljbEpwZEFDOVFnNU1MSUlVZ1FDVERnWEpoa0h1OHQyUTA2eE15aHhKdFl2Q2Jmbml1c3JCRldOb2p4N3luUQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "ambak|undisclosed|2026-12-01",
+  "date": "2026-12-01T10:03:30+05:30",
+  "company": "Ambak",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 15.0,
+  "amount_text": "$15 Mn",
+  "lead": "Z47",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Home loan distribution startup Ambak raises $15 Mn led by Z47 and Quona Capital",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Home loan distribution startup Ambak raises $15 Mn led by Z47 and Quona Capital",
+    "link": "https://entrackr.com/news/home-loan-distribution-startup-ambak-raises-15-mn-led-by-z47-and-quona-capital-12855227"
+   },
+   {
+    "source": "Inc42",
+    "title": "Home Loan Marketplace Ambak Raises $15 Mn To Expand Into Five New Cities",
+    "link": "https://inc42.com/buzz/home-loan-marketplace-ambak-raises-15-mn-to-expand-into-five-new-cities-home-loan-marketplace-ambak-has-raised-15-mn-in-a-series-a-round-co-led-by-z47-and-quona-capital/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Ambak raises $15M in Series A led by Z47 and Quona Capital",
+    "link": "https://yourstory.com/2026/12/ambak-raises-15-million-series-a-to-digitise-indias-home-loan-journey"
+   },
+   {
+    "source": "Entrepreneur India",
+    "title": "Ambak Raises USD 15 Mn in Series A Funding",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVmRHRTNidVZrWEtMRmliMm9PZmdscGJuTXlrcGVmUnpDM2lXSVRneUdzWTFwZVd2RUQ2YTBDVG85alNzWERHemxhdmNELXY0azRLRDJTaFMxZFpSUm9pOWxRbGlUTlhmN1hhUWo1OU0wQ2JSTXdVWk0xQl9WRy12ZDFPZnlhTFhUREtzTVk4MjRTcnlGN0NRWjVBaw?oc=5"
+   },
+   {
+    "source": "DealStreetAsia",
+    "title": "India: Home loan startup Ambak raises $15m funding led by Z47, Quona",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zNjhtYVZwNUxId3dyR2Q4Ukg1UHhVVTdTNzBVSkJCNzZ2YlB4Y1NqYkVxb2d0WkN4UzVpNDVjREdZZGNXdGtTNW5DZWJIcVA5dExFdUlRS1RGOFZOQ0Z4V3F4S1Z3b1lUODRaMGpB?oc=5"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Ambak Raises $15 Million From Z47 and Quona Capital to Expand Beyond Home Loans",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkZ5c0RPaUdDN252ejlYREwxY1RRSnJzQk1BU0hDVzVCMEtNd0xHQ3ZqMmVGc0NyWFJSNVljMlNPbHhScVN5M3dqdWY2M2lvZFotY0xzN1NKTkRRZkNUQ1V1R0NyYldRSG9FOXNBOThjbHBPWnRlZ2tIVndMdDd3cGlNakFLd1F4M25WQm43TzFtT0h5VVdDdnhuQQ?oc=5"
+   },
+   {
+    "source": "Digg",
+    "title": "Ambak raises $15M, with more than home loans on its to-do list",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBUWl85MUFOSWM3WTF5VHpNdFhnbzRPMjZObHoxek12cWpKSHRJbHA5eXljS2JoZDNhSjdBMUloSGMtWHho?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Ambak Raises $15 Mn In Funding Round Co-Led By Z47, Quona Capital",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVhxSThZV2FaLTdhVE90VnQ2by1odFd4VmV2Q3E4SEM4c1lkSWJmdzVCblZmcTNHc3dSdXFRRmJIcVdHMHVYOUtaaDlNU3YxY2lmVFM2VUV6TTNuY1NzNWE2MWQ1eGdSOE9xVjd0UlpmMU0weElKMTZZajcteURkUG1meW42Mld3NGtQQnpRcjdzYWR6aEZ5dGl0R0pXS0xYTFBkcE1XOA?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Home loan distribution startup Ambak raises $15 Mn led by Z47 and Quona Capital",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZHBiY3VraU5GMU5zRmFOWWt4emt3UTgwY0Q3dlpPLUo2SGw1RndrWGN6bHBZM1dYM0dSWFY2U1pKcGNyVjR4ZnU5Snd6VGVZV2lnOXlrUzZ6LWVkVzVubGJjclZfTlBweGxaeHRVNHFldHg1X0w5MzQ3ZmJ6V0VCNVp1Si14OGs1RjY2SXdXbU5ra1FEbElXOGNNVEVNZXpCRUhvWXJMUFpETmtLdnBDRFJ4ONIBswFBVV95cUxQZHBiY3VraU5GMU5zRmFOWWt4emt3UTgwY0Q3dlpPLUo2SGw1RndrWGN6bHBZM1dYM0dSWFY2U1pKcGNyVjR4ZnU5Snd6VGVZV2lnOXlrUzZ6LWVkVzVubGJjclZfTlBweGxaeHRVNHFldHg1X0w5MzQ3ZmJ6V0VCNVp1Si14OGs1RjY2SXdXbU5ra1FEbElXOGNNVEVNZXpCRUhvWXJMUFpETmtLdnBDRFJ4OA?oc=5"
+   }
+  ]
+ },
+ {
   "id": "shortgungames|acquisition|2026-11-30",
   "date": "2026-11-30T20:48:39+05:30",
   "company": "Shortgun Games",
@@ -37,6 +314,11 @@
     "source": "The Economic Times",
     "title": "EZStays raises $2 million from Wavemaker Pacific ahead of proposed IPO",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQblhjMnM3U0FpbzZ6QnlPMk9JS3pNTDJBbDZPaVRvbG1CT2N1djdvUGkwem54VjRGWXZILURlb3YxcUJvckZvMVJTZGZXcW1Ea2NzcllKVWJaWVRCV2U4SGNIdHBvV3AtZGIxT3BPLU9WOWZlVEtZR1ctdWZqYjh6ODR0TlB2S3JRZ2puZUVQSVd4QjJESUppb1JOcDFsczIwREk5M1NpNFN1R3dkRWUybm8xNk10d2ZkNThKNUZZenNsNllDZWZrcFVTN3NzeHo0bzRreThEdHVNa2NSaUHSAd4BQVVfeXFMUG5YYzJzN1NBaW82ekJ5TzJPSUt6TUwyQWw2T2lUb2xtQk9jdXY3b1BpMHpueFY0Rll2SC1EZW92MXFCb3JGbzFSU2RmV3FtRGtjc3JZSlViWllUQldlOEhjSHRwb1dwLWRiMU9wTy1PVjlmZVRLWUdXLXVmamI4ejg0dE5QdktyUWdqbmVFUElXeEIyRElKaW9STnAxbHMyMERJOTNTaTRTdUd3ZEVlMm5vMTZNdHdmZDU4SjVGWXpzbDZZQ2Vma3BVUzdzc3h6NG80a3k4RHR1TWtjUmlB?oc=5"
+   },
+   {
+    "source": "Zee Business",
+    "title": "Student accommodation provider EzStays gets $2 million funding",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNS29FMkI5RGNOLXNtU0M1M1ZLYk5pZGVHM1BzX2l1X1llT3F2WHE5YlVPSU04TDlfb2tmaWVnd0Uya1BYTVRpaENwbTdfUDZnLXZPcmZ3ZGZTa01lLU1GWm15LUVPNGVUMmtTdGxja3RSaDFjUWl5S0NBX1hfQTBBYm5fYlkwRTMxV3kzVWpwbnVjajAzWUd0UVExVWVRMnpFZGVfMnNvd1lYTTZNaHR6cFNKbEhuN1J3cUlvZU1NemRCdEw4eFExQ283ekd2bHdyLXoxRFllMjliOEJ4TE1mYUJBMG8zWWRyVWtaUVo1OGt6R0U?oc=5"
    }
   ]
  },
@@ -118,6 +400,11 @@
     "source": "Livemint",
     "title": "General Atlantic-backed Ujala Cygnus acquires majority stake in Deep Hospital",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcXVCdnp0cnNxOEVEV0FBLWl6UjlkMU0yR0xPZE4ydmNGVnFjX05IN3RBZFNZaFVieW1pX0g2MUl1bVB2Um1PT0JrUjdWV1hIZG9WSC1YcnNiR0gwUmVVU3NQZXNOZU9YSFdxb1U3OTVzMDZxY3FWelBCT2VsRi1QQTJmSGhxcWl3ZU13YkdhQTRhVjVXZ29LcTBHNXh4TnZWRTI2RnVLTW9zRktFS1VMNlAwdTJiTVk1NGZESllTYjJOWnI4b0NMcmp6d2JvVWM1Z1HSAdIBQVVfeXFMT3F1QnZ6dHJzcThFRFdBQS1pelI5ZDFNMkdMT2ROMnZjRlZxY19OSDd0QWRTWWhVYnltaV9INjFJdW1QdlJtT09Ca1I3VldYSGRvVkgtWHJzYkdIMFJlVVNzUGVzTmVPWEhXcW9VNzk1czA2cWNxVnpQQk9lbEYtUEEyZkhocXFpd2VNd2JHYUE0YVY1V2dvS3EwRzV4eE52VkUyNkZ1S01vc0ZLRUtVTDZQMHUyYk1ZNTRmREpZU2IyTlpyOG9DTHJqendib1VjNWdR?oc=5"
+   },
+   {
+    "source": "Moneycontrol.com",
+    "title": "Ujala Cygnus acquires equity stake in Ludhiana's Deep Hospital for undisclosed amount",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQa1RSRTVGNnk2cmx5ekJ6ZlQ0Qm91d29IN1M1TEJwOFJDZEpUVGJ2NG1MNDhRdmtLeXlpaUhxb0JMdlZWcG1CZ0NPTnpqYzd5Q1Rrc1M0NU5zRlM3QWw1WHJkS05uMk9oVXVldGRlSUVyNVpVZko1a2VCa1AzSDEyaFB0Z3BGQ2lSMUoyaHFfUUNVc2JVU0FtY3prbHYxcGl4U2hwZDc0V1RNbFZVNjNfSHZhOHU0YWYtTTRwRkcyYUptbkpKRGNPNGZnWjdEcDYzQkFUbm5NbFMwby1kQnRteTduUE9ZWmNzNnFaUtIB7AFBVV95cUxQa1RSRTVGNnk2cmx5ekJ6ZlQ0Qm91d29IN1M1TEJwOFJDZEpUVGJ2NG1MNDhRdmtLeXlpaUhxb0JMdlZWcG1CZ0NPTnpqYzd5Q1Rrc1M0NU5zRlM3QWw1WHJkS05uMk9oVXVldGRlSUVyNVpVZko1a2VCa1AzSDEyaFB0Z3BGQ2lSMUoyaHFfUUNVc2JVU0FtY3prbHYxcGl4U2hwZDc0V1RNbFZVNjNfSHZhOHU0YWYtTTRwRkcyYUptbkpKRGNPNGZnWjdEcDYzQkFUbm5NbFMwby1kQnRteTduUE9ZWmNzNnFaUg?oc=5"
    }
   ]
  },
@@ -361,6 +648,11 @@
     "source": "Next Unicorn Ventures",
     "title": "Ripik.ai raises $14M Series B led by Gaja Capital to take factory vision AI into robotics",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc3FSdkhya2NMQjFhWUY3cUZsR2xmU1RXazkzZUpFTzNMUVM3YWhPYXZRcjBXMExsVFpVa0ZGNFhuMkF2OHdpdjVaaHBIeUlOWUpiSE4yelAwNDJnN3J5YmFiX2dKMmd0aFY2cDk2Y2FYc0VwMThrTDY1b2Q4U05MUnNLaExJT0k3MzBzUE0wVjZNOFNPX2Ew?oc=5"
+   },
+   {
+    "source": "Tech in Asia",
+    "title": "Indian AI startup Ripik.ai raises $14m to expand factory platform",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQlVNY3E2U2lTWGFyRVF4anZKRWFhRk9VVU5TS1J0OE1rS1dLa3ZOVVNMOFJOb1FyQXh2UnpWcDZlUUtwQnlmOU5EcFNGQi04VEZUd2pxR1A2X2hzYnpRVHp3Z1pZTnAxUHBCUVZ3Vm1pZVloTkJjTWtKLXAyaEdteFptbFpSSVlXZ2dNTURCbTJfNGlkRWhv?oc=5"
    }
   ]
  },
@@ -541,6 +833,26 @@
     "source": "TechStory",
     "title": "Indian Space Start-up Astrobase Raises $75 Mn, Plans Reusable Rockets to Challenge SpaceX",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcWZtNEJoMjZPaWROWmw2bnVPdFBaVlVhZzF3TEFFdE9zZERyeE9OcWRVOWRmUGo0alNCUDNBXzJ5TXF3dk0wOXkySEFyeEtFb00tZm5hNkdYalg0Wkg5YkVQS1Fkc2FBWV94OFo0UUNURTF3QVpacUF4UGxEV2JpaUYtN2VXRVdsbUdaWDNTclFDYkVELVlDNDM4ZzVBZEg5cDdrSlJ5Ym5JRnZwMkE?oc=5"
+   },
+   {
+    "source": "Wowtale",
+    "title": "Indian Rocket Engine Startup Astrobase Raises $75M Series A",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96aXFnMExQTlNVcGpGZWFVbW5xMmhiQklwRzFBX20zVWxjQ0Q2bHN0YU52blhkSEpaRmpIVEF1bENDTHAtdVBrMVJOLWhMSnNPVE5J?oc=5"
+   },
+   {
+    "source": "Tech Times",
+    "title": "India's Astrobase Raises $75M Series A Before Full-Scale Engine Test: Recovery Cuts Payload 63%",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQczZaV0FHYlRWRWt2ZXJXbk9nMkxSdHQ3OVdCNkNJRFgwRW1qSTRWd3hkTU1ZNXNpWXZHRjhLQVhiTzA5anpETnpzUy1vTThCR19EQTE5el96QnlXUjMydkozdkRCaTFYd25uOXMxdHk4YWZwMW1qUkVZcmhSUmJfLW1DSlVHVzdFWjhSNUl4bUdBeVllckhLVHlkU1FHeUJveGR6N2J2NU1RS2N3U2YyR2VzcnpVeUhUaDVyMFpVSVdRXzdZcGVWakQ4eXFZV0JMejc4eWJibWNndjV0?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Astrobase raises $75 mn series A funding led by Peak XV",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQXlTZVIxYjA0bEtyZGhpaWd1aHdCQURCYV96aXd6OHAwbUVXR19ySXlWQUI4ZEV6eUJWN01tcU96eVV6N3dKSkZYVW9OY1J1QzFVOUVvWmxEYlh2NnZyREd5VHp2bDBNNUJLTHhjTlQ1YnZ1V3hFME5JMzhEZGQzYktuT2VwLWp4a1VDTTduX2NHUDRWWmdna0VrRHFuQ3FLOWp2cDFEU2FVbkw4dDlvOUhfUTZTb0VzZDA4Ui1WTGwzbEFPSWfSAcsBQVVfeXFMTWRweHZLNWVOYzhjRHQ5TkFIaWt3cW5XNGNCSkQ2S0ZWZVZvdXJfVzZ6ZHZ2TmxGbmEzQ05oT0xoS0xFZHVOV0EweWJEWmd4WFl6WlNuYzRfME9qeGJHVWZtdHR3RVNNRF94MjZJOTVPSXNkTXd0NHI0NnAybk9Db0cxM2JrRVRWQzcxaTg2eHg4YUh3V1M4bHhSOUFvMUZ3YzdJYlVpOFFXdUFxWWpWNTZZcnQ2d3kweUdKSmdFRlcyckFZVG5tNVBJc0k?oc=5"
+   },
+   {
+    "source": "NewsBreak: Local News & Alerts",
+    "title": "India’s Astrobase Raises $75 Million to Develop Reusable Rockets",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNXNoOGVyajREMldRaTAtdFd1dUxwbllLTUlTNVVlYllZRmNHQ3dmOEJaSnNqUGNyb2J5czRGR1NvUS1leTBJRkg3ZGc0clBtdFo1U3cta1ZyOWdNMFhhNjlRT2doLVZybnpvWEFxcnkxNWwzb1VKQXMyc1dUNWVsMVp4VkZPelFNWTgtd0Fmc0R4WXg4dUk3U1FJdnUwY2ViMWQ2Wnp6OWlZY1RsRkJSbjYxR3FZN0l3dVk3SWZzSQ?oc=5"
    }
   ]
  },
