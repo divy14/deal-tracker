@@ -1,7 +1,7 @@
 {
  "parser_version": 2,
- "last_sync": "2026-12-01T21:39:19.304850+05:30",
- "new_deals": 9,
+ "last_sync": "2026-12-02T19:25:20.993439+05:30",
+ "new_deals": 14,
  "week": {
   "deals": 15,
   "raised_usd_m": 190.18,
@@ -38,7 +38,7 @@
    "name": "Google News · raises",
    "kind": "news",
    "ok": true,
-   "items": 54,
+   "items": 55,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
    "name": "Google News · led by",
    "kind": "news",
    "ok": true,
-   "items": 53,
+   "items": 52,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
    "name": "Google News · M&A",
    "kind": "news",
    "ok": true,
-   "items": 28,
+   "items": 48,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "name": "Google News · IPO",
    "kind": "news",
    "ok": true,
-   "items": 24,
+   "items": 28,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "name": "SEBI draft offer documents",
    "kind": "filing",
    "ok": true,
-   "items": 10,
+   "items": 9,
    "error": null
   }
  ],

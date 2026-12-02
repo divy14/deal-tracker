@@ -1,5 +1,318 @@
 [
  {
+  "id": "handypanda|seed|2026-12-02",
+  "date": "2026-12-02T18:38:12+05:30",
+  "company": "HandyPanda",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 0.85,
+  "amount_text": "Rs 7.5 Cr",
+  "lead": "Stargazer Fund",
+  "advisor": null,
+  "sector": "B2B & Commerce",
+  "headline": "HandyPanda raises Rs 7.5 Cr seed funding led by Stargazer Fund",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "HandyPanda raises Rs 7.5 Cr seed funding led by Stargazer Fund",
+    "link": "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
+   }
+  ]
+ },
+ {
+  "id": "secretalchemist|undisclosed|2026-12-02",
+  "date": "2026-12-02T15:38:03+05:30",
+  "company": "Secret Alchemist",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 6.0,
+  "amount_text": "$6 Mn",
+  "lead": "Unilever Ventures",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Secret Alchemist raises $6 Mn in fresh funding round",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Secret Alchemist raises $6 Mn in fresh funding round",
+    "link": "https://entrackr.com/snippets/secret-alchemist-raises-6-mn-in-fresh-funding-round-12859773"
+   },
+   {
+    "source": "Inc42",
+    "title": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
+    "link": "https://inc42.com/buzz/d2c-perfume-brand-secret-alchemist-raises-6-mn-to-expand-distribution/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Actress Samantha Ruth Prabhu's perfume brand Secret Alchemist raises $6M in funding",
+    "link": "https://yourstory.com/2026/12/perfume-brand-secret-alchemist-raises-6-million-funding"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Secret Alchemist Raises $6 Million in Funding Round Led by Unilever Ventures and DSG Consumer Partners",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd2ctLTRmUmpjc2xWYzRsN2l0ZENGUTRHMkRWWTExRTFKU0dqaV9DYV80aXE2UTg2NjNhODZaeE82YmEySk5EcGYzX3BWOEd4T1Y0TWFEaWZockRtVndMeTFFNTVFRXpKa2R4X1RhWjl4OWhzTmpQX1M5dTZzUDhGQWpRelJTM2VjaGd6c2k1SGFCNDFkZXpSM0wtXzZUZHc2TnAxenZKaFc1dDZSTVJUNWZwc2NjT1lDY0Q5NGVlek16VFJPQU9TTWVDUndyeXNjenlvR2treVBmdw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "cfokrishnarao|undisclosed|2026-12-02",
+  "date": "2026-12-02T15:28:08+05:30",
+  "company": "CFO Krishna Rao",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 75.2,
+  "amount_text": "$75.2 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Anthropic’s CFO Krishna Rao Nets $75.2 Mn In Post-IPO Share Sale",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Anthropic’s CFO Krishna Rao Nets $75.2 Mn In Post-IPO Share Sale",
+    "link": "https://inc42.com/buzz/anthropics-cfo-krishna-rao-nets-75-2-mn-in-post-ipo-share-sale/"
+   }
+  ]
+ },
+ {
+  "id": "aerospaceresearcher|undisclosed|2026-12-02",
+  "date": "2026-12-02T14:17:25+05:30",
+  "company": "Aerospace researcher",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 14.0,
+  "amount_text": "$14 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Meet Prithwish Kundu: Aerospace researcher raises $14 million to build high-speed drone engines in India",
+  "coverage": [
+   {
+    "source": "Moneycontrol.com",
+    "title": "Meet Prithwish Kundu: Aerospace researcher raises $14 million to build high-speed drone engines in India",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcTBFMlV6WmF6RWVqalRZYldZdWdUVm1NZDMxZk9scmt0d0d2bU5valRHa19WNUFZUkJfeGhZaGY3WXh5Sng2TVdpMEE3QUZYMU9yV0IxOWpvLVFhdGNkdFUxdWxTY3VRVTlMQzVhLU51cEZtUUVWdzJYNDRxX2o2UGtDNkIzZVR1YjZ2Q251aVdOSkY1UlNHRnF2QUY2VGZpdGthRVJBYkRmYmtHM1hLMHFQeFZaT3JqQ2tmS2NsT3NOMmR6eUtkUEx5SmFnSDFjSnhOWVJnb3pxTHNsNlNsV3k0dzNRODhfV0lzWXc5R0Zma1F0UTdfdGdPc9IB-wFBVV95cUxPcTBFMlV6WmF6RWVqalRZYldZdWdUVm1NZDMxZk9scmt0d0d2bU5valRHa19WNUFZUkJfeGhZaGY3WXh5Sng2TVdpMEE3QUZYMU9yV0IxOWpvLVFhdGNkdFUxdWxTY3VRVTlMQzVhLU51cEZtUUVWdzJYNDRxX2o2UGtDNkIzZVR1YjZ2Q251aVdOSkY1UlNHRnF2QUY2VGZpdGthRVJBYkRmYmtHM1hLMHFQeFZaT3JqQ2tmS2NsT3NOMmR6eUtkUEx5SmFnSDFjSnhOWVJnb3pxTHNsNlNsV3k0dzNRODhfV0lzWXc5R0Zma1F0UTdfdGdPcw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "teamleaseedtech|acquisition|2026-12-02",
+  "date": "2026-12-02T14:07:12+05:30",
+  "company": "TeamLease EdTech",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Physics Wallah",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Physics Wallah",
+  "advisor": null,
+  "sector": "Edtech",
+  "headline": "Physics Wallah to acquire 51% stake in TeamLease EdTech",
+  "coverage": [
+   {
+    "source": "Fortune India",
+    "title": "Physics Wallah to acquire 51% stake in TeamLease EdTech",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaDVKY2FQV0Q1eVBzLXN3NmhtNHQzWXByT2o0eFdiTUlweTdjYWlxS0h2cEVpbU14a0xtNlJHQnpadkVqMEgxcWRJTjdoN2NFX1h1QUZJMWdXcC1VRTU0bVpxQWgwTlJfQUdnVE5wY1k4c2N6Y1BhYXdTMndFWHppekVWRFVEWE5HZHNyWHh4UXEtNWhnR1VoMktfUzdEdHNlWEFjN1JmWdIBtAFBVV95cUxNbFhSRGt2SDc0NUNMNHdPYTN1RnN1ZDNaanlmQ2VRRHBXemRFX3V4TEgtNmJVbG51Z2dod21NNjI2cVNjRnRST3pfMUlyaDhUb1JmajVCb0M0WWQwNXRjc0o2ZVZvS3FVYWp5QmlBVHk1VXBsRHRlNUFYcjE0UTFKdGlyX1prYXVrODVIMHh4N01lR3g2SW5KVHktN2JtbmdwZGtwMDRYWlg0SmlPaTF1WFlNUnU?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "baazbikes|seriesb|2026-12-02",
+  "date": "2026-12-02T13:30:58+05:30",
+  "company": "Baaz Bikes",
+  "type": "Funding",
+  "round": "Series B",
+  "amount_usd_m": 5.0,
+  "amount_text": "$5 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "EV Startup Baaz Bikes Secures $5 Mn in Series B Funding",
+  "coverage": [
+   {
+    "source": "Indian Retailer",
+    "title": "EV Startup Baaz Bikes Secures $5 Mn in Series B Funding",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbFpfMU1BVkhSalNCUE9URGxYZ1NGcU1wQWVkbnI5dU5KSk9NaU0xN2RjdHBlUzliQUg2WXhtMGlWLTNuSVdmckV3V0l5RFBZZDVaNXdmdUF4UnVTVVJVbkpKX1pBZ0ZEOUQtbTJ4UzhvaWNqcElOYVY0NVN3UkhiM2pqTlZQckVSVDg3Z0ppb3E?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "baaz|seriesb|2026-12-02",
+  "date": "2026-12-02T13:26:31+05:30",
+  "company": "Baaz",
+  "type": "Funding",
+  "round": "Series B",
+  "amount_usd_m": 5.0,
+  "amount_text": "$5 Mn",
+  "lead": "Big Capital",
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "Mobility infra startup Baaz raises $5 Mn in Series B led by Big Capital",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Mobility infra startup Baaz raises $5 Mn in Series B led by Big Capital",
+    "link": "https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216"
+   },
+   {
+    "source": "Inc42",
+    "title": "Baaz Raises $5 Mn To Expand Into Mumbai, Bengaluru",
+    "link": "https://inc42.com/buzz/baaz-bikes-raises-5-mn-to-expand-into-mumbai-bengaluru/"
+   }
+  ]
+ },
+ {
+  "id": "vedanova|preseed|2026-12-02",
+  "date": "2026-12-02T11:51:54+05:30",
+  "company": "VedaNova",
+  "type": "Funding",
+  "round": "Pre Seed",
+  "amount_usd_m": 3.0,
+  "amount_text": "$3 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "VedaNova raises $200K in pre-seed round at $3 Mn valuation",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "VedaNova raises $200K in pre-seed round at $3 Mn valuation",
+    "link": "https://entrackr.com/snippets/vedanova-raises-200k-in-pre-seed-round-at-3-mn-valuation-12858761"
+   }
+  ]
+ },
+ {
+  "id": "rangsonsaerospace|undisclosed|2026-12-02",
+  "date": "2026-12-02T10:58:47+05:30",
+  "company": "Rangsons Aerospace",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 19.32,
+  "amount_text": "Rs 170 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "B2B & Commerce",
+  "headline": "Exclusive: Rangsons Aerospace raises Rs 170 Cr from ValueQuest at Rs 2,025 Cr valuation",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Exclusive: Rangsons Aerospace raises Rs 170 Cr from ValueQuest at Rs 2,025 Cr valuation",
+    "link": "https://entrackr.com/exclusive/exclusive-rangsons-aerospace-raises-rs-170-cr-from-valuequest-at-rs-2025-cr-valuation-12858566"
+   }
+  ]
+ },
+ {
+  "id": "inflexorventures|undisclosed|2026-12-02",
+  "date": "2026-12-02T10:55:46+05:30",
+  "company": "Inflexor Ventures",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 142.05,
+  "amount_text": "Rs 1,250 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Inflexor Ventures secures AIIB commitment for Rs 1,250 Cr Fund III",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Inflexor Ventures secures AIIB commitment for Rs 1,250 Cr Fund III",
+    "link": "https://entrackr.com/snippets/inflexor-ventures-secures-aiib-commitment-for-rs-1250-cr-fund-iii-12858554"
+   }
+  ]
+ },
+ {
+  "id": "stakes|acquisition|2026-12-02",
+  "date": "2026-12-02T10:13:27+05:30",
+  "company": "Stakes",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "PhysicsWallah",
+  "amount_usd_m": 6.82,
+  "amount_text": "Rs 60.01 Cr",
+  "lead": "PhysicsWallah",
+  "advisor": null,
+  "sector": "Edtech",
+  "headline": "PhysicsWallah To Acquire Stakes In College Vidya For Rs 60.01 Cr, TeamLease EdTech For Rs 74.14 Cr",
+  "coverage": [
+   {
+    "source": "BW Disrupt",
+    "title": "PhysicsWallah To Acquire Stakes In College Vidya For Rs 60.01 Cr, TeamLease EdTech For Rs 74.14 Cr",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd2dQbkdrMXhYMjBqckFpNzVabjZWVFhxUDF0RERlV0NLbUxFanVVcGNGOC0yTkFVME9lY2dQU05TUXRBNjhZa3ZIOUJydEwwRVpQcW8zNUdfNUViazRnRVBYLTBWb1ZvX1Qxd1BDQmd3a1hVV05pdnh4aGx6T0JWbWxZaDFRNFl2eE5ibkZMM0RhbmF4NHVMQVFMY2g3X1h3LUg1Q1JHZnZJUHdPaUl6cmZDS2F5MkZlX0ZwZ2ktdTkzODZvZ0xHajZQaHdyNlQ0UW1VMg?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "soketailauncheseka1|undisclosed|2026-12-02",
+  "date": "2026-12-02T08:46:50+05:30",
+  "company": "Soket AI launches EKA-1",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 27.0,
+  "amount_text": "$27 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Soket AI launches EKA-1, secures $27 million from IndiaAI Mission",
+  "coverage": [
+   {
+    "source": "TechGig",
+    "title": "Soket AI launches EKA-1, secures $27 million from IndiaAI Mission",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOW5sWHFzSVRZT2otYUp0ZkxtYWZZbGFHYlh2LXB1WFQtNmJMWDRTWEF3OXc5d0MtSE1rM3kzWDd5NDJ6SXEyNGhzNmNwOUhOYWpYV0xSWTBjYVlRTi1QT19qaDNHcHFZV1BxRERkYXhWVVpBSWpncGE2UGE1WFc0X1lRT0w2TzlRektId2xYb05oUHhsMm1zU1VrWnBTUVUteHlz?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "swarababyproducts|undisclosed|2026-12-01",
+  "date": "2026-12-01T22:08:39+05:30",
+  "company": "Swara Baby Products",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 27.23,
+  "amount_text": "Rs 239.6 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "FirstCry-backed Swara Baby Products raises Rs 239.6 Cr from anchor investors ahead of IPO",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "FirstCry-backed Swara Baby Products raises Rs 239.6 Cr from anchor investors ahead of IPO",
+    "link": "https://entrackr.com/news/firstcry-backed-swara-baby-products-raises-rs-2396-cr-from-anchor-investors-ahead-of-ipo-12857741"
+   }
+  ]
+ },
+ {
+  "id": "collegevidya|acquisition|2026-12-01",
+  "date": "2026-12-01T21:58:11+05:30",
+  "company": "College Vidya",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "PhysicsWallah",
+  "amount_usd_m": 15.23,
+  "amount_text": "Rs 134 Cr",
+  "lead": "PhysicsWallah",
+  "advisor": null,
+  "sector": "Logistics",
+  "headline": "PhysicsWallah to acquire College Vidya, TeamLease EdTech for Rs 134 Cr",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "PhysicsWallah to acquire College Vidya, TeamLease EdTech for Rs 134 Cr",
+    "link": "https://entrackr.com/news/physicswallah-to-acquire-college-vidya-teamlease-edtech-for-rs-134-cr-12857682"
+   },
+   {
+    "source": "YourStory",
+    "title": "Physicswallah to acquire 30% stake in College Vidya for Rs 60 Cr, 51% in TeamLease Edtech for 74.14 Cr",
+    "link": "https://yourstory.com/2026/12/physicswallah-to-acquire-30-stake-college-vidya-rs-60-cr-51-teamlease-edtech-741-cr"
+   },
+   {
+    "source": "Siliconindia",
+    "title": "PhysicsWallah to Acquire College Vidya, TeamLease EdTech for Rs 134 Crore",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZHNsdUpZQVpMOS1EOU9XdFJ2X3ctYlJXLWNDUVljamk3NmlsZGp0UEVncFVneVdxNjVHVUNBZDFLQ0ZIMFIzdVFUWERKcFQ5blhvcDRTWmctN1hDc3lpSGc1YWNKZzNUZno5Ml9EYzd5OFI3REdyUmQwYldwX3Z3QXFJSmNnTEsxRDlSTnJyb2JqZW5oQkdMb25KajhsWE43SjU0c1g4V1U3WWdqQnZ0Q2ItLTlNZzFyNnlDYml4YnBNTl9MMVE4R1FscTN5Q1Qyd1FjZA?oc=5"
+   }
+  ]
+ },
+ {
   "id": "freyrenergy|undisclosed|2026-12-01",
   "date": "2026-12-01T21:17:12+05:30",
   "company": "Freyr Energy",
@@ -89,7 +402,7 @@
  {
   "id": "soketai|seed|2026-12-01",
   "date": "2026-12-01T16:23:13+05:30",
-  "company": "SoketAI",
+  "company": "Soket AI",
   "type": "Funding",
   "round": "Seed",
   "amount_usd_m": 27.0,
@@ -128,6 +441,21 @@
     "source": "OfficeChai",
     "title": "Soket AI Raises $27 Million In Round Led By Govt's IndiaAI Mission As It Looks To Build A Trillion-Parameter Model",
     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oeGR5T2VtTGNaNXVVejdVSi1LMmtObXFwNWlrNmhzaHNtZHhNMkJCZGFNN3p2NHdhaXpRaTktLWVjU25MNUtNZ09NMjd4eDA?oc=5"
+   },
+   {
+    "source": "Deccan Herald",
+    "title": "Soket AI raises $27 million in seed round",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTdXZElfLV8xeDdtU2VOdlZwSVYzRnZ1SU51aE5RNThYVVJxOVgxS0lpWmc5N0JqUTlpd1dJb1huZHJxTDlVUk1TMUhONlNnTlM2S2FtLVh0MkFUdTY5M0hBMEVQY205R293TmFhSDI2MzVyUC1QZXZHbF9ObUZ6NHd2MnhBY3pfeEtvbng2RjZFWGtzdnlCRHRoLUM?oc=5"
+   },
+   {
+    "source": "CXOToday.com",
+    "title": "IndiaAI Mission-backed startup Soket AI raises USD 27 million seed round to build frontier AI",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYVM5UDBuczJFQVZLM2RuVE9hQVlEaXlXTnRtTEo5OWs4VERYYVBabVVwM1QybWNnZHhxeHFxSDhjZ2poQ0diSzBYdHZsM3RTWHBEdzhtc1hvWHFDLVE2czg2SDJsR19HMXVkZFJRTG52SzNhM0ZpMlZxcUc4Nm1XX0JkRWhiRTAxaVNlSnRHLXN0dm1zMTlweXo3d0l3N2EySGsyb0JNZjhEM2JSeWc0SFFwaHNjTGdhRjlCY194V09wb3ZXTWc2QXBR?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Soket AI raises $27 mn seed funding led by IndiaAI Mission",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOFZVTnRqc3ptbHNrbzdObDlNWlZDUFJfMEtaaXpyMVBnNjR5UF94ek9pbTk5QTE2Z1ZmdDlHRk1vSzFhZXpta0lJN3JvckpkUEhiM2hPWEFXQVpkWnJUOXNDT1htei0zYzRCbE5ZSWtEZzlGX1dKcm01cFhac3NUVWV5X1NrYXU0NzktNW1ZNlRzbnNWcER0UWpvYUMwYnZXSzdnUjJqQlRRVGpROFdjcnZXOTZoRjNvLUlOMHVzaTdvR1VvcUtJVHdn0gHPAUFVX3lxTE5fUVdXX0ZfOTBsMEwxQ2dHQ2ZzcmVsalQ1NE4yTUFPZS1PdjhDSE5xektQLTBldkZZNWQyU2FxaW1ySW5VNnJ5bExLMEFHbGY4blBfM2JmN3RfQkl1VFdYX3Npbl9jUUV5LVdraloxVXRzSDZMV0VVNGJ1UGJhUE9lLVUxbnp3VGtaeFM2UmNoNlJzUVU2bHM1VVp1SjBSTlJoZ3VfdU5UcVJZbVFoSno1UkJCWjYzSkpBWE04WTladEZ2LWxaWV8wdnBubFRIbw?oc=5"
    }
   ]
  },
@@ -213,6 +541,16 @@
     "source": "BW Disrupt",
     "title": "NeuralGarage Raises $3 Mn In Series A Funding Led By Navam Capital, Exfinity Ventures",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd2c3LUxYNldBejdEOVd5WVM3dTVacUszaDlNX0xaMEF0U2VCQVo2QUtxRkJtVEVsRVg5d0RQZXI0T0laQWlRcjlBOUtVZ1hRVUNnLVBKRll4Y1I1NElmME9Cd1hBQmpDTC1VUkJIYXJqVlBHS0Rva1lCeUNMOUdoNHRoQUljbEpwZEFDOVFnNU1MSUlVZ1FDVERnWEpoa0h1OHQyUTA2eE15aHhKdFl2Q2Jmbml1c3JCRldOb2p4N3luUQ?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "NeuralGarage Raises $3 Mn in Series A Funding to Expand AI Video Models Across Global Studios",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVWRLelBmMlE0TmlqSm5ZS09sX0o4aHdudThpTHJUXzhpbnBQdG95Tjl5LXp2YzR0V0E2SGY4bEdTcFRydWpPVjB3RWZaeUk3dVRiNG00LUVVbG83R1pPUDBSdU1NZWlKYy1nY25hWTN1LVQtN0lXWmJoOVRHaFUyeXRJUFZTTFdTd1VyUUdPRVlWLVpvOEt0NUJZdXdFVWhhalhnczFVRG9vVEdPc0lyLWRGczZvd2xTbnJmVXRpa3g1ZHdLUFYzXzI1N3BzZw?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "AI startup NeuralGarage raises $3 million led by Navam Capital",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbThtS0dPcEE3Y2tlV2lETkVfd2tGbW5fN18wZ0h6Sm5YYzNFRXZlN2VBY3hKNDhyR2JZYzV2MzdldEg2OWZGSXNJR0YwVzVDdTVvZUo1b0hJUDVlVUR3OW5GN2VMYmx6UGRCcnY0by03U3NpVWMySHBwRmpEb3QxY1h0Yjg1N2RZcHJKMDQxUFNEMWRDSGpfVHVkSDJwMnROcS1weHladU9USXNlUURHeDRZNHk5MUoxeE9STzgwT2JRaW9VQy130gHMAUFVX3lxTFBtWDdGUFZaaHhUQ3phbFBkOUc3aE1Yd2c3c1JocnFRbkNHTVBZSkktbzhKWExqcVpwMExEVF9XZzU1elJIT1BhLVJ1N1d0dk5memdBZ202aC1iTC1vRmVURzJtUExoT2ktd3RoTVdJUHloTHlGMjRmRzZxMmhqREZ1S1BXZ3Ffendhd01VQVpxVkxMMEMwT0ZqUXFKcFAzUy1BYWVzQ3BodnJyeU94ZlBTVmZUUVdXVTBiOTJfemJ1Z2VzYjRYaE5EbHgwQw?oc=5"
    }
   ]
  },
@@ -273,6 +611,11 @@
     "source": "Entrackr",
     "title": "Home loan distribution startup Ambak raises $15 Mn led by Z47 and Quona Capital",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZHBiY3VraU5GMU5zRmFOWWt4emt3UTgwY0Q3dlpPLUo2SGw1RndrWGN6bHBZM1dYM0dSWFY2U1pKcGNyVjR4ZnU5Snd6VGVZV2lnOXlrUzZ6LWVkVzVubGJjclZfTlBweGxaeHRVNHFldHg1X0w5MzQ3ZmJ6V0VCNVp1Si14OGs1RjY2SXdXbU5ra1FEbElXOGNNVEVNZXpCRUhvWXJMUFpETmtLdnBDRFJ4ONIBswFBVV95cUxQZHBiY3VraU5GMU5zRmFOWWt4emt3UTgwY0Q3dlpPLUo2SGw1RndrWGN6bHBZM1dYM0dSWFY2U1pKcGNyVjR4ZnU5Snd6VGVZV2lnOXlrUzZ6LWVkVzVubGJjclZfTlBweGxaeHRVNHFldHg1X0w5MzQ3ZmJ6V0VCNVp1Si14OGs1RjY2SXdXbU5ra1FEbElXOGNNVEVNZXpCRUhvWXJMUFpETmtLdnBDRFJ4OA?oc=5"
+   },
+   {
+    "source": "Siliconindia",
+    "title": "Ambak Raises $15 Million to Expand Home Loan Distribution Business",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbFplWEM1elhkR3BUYUFNeTVETE16d3NfdHktTHJCd2NvTml3LWFmYUdLQURwMndpMTJpWGNjS0VBNmh1OGVIRGNENnRFN1dXR2JCamR5Yks1V2ZDM2pYZnNTZHQ5dFZ4U2hEY1Q3RUJuQXhsTmNaTmtQSkhkamx1SmtVbFVLMjFVM0ZmbXRXOEVFVzN5RE9BWFVuYURiYVFZSUZSbXJWOFRSclEzQ05vbVpvT0RIZVBHOXJUZjhKbXFCQkNXNkIyRzJoYUFCY00?oc=5"
    }
   ]
  },
@@ -300,7 +643,7 @@
  {
   "id": "ezstays|undisclosed|2026-11-30",
   "date": "2026-11-30T19:56:00+05:30",
-  "company": "EZStays",
+  "company": "EzStays",
   "type": "Funding",
   "round": "Undisclosed",
   "amount_usd_m": 2.0,
@@ -319,6 +662,16 @@
     "source": "Zee Business",
     "title": "Student accommodation provider EzStays gets $2 million funding",
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNS29FMkI5RGNOLXNtU0M1M1ZLYk5pZGVHM1BzX2l1X1llT3F2WHE5YlVPSU04TDlfb2tmaWVnd0Uya1BYTVRpaENwbTdfUDZnLXZPcmZ3ZGZTa01lLU1GWm15LUVPNGVUMmtTdGxja3RSaDFjUWl5S0NBX1hfQTBBYm5fYlkwRTMxV3kzVWpwbnVjajAzWUd0UVExVWVRMnpFZGVfMnNvd1lYTTZNaHR6cFNKbEhuN1J3cUlvZU1NemRCdEw4eFExQ283ekd2bHdyLXoxRFllMjliOEJ4TE1mYUJBMG8zWWRyVWtaUVo1OGt6R0U?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "EzStays raises $2 Mn ahead of SME IPO; targets DRHP filing this month",
+    "link": "https://entrackr.com/snippets/ezstays-raises-2-mn-ahead-of-sme-ipo-targets-drhp-filing-this-month-12858840"
+   },
+   {
+    "source": "Entrackr",
+    "title": "EzStays raises $2 Mn ahead of SME IPO; targets DRHP filing this month",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWVCbWtOVko5TG5VREc3YTIwWUZEczYzRnZYWGRDQWc0LVlFRFJlZ2NrMmNVMjI5anEwWjRUX21DSTB3VVpmaTNDblhKdHlOYkFLTHJvY29UdHdtM0xKY3FnWnRLZ2k5eXItZE43Vm1TRFltTHZ0UzVnWjd3ZTNsd000WHZYZVpRek1IVlFnRS12MUtfNnF2dXE4VmVCa0k0bVFuMktjajRHQdIBqgFBVV95cUxNLWVCbWtOVko5TG5VREc3YTIwWUZEczYzRnZYWGRDQWc0LVlFRFJlZ2NrMmNVMjI5anEwWjRUX21DSTB3VVpmaTNDblhKdHlOYkFLTHJvY29UdHdtM0xKY3FnWnRLZ2k5eXItZE43Vm1TRFltTHZ0UzVnWjd3ZTNsd000WHZYZVpRek1IVlFnRS12MUtfNnF2dXE4VmVCa0k0bVFuMktjajRHQQ?oc=5"
    }
   ]
  },
@@ -367,7 +720,7 @@
   "date": "2026-11-30T18:38:18+05:30",
   "company": "FURRMATE",
   "type": "Funding",
-  "round": "Undisclosed",
+  "round": "Pre Seed",
   "amount_usd_m": 0.11,
   "amount_text": "Rs 1 Cr",
   "lead": null,
@@ -379,6 +732,11 @@
     "source": "Indian Retailer",
     "title": "{Funding Alert} Indian Pet Nutrition Startup FURRMATE Raises Rs 1 Cr to Drive Expansion",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa1hYc04zVzVJOUhXVlF2Z1NraXowVW5JU1pGMTNuZnJhd2h4UDR5cDA1d1VNOUdsa3pFS2dsSXE1a1JGWnNobldzVFhlcVI1VGMzUEU1MldocUs1b3p4RUFqb011dk1MdHZNdnQ3TkxodGZtVVN4TFQ5Y3NNS2NUV0hQZDhLNjktbk9UQW1TdzlxanF0Vm5DdEw1dWY4SFhaeDRadWFRM1BSd2k0NDZEWWllbC0xQUpzT1E?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "FURRMATE Raises Rs 1 Crore in Pre-Seed Funding to Expand Plant-Based Pet Nutrition Business",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWndvVVFBUDN6T3VHTE8zdktqbnNHS29LeUFEOU1NRDc0amRIanJnNmFrMVBGS0loMFZpTkZzV1M2T0pSS2lSbnZueWxPOTgzM3FoWWtvOHQxSXhOQ3FaaFVhWlEzWkZVVXFNMnI2YXJWUnpmQVpjQWNHZ1FDZHUtVEIweURJdmcybW8wNmZMZWJCWlVDT2FfMFVVTkZqYnBWcFNSRzRnM0FXdnRKaFZUUjNOdW8xeFBrSnFnUUhEb3dGdklsVjY2NkYxTEE?oc=5"
    }
   ]
  },
@@ -573,6 +931,11 @@
     "source": "YourStory.com",
     "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQmk1dlJEc1c1YXJ2WG10SUw0aHcxWFhES1EtR2QxZnpOMGxjV2c1SDFrdVYzLW9lcFNoQVR5REtIZV9uZnlsN2xua1o4LVg3WWJkVzllYVhld2FwNEJSSjlqUTdaSUZnaFJnTkIySGVxdDBEYkdOYnRCelhZbTExc0JpcVpfT1doQ1pZd0hUWFg3ODBLRW5ycQ?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONURXRnlieUpZWXdlVEpXMWtycmhmVW45bWFtdTVsMWQ0NmhXRTI3LUxfTUNVa0xBZUhrX05RUDNJS09lbnhNbkdlcVdYQ0gwV2NrR1JtVENmVlZNRlNKalNJMjdOVmFzMjBhTkktc3JBUGVCRDBIbWlNX2VBcnQ1NFhTMXdJZDZWMVlrVGhCbWt5RXlyY2R6QU01U25OZHBZN2RLUXppYWZzODYzMjY5MlhkZHdQYXZyWUxMXzVHcUxoT2E2aUdJQzNEeWg3bS1yLUptdEZKRWdHVkVCMVNPQU0yaXYwaXNS?oc=5"
    }
   ]
  },
@@ -853,6 +1216,11 @@
     "source": "NewsBreak: Local News & Alerts",
     "title": "India’s Astrobase Raises $75 Million to Develop Reusable Rockets",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNXNoOGVyajREMldRaTAtdFd1dUxwbllLTUlTNVVlYllZRmNHQ3dmOEJaSnNqUGNyb2J5czRGR1NvUS1leTBJRkg3ZGc0clBtdFo1U3cta1ZyOWdNMFhhNjlRT2doLVZybnpvWEFxcnkxNWwzb1VKQXMyc1dUNWVsMVp4VkZPelFNWTgtd0Fmc0R4WXg4dUk3U1FJdnUwY2ViMWQ2Wnp6OWlZY1RsRkJSbjYxR3FZN0l3dVk3SWZzSQ?oc=5"
+   },
+   {
+    "source": "Entrepreneur India",
+    "title": "Astrobase Raises USD 75 Mn Series A Led by Peak XV Partners",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOUk4VTJOdDk3Z2NXNndJQ0pTZlplaVBVQTQyV2UwUVhMWlI0QTVvQTVUQnNPM2dabUFMZHl6ak9CcGJJX1RIUmhfcG9uanFpb2U1VzNVNklPbkxqUTZac244MnY5N0FodmIzVXV0ZU94S2dfczZMdE5zeFlYSlVWRE9idW1wVkRZMTJWUnc4WS1VRHRQZE5ZQXc1QTFDakFvRVlEQkhuWjlCYzFObzJ5N0dn?oc=5"
    }
   ]
  },
