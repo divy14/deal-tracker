@@ -1,5 +1,73 @@
 [
  {
+  "id": "ogo|acquisition|2026-12-04",
+  "date": "2026-12-04T13:40:00+05:30",
+  "company": "Ogo India",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Zetwerk",
+  "amount_usd_m": 0.91,
+  "amount_text": "Rs 8 Cr",
+  "lead": "Zetwerk",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Zetwerk to acquire Ogo India for Rs 8 Cr",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Zetwerk to acquire Ogo India for Rs 8 Cr",
+    "link": "https://entrackr.com/snippets/zetwerk-to-acquire-ogo-india-for-rs-8-cr-12865602"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Zetwerk to acquire battery energy storage solutions firm Ogo India for Rs 8 crore",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUWNDT2tIbWxoVnlBV3FBbnJVNlhzMDFHZDdQdkwyRldGVk5vZjNVSGk4WHZncXlrX2JCREJuYkZqbnRISTVqT2RmOE1FWEp1bGFxSGloWlN1c3JfajZ0OHB1RVU3cnEwdzQ3THFpbEtJdVBubkhuX2Y2cFFDMjNOTmxNVGEySFNRUlhiOGR6ak80eFd6Uy0xS1RubWRtZl8zU0ptRUYya2NldVdLZ0taR1A4YnRaOUVfdzM2bXFlSjFnUDdLczlKSE5GX09lMVVNbERLYkU2YkxMU0hPTklvenhkbV9jUdIB6wFBVV95cUxQcnhBQVBPN0tiMjVZMmNVSFhqa3NTeTBnQTloN1NKWmxLWHJuMWxuOUNwTmV0cF9FcjBRVkhpV1FxYmZQWk81Vy05NnB5YXhJdmtJLVFPbDdCRGczVDd4cGR0UnlZWGljTjdEOU5YMDEtdXQ5ZHNQUXVvdTV2UnZQcU1veHRROHV5c1VMNnlOX20yT2FQTDRmYWNDMElXdlY3VkVuZTJacG5DX1ZBODV3SmJIUDdjQzhzcnBTeXpRRVV0b1lWRndwWGJQcDVvVlRzcVBhRGFEQV9BVkpmeUlybm9jVG5tVGctQkM0?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "vahdam|acquisition|2026-12-04",
+  "date": "2026-12-04T13:37:12+05:30",
+  "company": "Vahdam India",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "ITC In Advanced Talks",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "ITC In Advanced Talks",
+  "advisor": null,
+  "sector": "Health",
+  "headline": "ITC In Advanced Talks To Acquire Tea & Wellness Startup Vahdam India",
+  "coverage": [
+   {
+    "source": "BW Disrupt",
+    "title": "ITC In Advanced Talks To Acquire Tea & Wellness Startup Vahdam India",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzJpa3JSVndwendmZmRoYUtqdk9vMDBaaGxoc2xnVkhHdFo5SW5pWFVsa0pZd3V0RzZWMjlsX3VEZ3hJbmNUeFdha1pBdm9VZ0tnR3lYRXV5dFE1NU5NVFZLVDN3d3AxN1hNdVpFUElDVnNpOHdnemhMZXAybEw4Znk0R3A2MXJ0TTVjbDNWdFZJSWJkT3hBNE50d3pSZEhqTkpNM1lMV0xNY1k?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "vahdamat1|acquisition|2026-12-04",
+  "date": "2026-12-04T12:43:59+05:30",
+  "company": "Vahdam At ₹1",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "ITC In Talks",
+  "amount_usd_m": 136.36,
+  "amount_text": "₹1,200 Cr",
+  "lead": "ITC In Talks",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report",
+    "link": "https://inc42.com/buzz/itc-in-talks-to-acquire-wellness-brand-vahdam-at-%e2%82%b91200-cr-valuation-report/"
+   }
+  ]
+ },
+ {
   "id": "travelstack|undisclosed|2026-12-03",
   "date": "2026-12-03T20:36:49+05:30",
   "company": "Travelstack",
@@ -91,18 +159,23 @@
   "date": "2026-12-03T15:56:45+05:30",
   "company": "MetaMob",
   "type": "Funding",
-  "round": "Undisclosed",
+  "round": "Seed",
   "amount_usd_m": 5.7,
   "amount_text": "$5.7 Mn",
-  "lead": null,
+  "lead": "MIXI Global Investments",
   "advisor": null,
-  "sector": "Other",
+  "sector": "Consumer",
   "headline": "Exclusive: Former Nazara, Absolute Sports Execs’ Gaming Startup MetaMob Raises $5.7 Mn",
   "coverage": [
    {
     "source": "Inc42",
     "title": "Exclusive: Former Nazara, Absolute Sports Execs’ Gaming Startup MetaMob Raises $5.7 Mn",
     "link": "https://inc42.com/buzz/exclusive-former-nazara-absolute-sports-execs-gaming-startup-metamob-raises-5-7-mn/"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Gaming Startup MetaMob Raises $5.7 Mn in Seed Funding Led by MIXI Global Investments",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNkk1aVY5eEVCTWg5SUxUb093clFjb251azljczF0US05WTRrS2J2LWh2NDVlR0V1U1NiWXlSV0d0cHRKcFhhMC1oN3hJVlloTTkzM3hDVUtZckZ6VmJWb2hycElhRWY5bmJCZmJUTHFLSE51Tm9UQ29FQnVWY0pYd3FnWWVvM2Z1R1ZabWQ0ZV9IT0hEWUs1WnRubl9BZ01BRlUza09kVHRCQmRVVzc0Um1UQm5EWGtpNWZiT0NLM09hMjZk?oc=5"
    }
   ]
  },
@@ -184,6 +257,11 @@
     "source": "Bharat Fast",
     "title": "Laser Fusion Startup Anubal Fusion Raises Rs 25 Cr Led By Rainmatter",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORnhxYnF0ZzBFd3REVnBocUF4V1Z2NlVnaTBnMWFwME45bVdHZWhxRnNLWnJnTmJ2YzE5MEVRMU1PbXFXT0dVSFJVOUFZbEh2QjNsdnNEWnBEUnozQ0EwU25Wa3hsQ2FTRG8tMFFMWjE3UUF6UnFkNU96V2JTTmdTSFZEU0xUTUJUc3ZrYVFEbFpKUQ?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Anubal Fusion Raises Rs 25 Cr From Rainmatter, Speciale Invest To Advance Fusion Research",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYlYxXy1RR3lwWFFoRTJzN3V5Q2VoYmdEOUItMF9PVHNUNnQtMlNhaXJCTGJlYkhGWW5NSjQ2bEhiTHBBT3BsTW9YcEJGSWlxSTlueXBRa2tkUEI5U0E1UklrRkR5ZUQ0MllZR3kxbkdKTFNXbTZHMHFDMUNpZkRqY0QzYlBha2RLRnhoeDNoTU9veEpGNlZOWG8wdmlIZEdueS1jQ1BoZXl4UFNuYzlsWTZJU3dRZXZEWjM4T1ZGRmo2djU4WVl2Ug?oc=5"
    }
   ]
  },
@@ -265,6 +343,11 @@
     "source": "Moneycontrol.com",
     "title": "FarMart raises $35 million in funding led by IFDK, Orios Capital and BIO",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN3VKVHNBRUo3cm5UdXV1LVdkMTRqWUxmWktzVS1xZEhyQWktcFZtbnlKZU93UE5HVDdjbWN4VzVjeHFfSWFjdGhjS29mSHdGVmF0VG93V0l0Ml9KTnhkM1lrT0Jzb1FTOTYzVUljRlJ5U3U0VGc5a2V1RXMtZXBKaTJ2RUpvTG03dWNKWThnMEc1YUYwbDJ6OTRKSGJCcURuV3dYYU51MjRkZU1iSkVSX3VTeHN6OEpHWTN4WmtKR1JaVTlSZk9KbjNPRFdMbHV10gHWAUFVX3lxTE5DZ3Y5dXNVVFZ6OGl4WnlyYU82Y1Vya0hheFZzNGZHdDN4UTF4aEt1dTktTVFlcDE3R1d4a1hiWXN6dEVUa0k0V0lmQldMRmlrbzBUcjFfNmx5S1ZHeUNSa0RCV0pVWWRpcnFiU3lFNjJVR1M2VHlGVF9XOFZOcEJKck9MdFFhdlpSbFl3MG5BUUlYV2xNbk40VWhtUFIwUmZRTU9JdVJQREdaMTB6Ung4LW5xZ2RMY0RzMEJhaHllNmhHc21pMWlDbVZVeVhpQ2ctQmFNaHc?oc=5"
+   },
+   {
+    "source": "Dealroom",
+    "title": "FarMart raises $35M Series C to build out AI, farmer network",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNamc3SzdQTHVnRi1FalJPY3RGcXcySGFQV3ptaFU2bXRzbjV4Z2hNa0ZiT2d1WkVHOW9aM1AyRnJmUXV0LXpoYk1JTGF3cmNrZkp6bFYwVHl3djBpVGMyaEFlUUpwRTRQMnVXdzNXR191VUsyY193VU5HdGc1RVBpV0tVdzl4X0RwbEhiZ1NOWEJLRXhZUEVJ?oc=5"
    }
   ]
  },
@@ -456,6 +539,16 @@
     "source": "Indian Startup News",
     "title": "Gurugram-based Baaz raises $5 million in funding from BIG Capital, Rapido's Aravind Sanka",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNenI5aEdHNy1WM2MyNVpNRGJqV2JpcmFMTVRla2VnNU1ERXphRUdwMWhEMVIxeXNsX2lIZzB3bnc3SXRHVlNvUFhrSERCRG1zd1V0TzZOZnpFeFJuS0FPS1JXS2pDT2RZNHpfVDlBb290NzB2VGdoMFJPbl9MeXBiQnY2UU96akJraEpKY1pZUXRVelRJY3Fsa19OejV4X1JQbUhick5JbnNjNDIwMGlKbVRfdlluYW1GRXo4RTNjOUgtR2kyNkFRYU5MRl9od9IBzgFBVV95cUxNenI5aEdHNy1WM2MyNVpNRGJqV2JpcmFMTVRla2VnNU1ERXphRUdwMWhEMVIxeXNsX2lIZzB3bnc3SXRHVlNvUFhrSERCRG1zd1V0TzZOZnpFeFJuS0FPS1JXS2pDT2RZNHpfVDlBb290NzB2VGdoMFJPbl9MeXBiQnY2UU96akJraEpKY1pZUXRVelRJY3Fsa19OejV4X1JQbUhick5JbnNjNDIwMGlKbVRfdlluYW1GRXo4RTNjOUgtR2kyNkFRYU5MRl9odw?oc=5"
+   },
+   {
+    "source": "ET Auto",
+    "title": "Baaz raises $5 million in Series B first close led by BIG Capital",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPblZYaGJISjNXRmlUOHVQRkp4NHZzNlFZMV9PVjYwdU9zQkhyVjhiaG1aZENkaXBJZWtKWlBhRTdEVkFNN0RQTGJoNDBQa1VDRTdnVWN4S0VJQWkxdnBhaTlYZkVjVmQyaGNxb1l5T21YdXNGR0Y4YWM0Q2tCQTQ4cW1EdmdNNExmcmpoenNlc3BXZXkwbV9YVkhBOWdUNkFNNVdKQng0em1obG9yVEtmazVxelc0TGxtcWVzZEY2YThZY2hmQ013QmNmSGNmQWvSAdQBQVVfeXFMUHh6V19OZUg3OVREeFZYZDdocEJXTFgwYnVaTU1lUlNaZkFMRkNmbGQ3RG9xV3ZORGVmMElsUXR3ZVVfZjNReFZrZjFxUFlkU3p3UE5wMGtwOEltVVFUVzNDOVBtTUFRdXMzYktYR1BYMkJDeERUdDFjMGEteVpoZ05kNU5nc3dNWWIxUmRZQVdmalJMNHh5TzVURVZRR0lLRTN5Mm5pYVVhcXV2ZFAxMGJOZU93WGh0WDdQY2RoR2YwU3QtejlmUkRoYXJpRkFlVmNyZnU?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Mobility startup Baaz raises $5 million from BIG Capital, others in first close of new round",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRXlMY2pvcmdJQ0lVWmgzc1hkY0hISkIwVlZKUHZGYVE1eWF1a2l2VUpHZ1V6Q0g5MHdqTUoybE5fZTlVRVJyMXNnYU5zTHhvX1Z5ZWNGZk00aXc4Um9WMG5BQlhXODdLcjNvV2JlWkhOOWpkQ1FYbVN2Smlzb2lScy1qM3NqdUFXZGplMlhZakd5WmtYWFdpVmtTUzNKN1ZfRjZ5eDRYaWxwdGxaVGhWc0wtdkRUdW1yRnlUN3ZoMkkyU082dEg0ZUVoZU5DMUZyVFg3LWRDcUJKWWMxdFlLQnJQVGFORTlJbjFFX19B0gHzAUFVX3lxTE5ubEQ0cXQ3UG9aSjFXUEhadnVYdm1FV2g3Y3QySnkzSWg0OUljbUdTTEVpbms4aFB5dWVqLVVjVkI0cHJaemp1dHFuUmxsMm96anZhUjEweVBjTDhEZzliYXE4a2hDWlJCSVlHYndxeVk1MlZkQy0taFIzMjZkeFlXMm5fSzJydTVvd1pocXF1S1lkRDd6dlhWMTREUTBSbkV6MVhmSGtHejlaQ0NsdjVLR0JrTWsxdWtoX2VDMDZnVWU1Z1VCcTFrdFhUTHRLeVBqb2hKZlphZERWaUtMc3BlYVBJajg5d1lPN2dNQ0hQR0FDNA?oc=5"
    }
   ]
  },
@@ -547,6 +640,26 @@
     "source": "YourStory",
     "title": "Inflexor Ventures secures commitment from AIIB for its Rs 1,250 Cr Fund III",
     "link": "https://yourstory.com/2026/12/inflexor-ventures-secures-commitment-aiib-rs-1250-cr-fund-iii"
+   }
+  ]
+ },
+ {
+  "id": "startup|undisclosed|2026-12-02",
+  "date": "2026-12-02T10:30:06+05:30",
+  "company": "Startup",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 100.0,
+  "amount_text": "$100M",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Startup Raises $100M at $2B Valuation",
+  "coverage": [
+   {
+    "source": "Wisevoter",
+    "title": "Startup Raises $100M at $2B Valuation",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzV3S0tHNndycE53Qnl5RVNCNXJSTzZ1MHV3eVI0cXVmc2xobk82R2JyOGEtWko1Z0ZaNGNSZnM1YjVxZ2wxb09KeWxfZHhOcXJpYm9FREJBSlhkd3BoeC1odjFSVXBkQjhMMWNjcVhOTHFadllib1JxN2RtT1RmeWZHNzdfb28wZW5xb20ydlgzZw?oc=5"
    }
   ]
  },
@@ -831,6 +944,11 @@
     "source": "ET Entrepreneur",
     "title": "Soket AI raises $27 mn seed funding led by IndiaAI Mission",
     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbmtSSXB3bUV2UkVRWTRjQWNaRF9zamROc2FueXMyMGQ2OE5PZ1p2QmJCWU9zTFQ0ZTNRMFl2WHZQdXJoWUV2LVRuM3RvMUVSSlRZQmxfWktEOXNRdnVzM3lyWmtFWFVGdUt2WVdGMUdHZEpOa21VVVNUOW8xaGJmZVRMd1NyNzZRVENWcmVzSW8wS0NCOXRSU2ZKX1N0ekdBZWJ2Z0dYX1BibFJrcE1zeTlLY2VCRTl3emhiWVlIQ1hWSXN3RjRvOTFXcGw0czNKWGdzLWhYNUNmb1YwWXZ3TkpZYmQ1TmRZemF4WU9wa1FkVkU3MkNrQkViTXJVVVZxTVZZ0gHPAUFVX3lxTE5fUVdXX0ZfOTBsMEwxQ2dHQ2ZzcmVsalQ1NE4yTUFPZS1PdjhDSE5xektQLTBldkZZNWQyU2FxaW1ySW5VNnJ5bExLMEFHbGY4blBfM2JmN3RfQkl1VFdYX3Npbl9jUUV5LVdraloxVXRzSDZMV0VVNGJ1UGJhUE9lLVUxbnp3VGtaeFM2UmNoNlJzUVU2bHM1VVp1SjBSTlJoZ3VfdU5UcVJZbVFoSno1UkJCWjYzSkpBWE04WTladEZ2LWxaWV8wdnBubFRIbw?oc=5"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRTJ3UjBjUURxRlRoX1RZZi1GUm1wRkh4eDBLY1FieGhld19Jd1lVSWZsNDRWMlNLVWpadlMzTTNPcHRQR25Kem10NGRqMTQyM0N4bzA2bTFXN2ZNOEpPakxzV2FMR3BmOWo3X1MySDRxZ3JBTFdub3pEOFlhRHdMRmNBS3k4c1ZRMlI5bGF3amlFQQ?oc=5"
    }
   ]
  },
@@ -901,6 +1019,11 @@
     "source": "Tech in Asia",
     "title": "Indian travel startup Away AI raises $1.1m in seed round",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55Yko4T0ZiaGpkLURWYk5yUFM2c096dnl5NmwtZ1RZZXN2dUE0WnJJYkNUeklmWl9lLUZGdnptcXVac0FPUEZUeHBNNFJaUnM3SDBTMVRoTGNsWHNvMGNzNDlSOFE3RU9KcUE1ckU5NDNzdEp5Y3pPNzV3R2Q?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Travel startup Away AI raises $1.1 million in seed round led by IndiaQuotient",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcFoxT0ZJLUVJYmRyLTYxNk5FWnRwYklFenI5anlEdG1ES2ZSamxSRUxaVUVEaW9YWDRaeVYzUTUxb2lrd1RBM0FEbFZNS19CSU5qUHU5T2l2YlRRZjZaVnRBZ28yNS1CcU5Cbm5CRk1jXzRudDExdjc1T1ZOSlJLQkJueWxxSnotR1RDLUJUMmthTGdGQ05rV0NKMk1TRHBuQktRRzVHNDByQ2RaQU9jdkREOXhBTEdSMnlxNkdUOFN0T2VUejdHV1lWZkFOTDVNcWFSRU51M2RiSknSAeABQVVfeXFMTXR1SjBHcmtZaEFGRUU0VVhFRFVJOHdFTkZEaXVHanlEMk9mZjRTaXlXNXhzYjlyUHVxbGRhSlljZ0hmSEE5YzY1bmxfN2xKOFZRalNNa2ZNN1pwblVKQ182SUtxa3gzS2g5bXJJbEIzUHdIWFdGeUlJdkwyY1J0eHhERXQ2Z2pZc0g4WVk5SWFuRkg3SnZZX0FHdU1Vb3BqNEdncFJpdE1HSkJObUZfRWtvcUNpaXV4OGtvU2tDWTZyaThzcGlLbXkwb2tHeEtCazVaMjh1dzNvaWc4akdjakE?oc=5"
    }
   ]
  },
@@ -1132,6 +1255,11 @@
     "source": "The Economic Times",
     "title": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU",
     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZktIOC1MalBWRWJkeUc5V09SMzBaUE9IcllOQkwtZkxRSG90SEhrbXd5c3lidWVKaXJZbTZTeWFld2xwU0R6RkJuaUFvZHR0aU85MTZPaHNiTmtMay1EYWp4ZEV2TXQwdHphdTlxSmI5MkpoQXE4NjBwTUozbFk4dlRIeWloaDZKMGlsRzJacGVkS3E0c1Z3VGtxaFJHd2lhM3RYcjkzN1dnVkpEQUptVjNQekdvYldCY3Q2R2hpd1pkcFp3aUVONDAzNEZVRnVUdUt3R3Qtc20zQWFQR190WW5qNXM3MkRKdmRiLV9od1JZUnlLTmU4QTh30gH6AUFVX3lxTE9mS0g4LUxqUFZFYmR5RzlXT1IzMFpQT0hyWU5CTC1mTFFIb3RISGttd3lzeWJ1ZUppclltNlN5YWV3bHBTRHpGQm5pQW9kdHRpTzkxNk9oc2JOa0xrLURhanhkRXZNdDB0emF1OXFKYjkySmhBcTg2MHBNSjNsWTh2VEh5aWhoNkowaWxHMlpwZWRLcTRzVndUa3FoUkd3aWEzdFhyOTM3V2dWSkRBSm1WM1B6R29iV0JjdDZHaGl3WmRwWndpRU40MDM0RlVGdVR1S3dHdC1zbTNBYVBHX3RZbmo1czcyREp2ZGItX2h3UllSeUtOZThBOHc?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVWxUOEpORGVMYTFuYjF1SVVlSlc1V1ZJQU9Ta0NNUTlfR2I2by1fcU5VT0lkRGdRNjVnVzdMbHozZXh1X1RET3NkblJXNzlmLWxXSHZ6VC1wWjJDSGhNdGZIa0g2SGg4dnplRms2T3BvcGM5eE1tT05JeWwzRmxWcDgtNWRnT0pEYmwxM1RWME9ZWnhXd3puOXFmajJPXzIwaHlFR0JCal9XdEg0TGhlZ28xNGdLZlUwMFRZUm9YbDllVFQ5cTNucmNuRHROYjhoSldpRUdXNWlaM0dBWDVoLWpjQU9ZbHA5NG5OLVpvQ3pGdldwZlVUQtIB_gFBVV95cUxPdDZCWFdIM0VuRGJFSXhiQUc3Zi0ycHBLOWlaV0h4UmwtekF3RGVZRE5RX0xMRFlfQXdzOE1uQmtTUmRicTRNcnZyRGJaQ3k2ZmhNTmNYMXZkMmtmeXhYMDFWNERMZFQ0VlRmc0FNQWU0UG56akJfeU8yb2w5NnNIclZqU2ZRQXRiSGhyODFHSGoxcG1uWmxEQVZxcjNQVVdUX1YwemZhck55b1RSUEx5amRSQlpZb3RRTGYtcmVsRGhXMlNBekNselhUc2QxT3JQTy1NRjJPRzZ4UDhuNGxFVm5INDZ4RDl3dHlQQVlYaVpwLXBZT3RhaHhENk9KQQ?oc=5"
    }
   ]
  },
