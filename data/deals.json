@@ -1,5 +1,71 @@
 [
  {
+  "id": "magicinc|undisclosed|2026-12-04",
+  "date": "2026-12-04T19:00:16+05:30",
+  "company": "Magic Inc",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 11.0,
+  "amount_text": "$11 Million",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "After Unacademy, Gaurav Munjal Launches New Venture; AI Startup Magic Inc Raises $11 Million in Funding",
+  "coverage": [
+   {
+    "source": "Entrepreneur India",
+    "title": "After Unacademy, Gaurav Munjal Launches New Venture; AI Startup Magic Inc Raises $11 Million in Funding",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQd0c5MEx1ZkNuTzdwakMzNWJrNmxTMnlpZ1dQMkpLSGx1WTVqTEhhMWNkaEpSSWthc19NU2hXdVU3RFk1RnNaTjhtQ1F0U2VKOEFqay0yejFiUFAwdTJLQlE1bzRTM0Ffam1PbmhKSUUtVm1jc1prOTZKZGVUQTRuRGNPaVE0Si1EWUl2b29POC16cUtCTXRkcGlKMzNSX0JOMHJseEc4bng0OHpRbUlWVmJETE0ycUJYekRVQUpXYnpxY2ZaZkFJTnVrby1nT2RRSGJkcEtjS3ZSakdOMEYtSVRKT0lhREwz?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "ogoenergy|acquisition|2026-12-04",
+  "date": "2026-12-04T17:22:25+05:30",
+  "company": "OGO Energy India",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Zetwerk",
+  "amount_usd_m": 0.91,
+  "amount_text": "Rs 8 Cr",
+  "lead": "Zetwerk",
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
+    "link": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ2ZSTS1iTzBfWndCMkRjWm5udGhEWWhubU05NFN3cURGczd6MVl1OVlTNDRsMVM0MzlpaHYyZGd1aVBhYzVMRnA4NmU0Mm1yTmNSakJiUnJSVjFNX3BKbnNaZERLemRfekVJOXJRRl9oLVlvaTczRG1YcjktVFo3blpZdw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "magic|undisclosed|2026-12-04",
+  "date": "2026-12-04T15:26:31+05:30",
+  "company": "Magic",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 11.0,
+  "amount_text": "$11 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
+    "link": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/"
+   }
+  ]
+ },
+ {
   "id": "ogo|acquisition|2026-12-04",
   "date": "2026-12-04T13:40:00+05:30",
   "company": "Ogo India",
@@ -84,6 +150,16 @@
     "source": "Inc42",
     "title": "Travelstack Raises ₹298 Cr From Anchor Investors Ahead Of IPO",
     "link": "https://inc42.com/buzz/travelstack-raises-%e2%82%b9298-cr-from-anchor-investors-ahead-of-ipo/"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Travelstack Tech Raises Rs 298.2 Cr From Anchor Investors Ahead Of IPO Opening",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSkI3VUdOcjJhQ3NqUkZJSnRLOE9rRHNfa0c3ZkhIaDVQQkNveHc2V1lIdmN2NDJMejc4VXQxNTJKTlVZN3hMZDVieVhrQm5TYVBLc0VzQkI2QjJWMWdQZ0cyMFdPdFhncHB4UDhjMEczaDUxR0ZUQkZ4ZzVTaWhydXpZTDQ0YUhfWHFVUlMwRkJ4dVAxaGNleWtseEZGWUtneEdmYU1zeVFsQU1IU3owRUF6bF9QRE9pRUg4?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "Travelstack Raises ₹298 Cr From Anchor Investors Ahead Of IPO",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZVRnb2pYeWVZR28zbDlvbURZa0YxRDFwUWFPa0wzU29GYTczS0VwWERtdDRDLWRvVXFJVUJXWWdjQlIwUkVyVXdhaTEwZ2xOQy04ZjFsRV9UMHlHTE91ZWFvdURJbWw0TGk3dTc5dE95R3JjX1BSQ1MyOFZJelhMc0R6UkhZLUZZMlN1Yk5QX3F1U0FaeWpGag?oc=5"
    }
   ]
  },
@@ -109,6 +185,16 @@
     "source": "ET Entrepreneur",
     "title": "Isomorph raises $3.5 million in seed funding round led by RTP Global",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTWZzVE1YLWZqa2ZacVhHRFUxRkpzQTExNEJSd3RyOVBCMS1ybjNPaExVMEZwUEpxQklHaGVqNjZMcGtrX09UMjBvV0d6ZGVRWDhhX2NxemdyYjBfNzdsN0xTQVhZdlB2MUxDZFM3ZXZxYWpka052b1dKTVRTQTdYRUlMMWJxcWVyVWhWU2UwaG5CNldDdnBRbXpPNm9lZ2JtTzZ4US1fbzZKLVFPRmY0alpIeDhaUm94Z0ZIZjBTZ2V2dF9uS2JiTkFibTRLUWRESXBiek4yRdIB3AFBVV95cUxPX1E4VVZyUWRLY0w4ZzJvekQ1cWt0NllsVmZxNDdOS2tGUUhqX3N3YVFfTjVPSjk3aVQ0a3FkYk1pd0VBR0dXWGhPenVlVFlyeTRDelE2R2VuUXV3LUVMOERJUDcwNmJReTNKWkRWMU81NlpPb2w0dnZCUFlObEoxSVdxS3I4SFoyaVY4NjJSc210Q3pNc1JLcVRhSF9XS2thbjNhbWZCd1lVTzY5X0lFdmNtaGQ2U2tvZ053NmsycmlTZTRnWG1HMjNGdTVNQTdJWTZmcFZpeUpxVk5i?oc=5"
+   },
+   {
+    "source": "YourStory",
+    "title": "Isomorph raises $3.5M in seed round led by RTP Global",
+    "link": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "Isomorph raises $3.5M in seed round led by RTP Global",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WY1F2WEpYT0xQSGNMd192MnZvSGY5cll3eHhZRldNRzBmQTItcldKZ19fQ1ozMU5VVDBjY0doTTR0UC1qMmN1c3V4TFNWRXZuSklZcVNmb04xRDVVc2k2TWJ5dGFkRzlCUzlYai1CemstMzV6VGd3ajFIdTIyOTg?oc=5"
    }
   ]
  },
@@ -413,6 +499,11 @@
     "source": "BW Disrupt",
     "title": "Secret Alchemist Raises $6 Mn In Funding Round Led By Unilever Ventures, DSG Consumer Partners",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOHBFaUp0V1c3TDd4Y2ZMRnNGMmZuWEJNUkJuODBCdUphVnpVVDVyNUhJOWF3M3hRb04xdjVra3BPUUJMMzZ2R0Zsck1ycjlpcnFPRDBRbUpWUnVuSTdOM3lqSTVoeXNBbEZ0UGNJczlidlZONDQyWnlqSzdaSGJRLU9tVHpZb29yS1NKNE13clF0V29vYUJnLWlsM19GZkJrNUl2ZW9xS2t0ODMxZ1ktSEdmTWpQYWtVYmRhMEtnRjVCSGk0cF9nZG5BMXZhdw?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Secret Alchemist raises $6 Mn in fresh funding round",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMEpkaFhhTnc3b3g2TC0tbkFFcUZBQ29oblNydi01Tmx6UkpCbWpGVnFzdmt4VDVZV0JRaXNCeFI1MDRyZVFiTTdpMlFLdjJON3VXV0QwRXNXZjRnOVh4N1g1czdITkJGenBmLWZmMGc3NFNWVTdRQzlHbVBwdXB0Q3Z2X2UtZFJWOU1pNVk5RVE5S2Vv0gGUAUFVX3lxTFAwSmRoWGFOdzdveDZMLS1uQUVxRkFDb2huU3J2LTVObHpSSkJtakZWcXN2a3hUNVlXQlFpc0J4UjUwNHJlUWJNN2kyUUt2Mk43dVdXRDBFc1dmNGc5WHg3WDVzN0hOQkZ6cGYtZmYwZzc0U1ZVN1FDOUdtUHB1cHRDdnZfZS1kUlY5TWk1WTlFUTlLZW8?oc=5"
    }
   ]
  },
@@ -574,6 +665,11 @@
     "source": "Indian Startup Times",
     "title": "VedaNova Raises $200,000 in Pre-Seed Funding at $3 Million Valuation",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPellQU0dzYVZpdW0tZm5OaDhLeVRWSUV2bXhZLXhxTWI0bF84M2M1SVp1ODc1eGFac285bEJsbDUtaUpfaTRTSTY1TlhpX1AxZUpsVVk5LWpaN0MwT3FtaTFlM21TQTBDVVM2N0MybDhGaEx5WERsR2dSODcwbG5ueXNxekxRS1NHU3hYN3AtM08tUUlGNlN3MVhScG1xZkhxUmp5TzlsWllGUQ?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "VedaNova Raises $200,000 At $3 Mn Valuation, Targets 100 Clinics By 2030",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWt3TWRmel9HYzNHcEVhaW9IeW11ZUlMd0tJQnd0NUQ5SzNBaTFRdEdLU1YxRWNhVElKY3ZMUE1ybHFib3FBUEhIZW9zUlAwdkp5ck84M0JPYWNEYy15aFR4Mkt1UmdhMl80S2l6Y2Z3QUJVVjlBUUJxVUFhT1JqVGZiZU1oZU5KT2thTS16MFUyVTFKSlFyTTZnM2ZkOVJSbkwtSkxpSmNxWTZtYzJZ?oc=5"
    }
   ]
  },
@@ -949,6 +1045,11 @@
     "source": "YourStory.com",
     "title": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRTJ3UjBjUURxRlRoX1RZZi1GUm1wRkh4eDBLY1FieGhld19Jd1lVSWZsNDRWMlNLVWpadlMzTTNPcHRQR25Kem10NGRqMTQyM0N4bzA2bTFXN2ZNOEpPakxzV2FMR3BmOWo3X1MySDRxZ3JBTFdub3pEOFlhRHdMRmNBS3k4c1ZRMlI5bGF3amlFQQ?oc=5"
+   },
+   {
+    "source": "The Tribune",
+    "title": "IndiaAI Mission-backed startup Soket AI raises USD 27 million seed round to build frontier AI",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWUhmZWgxeU5KREMyRDZ0Qi1ZeHM5MWY3VGJlc1JpY2RIMTByYkR4VGRTdXpqTGM3QzFzSnMxU2pmVXJ4Q19GOWNlaUhFYjZiSDVDelZOOWFWb3IzN2ZTNDZXNy1zT2FidWZzUWNBVy1SQzBMQ3l1bmRuYWUtTFJ2VkR4cXJiekx5TVhlNWhjRUdKNGxWTjdCVV8wRDZmX2pKVDE5ejl6MWI3c3RtTnZzYXdLenJicWFCSWJSaUhJcnBGS3JnX3FIczNZVHZyeVBGQk81ZHdzRdIB1wFBVV95cUxNWUhmZWgxeU5KREMyRDZ0Qi1ZeHM5MWY3VGJlc1JpY2RIMTByYkR4VGRTdXpqTGM3QzFzSnMxU2pmVXJ4Q19GOWNlaUhFYjZiSDVDelZOOWFWb3IzN2ZTNDZXNy1zT2FidWZzUWNBVy1SQzBMQ3l1bmRuYWUtTFJ2VkR4cXJiekx5TVhlNWhjRUdKNGxWTjdCVV8wRDZmX2pKVDE5ejl6MWI3c3RtTnZzYXdLenJicWFCSWJSaUhJcnBGS3JnX3FIczNZVHZyeVBGQk81ZHdzRQ?oc=5"
    }
   ]
  },

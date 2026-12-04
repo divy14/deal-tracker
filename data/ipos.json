@@ -140,55 +140,6 @@
   ]
  },
  {
-  "id": "razorpay",
-  "company": "Razorpay",
-  "stage": "DRHP filed",
-  "size_text": "Rs 2,408 Cr",
-  "updated": "2026-12-03T09:50:03+05:30",
-  "coverage": [
-   {
-    "source": "Entrackr",
-    "title": "Razorpay files updated IPO papers; posts Rs 2,408 Cr revenue in H1 FY27",
-    "link": "https://entrackr.com/news/razorpay-files-updated-ipo-papers-posts-rs-2408-cr-revenue-in-h1-fy27-12861598"
-   },
-   {
-    "source": "Inc42",
-    "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
-    "link": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/"
-   },
-   {
-    "source": "YourStory",
-    "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
-    "link": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue"
-   },
-   {
-    "source": "BW Disrupt",
-    "title": "Razorpay Files Updated IPO Papers; Plans Rs 2,700 Cr Fresh Issue, Investors To Sell 306.41 Mn Shares",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb2lpaFE4QTVhZTcwbFZQMnR3UXQ2MGxjNmMxclJIWkxyaS04QTBmOGNiREpSaFc5eTVUVEhHSHM3aU8xbG1yeFFDeTExS0JDak12MWlNMFl3RkkyajZmallJazM4WlJiaW8wSGVBUmdsMEc3YW13OEtfWjFPcU05VWNBMlFRUklkOFNDaEVNU2UxS2RvWDZ6b1RfT211bjlPS1JjeGFkVmNYVVlvdzlQcVRQRmY4TWVvRFIxdDVMNEhVZGhrb0xyVFIyUWdlZVFPWmk3eWJR?oc=5"
-   },
-   {
-    "source": "Inc42",
-    "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOTBWN1VUemRuVUp3T0dVN0dDZGFNZm1NMjhJX2V6dlVDbXNlU0dRc1VTYno2RFZPT05MZWRfV1lUTUE2Qy16UkE2b0p3ejJ5M2hCOHVDTzhMSGdmek1iLXpLMFo2a0tNdzllamtRMmpWQjZnTFdja01GRF90aEZDcVBZZmVOLXNvZ3lCOTVR?oc=5"
-   },
-   {
-    "source": "Business Today",
-    "title": "Razorpay IPO files updated DRHP with SEBI to launch IPO; check key details",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGtyLWU2OThmdUoweVE5ZC11WlNfMnh4cjRydUltc0c1dlRIU09NNE1IXzhiWXZ2SXBOZnpPX180aE5sMVNKREE0M0d0VFpCbnJoRV9wc2ZzWGkwTG9pQnIwMkpmTUk1MHNldTFKUDNraFhzM2U2UVd4YURaaGJKT1ZxQl9CWjh3Vks4TEdPczdmU3FhYjloQVJOQ0l1LVNFaXl4TEpSbnVUSUF6VzM3ZVAzMjB1R1c2OVHSAb8BQVVfeXFMTTJQemk0eW9EQU40REk1Zy1VZjcxcVRtejVERi16b081cG1GQ0ZNNzFGcTliMkpvc1FrRF9oWExyMFNzQjN3SHRVODZUUHU1R2dERFotWWRCZ3JCTl9XZG5iNWx1VVdCUk9sbVJBdUVQb2VOTFU4Ui1GMTBleWtEaUdseUJHeG90d0pCalZ2dlpnQzZiV2JGWUVEMDJiXzVkTkhzQVZIOGpfN010eDNqZ2FDTUxtaFhrTUVlOXBHX3c?oc=5"
-   },
-   {
-    "source": "The Economic Times",
-    "title": "Razorpay files updated IPO papers; Tiger Global, Ribbit, Z47 lead investor sell-down",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQY3FVM01RNE1HVlZSYXNpYmFZbFNGbHR2Mks2d2lUVzJSdDBCQS1kWFh5d29TeDdmYmdCUkxzazl1WmNESGVNZG43Y21oanlha1N1bFlIb1NlRFJIWGlFVkFEYy1ZT3FiM1lDdFotdEpsWFFNOV9NVGNHMkpZdXQyczVhRUhyNFBLVGV6SldjbmRjUHUyWXdhMTA3Q0VPcEcyTlJPaWhNTTNhX3FxN2FqeW1FR1JQenM1QXFuQ2ZzSXZBYnd4Q1RNTEtBUEh2aUVsRFlDMHNQamwzbV9iaS1XaHVTd9IB6AFBVV95cUxPWEVGdS1oVklLTElaUkVqSHFvMW5oNHBoaVhZN3VVR1U2X2NrajNEZEw0UGsxaWdmN1NqUE83NGNJeXJNZHQtUUtwVzgxOUVKTDJ6UXpwaEw5bVQzclhzLUZKeVF3Sjdoa2tXLXFqeEdtOV9sbk9wZ190UG9kQXFEQks0bEN6aEdDZFFXclNIMnQxeWZmWTZWVl9CeVdadE5BdE9mQ2ZnQ1RCZWxkbGs3Ylp0TTBMRlFPcDhwbHd2Z1ZEaUJ3WDdfOW1TWlpvaXdPek9YR0RydXNQNS1LVVBvdVFUR254Q3NW?oc=5"
-   },
-   {
-    "source": "Startup Fortune",
-    "title": "Razorpay files updated IPO papers with Rs 2,700 crore fresh issue and a loss still on the books",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOHBManFZU1VrVjRUU1VXRHFqT282enotZnhSUF82WE9jYlRReHRoMjdkbmgxYzZPckloOEJSalJ4d1hzOHhLNW1lSWZfQ1NiOG01Nl9Tc2U4b2pZeEtvUElSYWliak52SE90WTg4S3p1QXAzZmxBdTEwWGliYXY2VGMyeUJKLUxCNWdLWjBGNXNIRVFrQ0psV2NTOWU5eGE4cjlObjRjTHAyOE5Od2JHOGdxb2ZTeTBPb255czJFTQ?oc=5"
-   }
-  ]
- },
- {
   "id": "rohitbhagatnamedflipkartceorazorpay",
   "company": "Rohit Bhagat named Flipkart CEO; Razorpay",
   "stage": "DRHP filed",
@@ -213,6 +164,11 @@
     "source": "Inc42",
     "title": "OYO Parent PRISM To File IPO Papers Next Week",
     "link": "https://inc42.com/buzz/oyo-parent-prism-to-file-ipo-papers-next-week/"
+   },
+   {
+    "source": "Inc42",
+    "title": "OYO Parent PRISM To Launch IPO Next Week OYO Parent PRISM To File IPO Papers Next Week",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Jby1yTXZVRnIxenRsQkxWZlBSczUtOFpsaWdmSHBabEFEVXdINEwyMmFDQUZfQTV2dksyYm8tZTJ5cjdTanFCRDkybEFtbEJUSkp1WUxZZDNRYV9Rb1hlanhLbU1ZWTRoWjZDV2Y3V0lDUQ?oc=5"
    }
   ]
  },
@@ -298,6 +254,65 @@
     "source": "The Economic Times",
     "title": "BSE gets Sebi nod to launch futures and options on MSCI BSE India index",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcDdtcUhRT2lWUEFUdnVodlVSZ0tzaUNhRkxkVmd2d2p4RnZiWllreTk1dkpwaW52anFyVW1sdVlFcW5xNUt5Zy02MFZSLXNOcmRTNnRDaWoxNDhyVWJ0TUZFVXpKRTNpT2RsX2hkZGhLZVhYZ2JpalR5ZS1uT3lPeEhLa19LNWhGa09LYjU4NV9MWkZYWVFZbzJvMWY0YWlPdFF6ODNYUS1vcmhDcjNaV2o3ck5UQWREZFNJaTFRcXY2SU9tZE5GUGhCNDZqR0liVUthRHh0TWthem5xbWY2ejRoNNIB4wFBVV95cUxQcDdtcUhRT2lWUEFUdnVodlVSZ0tzaUNhRkxkVmd2d2p4RnZiWllreTk1dkpwaW52anFyVW1sdVlFcW5xNUt5Zy02MFZSLXNOcmRTNnRDaWoxNDhyVWJ0TUZFVXpKRTNpT2RsX2hkZGhLZVhYZ2JpalR5ZS1uT3lPeEhLa19LNWhGa09LYjU4NV9MWkZYWVFZbzJvMWY0YWlPdFF6ODNYUS1vcmhDcjNaV2o3ck5UQWREZFNJaTFRcXY2SU9tZE5GUGhCNDZqR0liVUthRHh0TWthem5xbWY2ejRoNA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "razorpay",
+  "company": "Razorpay",
+  "stage": "SEBI nod",
+  "size_text": "Rs 2,408 Cr",
+  "updated": "2026-12-04T17:49:51+05:30",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Razorpay files updated IPO papers; posts Rs 2,408 Cr revenue in H1 FY27",
+    "link": "https://entrackr.com/news/razorpay-files-updated-ipo-papers-posts-rs-2408-cr-revenue-in-h1-fy27-12861598"
+   },
+   {
+    "source": "Inc42",
+    "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
+    "link": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
+    "link": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Razorpay Files Updated IPO Papers; Plans Rs 2,700 Cr Fresh Issue, Investors To Sell 306.41 Mn Shares",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb2lpaFE4QTVhZTcwbFZQMnR3UXQ2MGxjNmMxclJIWkxyaS04QTBmOGNiREpSaFc5eTVUVEhHSHM3aU8xbG1yeFFDeTExS0JDak12MWlNMFl3RkkyajZmallJazM4WlJiaW8wSGVBUmdsMEc3YW13OEtfWjFPcU05VWNBMlFRUklkOFNDaEVNU2UxS2RvWDZ6b1RfT211bjlPS1JjeGFkVmNYVVlvdzlQcVRQRmY4TWVvRFIxdDVMNEhVZGhrb0xyVFIyUWdlZVFPWmk3eWJR?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOTBWN1VUemRuVUp3T0dVN0dDZGFNZm1NMjhJX2V6dlVDbXNlU0dRc1VTYno2RFZPT05MZWRfV1lUTUE2Qy16UkE2b0p3ejJ5M2hCOHVDTzhMSGdmek1iLXpLMFo2a0tNdzllamtRMmpWQjZnTFdja01GRF90aEZDcVBZZmVOLXNvZ3lCOTVR?oc=5"
+   },
+   {
+    "source": "Business Today",
+    "title": "Razorpay IPO files updated DRHP with SEBI to launch IPO; check key details",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGtyLWU2OThmdUoweVE5ZC11WlNfMnh4cjRydUltc0c1dlRIU09NNE1IXzhiWXZ2SXBOZnpPX180aE5sMVNKREE0M0d0VFpCbnJoRV9wc2ZzWGkwTG9pQnIwMkpmTUk1MHNldTFKUDNraFhzM2U2UVd4YURaaGJKT1ZxQl9CWjh3Vks4TEdPczdmU3FhYjloQVJOQ0l1LVNFaXl4TEpSbnVUSUF6VzM3ZVAzMjB1R1c2OVHSAb8BQVVfeXFMTTJQemk0eW9EQU40REk1Zy1VZjcxcVRtejVERi16b081cG1GQ0ZNNzFGcTliMkpvc1FrRF9oWExyMFNzQjN3SHRVODZUUHU1R2dERFotWWRCZ3JCTl9XZG5iNWx1VVdCUk9sbVJBdUVQb2VOTFU4Ui1GMTBleWtEaUdseUJHeG90d0pCalZ2dlpnQzZiV2JGWUVEMDJiXzVkTkhzQVZIOGpfN010eDNqZ2FDTUxtaFhrTUVlOXBHX3c?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Razorpay files updated IPO papers; Tiger Global, Ribbit, Z47 lead investor sell-down",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQY3FVM01RNE1HVlZSYXNpYmFZbFNGbHR2Mks2d2lUVzJSdDBCQS1kWFh5d29TeDdmYmdCUkxzazl1WmNESGVNZG43Y21oanlha1N1bFlIb1NlRFJIWGlFVkFEYy1ZT3FiM1lDdFotdEpsWFFNOV9NVGNHMkpZdXQyczVhRUhyNFBLVGV6SldjbmRjUHUyWXdhMTA3Q0VPcEcyTlJPaWhNTTNhX3FxN2FqeW1FR1JQenM1QXFuQ2ZzSXZBYnd4Q1RNTEtBUEh2aUVsRFlDMHNQamwzbV9iaS1XaHVTd9IB6AFBVV95cUxPWEVGdS1oVklLTElaUkVqSHFvMW5oNHBoaVhZN3VVR1U2X2NrajNEZEw0UGsxaWdmN1NqUE83NGNJeXJNZHQtUUtwVzgxOUVKTDJ6UXpwaEw5bVQzclhzLUZKeVF3Sjdoa2tXLXFqeEdtOV9sbk9wZ190UG9kQXFEQks0bEN6aEdDZFFXclNIMnQxeWZmWTZWVl9CeVdadE5BdE9mQ2ZnQ1RCZWxkbGs3Ylp0TTBMRlFPcDhwbHd2Z1ZEaUJ3WDdfOW1TWlpvaXdPek9YR0RydXNQNS1LVVBvdVFUR254Q3NW?oc=5"
+   },
+   {
+    "source": "Startup Fortune",
+    "title": "Razorpay files updated IPO papers with Rs 2,700 crore fresh issue and a loss still on the books",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOHBManFZU1VrVjRUU1VXRHFqT282enotZnhSUF82WE9jYlRReHRoMjdkbmgxYzZPckloOEJSalJ4d1hzOHhLNW1lSWZfQ1NiOG01Nl9Tc2U4b2pZeEtvUElSYWliak52SE90WTg4S3p1QXAzZmxBdTEwWGliYXY2VGMyeUJKLUxCNWdLWjBGNXNIRVFrQ0psV2NTOWU5eGE4cjlObjRjTHAyOE5Od2JHOGdxb2ZTeTBPb255czJFTQ?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "Razorpay Files UDRHP-I For ₹2,700 Cr IPO; Tiger Global To Sell 11.45 Cr Shares",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnN2TXNEWmdMb2VmSFBjR05DUGVqRzJMMHd2RFlEWVJzNUFkVUdmVWRLZG9HVDhjQXgzMUZ2NTVPWnR4WlhhWUk0TTlGREx6cmtwdzd2NEU5R1k1UEoteHowcFM4dFdpdGpUUC1NSkNLNVBiR29iVU50dGd2TUQ1bVdSdTJWTFpuYkhDWXdsNlNSRS1GQjByYWU3dl9ETnNFa1JXZ2JtekxCWmc0?oc=5"
+   },
+   {
+    "source": "Business Outreach Magazine",
+    "title": "Razorpay IPO 2026: SEBI Approval, Valuation & Expected Date",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UUGdNY1ZBZmNvaGRna3pGQmxsWjNGSDU4emRUZUkwQ2Ytei00RWhDel93Y21sbkNkSkk2VDlqaGhHSkZybndlQjlZWHB3YXIyX2hMcjRheVU?oc=5"
    }
   ]
  },
@@ -459,6 +474,11 @@
     "source": "IPO Watch",
     "title": "Travelstack Tech IPO Date, Price Band, Issue Size",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBISHlDN1k4ak10ZlAtZFdJQTJFTVFqWXd4clNod3hnbDZSY24tZVp2RWIzR2pEUmZRYkZPQ2pWbUdrTnBtbXhvQW11UTE0Nnk2N1dXZHFYczFHVHM0OGc?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "[Update] Travelstack IPO Subscribed 15% On Day 1",
+    "link": "https://inc42.com/buzz/travelstack-ipo-subscribed-15-on-day-1-till-now/"
    }
   ]
  },
@@ -558,6 +578,11 @@
     "source": "Inc42",
     "title": "InCred Sets ₹123-₹130 IPO Price Band, Eyes $1 Bn Valuation",
     "link": "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation/"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "InCred Sets IPO Price Band At Rs 123-130, Rs 1,494 Cr IPO To Open On Dec 9",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWo5aXVHNWlpT3NwUlhqbERJcnVWcUNyM3ZPQ2IyMlJRZ1JpU3V3MXZhQTdoVWxKSFY4Zk9UWlMyWHVycEFaUkdna3ZVaVBCWW5aYXZQbDhmVUM5ZXhkQ09naHNPODY1SXBlcjJJRmF6bmRZTm9jYmY5QWNyOWRLOWs4QUpGNGRQTWpnZ0hxYmpWNkVrM0kwNU53eGNYZ0NVQ1dMak9SeHBFQ0pEZlI3Rkp6RXE?oc=5"
    }
   ]
  },
@@ -572,6 +597,20 @@
     "source": "Entrackr",
     "title": "InCred fixes IPO price band at Rs 123-130 for its Rs 1,494 Cr IPO",
     "link": "https://entrackr.com/news/incred-fixes-ipo-price-band-at-rs-123-130-for-its-rs-1494-cr-ipo-12864887"
+   }
+  ]
+ },
+ {
+  "id": "incredholdings",
+  "company": "InCred Holdings",
+  "stage": "Open",
+  "size_text": "$1B",
+  "updated": "2026-12-04T17:51:20+05:30",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
+    "link": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation"
    }
   ]
  },
