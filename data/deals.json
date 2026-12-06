@@ -1,5 +1,26 @@
 [
  {
+  "id": "karanjaterminal|acquisition|2026-12-06",
+  "date": "2026-12-06T14:04:14+05:30",
+  "company": "Karanja Terminal",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Adani Ports",
+  "amount_usd_m": 77.5,
+  "amount_text": "Rs 682 cr",
+  "lead": "Adani Ports",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
+    "link": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr"
+   }
+  ]
+ },
+ {
   "id": "cognitionhits78bbaseten|seed|2026-12-06",
   "date": "2026-12-06T10:17:43+05:30",
   "company": "Cognition Hits $78B, Baseten",
@@ -16,6 +37,26 @@
     "source": "Wowtale",
     "title": "[WOWTALE Global Weekly #7] Cognition Hits $78B, Baseten Raises $3B, and a $1.2B Seed Bets on Automated Research",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pRmtNMjRQUmVEUUtKMVBKb1hoNFAwVGVidzBzU1NqYkNIbXh4TFR3YUZ4QmpDZHBiWnBycjZ6OW5ocFdacFpaeU5RYmN4dS1fTDN3?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "vegapayreportedly|undisclosed|2026-12-05",
+  "date": "2026-12-05T23:12:47+05:30",
+  "company": "Vegapay reportedly",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 10.0,
+  "amount_text": "$10 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Vegapay reportedly raises $10 million to put more bank credit behind the QR code",
+  "coverage": [
+   {
+    "source": "Digg",
+    "title": "Vegapay reportedly raises $10 million to put more bank credit behind the QR code",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA5MUVRNGF3QkVRUXpEdWNPRU5ESUxpNkZfNjI4TjBQNjJBa0Q4UGdvZlhPRVpfaFZtTzhuZlA3MW5hSkg3?oc=5"
    }
   ]
  },
@@ -95,6 +136,46 @@
   ]
  },
  {
+  "id": "gaidly|preseed|2026-12-05",
+  "date": "2026-12-05T03:04:47+05:30",
+  "company": "Gaidly",
+  "type": "Funding",
+  "round": "Pre Seed",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Trip planning startup Gaidly raises pre-seed funding through Google-partnered AI program",
+  "coverage": [
+   {
+    "source": "PhocusWire",
+    "title": "Trip planning startup Gaidly raises pre-seed funding through Google-partnered AI program",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTJmOUhtaDZXMWZ5a29mN0JIZWYybzQ2SUZ6dWVYYUVCY1cySVo1UHl6ZVlWX0xVNWtDenpUcVJmOHNWQzFXY3k4c01KMzg1UDY5a01RYXBBMWVkZWctanNWdE1NNzVKSXZHZnd1OFBkNGRlaWlpOWZBLWNoS2V3Mkk4czJWeU4tWlZKYWZqR2JWd1N3UHRPTTJ0ZHJBemVTNFlHblhYVWhTb0NXLXB2aTNudDctMHJKT1hLZHE2VjNCR0NOV3JJ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "magicreportedly|undisclosed|2026-12-04",
+  "date": "2026-12-04T20:48:22+05:30",
+  "company": "Magic reportedly",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 11.0,
+  "amount_text": "$11 million",
+  "lead": "Peak XV",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Gaurav Munjal’s AI startup Magic reportedly raises $11 million, led by Peak XV",
+  "coverage": [
+   {
+    "source": "Superpower Daily",
+    "title": "Gaurav Munjal’s AI startup Magic reportedly raises $11 million, led by Peak XV",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVGl0T3U4dVk0Y3o2SDZhYTNvY0drOXFDaU0tRlU0OWVNNm5LNDN1N295X1BqZkFRVW1fY1d4WVdIQzQ5a2Rxb3pEUU5tZE1QelEyNkJzUUs2RjllNGEyNjYtbXFNMmZqUkFIT3p1eEFhMFJvOU1uOE9MbFVVY0I0RkhtY2ZuYnZrLTdjdF9pU05kcmdmOXJPYXlzTTNtc2JNU29oQmJJZF8wQUtXVkZJ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "magicinc|undisclosed|2026-12-04",
   "date": "2026-12-04T19:00:16+05:30",
   "company": "Magic Inc",
@@ -157,6 +238,11 @@
     "source": "Inc42",
     "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
     "link": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "Gaurav Munjal's New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR3pJTVFkYlJ2VGdGd3gxQTZKNm9aemt1QUZsUlZDU2tqczFGSTJxV0lucnEta3k5czBZazN0Q19NOEpyOG9jTlFWcUxuV2xFWUdqal9CTEFpbEdXVGdLUUZIbVFPcmxrMUlYWUduaWlBal9EM3Npb0FCbEpBeVdhZkluUmNNakNYLWczNHVaeC1Sbkh6ZjAtQ0dTb2YwN1F0cFExSE1hRHpkeEY3SUozSnpMUTBfcTdOTXdXRTdNRjVJZ1czU0dfcmhwNG5PSU1NQ2gxY0pnVGg0WEhIdUhTWWVWbHN1cFJo?oc=5"
    }
   ]
  },
@@ -238,18 +324,33 @@
   "date": "2026-12-04T05:19:46+05:30",
   "company": "Baseten",
   "type": "Funding",
-  "round": "Undisclosed",
+  "round": "Series G",
   "amount_usd_m": 3000.0,
   "amount_text": "$3B",
   "lead": null,
   "advisor": null,
-  "sector": "Other",
+  "sector": "SaaS & AI",
   "headline": "Inference startup Baseten raises $3B at $30B valuation",
   "coverage": [
    {
     "source": "TechCrunch",
     "title": "Inference startup Baseten raises $3B at $30B valuation",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTFpkRGZMVUpuM1dCdDY3ZW5zc1MyUzI1dnUxSXhnX2JuXzRWbU9wRTVBYWFBaklHS1AzOGRYVmhISzh1R2pGNGJyUUN1bDZJeXNqOEw2MFhPdFU2aDZuQnhQZC1uLTlZNDA2a3ZxM3lkaDYxT1VUdHg1WDJkdXZaNE1NNEZTSE1sSXhZX0RIaTM?oc=5"
+   },
+   {
+    "source": "The American Bazaar",
+    "title": "Baseten raises $3 billion in Series G funding at $30 billion valuation",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaUkxYXI5cG1VcG1zc3hIVDdwOUJ0Y3BsemxEYXl4TDBMNk1VZm9sdGZNTkphdmdVSnVUa1hTRTJpcWZ5WVo2TlJYVmpGUHBaLXVsZnlWSW5rSmdldlROS0lGYTRKaFhvOW40T3JjODBHM0xNcGZvd3FVdGxvazZ5ak9Bc1VsdVRrVHhnSkFpQ0tkNm5JTURhYWI0bThuRFBmSXZTRVQwNmtWQTh4WEozcFZ6Z0tCS05jTXhCVw?oc=5"
+   },
+   {
+    "source": "Mezha.net",
+    "title": "Baseten raises $3B in Series G at $30B valuation",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVNEUHRGVVFyN0VQSlZkUU9EWW5iWjFLLVdfQ3NDVEV5S1gtQVZSN1RpejU5am5IZXFmeEEzaWJwWGhkU2h3d2lZNDZhODBVX3hIZmwySERPNERxYnJTLXRia1lwUjJwSjdkRmpueWtreEttSVJsZVJ2SnFkc2ctQ2syaw?oc=5"
+   },
+   {
+    "source": "The Business Journals",
+    "title": "Daily Digest: S.F. AI startup Baseten raises $3 billion, Anthropic, OpenAI face EU probes",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzRXSEZPdVNCQ3pSZFZlQ1ZFRy15Znh0eEg2ZWllLUU4Um5CRFJhY2k4OF9tR3FwcGszUVBWclU1NmJmdWhPellrUDU1OVdmZl9SMnU1NzB6OUZoaWlVLTFERDBrZXNrWWVDTkMyd2RBaWVyUHhvZjFJZE5fV1FwNjhOdWNqUFpOTGQwX1VDVURMMzVfX2RDRGFwUzZNTGtQb3ktZVN0SVZZS0hx?oc=5"
    }
   ]
  },
@@ -523,6 +624,11 @@
     "source": "CIOL",
     "title": "Anubal Fusion Raises ₹25 Crore to Advance Laser Fusion Research",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcjkyQi1WaUpJTFpjRENGbVgtXzkybDkwTlYwbWw4TE5MOVVwR2xLS0ZhNl9hSzVuTDFUQTV5eHJva1hqaDlLMWNrYV8xZHh5Q2RoUk5ZMjlVQzVuREoxM0hzb1VidXBVWmxyZGU1TER1TnQ4NGd5UXZfc1J3UnlET0xUaUtRbWhJOXBXbUwyYzB3MHlyY1dUR2w2Rmh2MURvT3VyOVRFLVRNSFhHMUVwMUVHNVZCY3VvSkHSAboBQVVfeXFMT3I5MkItVmlKSUxaY0RDRm1YLV85Mmw5ME5WMG1sOExOTDlVcEdsS0tGYTZfYUs1bkwxVEE1eXhyb2tYamg5SzFja2FfMWR4eUNkaFJOWTI5VUM1bkRKMTNIc29VYnVwVVpscmRlNUxEdU50ODRneVF2X3NSd1J5RE9MVGlLUW1oSTlwV21MMmMwdzB5cmNXVEdsNkZodjFEb091cjlURS1UTUhYRzFFcDFFRzVWQmN1b0pB?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Anubal Fusion raises ₹25 crore from Rainmatter, Speciale Invest",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNWZmNWNvNUtkNWVTdTJLNHp5Um5tMXBFTkJFdE9kMEk4WEduZkpmUll6Nm9RZTM5RDdGU0xwZF9lYmZTMzNESVRTY1FwcC0zNGN5bUxVNXVqY2NZd0c5b05YMl9lWEpkTEtnZ3Y3RFZ5N01xdy1tNmhOSjdfdkpyVllRc1ljemxLVDVkNUtLQmtLZDAzY3NGTlcxRTVKVWJXR3cxNGJkY0tKdFBFNEVkR1RJWmNXcURSTVgzeW9kWHNLY2QxbU1vdXpTZndyb1XSAdQBQVVfeXFMT3dOOEdUaDBSQzJhUlZ1VjVwZk90RURQeW9Sc3VQcDJ1MG9CNDVDSnB0aVpFZERwVE1LaUNISzZucXIwUlA2SWVUdXgzYVJManFMZTJKQkpnMW1TTDVEM2twSkxLR21RNVJ6TzNuY3NKMVR3eENZa0lVcU1TNGsyU0tFNHZlQnNTa0xOZGMxeXBvMUtRYzNuZTdHMHN6dG5HdldjUmFqLTBnNVM3OXlhSktnbjh5bTN4d3dVYzhyeGdYRld6YjJxdElsRldGdUktbzJpay0?oc=5"
    }
   ]
  },
