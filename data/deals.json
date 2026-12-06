@@ -1,5 +1,45 @@
 [
  {
+  "id": "cognitionhits78bbaseten|seed|2026-12-06",
+  "date": "2026-12-06T10:17:43+05:30",
+  "company": "Cognition Hits $78B, Baseten",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 78000.0,
+  "amount_text": "$78B",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "[WOWTALE Global Weekly #7] Cognition Hits $78B, Baseten Raises $3B, and a $1.2B Seed Bets on Automated Research",
+  "coverage": [
+   {
+    "source": "Wowtale",
+    "title": "[WOWTALE Global Weekly #7] Cognition Hits $78B, Baseten Raises $3B, and a $1.2B Seed Bets on Automated Research",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pRmtNMjRQUmVEUUtKMVBKb1hoNFAwVGVidzBzU1NqYkNIbXh4TFR3YUZ4QmpDZHBiWnBycjZ6OW5ocFdacFpaeU5RYmN4dS1fTDN3?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "coramai|seriesb|2026-12-05",
+  "date": "2026-12-05T13:03:00+05:30",
+  "company": "Coram AI",
+  "type": "Funding",
+  "round": "Series B",
+  "amount_usd_m": 35.0,
+  "amount_text": "$35 Million",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Coram AI Raises $35 Million in Series B",
+  "coverage": [
+   {
+    "source": "Wisevoter",
+    "title": "Coram AI Raises $35 Million in Series B",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ0ZTMmVpUmpxRmNiUUpRbkhuYmkwMGFfMHlkVDVQX2hYd3J0SXdEMjRScnJRUFBOS2ptdUp1aVJpNkpOS19zRjBweHROMHd6RHhFa1JXVzNHcE9sclRmNExORkJ6SkZyVElzVDlVZHI0Yzh1MzFXTGVWQVZCNG9NR2hQUQ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "blur|seed|2026-12-05",
   "date": "2026-12-05T12:14:09+05:30",
   "company": "Blur India",
@@ -46,6 +86,11 @@
     "source": "The Week",
     "title": "Blur India Cosmetics Raises Funds in a Seed Round led by The Chennai Angels",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQWVYWURDZ1VocTJ1Q1hrbHltUWlyUWZJdHJLb19IRGpvT29iNzVPS01PbUhnTlI1Y1IwalpybFRvZEVVbWJuQXRYUTlaYmRCOEc1bzNHbUNkUHRuSHQybDY1OTcxVUtZNEVBbzlnWTJtWHVZNTU3SmdCQkNiZ0JKT0s4V2RoWE5uekhHbFdnSTdlQWhLUXQ5R3hiWWhIel9LMHV1LWx1YWhxV3ppOFNEVlZmNUs4UzVFWUdvcFJWR0Y2ejBMd3N4LUZ4MzNka1AzOTVCUXlJUdIB1wFBVV95cUxNQWVYWURDZ1VocTJ1Q1hrbHltUWlyUWZJdHJLb19IRGpvT29iNzVPS01PbUhnTlI1Y1IwalpybFRvZEVVbWJuQXRYUTlaYmRCOEc1bzNHbUNkUHRuSHQybDY1OTcxVUtZNEVBbzlnWTJtWHVZNTU3SmdCQkNiZ0JKT0s4V2RoWE5uekhHbFdnSTdlQWhLUXQ5R3hiWWhIel9LMHV1LWx1YWhxV3ppOFNEVlZmNUs4UzVFWUdvcFJWR0Y2ejBMd3N4LUZ4MzNka1AzOTVCUXlJUQ?oc=5"
+   },
+   {
+    "source": "TheWire.in",
+    "title": "Blur India Cosmetics Raises Funds in a Seed Round led by The Chennai Angels",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb282LWptemJBZVgwY28xLXVUUzViaGtvSDVxSWVRTkpoZ3gtSjhyMjhycHpYQzc1YWI4eWNNM0FEcjI2enlTTzJNNlFCY3BiN3BYZW84LXYxVmNXLWhCSEN2MWliZUt3bmtLMUFaZG1rSXoxclFHcFF2SklIQkJGNjRzOThseHdoVVVxNG5IUWhNcUs0emVlcUloV2tIX2JmU19Xa29GNDNmQlRHN3BpUC1hcURyZEJfLUHSAboBQVVfeXFMT29vNi1qbXpiQWVYMGNvMS11VFM1Ymhrb0g1cUllUU5KaGd4LUo4cjI4cnB6WEM3NWFiOHljTTNBRHIyNnp5U08yTTZRQmNwYjdwWGVvOC12MVZjVy1oQkhDdjFpYmVLd25rSzFBWmRta0l6MXJRR3BRdkpJSEJCRjY0czk4bHh3aFVVcTRuSFFoTXFLNHplZXFJaFdrSF9iZlNfV2tvRjQzZkJURzdwaVAtYXFEcmRCXy1B?oc=5"
    }
   ]
  },
@@ -189,6 +234,26 @@
   ]
  },
  {
+  "id": "baseten|undisclosed|2026-12-04",
+  "date": "2026-12-04T05:19:46+05:30",
+  "company": "Baseten",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 3000.0,
+  "amount_text": "$3B",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Inference startup Baseten raises $3B at $30B valuation",
+  "coverage": [
+   {
+    "source": "TechCrunch",
+    "title": "Inference startup Baseten raises $3B at $30B valuation",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTFpkRGZMVUpuM1dCdDY3ZW5zc1MyUzI1dnUxSXhnX2JuXzRWbU9wRTVBYWFBaklHS1AzOGRYVmhISzh1R2pGNGJyUUN1bDZJeXNqOEw2MFhPdFU2aDZuQnhQZC1uLTlZNDA2a3ZxM3lkaDYxT1VUdHg1WDJkdXZaNE1NNEZTSE1sSXhZX0RIaTM?oc=5"
+   }
+  ]
+ },
+ {
   "id": "travelstack|undisclosed|2026-12-03",
   "date": "2026-12-03T20:36:49+05:30",
   "company": "Travelstack",
@@ -312,6 +377,11 @@
     "source": "Moneycontrol.com",
     "title": "Global investment firm KKR gets CCI nod to acquire minority stake in BookMyShow",
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObmo0aXJDdjF4bFQ5bHZ0SmhoMUg3ZFh6MGhKRXdXZlc2TDM3SDd0S2FtY3g1R1IwdGpxeVpsejlKdVFiRGt3b1ZZSUN6SWhqaUZRT3hjalVxUm1HRGx5RWxTRnVjR25ROEV6Q0h4bnhGU29pT25JejY3VlRPTk5aUzNVd1pKWUZJdmhJSi1qZWxkeWhFMl9yaXVTMDZwUzgtSnM5ZEJLUVYwZ1FPQ1l3LVo4aWlycUdnck9Cc3ljS2JMRFBSMHFYcjlLNmlldThJUWtIQ0NqLUZoVjFkVXJjM1hnd0bSAeQBQVVfeXFMTm5qNGlyQ3YxeGxUOWx2dEpoaDFIN2RYejBoSkV3V2ZXNkwzN0g3dEthbWN4NUdSMHRqcXlabHo5SnVRYkRrd29WWUlDekloamlGUU94Y2pVcVJtR0RseUVsU0Z1Y0duUThFekNIeG54RlNvaU9uSXo2N1ZUT05OWlMzVXdaSllGSXZoSUotamVsZHloRTJfcml1UzA2cFM4LUpzOWRCS1FWMGdRT0NZdy1aOGlpcnFHZ3JPQnN5Y0tiTERQUjBxWHI5SzZpZXU4SVFrSENDai1GaFYxZFVyYzNYZ3dG?oc=5"
+   },
+   {
+    "source": "Moneycontrol.com",
+    "title": "Global investment firm KKR gets CCI nod to acquire minority stake in BookMyShow",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR3VlYVdockp0UGxSUXV0UFc1NnY5a2tyVjZTSjFNTEcxOUFZd2VTa0loVHhOUFNHaXA5VkYwbFZRZzd0bG1qOFFwYjFKT3YyYlVVUTBCRkVobjFIaVZJRFg1dEhUYmkzUHJIbkt0QkplMXE5bG1idFc0X1dYdjZTQVJHcl9JVHoyR3dZVGhycTVSVjZTS0d4WC1JNElxZWVlZlVVcnhxakZvTTJ1dTlqMzFkNjZmVHlMS1d2QUw3aTFCSUtidE5PMXNqVU8zX0JRd1ZrdVNxRDNDUzBzSW9z0gHkAUFVX3lxTE5uajRpckN2MXhsVDlsdnRKaGgxSDdkWHowaEpFd1dmVzZMMzdIN3RLYW1jeDVHUjB0anF5Wmx6OUp1UWJEa3dvVllJQ3pJaGppRlFPeGNqVXFSbUdEbHlFbFNGdWNHblE4RXpDSHhueEZTb2lPbkl6NjdWVE9OTlpTM1V3WkpZRkl2aElKLWplbGR5aEUyX3JpdVMwNnBTOC1KczlkQktRVjBnUU9DWXctWjhpaXJxR2dyT0JzeWNLYkxEUFIwcVhyOUs2aWV1OElRa0hDQ2otRmhWMWRVcmMzWGd3Rg?oc=5"
    }
   ]
  },
@@ -358,6 +428,26 @@
     "source": "Entrackr",
     "title": "Emversity acquires DFLY International",
     "link": "https://entrackr.com/snippets/emversity-acquires-dfly-international-12862494"
+   }
+  ]
+ },
+ {
+  "id": "etched|undisclosed|2026-12-03",
+  "date": "2026-12-03T13:30:00+05:30",
+  "company": "Etched",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 800.0,
+  "amount_text": "$800 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Jane Street, TSMC-linked AI startup Etched raises $800 million",
+  "coverage": [
+   {
+    "source": "The Economic Times",
+    "title": "Jane Street, TSMC-linked AI startup Etched raises $800 million",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU2xBYUE2MmRrMlNxOW1jOG1qOVFZUUpaa0dWWnY4VHR1MDRLR2F5S0xwTVNqSHNqZEFMbVFQblNXWmpKcmF2ZC0tSU02bkNmRUtZMjBnVElqcUpWd294VmdPUDliU05mV19tdDFvV015RDlGaGo2SjZOWFNFQ1BYdzBFTVk2R0Vidjh5ejdnX0lvSEZRU09QZWlhT1hiRkZPLTI5NlhrdFRMNmFIQ3BiaG5EU0xpTGF1X0F4eFN3Y1JjTlhSc0FWVHEzTdIB0AFBVV95cUxNeXZEd2ZtWnJpWTZzVFZILXdDZUp2ZDA1TlRzVUtKRzI0czBzLWIyYnI0NDRtTWNvUlo2VUhpRmFyUnY4OUpBaWZyN0prQ0FRLVpsaXpia0M2WTB4YmY4NWNhanFMSGhqcV9WV1ppbEZrYWpNc1hlSWlSa3lxOG5Ody01YmxyMVVFUE5hNTRUeDlpSy11VldkQ3pmeEI0cnZLUUlLWWN3b3R5ZS1vOTN4UTU4M19mZTdJVWdpek41LTdQSkN0WHk4bjNEdEtkdUd6?oc=5"
    }
   ]
  },
