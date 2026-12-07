@@ -1,8 +1,231 @@
 [
  {
+  "id": "majorityinterest|acquisition|2026-12-08",
+  "date": "2026-12-08T04:42:00+05:30",
+  "company": "Majority Interest",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Marubeni",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Marubeni",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Marubeni Acquires Majority Interest in Kitsch as Founders Continue to Lead One of the Fastest-Growing Brands in Haircare",
+  "coverage": [
+   {
+    "source": "Yahoo Finance Singapore",
+    "title": "Marubeni Acquires Majority Interest in Kitsch as Founders Continue to Lead One of the Fastest-Growing Brands in Haircare",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMlNrNEF2ZWpwMFZWbjZ3a1lHNTMwQVF4MnlURFdvX3FhU3BQcUlhbnVNT2hnTTdUVlRXejFfc0xpb0VObEdTMlhWOWJraExzNDNEVm9zOVlwMlFPM1g4SVVRWXROUXJpSE9rNUI1NVNqYWlkQ0RGTXhBX19kclZwOUl0aW9xdzNyWGsxTlVCTmxYaFlvaUE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "shravinbhartimittalfoundedunbound|undisclosed|2026-12-07",
+  "date": "2026-12-07T21:22:19+05:30",
+  "company": "Shravin Bharti Mittal-founded Unbound",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 200.0,
+  "amount_text": "$200M",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Shravin Bharti Mittal-founded Unbound raises $200M in Fund III",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "Shravin Bharti Mittal-founded Unbound raises $200M in Fund III",
+    "link": "https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii"
+   }
+  ]
+ },
+ {
+  "id": "jeffbezosfoundedblueoriginhas|seriesa|2026-12-07",
+  "date": "2026-12-07T19:13:44+05:30",
+  "company": "Jeff Bezos-founded Blue Origin has",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 10000.0,
+  "amount_text": "$10 billion",
+  "lead": "Coatue",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Jeff Bezos-founded Blue Origin has secured more than $10 billion in its first external funding round, valuing the company at over $140 billion. The oversubscribed Series A round was led by Coatue and Bezos. Other investors include Accel, Fidelity Manageme",
+  "coverage": [
+   {
+    "source": "Instagram",
+    "title": "Jeff Bezos-founded Blue Origin has secured more than $10 billion in its first external funding round, valuing the company at over $140 billion. The oversubscribed Series A round was led by Coatue and Bezos. Other investors include Accel, Fidelity Manageme",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zZzRQWEI2NHAyOUg0RWYteDZSOE5KMFVGTnctTjVNMkNPRnFvLW9fdE9CUnh3VGFzWnczUGFIUV9JTGJxU296clJmNlRDeUJkOVE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "ausmallfinancebank|undisclosed|2026-12-07",
+  "date": "2026-12-07T18:18:49+05:30",
+  "company": "AU Small Finance Bank",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 100.0,
+  "amount_text": "$100M",
+  "lead": null,
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "AU Small Finance Bank secures $100M financing from AIIB for climate investments",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "AU Small Finance Bank secures $100M financing from AIIB for climate investments",
+    "link": "https://yourstory.com/2026/12/au-small-finance-bank-100m-financing-aiib-climate-investments"
+   }
+  ]
+ },
+ {
+  "id": "nammayatriparent|undisclosed|2026-12-07",
+  "date": "2026-12-07T18:01:25+05:30",
+  "company": "Namma Yatri parent",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 3.1,
+  "amount_text": "Rs 27.25 crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Namma Yatri parent company raises Rs 27.25 crore from Michael & Susan Dell Foundation",
+  "coverage": [
+   {
+    "source": "Indian Startup News",
+    "title": "Namma Yatri parent company raises Rs 27.25 crore from Michael & Susan Dell Foundation",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZjVveHVsa2NJZ2c2TFpOVHl5UW9wNlhQVGZyODRWSGhZakJGTzhHMnNjNXFncm80UmJXb1FEZk9sVWYyOG9zaUQtdmJQZmlQS3RBMk02MkJsc1pyMTA2TUtDWE5pMnpTNUdqeHBBNzdpUUdSYUZGRFFoT2Z4Q3M5dUlyQ0Y4Vk11RVdRT1MxN3FuM2ZjT1JCUzFEQzVsY2RmR2ZXS3JuQlJLSlRBblppVE9Hb2pRbWpIM0NNVXlQM0FZdXZoN05YV9IByAFBVV95cUxOZjVveHVsa2NJZ2c2TFpOVHl5UW9wNlhQVGZyODRWSGhZakJGTzhHMnNjNXFncm80UmJXb1FEZk9sVWYyOG9zaUQtdmJQZmlQS3RBMk02MkJsc1pyMTA2TUtDWE5pMnpTNUdqeHBBNzdpUUdSYUZGRFFoT2Z4Q3M5dUlyQ0Y4Vk11RVdRT1MxN3FuM2ZjT1JCUzFEQzVsY2RmR2ZXS3JuQlJLSlRBblppVE9Hb2pRbWpIM0NNVXlQM0FZdXZoN05YVw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "gleneagles|acquisition|2026-12-07",
+  "date": "2026-12-07T17:58:42+05:30",
+  "company": "Gleneagles India",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Fortis",
+  "amount_usd_m": 265.11,
+  "amount_text": "Rs.2,333 crore",
+  "lead": "Fortis",
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Fortis to acquire Gleneagles India in Rs.2,333 crore deal; IHH to infuse another Rs.2,000 crore",
+  "coverage": [
+   {
+    "source": "Moneycontrol.com",
+    "title": "Fortis to acquire Gleneagles India in Rs.2,333 crore deal; IHH to infuse another Rs.2,000 crore",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNUFWbnFPSjMtNU9ZTkxKZFBVRlhBRWI4TzdtdkUybTYzbXlpc3JjRmoxVlZrVWxveTdVek5mVHV1bnpKTDFWYXRSdk9XbElIUVJQcHRMNTNpSVRjQi1OMENKdTJRMzRZMVpnOU9hZC1oUFF0bXJ4S3N6TmVldVppT2hwUmloT3VIMU9iX196cmhtUTNKM0dDZkxrWFNabjdyQzQxQ0pmOHZ4dGhXY0tsLUl0U2NndUpZaHh2T3c0Ukw1VXM1WnJ5QjloaTVKazVmM19UbE55akptUkhQc0czRmR5TkxNQQ?oc=5"
+   },
+   {
+    "source": "CNBC TV18",
+    "title": "Fortis Healthcare to acquire Gleneagles India for ₹2,182 crore, IHH to pump in ₹2,000 crore",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOXzY3YjdMT0lWS3FtQTcyQUU0NWpZMWFZbkdOcm1CYU0yaFZnaGZBRENSdHBjckZrZkJjNzhHeThhSXJzal9tcVVqNGNlaTFQZ19ZYkszcnhkUlAxb0xBODlJd1BXTjV3T1VHSHJrbFJNeVhPLW9GWFNFc3FlclNnTFNwUVMtdDgxd24tbWFjNFFBNjQ3UFZQYkNRUmpXLW93OENJQ1VLOElaeHg5bk1tRkZrR3NUNEtqNzJ6alFVMllCcmIzNS1ENEZONnJ6TnVMQTRnaWtMSUZMQzYxZDllYWVHMUVla190Y0tDMNIB8gFBVV95cUxPOHR6eEVLRHpZb2lVNWgxYk9SMEZIaE1ORU1EaHJ6SFNUQmpjY0ZfSWQwUXdzcng0MHhoOXlncFRzU1ktSi1VbU1yT3phaU9ES0E1ZTVWRVYybjM3U1FxR3hLUmd6VWFjRUQtWTNycEVhczVaVGdVRDU5OGwzZjE1ZERyR2lLMU9uc3ExZFRPbmNVTTV4RXFhLVlVa2FPcjA1WXNnX3Zfc2tTQ0MwNy0zLXB4cWFXUWFaOTdJSU05WWVnY092SDlKbEgwNWZ0dFk3dzVmTHlvSlk3RlcwNXNQejh1M1FaYXFzNTRmVW53ZWRFdw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "gleneagleshealthcare|acquisition|2026-12-07",
+  "date": "2026-12-07T17:49:03+05:30",
+  "company": "Gleneagles Healthcare India",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Fortis",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Fortis",
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Fortis to acquire Gleneagles Healthcare India in ₹2,182-crore share-swap deal",
+  "coverage": [
+   {
+    "source": "Fortune India",
+    "title": "Fortis to acquire Gleneagles Healthcare India in ₹2,182-crore share-swap deal",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQUpQajNlUFRXaGs1dDdjc2MwOVBsQnE3RFBKdG9lTzNVTm92emVPcHlCSlBVZ1VDUEZBeDFYbzhXQ0IwM0xMYjdqczlPM0p4Y2ZCRDc0SFdjZW52RktlS3JhRzVkTXlWQ0hNRTl5bzdsazd4Zm5Hc0dLamozanp1M0x1MlIxN0xTcmtGYWhEbVV2NHVhZjktcjF4WkFuUkZvUzdRM21Sa216NVF2Zk1ZT185UlFLTUliY2prVFVyekIwUzjSAdABQVVfeXFMTUM0OWt6cldadDRUZEVYTnZldVBlVFJBd2xJM2xMUlR6TE9ESjVxZThkRlpwZjRiTzQ1T0F6RUx4WWVmYUlES2FpYUt0eFVJUzBDNlRrZkxZcW5Udkp4bWZkQmlqa2VKZXRyZTFEdlpWSEM1a0JpdThoM3dodlhUX0pkYU5QbGRtSjJDUE9qWWJtaC0td3ZwMnhDbmVLcE44Nkt4UzlmRkw2bVFwRFJ0UEc1SjFtVWFyakdEclpSV2p1ZlNOdGlyXzc5S1ZwMUtaOA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "hesperai|preseed|2026-12-07",
+  "date": "2026-12-07T17:40:56+05:30",
+  "company": "Hesper AI",
+  "type": "Funding",
+  "round": "Pre Seed",
+  "amount_usd_m": 1.5,
+  "amount_text": "$1.5 Mn",
+  "lead": "Afore Capital",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Hesper AI raises $1.5 Mn in pre-seed round led by Afore Capital",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Hesper AI raises $1.5 Mn in pre-seed round led by Afore Capital",
+    "link": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Hesper AI raises $1.5 million in pre-seed funding round led by Afore Capital",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1lweGVtZWc3R1hrX1EwaDdneHhXSk9NMU5VcWJlVVAtWFRCRUZSQy11eHhON2tlOVhWS1M5UjJnWjZHSV9LTFFQU1J4MDRrTnNDNmwxdnRkcHlGSDlqaUY1amE0Uk51VXFsc1QwQUFmeGZhUHRIZUwzY05TamVqZDk0M3RFb0JSYXRZeDQzVlNmeHJqMEJ4bzN5eXNPM2hKeEN6Q3lERUNXeTM0dHVkLU9ZNlU3SlU?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Hesper AI raises $1.5 Mn in pre-seed round led by Afore Capital",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ1hRc09XRjBEWTFOYjZjOUVQZGtPS2hCUmNMbjJYN01mYk85a0pqXzYwMmc2YWFPZ0ZjWkFYeGpNVi13X0NUT3JSdVNZZDBYLWZJdUhINktZVV84S2N5Y1J1bzdEZXVYYWtsY0J2eDdOMTNsWktkb2V6MWZJZ1pMd0lEcURXN3ZwaVdMWkZHUTZTd2hNdzByWGJLNmd3a1BvdnfSAaIBQVVfeXFMTWdYUXNPV0YwRFkxTmI2YzlFUGRrT0toQlJjTG4yWDdNZmJPOWtKal82MDJnNmFhT2dGY1pBWHhqTVYtd19DVE9yUnVTWWQwWC1mSXVISDZLWVVfOEtjeWNSdW83RGV1WGFrbGNCdng3TjEzbFpLZG9lejFmSWdaTHdJRHFEVzd2cGlXTFpGR1E2U3doTXcwclhiSzZnd2tQb3Z3?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "‘BITS Pilani to USA’: Hesper AI raises $1.5 million to automate insurance claims processing",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN3kxbGJ5RnRhYnpzeEhCNUl0ZzJVc0syTUdRTHRUWjJCZzV5R1o0R05FRXhIaU1yZTlhNXQ0TzY1ekhIenA5R0ZLSHJTNGdYeFJiTnNWb0JMekdPanhNQmNzMlQ1TkdwSE1RZ3NTQ0EyUzVVWGtzNWRLRHEzd3VWVnlsZkdaTnV2RG1qenpOVEZuVFdRYXR2ZFdHd3NON2dBTUZtc3dNbHZ3d2hYWWhfNDFIV1lLckJ1RDZ6OWp3ZWZMR1k5TDlnOWl6Ri1hUdIBzgFBVV95cUxPN3kxbGJ5RnRhYnpzeEhCNUl0ZzJVc0syTUdRTHRUWjJCZzV5R1o0R05FRXhIaU1yZTlhNXQ0TzY1ekhIenA5R0ZLSHJTNGdYeFJiTnNWb0JMekdPanhNQmNzMlQ1TkdwSE1RZ3NTQ0EyUzVVWGtzNWRLRHEzd3VWVnlsZkdaTnV2RG1qenpOVEZuVFdRYXR2ZFdHd3NON2dBTUZtc3dNbHZ3d2hYWWhfNDFIV1lLckJ1RDZ6OWp3ZWZMR1k5TDlnOWl6Ri1hUQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "datology|undisclosed|2026-12-07",
+  "date": "2026-12-07T15:52:43+05:30",
+  "company": "Datology",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 100.0,
+  "amount_text": "$100 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "AI data startup Datology raises $100 million at $1 billion valuation",
+  "coverage": [
+   {
+    "source": "The Economic Times",
+    "title": "AI data startup Datology raises $100 million at $1 billion valuation",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeElZSHpoWllVWkh5eTFXNVZYTGl3dmN0eEt5V1JFc1VHc29lOE53YVhyWjEyREdUZVNBS2NEeExrMU5nZ1NLaVcxTEszREpCRFptdzcxSG1DS1hrLW1Vbm4zWkRNOUZQZkpXZ1pWbVowZUJEbDBBbkhIZFM5VVRldkRCdFVWQ1ZuMEYxbHppNDZGSGRQb0xWLVZQUlpCRWg4OUppNnY5dmtUdmtOSjYwUmRMamExUFk5ZjFUWGpYN1NJdzBrU1FQMjc2bTdxTE5Wa0tqS2RvMHlLNjRWcjlMVUFSa9IB6AFBVV95cUxNLXJtNlVJZ2FDY0c5dFlEZWhfaDNiOE9Ub3h4bjBGQlYyZ09Nc3lNOTlSTHBGeWpwTWcxVXVrNXJEVUNJdDJTeXZ3OEdpaDBtYkctSENNandNRzFEREpBTzlHMXdQUXgtNWFKN2tKT0JkTGZrdGVSMnZTWjZWdVVVdFdBb0ItbVZtZzU3NlM4MWl1V2FNSkFkdDdMV3JDX09QcE96UW15YVVnSE1kNWFubDVaODZNSl9fRzktV3NlcW1LOHhyaUlBMmhST3ZyTVpUSjVUU1pHeFlHTHlRNElJZDVyYWwyOHda?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "saucevc|seed|2026-12-07",
+  "date": "2026-12-07T15:02:40+05:30",
+  "company": "Sauce VC",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 75.0,
+  "amount_text": "₹660 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Sauce VC Closes Fourth Seed Fund At ₹660 Cr",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Sauce VC Closes Fourth Seed Fund At ₹660 Cr",
+    "link": "https://inc42.com/buzz/sauce-vc-closes-fourth-seed-fund-at-%e2%82%b9660-cr/"
+   }
+  ]
+ },
+ {
   "id": "nammayatriparentmoving|undisclosed|2026-12-07",
   "date": "2026-12-07T13:12:58+05:30",
-  "company": "Namma Yatri Parent Moving Tech",
+  "company": "Namma Yatri parent Moving Tech",
   "type": "Funding",
   "round": "Undisclosed",
   "amount_usd_m": 3.07,
@@ -16,6 +239,11 @@
     "source": "Inc42",
     "title": "Namma Yatri Parent Moving Tech Raises ₹27 Cr To Expand Mobility Network",
     "link": "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Namma Yatri parent Moving Tech raises Rs 27 Cr from Michael & Susan Dell Foundation",
+    "link": "https://yourstory.com/2026/12/namma-yatri-parent-moving-tech-rs-27-crore-michael-susan-dell-foundation"
    }
   ]
  },
@@ -24,7 +252,7 @@
   "date": "2026-12-07T12:58:00+05:30",
   "company": "HealthKois",
   "type": "Funding",
-  "round": "Undisclosed",
+  "round": "Growth",
   "amount_usd_m": 250.0,
   "amount_text": "$250M",
   "lead": null,
@@ -36,6 +264,11 @@
     "source": "Wisevoter",
     "title": "HealthKois Closes First Round of $250M Fund III",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwTTRZRjI0UFJ6dlpZbEo3X2ZtdktWTmg1OFc1V1lVZnFnTVpZV2hzZ2VPcG1VZjdSc21JR2taVVdxSDdoWDM0NFpSU0REeWRBeTNqYl8wbUpwdnhzbDkyV0tZNFJmMS1odHVZcmpBc21LaWo4MlhjczNR?oc=5"
+   },
+   {
+    "source": "YourStory",
+    "title": "Healthcare focused VC firm HealthKois raises $80M as first close for Fund III",
+    "link": "https://yourstory.com/2026/12/healthcare-vc-firm-healthkois-80-million-first-close-fund-iii"
    }
   ]
  },
@@ -112,6 +345,11 @@
     "source": "https://ascendants.in/",
     "title": "13 Years After Its Founding, Cancer Diagnostics Firm PathnSitu Raises Rs 105 Crore in First Institutional Round",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa3BES2NKRF81TlJrNkZJR3oxVWJIMW1CVDY1T1NaVGlPdnUxcldkYmwxXzkwSVFDeUpuSzNRT0xkNzN2eG5SOTRzS3ZIdTN4OUM2Q0VFa1A4R0dWN25pdDhGWVNhcl82MldGYVMtQVFpd0NDSXlqOFBnS3EwMUNiLVR0S1czOUhLTmxLMDluSUYwUQ?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "PathnSitu raises Rs 105 crore to expand its India-made cancer diagnostic solutions globally",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR2ZjOEs0WDRCVzRCQzUwLWFMRldLQzNfQVhlTG5DWVJ5cXFzVC1SSGJrWHQ5UWJGV0RtRlh5UWwxTDJ5eDhLNXBTbUc2UXNBZkg3WDVpa1pPVE1OZUpOcU13djRvdDA0dEV4RnFqbGFKejBQd2ZWRzh3UWw5Rmdjd1RLYjNyS005VlM1TDRQS2thWG82TzFmWWU3cEdNdkxSRU5CR0RIMEs3QlN5SGEwbDV1ZkRWRXZyT3NSWG5SaV9WUUpQaldDZlpqQl8xeTdrSXc3SdIB1AFBVV95cUxNR2ZjOEs0WDRCVzRCQzUwLWFMRldLQzNfQVhlTG5DWVJ5cXFzVC1SSGJrWHQ5UWJGV0RtRlh5UWwxTDJ5eDhLNXBTbUc2UXNBZkg3WDVpa1pPVE1OZUpOcU13djRvdDA0dEV4RnFqbGFKejBQd2ZWRzh3UWw5Rmdjd1RLYjNyS005VlM1TDRQS2thWG82TzFmWWU3cEdNdkxSRU5CR0RIMEs3QlN5SGEwbDV1ZkRWRXZyT3NSWG5SaV9WUUpQaldDZlpqQl8xeTdrSXc3SQ?oc=5"
    }
   ]
  },
@@ -207,6 +445,21 @@
     "source": "Zee Business",
     "title": "Investing platform Trackk receives $8 million in Series A funding led by Z47",
     "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOOTdzNnRsYTd1RU9NOEhkMzE1QzlmS0hCZ2NmZWRXUENRQ0FwUlhONi1rbFdGVm5Pam8wS2NBbWRlLTJMbE5SaXBGcll0ZndPUTd6eDlxN2l6VHRFclRtUC1pUkl3eVpYR1lUdFY1cUFicE5fQ0sydklsUTBtM1Y5ajYyc21GWlFNVGhxZDM5TnlhUTdwRHZfN1R4bkh0RnhyNzZNNDNCZFpRdEM3d3FOc09LRHotUEdVZXM3Nll2WGQ3TDZHMnRiNjZwME9Mc1FUdmJaTm9zQ1dycmItRDYwVFVFbENYN3JMeW8xSVNlZDRPNFdTenlkQzQ0T0pDNExTM1ZjUFlqeUZoQ0tfYjR4emsxV3FESWhIRWl1YUhULW1yd3BiZWZTR05Ia1IybHotU0I2N2wyaFV3WDBVcml4Sg?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Trackk raises $8 million in series A round led by Z47",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWXFJdldEdDdXcGYySkp6Vm56YmJPNy1rRUpGSUxFTU53aDlhVVhNRHJ6UGluaG5nUHl2UUtqQmNLbVpwWmY0YzF5dVNTU2FVUFR0YUpCc0RaVlBWdDR5SmZtOE5VXzgxTUZzeU5vdjFYQ0QwTHc5NUJKcmpVUzZIb2lOMUdyb1UzdGlxMEszUzY1WUYwY192RXNXZGlMelVkZmpSSWkyRk1rQThBMlZuMTBDeUhPVThyMFBGQ3YzcGpESFHSAcgBQVVfeXFMUDNGM0h0bGZyNmpJaVRTbnNMOWxmV1kwSFlPVXI5eWRobUY0QmZLeG9fT2ZNRldIMTEyQ1FhdTZsRkFfVlVBcFg0N2pXdjNUQ2FMd3lBNXNKYWVZRkNHMUUzTGZxNEFwUGN3SmpkR2d3OTVSVmFFeE5pRlRFdG1qOUFkSEpOcjVkX1pZaU55WXVjRm41b2lTVkVJUnZaSE0tSEYwM2dGTmJPZ0tERjlMdkFWbTVVSTV5LWh3Y2Q3WDgwMjFQcFN3ZmQ?oc=5"
+   },
+   {
+    "source": "CIOL",
+    "title": "Trackk Raises $8 Million in Series A Funding Led by Z47",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPell1bDYzam1TTkU2VzZjaGhEWU5YeE5kU2o2VXp5VU1WdFkwVWxfYk9RVWN4cV9CbDdxa212MGE4UmJ0eTdyYW0xOGtCbmNzdUo1SVhrdDJmUHMxaUEweEdhYnNHUFNyZm5iWXlvQmprYTcwU2hWZHZhNDZUT09xOFZYT2VtZ1ZlLTRMeUFsT3VOcjMyc1BoMWFyeXRMZFdOcHlXZFJla25YZDloWktV0gGvAUFVX3lxTE96WXVsNjNqbVNORTZXNmNoaERZTlh4TmRTajZVenlVTVZ0WTBVbF9iT1FVY3hxX0JsN3FrbXYwYThSYnR5N3JhbTE4a0JuY3N1SjVJWGt0MmZQczFpQTB4R2Fic0dQU3JmbmJZeW9CamthNzBTaFZkdmE0NlRPT3E4VlhPZW1nVmUtNEx5QWxPdU5yMzJzUGgxYXJ5dExkV05weVdkUmVrblhkOWhaS1U?oc=5"
+   },
+   {
+    "source": "BigGo Finance",
+    "title": "Trackk Raises $8 Million Series A to Build a Gen Z Investing Hub in India",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DTzFvUGlPTWpZanBNeVZWcXFRd3dXVzJCcmk4amZ6TUMyWE1WOXRVcFhqT2hDRzJNTzlxQ25uY01maHFySzlBdEd3ZVFkckNnMlUwcmhHQjBGaDI2OTB5cXFBbnlLT0FmNVBXUXdWb2VuMDJoR0E?oc=5"
    }
   ]
  },
@@ -2462,6 +2715,11 @@
     "source": "Entrepreneur India",
     "title": "Astrobase Raises USD 75 Mn Series A Led by Peak XV Partners",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOUk4VTJOdDk3Z2NXNndJQ0pTZlplaVBVQTQyV2UwUVhMWlI0QTVvQTVUQnNPM2dabUFMZHl6ak9CcGJJX1RIUmhfcG9uanFpb2U1VzNVNklPbkxqUTZac244MnY5N0FodmIzVXV0ZU94S2dfczZMdE5zeFlYSlVWRE9idW1wVkRZMTJWUnc4WS1VRHRQZE5ZQXc1QTFDakFvRVlEQkhuWjlCYzFObzJ5N0dn?oc=5"
+   },
+   {
+    "source": "NewsAffinity",
+    "title": "Astrobase Raises $75 Million to Develop Reusable Rocket Technology in India",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEZaMTRwVU04WnFJN2hqVXFGcGZTUG8yMWVCcXRvQXhyZmtfWERkNWNfWFdFd2daRzg0SDdBREVPR1k0Rm56NXJockwyV2c3WmJnWW5rMnkwdk1XVXQ3MmhDcVN1UXA3RF9LaGR2RlptR1NqbTZibTBuZWgzT3A4c1UwRU55UzR4alV2UkhyOUxLbmZRZEtucTR1c1c3WGFKTmc?oc=5"
    }
   ]
  },
