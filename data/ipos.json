@@ -154,6 +154,20 @@
   ]
  },
  {
+  "id": "firstpaymentgateway",
+  "company": "First Payment Gateway",
+  "stage": "DRHP filed",
+  "size_text": null,
+  "updated": "2026-12-08T23:57:00+05:30",
+  "coverage": [
+   {
+    "source": "India's News.Net",
+    "title": "DRHP: Razorpay Becomes India's First Payment Gateway to Cross USD 100 Billion in Platform TPV in Nine Years",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMHozWi1nOXpQbXNwdnlRekpIdWNiWHZsUXFTdm5veFhac1JlVDlydjEyUC1PVHdXaWQ0WXdaRHFYaFE0eE1XcWlsZUljWWt0amJOUDRaalBrRjZPNmVWbnhudFpxUndUc0ZYNklnaGNBRm9Sbkg4RFRIdGR3MXNMY3dZU3VOTjdNRWJHaGl3cHdfVmxEcGFnQUxZSk1nOGNNN0tiZzJsOVpscDdZUlBnZi1fWDF0N29SSzlNM3FQeXZJdlMyMlhwekNiNkhjNUNJd2xLNzZIcGdaUExsVi1z?oc=5"
+   }
+  ]
+ },
+ {
   "id": "svatantramicrofin",
   "company": "Svatantra Microfin",
   "stage": "SEBI nod",
@@ -572,6 +586,11 @@
     "source": "YourStory.com",
     "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOE5LenNJbmVGbmVaMVJvcFBxX2o2Z2JqWkVYakJBLWROb3dqTWl2cUxMX09NeVBkcGY0VUhGM2xlbjJpeTVLS1dhME1oZi1jRl9DOXRpTkdSU1l6czlpWGRveFI2U04yR3NWRkRrU0Z3RTJCQ0hzeGM1czVJYVI3OXA4TUxSVTdaQ1lLRF9PZVpuemc5UU55TFhWbFduaVVZT1dQS1VhVWswT2s?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "InCred Holdings secures Rs 445 Cr from anchor investors ahead of Rs 1,494 Cr IPO",
+    "link": "https://entrackr.com/news/incred-holdings-secures-rs-445-cr-from-anchor-investors-ahead-of-rs-1494-cr-ipo-12878512"
    }
   ]
  },
@@ -701,6 +720,25 @@
     "source": "Indian Startup News",
     "title": "OYO to enter Dalal Street this month after cutting IPO size to Rs 3,350 crore, fixes price band",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSnBkRjhfTmMwNy04aTJxLXl2aU12QkduTm16T3ZXRTEtLWdNTHJMX2lHODdFRVJjcC1reDZ3NTFJa0tYY1g1OUtiMlpJQkxTSVNLX1NnYWlQVzRVUXp5cmVtdmFhR1ROWEVabTIxZnk1UjdKdTY4Ym5EdTRPSXotdTZQUGgwczhtSS05NUJWbXptQWJvRWxWLW4tcEF3ZFFhTXZqYl9McjNRY0RuSW9zcEwzTlc3dDk4MzlxbHQ3UWFXakkxWHk3OVFCTTlnVjF6TUVV0gHTAUFVX3lxTFBKcGRGOF9OYzA3LThpMnEteXZpTXZCR25ObXpPdldFMS0tZ01MckxfaUc4N0VFUmNwLWt4Nnc1MUlrS1hjWDU5S2IyWklCTFNJU0tfU2dhaVBXNFVRenlyZW12YWFHVE5YRVptMjFmeTVSN0p1NjhibkR1NE9Jei11NlBQaDBzOG1JLTk1QlZtem1BYm9FbFYtbi1wQXdkUWFNdmpiX0xyM1FjRG5Jb3NwTDNOVzd0OTgzOXFsdDdRYVdqSTFYeTc5UUJNOWdWMXpNRVU?oc=5"
+   },
+   {
+    "source": "Business Outreach Magazine",
+    "title": "OYO IPO 2026: Price Band, Dates, Valuation and Key Details",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PdlN2NjVDMEVkZFBtSWY5S1ZqN1NFNzNUVElBTHo5R1MwZ2N1RmVWQ1lSWUd6cEhjbDk3aktFSTVyTDU3TkhqT012aGh3ampOU01JZmVITWV6cGNKbjRhbTRyalBXUUZnM0FNYlZMMA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "oyoparentprismcuts",
+  "company": "OYO Parent PRISM Cuts",
+  "stage": "Open",
+  "size_text": "₹3,350 Crore",
+  "updated": "2026-12-07T21:49:36+05:30",
+  "coverage": [
+   {
+    "source": "shattered.io",
+    "title": "OYO Parent PRISM Cuts IPO to ₹3,350 Crore, Opens Dec. 11",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM0R4TWNjQUxGc3dXRmd4SEFUUGlreFBvN0N1RG1EX0VrZkhlMDlld0JJME1WQlNQbXZwUFVsUWlaaV9SU2ZyblpCcFpCZmszQl9JWFE0Rl9SbDVrZERKcUkxWjRud1hobWxSMU9FTFR5MXNDdjIwWU1mbGFlUFNleFZCMm1BcVF3UzlnWlAxdzdjSWhpc2Fz?oc=5"
    }
   ]
  },
@@ -725,6 +763,11 @@
     "source": "Indian Retailer",
     "title": "Atomberg Sets Rs 127 Upper Price Band for IPO, Targets Rs 6,969 Cr Valuation",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQlBMU1RITlJwUjh5NHBVdEItTDF0T3dSZVRjLWstc1ZSWUZqM01JdGZ6QjZQYzBURE94cHM2WDJVTEJ2RkYzSHgxSm0zUEpmb05NTzNMbzRQZ3o1RC0yQjk5VldOWWRsemtDR3dId3hpOS1MWEo0eXZrMGhGNzZNRFBaMW0tQTFCN3BPUWhqajVvUXJrMHdKQkRGNnZQZTduamhSMzJJeFp5UQ?oc=5"
+   },
+   {
+    "source": "India Business Trade",
+    "title": "Atomberg IPO opens December 11, price band fixed at Rs 120-127",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSEgwYlZmYVRmY0R5R1N5SG9VSVpXWm42RXZBemlHdDdHQnlCYUFlRlFZWVk3N2ItU1dRa3ZvdDg2bExyYnRjcWFmZ0V2ekhkdklzRGNtVnpsZEZUUnlQRHdxZHVtamVldzNEczIzX2R4NTJTTkMxeHZlakhwRDZFbUx0RDBPNEc1bmF6aVkzY1E5VzBVSXNJZDFXQQ?oc=5"
    }
   ]
  },

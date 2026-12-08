@@ -1,5 +1,148 @@
 [
  {
+  "id": "incred|undisclosed|2026-12-08",
+  "date": "2026-12-08T21:19:28+05:30",
+  "company": "InCred",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 50.57,
+  "amount_text": "₹445 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "InCred Raises ₹445 Cr From Anchor Investors Ahead Of IPO",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "InCred Raises ₹445 Cr From Anchor Investors Ahead Of IPO",
+    "link": "https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo/"
+   }
+  ]
+ },
+ {
+  "id": "foreverinstitut|acquisition|2026-12-08",
+  "date": "2026-12-08T21:17:58+05:30",
+  "company": "Forever Institut",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "CPPE",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "CPPE",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "CPPE Acquires Switzerland’s Forever Institut",
+  "coverage": [
+   {
+    "source": "Yahoo Finance Singapore",
+    "title": "CPPE Acquires Switzerland’s Forever Institut",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSXNmbHdvblZFRnY3MG9lcDJnNUhQdWZycVZCTUprOVhNYmc4VklvMF9GbEhTeWk5alEwaWtCMW5EbmVkSlZzZkxRdWZhVnI0SXhLdWY4azNXajg2OXRueEFCU013b2tzVkRPSUlxazZORXY0X2xaWU9EWXp1SnRzUGxNRDlLYzRwVW02ZFVLMkdNSUJhS0E?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "byxometry|acquisition|2026-12-08",
+  "date": "2026-12-08T20:52:49+05:30",
+  "company": "By Xometry",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "CBCatalyst",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "CBCatalyst",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Ex-Zetwerk Executive’s Startup CBCatalyst Acquired By Xometry",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Ex-Zetwerk Executive’s Startup CBCatalyst Acquired By Xometry",
+    "link": "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/"
+   }
+  ]
+ },
+ {
+  "id": "earthenenergy|seed|2026-12-08",
+  "date": "2026-12-08T20:22:16+05:30",
+  "company": "EarthEn Energy",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 4.2,
+  "amount_text": "$4.2 Mn",
+  "lead": "Transition VC",
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "EarthEn Energy raises $4.2 Mn in seed round led by Transition VC",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "EarthEn Energy raises $4.2 Mn in seed round led by Transition VC",
+    "link": "https://entrackr.com/snippets/earthen-energy-raises-42-mn-in-seed-round-led-by-transition-vc-12878137"
+   },
+   {
+    "source": "CNBC TV18",
+    "title": "EarthEn Energy raises ₹35 crore to turn industrial waste heat into usable energy",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNblRrZVdmNHpCTkY2ZGY4T1lXSnBGMHpfd3dVSHJHWVR5ZG9nT2RNalVxSHk2UGhsbFhIU3B6STBFSm9kN3ROeVktM1kwN2NRV3NSOGwtd2Z6SmlGdkpDZ3BKLUZ2TC1QU1llMzQzRVE0N2cxUVhGemNXakduZGptOVFoTTY2YlpUaHZXeFpGZWZ0cnJLVnFSZy16UGd0R1RLU3JaSEV2TmVRRE94OW5BQWp1TjTSAboBQVVfeXFMUFgxS1hvRXJTekxZYllnY01UcDllX2R2TzZQOW1pYm1WN20xVHpSWXdZTV9iZXhwV096YVlnQ0NWVDNCUTJQSVQ3c2Q0T1IwTlpxbkdpaW1MX3BGb3BKNmctWEZxWFRZNUQ3TldQbTR5dHFJVWNnWWt4Rl9wUDRGVFJIWWxFQ2dFVG9tVDNVQk5QeGFIUkRoRVlMU2MtTXVKTXdXd1ZpN3VjQ3dsOUc4WkhQaGhxbUF4Y0VB?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "EarthEn Energy raises $4.2 Mn in seed round led by Transition VC",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRWh5cFRvdmVMOGdiVFZCdjFnd3h1V0RUdlZQbHRHZUtVSXJHVDRuWXB0dk95QWozTWJUaW5aUDNmVDQyRUdFOGZNVk53ZlFYSWZlREZzSkZmVFM2ZDVSQzdPbElzQkVqNnlkdFpTbXNCS0VKUjMyVGlmSkMzdjJUNXotMTh5RzQ4MzdBb29tYlpGRkpFcnBrNW5VcWYxZ1hIOGtPWm84YW5HNWJ4Ukl2Z1ZKY3diN1FNaVV3am1nbUpoRDhYbDZsdVZzeEtENk5ISHBFWDBJbGd5dTJfZGhuR091VWVFR2NLS0hJ?oc=5"
+   },
+   {
+    "source": "BWDisrupt",
+    "title": "EarthEn Energy Raises USD 4.2 Mn Seed Funding Led By Transition VC",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajA2aXBRR2YycGlRYkZPcUp0R3p1MmFsOW9vdEQ1bWREMUFOeDkzUTZzcElIamEtXzFkdVVYS0VLaENuVXhzQUtYMUVTd0s5MGwwT0Q2b1l3c2FDYzEtN1dHaERHTGlpc2hzWjhOVVMzYnc2X3d5REhWQlZ4RlNrRlhWZ0RXdFdTak94alBrT2Uzb05fbUhsZzVTaXFrR3RtNmQzenlYelk0a2s?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "EarthEn Energy raises $4.2 million in round led by Transition VC",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUjgycGhtSnVxLS1UVElPczZqbVl3aDFSVUN6YnRhT3Fkand3WWxaVjBSUy1ienJjbUcxLXl4Sy01OEtfVDRFUHQ0Z3ZXTEFJUld4ZloyMUl6eGwtSlNfT25hRkV6eWZhUjZHMGpnZnBva1FQLUd5WXNSWWczV1ZyZ0N5NS1FSDFVME0wQU9RbDA0RXRNenE5ZjlhX3drYnlwT1AwUEREcVFBY1FhSjk0TWZnSzhLM3FEeDlaSWFhUUNvS2lHYl95THVB0gHPAUFVX3lxTE9nZDgwdExDSVV5Um5rVkxVekdHdVBaR2p6enFNdG5TMmxFTTFmb3RqVnk3eUNPS2FNUm8wbjZyN3Zzd3FVQm8wR2w2ME9wdGpoTGphT1c1VWw4aEFxWHQ4LWoyUFJrSElOcmRfM3VvNUs1THp2b3BjVi1GZGItb3A3NWxFNkhTc0FSeFRSaDBLNzN0R3BZZDMzSjhMX3NhZTVaSzk4TnlvM0VFSDBqdlZ5OWZrNlIxb2J3WWQxY0l2a05HQ0F3c0F1dTVBYllMcw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "gleneagleshealthcareinrs2|acquisition|2026-12-08",
+  "date": "2026-12-08T18:22:33+05:30",
+  "company": "Gleneagles Healthcare India in Rs. 2",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Fortis Healthcare",
+  "amount_usd_m": 265.11,
+  "amount_text": "Rs. 2,333 crore",
+  "lead": "Fortis Healthcare",
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Fortis Healthcare to acquire 99.2% stake in Gleneagles Healthcare India in Rs. 2,333 crore deal",
+  "coverage": [
+   {
+    "source": "Indian Pharma Post",
+    "title": "Fortis Healthcare to acquire 99.2% stake in Gleneagles Healthcare India in Rs. 2,333 crore deal",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSHRiQmx5QmNDbmZVR0lNNVI1ZTVabTFrZ19DS25iVlk5U090c2ZOTkRSaDlfWWhpa3ZNNjYwX29vZFZRVFhnbGg0MThmYUtMZzdxS1lXOFNYeTViQ1RncjFxSGRfd0JBZEdWVkxNeFpzLUZ1d09lSENEcm9OUVdhQUJfWlN1YUpITzN6UUt3MGdXMUVaMEdyanZ1amM2ci1mYjFjd0RvaVZjMkxkSjEwaWZTZVhEOEU2cGtJQVJ1MGZ3ejNzT09YZUNtcGxtdGRFUlhmUUhIUdIB3gFBVV95cUxQZUd5Si1CR3RwQjlBNHpmUV95OGtpSUxVTUVQdzdCMWJsbFJ5RlY5ejlFN09CUGtTY1BQeE0tNTZDVDdyR0Etalc5Sk4tblBFUTdQbG41X2RjMXBrLWFQdkVhZnZkWDRTeld3c1pZeGlnRm9kYlhMa1ZuQzFpblpvN1V5RXNzUFdSRkFqNEJHRVltb0ZjdzNad0lRaHdXR3cyVTd5cnR5ZzFFbU9uSHFqbHFpVWpTX1BZQXRHR0xfbGRKdThDLWVPc01MejRJd1BoQWgxWkswNEdnbXhKcUE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "ecozen|debt|2026-12-08",
+  "date": "2026-12-08T17:11:48+05:30",
+  "company": "Ecozen",
+  "type": "Funding",
+  "round": "Debt",
+  "amount_usd_m": 10.0,
+  "amount_text": "$10 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Ecozen raises over $10 Mn in debt to set up solar manufacturing facility",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Ecozen raises over $10 Mn in debt to set up solar manufacturing facility",
+    "link": "https://entrackr.com/snippets/ecozen-raises-over-10-mn-in-debt-to-set-up-solar-manufacturing-facility-12877454"
+   }
+  ]
+ },
+ {
   "id": "newagecompanies|undisclosed|2026-12-08",
   "date": "2026-12-08T15:58:36+05:30",
   "company": "New-age companies",
@@ -41,6 +184,11 @@
     "source": "YourStory",
     "title": "Curefoods raises Rs 125 Cr in debt from BlackSoil Capital",
     "link": "https://yourstory.com/2026/12/curefoods-raises-rs-125-crore-in-debt-from-blacksoil-capital"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Curefoods raises Rs 125 crore in debt from BlackSoil to take Krispy Kreme to airports and theatres",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLUJJMlpGMXRjNkFBb1J4WThkQlcwUTNNcXpndTd3aHkwNHQ1eVFvakVvQ1BONU96R2JGbWdPQTY2Vjd2N1RQaGR2eUM4cm54ODRkWjlQMVd0VFBMZ3YyUlVRS0xFWlJfRFZZbXZwR0tYb1lWZGxqNmFRcHprWFhjaG0zQmZDNEItUjVicG5qRnB3ZnkyUlJCWHItb1lLN2pqTG9uZy1ZZjdyVFM2aWRNWGUzemhDZFdXeDlNSktMRU9ZbUZzVkwtZGREdEc3S1paeUF2cUhoVW5wVFRFcnfSAd4BQVVfeXFMUC1CSTJaRjF0YzZBQW9SeFk4ZEJXMFEzTXF6Z3U3d2h5MDR0NXlRb2pFb0NQTjVPekdiRm1nT0E2NlY3djdUUGhkdnlDOHJueDg0ZFo5UDFXdFRQTGd2MlJVUUtMRVpSX0RWWW12cEdLWG9ZVmRsajZhUXB6a1hYY2htM0JmQzRCLVI1YnBuakZwd2Z5MlJSQlhyLW9ZSzdqakxvbmctWWY3clRTNmlkTVhlM3poQ2RXV3g5TUpLTEVPWW1Gc1ZMLWRkRHRHN0taWnlBdnFIaFVucFRURXJ3?oc=5"
    }
   ]
  },
@@ -82,6 +230,11 @@
     "source": "Indian Retailer",
     "title": "{Funding Alert} Craev Foods Raises Rs 10 Cr in Seed Funding from Ortella Global Capital",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeUpyR1FVSWVSQmNwaWk4LTNJQi1wcF90SkZfWVlKT1VoZEE2M1JjRl9yaDJBLVlIZi02MVlCdTMzdzJuckppU3VxYTBVUTVqeEpXY1VZUmZDY0JSOUNfbXBrQ3VrbElJR1VSbV9LdGxHY2tYT1Ftd09jV1B2Zm5YUDJNbV9SeWtuSm5iUlZUQ21RemprdEpFMjZKWWFrZ3NDb3JDOC0zT3g2Sm9nNlpNYlcyNA?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Craev Foods Raises ₹10 Crore Seed Funding from OG Capital to Expand R&D and Manufacturing",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZlRZckZDbG5xM0haWndXbTJpRmEwZ1JLU25Qam0wT3JOREpHZkl0UXFnaG5maUxpUkdmM0tEX0YtdWtlMGxlWHdBclNTX2ptTnZJVE9XYWJGdmoyN2pELXNxbWsxUm42TWJMVHVCTXZ4U1R5cV9nNElYM21jeUJjTHFWUU1tWnplUXBhQWgzYm1OSDRwWlowbHpfaGU1cjBpNjNXRlJjRWtHZTZ3YzZoeTFfRmRFalR1Vk9JejRUdFZ1bU9XRldvWUdGRTVsOV9rVk5z?oc=5"
    }
   ]
  },
@@ -192,6 +345,11 @@
     "source": "Indian Startup News",
     "title": "Mela Ventures raises Rs 440 crore in first close of Fund II to invest in Indian deeptech startups",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdGs1Z1h1cjJ4allOX0NjM2lsTS1saWJqNnlPeDJWZ2VEYnRPOWtBaVh3LVVDRFpyc21oWUhLWkxReWQ3QkZ4QVVfSGFlTE9NNFpKRF9CR1NJVlZETG5jTVVwX01Hc29PSGE3ZEx2OU1HS2V2cXZwRjhubm04Uk02cVN5TklFcGNoZ2c1cGRTTDVPTHRDQlN1Q3BBUEVVODRqUU96VDUwRFZOSDVUeEJzSnZMRjgyOXFCVjQ4ZFhOV0JxQ0oxTGhXaUFhVVIzaEt0TUc5Nm9SQW_SAdgBQVVfeXFMTXRrNWdYdXIyeGpZTl9DYzNpbE0tbGliajZ5T3gyVmdlRGJ0TzlrQWlYdy1VQ0RacnNtaFlIS1pMUXlkN0JGeEFVX0hhZUxPTTRaSkRfQkdTSVZWRExuY01VcF9NR3NvT0hhN2RMdjlNR0tldnF2cEY4bm5tOFJNNnFTeU5JRXBjaGdnNXBkU0w1T0x0Q0JTdUNwQVBFVTg0alFPelQ1MERWTkg1VHhCc0p2TEY4MjlxQlY0OGRYTldCcUNKMUxoV2lBYVVSM2hLdE1HOTZvUkFv?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Mela Ventures Raises ₹440 Crore in First Close of Second Fund, Targets ₹1,000 Crore Corpus",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZTBZb3o4VHVpaDl5QURhVlhDb1FpeTg5Mzg5eGRPbkJiVnlTd3NvVXZscnJfcTVfdkwwVjVFTmxOM3BJSURqQmJKUEtOaDN0SzRYZTFlcjRLLWdDWE1wX3poUDZrdi1PNE53OW1UN3lxdzV2RVMzRWhleE9RSVl3eHN4RWZTOG9wRlRvMldQYVF4Z084OTF5ZmxrbGc2RDcyUzJJMnowSGtoejRES09SMFhnVlZTaFZjOTNqcDNhMzFuRHdPZlM4bGFzUmtfZnNiMk5kYjMteG5PSXNtVkE?oc=5"
    }
   ]
  },
@@ -252,6 +410,16 @@
     "source": "The Economic Times",
     "title": "Battery-tech startup Arkle Energy raises Rs 20 crore in round led by Gruhas",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYmRLVHB4a2ZDX3p2dTY1aFNicEVRRnhCUGVCS3dXbUNQX3oyWUVYX21NczJCeGdQcjdqbHN1eXpkLXpWQmVZbGdtSE56MG9FM045MGdDaUcxRl9NNVhIZEczZ3BhNzhZbzFMemNWVVZ2N1ZLVkNpeDc1cUFyVjUzWUlILTJNd3FrQ1Q1WENCZ3lUNTBIYWpENzBMZ19KeTUzNWUzbUMweDdhSURLSFVkMEh6Q3Q2Uy1kNDh2bjFqaW92cG5lMnJSNDdjdXB3STdoM2pnQlh0QlliZ9IB3wFBVV95cUxOR0h5aFp2TENqV1lLMDZhY1ZIeEZiYW1uck5lbmJXQWVUbEtDUWJTTDBKcTVtR2YyYlllRDJjcHQwVjJsT2JKV2RrNXd5Rndta2tCWnBWZ05xZXhQVUJsUDdOaU1samgycjY2V0VmSHB4NVJIdzJUa3JXaDVpbW5CV3NzcWVvX3I0ZHF1WUszMHdLdE9Cam1RN0E1TkFON2FPNGtud055TVMwZlRmV1hoRHFWSDk5aUhERUIyX1dLTkF3VFB4SVJVUGJQZXl5UEhnQTM1eWowOHNDeXg4WE5R?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "ARKLE Energy Raises ₹20 Crore Seed Funding Led by Gruhas to Scale Vanadium Flow Battery Technology",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUzd4dkJ6OV9yc0tMUXh1VTA0QmRIbUF1Q1VubDkyUFJ2cmJkSV9oN0RlN3lkU2pzMjJMaHd2N21Kb3hqVVdUUkF1VHQzVGpvVDNWdkdMYlpKSzFfN3dkcmZTLVlJbTNXZ25xN3ZFdHdMdEFONDZ6Z1JXams4aFRmbFRTQThWVF9BUE45cVFTeFlIYlBhZ01HUUhacUtUdTFqN25VaVhtR2pkMFlxVlR4dDVaQ2NlRmJmdW5rMFptRG9fQy1paXprRmEzSk12VGc4YWFsODVJSFg4X3hhWWUyag?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "ARKLE Energy raises Rs 20 Cr in seed round led by Gruhas",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeGtxM1lTV2xLX0g3YW9JRmtYRDRPZUJqM2hoVGdzczFmTmlaOW9mbDc4ZVJOcndyeFZxSVh5ZEEtTzJkbXF1TGZJS0ZSZHl5LWtUMmZfTXBGNG9JUzB2eU1xV1VlZTFMNE82bUtCZkd5anVYRmp0RWFsZWtHZUxqNFpUTWxxNEtxUG5IZ2dqR1p4MWVuOXFEMUZzVdIBmwFBVV95cUxNeGtxM1lTV2xLX0g3YW9JRmtYRDRPZUJqM2hoVGdzczFmTmlaOW9mbDc4ZVJOcndyeFZxSVh5ZEEtTzJkbXF1TGZJS0ZSZHl5LWtUMmZfTXBGNG9JUzB2eU1xV1VlZTFMNE82bUtCZkd5anVYRmp0RWFsZWtHZUxqNFpUTWxxNEtxUG5IZ2dqR1p4MWVuOXFEMUZzVQ?oc=5"
    }
   ]
  },
@@ -440,6 +608,11 @@
     "source": "Business Upturn",
     "title": "Fortis Healthcare to acquire 99.2% stake in Gleneagles Healthcare India for Rs 2,200 crore, IHH to infuse Rs 2,000 crore",
     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaG80QmQ5OGNBWHNuS0FxaTB1Z05hQnF1bmZUWHg3Z1lJU1lWRFJlZEhUUFVFT3NITjBFQk9sU0pWVlRpQ3U4VW5IU2NQekVGc2w2cjFOZ2FDVjNpNmI0RWVYWWdNdDJqWFJ3ODJueUp3MExFVTZnVzE4V0RMMXNKRHp3WEx0QWswei1vVUtzOGQ0VzhubDIxNHJzVTJ0Q3NZZU5YQy1teDU3X0dXNHpvWDYxM1pwM2t5ZkpjV1pkd3VGMTVmNnBSMXRzYlhtZERpeS1BemozSENSWkdoUXJoRTVsY2lJbnVyNm5kRTVVUzZXdHhGaDdyM09n?oc=5"
+   },
+   {
+    "source": "Udaipur Kiran",
+    "title": "Fortis Healthcare gains on inking pact to acquire 99.20% stake in Gleneagles Healthcare India",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORFFyTGE4X3RuenN1VlhuYWlzbWN0RkEtVGFBZkhGdnE5a0hDX29FZWtubU5kVWJqUkJsOG5wVHkwNS1EREVWTVgyVkFZS3hXcHpPRG1uZTJZMVFYVy10Y3Nla1FSN2FvN3VEc1V2SjduMm5mNzZBeUIyVDJvZTI0bUFMWnJOQzBvRHdpQ1NwRmtmY2NQZ0VNNE82N0pxTVZNOWFscmxFNE8zQnhPSEtNcDI1clI3MHduS3c?oc=5"
    }
   ]
  },
