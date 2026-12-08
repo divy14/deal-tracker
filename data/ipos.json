@@ -239,6 +239,20 @@
   ]
  },
  {
+  "id": "stockgroparentassetgrofintech",
+  "company": "StockGro parent AssetGro Fintech",
+  "stage": "SEBI nod",
+  "size_text": null,
+  "updated": "2026-12-08T07:56:24+05:30",
+  "coverage": [
+   {
+    "source": "ETCFO.com",
+    "title": "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbG9nWE5yMHpfaDhKMlBpSm1fa2R1QTdkT0dRaUdUbXR4MFdUbTByOWw4RGNKV3ZSdzh5YzBvMU5PY25rcjlYbzdUaE9vZjdhaTI4NU9rTUN1NFlsbzI0MmZ5eU90QnFoRUV6cC10Mml6Z1NvV3R4RTctVWNWeFJ5cjFremZPRGNDVzFPRHNkVDk3WWx3UG9oVmhTdThGZTE1cGpNVHlpQzhoQkF6QTVmSHd1MzFSVEpRRk1RNzQ1OHZEdHNHbEFnZ3FULXYxd9IB0wFBVV95cUxPWlJkbHBDUEMzalFESk9GS2k3djdVSjlrY1VuMkNxSm1JNlFRaDl3Q0IwSzlTakk2d290XzZqMDl6cDl1X1VaODNzYmw5S21VdExwV19WRWFPVGVocUVsNF9VNlNmT1B1UGpqVkw5Q1JTcllfWTEzQVR0Ti02bjhsRU9RS2xDT3pwZlB3bU1yQkJFbEdfTjBuVE9SNDBBSVB3eWItRGVLb0JXRk00dlNHRTB0T1k4ZDFsUWhjZHRmWUdLWlV4VkN4UWhuTjFmRWpoZ1F3?oc=5"
+   }
+  ]
+ },
+ {
   "id": "swarababyproducts",
   "company": "Swara Baby Products",
   "stage": "Open",
@@ -382,6 +396,11 @@
     "source": "Inc42",
     "title": "[Update] Travelstack IPO Subscribed 26% On Day 2, QIBs Lead Demand",
     "link": "https://inc42.com/buzz/travelstack-ipo-subscribed-17-so-far-on-day-2-qibs-lead-demand/"
+   },
+   {
+    "source": "Inc42",
+    "title": "Travelstack IPO: Issue Subscribed 65% On Day 3 So Far",
+    "link": "https://inc42.com/buzz/travelstack-ipo-issue-subscribed-65-on-day-3-so-far/"
    }
   ]
  },
@@ -682,6 +701,30 @@
     "source": "Indian Startup News",
     "title": "OYO to enter Dalal Street this month after cutting IPO size to Rs 3,350 crore, fixes price band",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSnBkRjhfTmMwNy04aTJxLXl2aU12QkduTm16T3ZXRTEtLWdNTHJMX2lHODdFRVJjcC1reDZ3NTFJa0tYY1g1OUtiMlpJQkxTSVNLX1NnYWlQVzRVUXp5cmVtdmFhR1ROWEVabTIxZnk1UjdKdTY4Ym5EdTRPSXotdTZQUGgwczhtSS05NUJWbXptQWJvRWxWLW4tcEF3ZFFhTXZqYl9McjNRY0RuSW9zcEwzTlc3dDk4MzlxbHQ3UWFXakkxWHk3OVFCTTlnVjF6TUVV0gHTAUFVX3lxTFBKcGRGOF9OYzA3LThpMnEteXZpTXZCR25ObXpPdldFMS0tZ01MckxfaUc4N0VFUmNwLWt4Nnc1MUlrS1hjWDU5S2IyWklCTFNJU0tfU2dhaVBXNFVRenlyZW12YWFHVE5YRVptMjFmeTVSN0p1NjhibkR1NE9Jei11NlBQaDBzOG1JLTk1QlZtem1BYm9FbFYtbi1wQXdkUWFNdmpiX0xyM1FjRG5Jb3NwTDNOVzd0OTgzOXFsdDdRYVdqSTFYeTc5UUJNOWdWMXpNRVU?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "atomberg",
+  "company": "Atomberg",
+  "stage": "Open",
+  "size_text": "Rs 6,969 Cr",
+  "updated": "2026-12-08T12:50:24+05:30",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Atomberg sets IPO price band at Rs 120-127; eyes Rs 6,969 Cr valuation",
+    "link": "https://entrackr.com/news/atomberg-sets-ipo-price-band-at-rs-120-127-eyes-rs-6969-cr-valuation-12876353"
+   },
+   {
+    "source": "Inc42",
+    "title": "Atomberg Sets ₹120-₹127 IPO Price Band, Eyes $752 Mn Valuation",
+    "link": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "Atomberg Sets Rs 127 Upper Price Band for IPO, Targets Rs 6,969 Cr Valuation",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQlBMU1RITlJwUjh5NHBVdEItTDF0T3dSZVRjLWstc1ZSWUZqM01JdGZ6QjZQYzBURE94cHM2WDJVTEJ2RkYzSHgxSm0zUEpmb05NTzNMbzRQZ3o1RC0yQjk5VldOWWRsemtDR3dId3hpOS1MWEo0eXZrMGhGNzZNRFBaMW0tQTFCN3BPUWhqajVvUXJrMHdKQkRGNnZQZTduamhSMzJJeFp5UQ?oc=5"
    }
   ]
  },
