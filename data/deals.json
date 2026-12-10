@@ -1,5 +1,276 @@
 [
  {
+  "id": "ipoboundatomberg|undisclosed|2026-12-10",
+  "date": "2026-12-10T22:55:14+05:30",
+  "company": "IPO-Bound Atomberg",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 67.73,
+  "amount_text": "₹596 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "IPO-Bound Atomberg Nets ₹596 Cr From Anchor Investors",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "IPO-Bound Atomberg Nets ₹596 Cr From Anchor Investors",
+    "link": "https://inc42.com/buzz/ipo-bound-atomberg-nets-%e2%82%b9596-cr-from-anchor-investors/"
+   }
+  ]
+ },
+ {
+  "id": "atomberg|undisclosed|2026-12-10",
+  "date": "2026-12-10T22:15:02+05:30",
+  "company": "Atomberg",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 67.73,
+  "amount_text": "Rs 596 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Atomberg raises Rs 596 Cr from anchor investors ahead of IPO",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Atomberg raises Rs 596 Cr from anchor investors ahead of IPO",
+    "link": "https://entrackr.com/news/atomberg-raises-rs-596-cr-from-anchor-investors-ahead-of-ipo-12896916"
+   }
+  ]
+ },
+ {
+  "id": "astrocade|undisclosed|2026-12-10",
+  "date": "2026-12-10T22:07:02+05:30",
+  "company": "Astrocade",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 60.0,
+  "amount_text": "$60 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "AI gaming startup Astrocade raises $60 million in funding",
+  "coverage": [
+   {
+    "source": "Inshorts",
+    "title": "AI gaming startup Astrocade raises $60 million in funding",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWVjWi1oeTRZRnZGdzZtdUh3QVhqamFJTTBTb2VYMkJNSkRlT2lUZ3hwR003M0dQSFFlVmxOa0NadkNoYVpYYjlZbDMwYWhLb3RUOG1yTnBjcXo1RXFRRVZScWlWdER3djZZd0xIN2xRVkYwck4teHZpU05wNjNmYW9yb2pSc3VxSUIwRUdXWkV1UkdPcXJ4cVoxa2tNMDQtTGlV?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "frido|undisclosed|2026-12-10",
+  "date": "2026-12-10T21:12:27+05:30",
+  "company": "Frido",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 28.41,
+  "amount_text": "Rs 250 Cr",
+  "lead": "Claypond Capital",
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "Frido raises Rs 250 Cr from Claypond Capital and OrbiMed",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Frido raises Rs 250 Cr from Claypond Capital and OrbiMed",
+    "link": "https://entrackr.com/snippets/frido-raises-rs-250-cr-from-claypond-capital-and-orbimed-12896818"
+   },
+   {
+    "source": "Inc42",
+    "title": "Frido Raises ₹250 Cr To Expand Product Portfolio, Retail Footprint",
+    "link": "https://inc42.com/buzz/frido-raises-%e2%82%b9250-cr-to-expand-product-portfolio-retail-footprint/"
+   }
+  ]
+ },
+ {
+  "id": "agentphone|seed|2026-12-10",
+  "date": "2026-12-10T20:57:55+05:30",
+  "company": "AgentPhone",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 4.5,
+  "amount_text": "$4.5 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "AgentPhone raises $4.5 Mn in seed round",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "AgentPhone raises $4.5 Mn in seed round",
+    "link": "https://entrackr.com/snippets/agentphone-raises-45-mn-in-seed-round-12896753"
+   }
+  ]
+ },
+ {
+  "id": "cleora|preseed|2026-12-10",
+  "date": "2026-12-10T20:48:45+05:30",
+  "company": "Cleora",
+  "type": "Funding",
+  "round": "Pre Seed",
+  "amount_usd_m": 0.23,
+  "amount_text": "Rs 2 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "{Funding Alert} Jewellery Startup Cleora Secures Rs 2 Cr in Pre-Seed Round",
+  "coverage": [
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Jewellery Startup Cleora Secures Rs 2 Cr in Pre-Seed Round",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcDFpOXFGOGwzRGNFeGItZ0ROZDlMMzhtQmVWeVhLTjI1dU1zYTZMSjRXbVlXWWpER2hoWWVlWVlzU1dId0ZPaVh6ajdFYThwbDNpUDBSbDhRSWtOZGQxRklpeVdScV9zeXItT1lTc3RMcUJQM2N5NHhPUjlLcl9jZWljUFZoNWtwclpVNFotMWtQSkFHQzlLS21UQTE5Tm53MS00UnBzNVQ?oc=5"
+   },
+   {
+    "source": "D2c Insider Pulse",
+    "title": "Chennai-Based Jewellery Startup Cleora Raises ₹2 Crore in Pre-Seed Funding",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTklEWTJqcU5XbjdCUGdUTFMtWGg3Sy11bFI3dEszc1NjcXZrVzBXVTdOSzJVQm9OY0dBcVVvY2w4RktfWldodmVJZkZNT2dkQlRZcFJhOG9uUEZIcWJiYTIzdnZFQTNWNGRGc3BFNk1fNVRya3JkMEU5YzNRSkNSME9Wb0pTSHk1Z1hleGMxOTd4d3RvUUttQkF6UDlyZHN2V2dGQzlwSzkwUmZsUklkYkZB?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "ninjacart|undisclosed|2026-12-10",
+  "date": "2026-12-10T20:04:16+05:30",
+  "company": "Ninjacart",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 6.0,
+  "amount_text": "$6 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "B2B & Commerce",
+  "headline": "Ninjacart Raises $6 Mn From Flipkart At $700 Mn Valuation",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Ninjacart Raises $6 Mn From Flipkart At $700 Mn Valuation",
+    "link": "https://inc42.com/buzz/ninjacart-raises-6-mn-from-flipkart-at-700-mn-valuation/"
+   }
+  ]
+ },
+ {
+  "id": "tciexpress|acquisition|2026-12-10",
+  "date": "2026-12-10T16:28:41+05:30",
+  "company": "TCI Express",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "TCI Express Consolidated",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "TCI Express Consolidated",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "TCI Express Consolidated acquires additional shares increasing stake in TCI Express",
+  "coverage": [
+   {
+    "source": "Business Upturn",
+    "title": "TCI Express Consolidated acquires additional shares increasing stake in TCI Express",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZUR4LUs5cmdOVlhmS2NDazk4bmphaFdBSV82SkVneUI4V1ZtbU1vdEZ1emxaWG1xSWdwSGhNQV9PZ2UzQ3BtbjBaSEk5eDU1d2gzUUQ5RFo4eGg0anJNSDFfS2ZOWnRqTGtDSzFvTGVIQlpESGlVQ1F5UEtoc3ZucjBtT09oOXhGeGpudjFqakl5eE1hcVRWYXFrYnE2T1hHNV9RWFVFWnBCX3lKSm9XN0o3U1JVcmtudTdNRA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "atomcrest|preseed|2026-12-10",
+  "date": "2026-12-10T13:20:55+05:30",
+  "company": "AtomCrest",
+  "type": "Funding",
+  "round": "Pre Seed",
+  "amount_usd_m": 1.14,
+  "amount_text": "Rs 10 Cr",
+  "lead": "Speciale Invest",
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "AtomCrest raises Rs 10 Cr in pre-seed round led by Speciale Invest",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "AtomCrest raises Rs 10 Cr in pre-seed round led by Speciale Invest",
+    "link": "https://entrackr.com/snippets/atomcrest-raises-rs-10-cr-in-pre-seed-round-led-by-speciale-invest-12888520"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "AtomCrest Raises Rs 10 Crore to Spot Microscopic Material Variations During Manufacturing",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRS1HYWNDYnU3QnhhcmJVR3hWdnFxc2pITXJQREx4dGdfUXpNSWlDd2lBNVhRN0pHVGwwV3ZrUGt3VG9aV0o3cTFraTRGMUdaU1RQMWJZUGJiVkxEeFJmWUtxTjNkVlBYMFZrQ3dUY0xZLUFQc2Y0V3ZEYzdBNDRKWThQVENJa3g4R0t2dzB3UnlFRy13VWNkTzVnbDVHVnJqMndzTGdFMWFqVmlx?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "AtomCrest raises Rs 10 Cr in pre-seed round led by Speciale Invest",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWhKTy15WUZsTXRFcl93ZnVGUTY5czNKQThIaFVyWTF4VzdtN29ibnNXN0FRLS0tY2djSy1XeThlQzFubFJtdnhzWGN1VE5lMlBHM2o3V2xOMXFVM1AtR2FSM2xkQVk0dkZyMHZfeW5jbnFJRmFxQ054SjhIVU4xNnB2UDhmd0tkTV9jcWNtQVZpNWszZHBnZnltdlItRzJvSlVmYVVMZTdFUjFneHFxbG1fT1l2cUthSTJNNjRIWHZQTF96ajVUWFY5THZsWXZPZ1RjQmItZ3pVaDJKdjluZTZJc0NQX0dma3BiUmItYw?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "AtomCrest raises ₹10 Cr pre-seed funding led by Speciale Invest, IIMA Ventures",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMnAzeE1iUUFmSDVpS1duc0t2Tk9BNkJUWDgwbXc3Z1JzTGVadHdaeFBVVFZaa2NraXVpR3BWRl9TLWw5b1d1clB1RmEyb2tkZkp4bDIwejlGYVowdmJwRnlIUTdIbW5aYmdHRmVvVUo5Y2hOT2hmdTNQem0yeV9VZF9uVUt0ajNpa1laeHJRWUdMMEtBOXZldm5nSWVXSjhrZXRGMFhJMi1NTHQ2dUE2a1JDQ0Qyc3pfSjBvRzA3Mm92bWN3SEc1cWlZRnNqWEx5dlpRRGFJOXF3SUpnZjdBNzJOQdIB6AFBVV95cUxOanNVRVlBeTIwcTQ5QU00bWVMZGc5aWhZN1VZQkZDODlTaFkyQUQxUUlMMkZ4dTVpU3pfRDVTX3UycWh6d0FZUkszaXJyZmlnczJqRklQaFdKRTlRR3BJOE54NkdaVTUzNHBHMmxzZmRyUkE1LTFzUFRuTHFoSS1Fdmp3ZHdvV1h4dnVvVURRckRhMWZLVDNwdXdDamFsZnpWX2pzck54NFpCWHZKT1RoZl92RWRrV2F3ekNXeVdCVzlZWjF5cHhwdWtwWldyWjdmUmxucF9rcGxaVDBldG55c0hRRmdDT3ZN?oc=5"
+   },
+   {
+    "source": "Business Standard",
+    "title": "AtomCrest raises ₹10 crore to develop AI-led material inspection technology",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUHRWM09uZXNzeUFGaDliSTd0Mm9nNGI2VlVSVHczSmpnVnFwU3lqQXRmQWNEX2ticTQ3YWFiRkdYa1JhZ3ZSbWZlUkdQenNnRVQ1RUZiU0htR0hRaXJOSG1nWGo2RW5hRjhzcUpXVExOVG5yUF90NEhXQVRHUWUyb1VWQXBzcHJJSU9fcVp3SnNOUUVwTXB0LV9VQmRuM1hvODBKNlIteHd5VVU3dzdTR0RmWXlmaUFhcVBhRE5MaWdXR3l3ekNTTzdMRmdwVzlrMm41MmVUNXZTbGotQkNEWmJn0gHnAUFVX3lxTFBWRS05MDBYczFnUTFiaUdTd3BQZUZ6a0tLWUZWTFBaN095RS16cWp4cExhM2ZRMnZHM1pvWlh3aVU0c0kyUDl3NDdUV0N6VzFfNVZYU2ZCUXFzaHYyb0hjdHI3UEFld3NqU1kyMDNkUllPVnplOENpMFFpRzRrbWxmRUQ3S1p2QkFwaUZGWHBFa3FfWHJqM1A5MUQ2YUhmc1lwd1VOWmUwaGJueUhwS2o2eEVxN2RGVU9kYmJ3WldvWEh4NWtfdGljSFJwYzgtdkFaTFFGRncxdnAtTklmSkN5Z1YyNHdvMA?oc=5"
+   },
+   {
+    "source": "electronics.economictimes.indiatimes.com",
+    "title": "AtomCrest raises ₹10 crore in pre-seed funding led by Speciale Invest",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd0N6RGtaOTVIcC1Yd3dpWXVOeTJOdHp3WmhjRHl1VWIzdDZZVWZoQ1VMSzFCdXJCamdJZXlzcEQ5Y3RnME1fWlRTd2RYRE9kUkNIdUlfQi1BUy1OZ0huLWNrcV9FeTRWVzhQVGNseE5WaDlzcjI4Q3l6aU5HYXM5OXlZZVZxWEpKcWhTUVRlMlVXMUM5ZWlmMFpRU3FmLWpaTXR3N0JTbE1HMGROZGRxQmVEQUdIQ0tYZUZTX1pNSkRnMk5xa3BnMm1BSko5YnpUYUxsN2toVmxxWmpWSm01ZkRKekpfSHhJ0gHoAUFVX3lxTE13Q3pEa1o5NUhwLVh3d2lZdU55Mk50endaaGNEeXVVYjN0NllVZmhDVUxLMUJ1ckJqZ0lleXNwRDljdGcwTV9aVFN3ZFhET2RSQ0h1SV9CLUFTLU5nSG4tY2txX0V5NFZXOFBUY2x4TlZoOXNyMjhDeXppTkdhczk5eVllVnFYSkpxaFNRVGUyVVcxQzllaWYwWlFTcWYtalpNdHc3QlNsTUcwZE5kZHFCZURBR0hDS1hlRlNfWk1KRGcyTnFrcGcybUFKSjlielRhTGw3a2hWbHFaalZKbTVmREp6Sl9IeEk?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Deeptech startup AtomCrest raises Rs 10 crore to catch material defects before they cost manufacturers",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVjJzR3c3aFlhalo3NElVRmxNQTFObEs3NEY4dU92RlBMMXdKa1k3cXRuTTFtRXktUHo1S3g1UjlZY2xwaUNBTnhKbXRreTR3VXFON0dfWnFDSnpqYXBvNUkyVTVBZzRiUkNIeV82NUJ6ZWQ0VEpNdGI4cXdiWGlXcnNIVFVMWFN5bU0yd2h2bmRrZ2JzUVctZkVWMjlXTlROYlVmLTRWTl9jdm5aOFFwajRLUGVzX3pQU0pVLWRYN200c0FDS2o0SFdPX0VGcWZLQWstTS0wZ0I5NlJTdHFpdXl4MNIB4wFBVV95cUxOVjJzR3c3aFlhalo3NElVRmxNQTFObEs3NEY4dU92RlBMMXdKa1k3cXRuTTFtRXktUHo1S3g1UjlZY2xwaUNBTnhKbXRreTR3VXFON0dfWnFDSnpqYXBvNUkyVTVBZzRiUkNIeV82NUJ6ZWQ0VEpNdGI4cXdiWGlXcnNIVFVMWFN5bU0yd2h2bmRrZ2JzUVctZkVWMjlXTlROYlVmLTRWTl9jdm5aOFFwajRLUGVzX3pQU0pVLWRYN200c0FDS2o0SFdPX0VGcWZLQWstTS0wZ0I5NlJTdHFpdXl4MA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "freshleaftea|seed|2026-12-10",
+  "date": "2026-12-10T13:18:31+05:30",
+  "company": "Freshleaf Tea",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Mount Judi India Micro Fund",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Freshleaf Tea raises seed funding led by Mount Judi India Micro Fund",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Freshleaf Tea raises seed funding led by Mount Judi India Micro Fund",
+    "link": "https://entrackr.com/snippets/freshleaf-tea-raises-seed-funding-led-by-mount-judi-india-micro-fund-12888515"
+   },
+   {
+    "source": "bwdisrupt",
+    "title": "Freshleaf Tea Raises Seed Funding Led By Mount Judi Ventures, With IPV, Growth91",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0E4QllPeEp4LU5QTFpScjVycWdRRmhqa3IyTGo1cC1reENUeHEzc0p2ZkE4SURtZUVsTlZuY0REaWE1Z29Va2QyZDZZd2daM3VEZ2tHajlob2JybERUcXBaQmt3TWZ6T0RDV1p0S3JQVTNtZDMydUVaSkZUZnNWVEZrNmV2TGFLd1VmemFuMWd3MTAzVS1jaGRjRHFFYUlKS2lTckNNNWRWdUNSS2FZZl9ERmJOUVpXdTNj?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "fibe|undisclosed|2026-12-10",
+  "date": "2026-12-10T10:48:55+05:30",
+  "company": "Fibe",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 48.18,
+  "amount_text": "Rs 424 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Fibe raises Rs 424 Cr from anchor investors",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Fibe raises Rs 424 Cr from anchor investors",
+    "link": "https://entrackr.com/news/fibe-raises-rs-424-cr-from-anchor-investors-12882625"
+   },
+   {
+    "source": "bwdisrupt",
+    "title": "Fibe Raises Rs 424.3 Cr From Anchor Investors Ahead Of Rs 1,418 Cr IPO",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWmJhTVc0b0pKRTNuM0VfRVptaEU2MHRtNzNIS1lLUXlzcWlDZmNzd2liWjNqZmhXaV90Mk5aa0gxVkpOelVsQlVoUTJWNDJsMWFyUFhBS3lDZFdqekJuU2V5VjBtRXp1a24xSHlrcXhPM2pab2NDUWVEd0gzc21aZUliZnRpRXV6Rkg0VXJpaUVjQUtQVGY5U1hibXpVeWE0UHdOMEtfSnFfbEFxeHNxZQ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "oolka|seriesb|2026-12-10",
   "date": "2026-12-10T06:00:00+05:30",
   "company": "Oolka",
@@ -21,6 +292,46 @@
     "source": "YourStory.com",
     "title": "Oolka raises $45M in Series B led by Bessemer Venture Partners",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVBob29xYlhFLWZwNWptZExEQW82QTJJUURXUzdzWGNLQldIYzlNUkdnam1FUXo0b2VEekRnWTFjYnJaZ1JNUzR6NHdLNmNWamVjb0JUUVJ6ZkJuQW1jOEtQV2VrLTdvczJlekUyWUttbXNLZFphanpXYXhaRGJjcnpRY1lybEZxNU0wVmF5dmYyWmstZDd1Zk5tMA?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Oolka raises $45 Mn in Series B round led by Bessemer",
+    "link": "https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364"
+   },
+   {
+    "source": "Inc42",
+    "title": "Oolka Secures $45 Mn To Expand AI-Led Credit And Personal Finance Services",
+    "link": "https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services/"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Oolka raises $45 mn series B funding led by Bessemer Venture Partners",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORWJmUndmN2pBN1dkY19rak5xOVBRSjFoRnU1MXlPOWhJb2Y5aVdGRnAzbW5OMUdpaUh1U3ZpR0NDNENwTVNfVEJGaW9jY3BIZ1gtemx0Tmx3YUM3bXdXdC1MTFljWkd5di12RU1tdUdEWXQ2Z1lJQlBZa1F0eTJaLXFOajVjR25ZTU96Q0QtTHBQWDlLRElTenhzMzExQ2dOV0ctSmZDaEdOeUhLc2dsYnVqSXpVUDVWVmRkeGhJbGN1Z2swTU84MUwwR2pQSWp4X0xzdmsxSlfSAd4BQVVfeXFMTXhvcUtoOEQ2M2w3bDB1bElVWUlxVXVKRTRjcW9QUWZ3dE9GeF9BZGlNRENJVVk5WFFPVlNXUlF0V2R6VVpOTkZJOHFMNmhqekVGOFBhaTVIdldNOHlGZkZlYUU0MnRQZ3V0MWd4VEFfS09kalRKYzU0Vm9lcDAxZGlVV2EwWDExNDUxcmdEcTQ4ZVlpeXMzemxLWHlwV0h1UzNBczNGelViRFdrTERlMm5DQ2xoakJ4dkdLVEw3NUVteGU5ZjZGQ2JDSFFvTDduMmNPTDVVZnBwdWo1WFZn?oc=5"
+   },
+   {
+    "source": "bwdisrupt",
+    "title": "Oolka Raises $45 Mn In Series B Round Led By Bessemer Venture Partners, Prosus",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzJtQVd0aEFOcndWN0x5a3Zaa3VjdGpXVVROdkU2bzE4bG9tRUFhQVFEMlNHWm92NDdBRkRLbjVCQWU1MHB5RTU3WG9kY0lUMUdJbmhhOVp1WmZqd004VFIwc0paQ0tvbTBLdlQ1SF9kZmZFa2t1c25mOTRGUUVEVkZNd0dwM0VMeUxTTzJyX3h4ZE5WV2dSWF83enotNFd4c0RMZmpDMWRsREdsUWdZRUJaQjYwT1B3?oc=5"
+   },
+   {
+    "source": "The Times of India",
+    "title": "Fintech startup Oolka raises $45 mn led by Bessemer",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV2E2d1dvX3VscjdrcU9CLVVNRkpacWhfNDBrLWJLX0o0N0dhRWx2eVZobm9uZmJMcFZldTlGQXZhWjB0bktJUGlucnJhelhtYkJLaEZqVF80LUh0SFNueFRqWm41UG5KWWF4NFhBM3dfVzRUMmhVMklseWRrSk9aRnRNOE1tbmRoYUNJQmlGd0lCZTE3R2x5bUp3RkV2LW0wMEdZUUFoOEtuclB2UENIMFloMGZlMXlSbTAzdDF6cXFwMnFjWUtsR0dFMV9LdmNWYUHSAdcBQVVfeXFMTnoxWXN0a2s0cnYydXFRcm1MWnNjZmVNQXQwOElnR2h4Y1ZsRlVyeTZQNUpMTF9TWGkzYURiQVlQeE9kX3dkMXRQSXFjRXBza1gzRjJFV3lCM1pCc3NQeHZXRGZpNWhtZEV5TThVS3BrZ2RvYzlQV0hnRVB0ak5fazN4LVNxZkhHTGdnN2R3ODlQMTdhYm4xbUJvQk5UTk5HYkZQbGhWcjJjNlNjYVRoUjRBbFNSbjJ5U05iWjlKU0hVNThDYjZWa1VCcmI2T01EVFZHX3p5SXc?oc=5"
+   },
+   {
+    "source": "Exchange4Media",
+    "title": "Oolka raises $45 million in Series B funding",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUFZNYjZ6cjcyWEFfVzZMYmxnTFhQT0tyTkwtYkUzaEZITnJmN2xhMVhrMWdtYUVyX3VCYU9pb0ZESWdLcEpwN3U1RWUxOGFCOHRPVC1xcFZDdm9fNW52X3VKZEFUU0tOTDdUay14M3NwVG9SZzBtT1BjUGY0SmU3ODY1YzhCOXhrelZISmo4dEltYmxWUjdXZUxBX0hiYjd0OWFLSXAyU3JkWVJOdFE?oc=5"
+   },
+   {
+    "source": "Digg",
+    "title": "Oolka raises $45 million in Bessemer-led Series B, Entrackr reports",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE52WW9Bc1Y3MWhoZUxiNWFmcEp3YnlhNE96MjNlSG1LN2dlNVhHZm9SdHJtRTRleDFVZDVHMFB3TklWQkk0?oc=5"
+   },
+   {
+    "source": "MLQ.ai",
+    "title": "Oolka raises $45 million led by Bessemer for its AI personal finance agent",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN19qQUwyeTU1NlVzaHgyNEhEbUhPckR6WVZYbGZPazZQQ3FRek1sYlNJei0yb1h1WUFsTGhYNjNJWnhuWk9oZG5TVFExVmVkR3R4RDY4cjZvUGZSTDczaUxsQVRqbVZYanozOGNVZzUtdjFmQnNUeEZNN2N5MTZraHAzSWZnVmlrMjY5OFJaeWZiYWRqSGVZRFFB?oc=5"
    }
   ]
  },
@@ -46,6 +357,26 @@
     "source": "Inc42",
     "title": "IPO-Bound Fibe Nets ₹424 Cr From Anchor Investors",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS21nOWxSN3EwZFlHN0cxWTBfZEJYVUVQVXczNXZCNExrcTQyRzI2Y0ZTeXZOcnp1T0JNSUd2Z3ZncUFMNUVEQ1R5bE9BTEFwNWlHYTNLR253RGdPbWRjUmFkR0FiZjNScVlyYUdMVzV4OXN0MlBRNjg3QjdMc01XUjVnWV94V2gt?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "zo|undisclosed|2026-12-09",
+  "date": "2026-12-09T22:53:15+05:30",
+  "company": "Zo",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 20.0,
+  "amount_text": "$20 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Brooklyn AI startup Zo raises $20 million as New York challenges Silicon Valley",
+  "coverage": [
+   {
+    "source": "The American Bazaar",
+    "title": "Brooklyn AI startup Zo raises $20 million as New York challenges Silicon Valley",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORmJhcXVIV1JSb1JmVmc4cU5qY0RDSEZrT0lTazdtbktUNmxvQ0RrSWdwd0ZsWU5ZYnU4a21RcVotWTNkVjladlBidGdwV2RrLTRUdm55WThsaGw3X2E4S2xnTkNJUUNxMjdDN0VHdHd6VGpvQkRhdk9oaWcxak1VZnJSUVRyUTJPUTBrZTNENWp1OEpjVW9ubzlTb29ybngzT1R3X2hVVnZET19mR0t6NG43Umg?oc=5"
    }
   ]
  },
@@ -76,6 +407,21 @@
     "source": "YourStory.com",
     "title": "GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbjA4WE15bTBKX3k5YWlBRURpQkloeGsyTE9rYTFzbHRRcDVNbXFENC1obGZ0WmN0NmcxeGV2UHRUR25OTkNTVi1SMXp4cExLSW5HeWF1QW4yVWpjZjltOE54VTFLT2pOeUtmZnJ4NGZtUUozLUZoa0pGZlZRTGIxdmlJSF8zUUw3b2czYmtfYk5ub1BnZkpfb2k2N05tN21K?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Curium raises $9 Mn seed round led by General Catalyst and Nexus Venture Partners",
+    "link": "https://entrackr.com/snippets/curium-raises-9-mn-seed-round-led-by-general-catalyst-and-nexus-venture-partners-12882417"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Curium Raises $9 Million in Seed Funding Led by General Catalyst and Nexus Venture Partners",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRDNWbm91ZFdlTGtXM1VwV1ZvUVVDYUVlZ1dod28zU1NNSmI2a3Q5YlRjRDhHR3hobW1TdUpDNWJnTE5WQXNyMnVKMEFHQWNFYllNZkJjQll0VGZrQ1lqRVpzdmRHc2ZVSG12RTR6Yy1MZnhBRlNNNFJPVnNOYlVIc001V3NLMGoyOXdLWWcybjQ4dUsyRXdRZEl5bHg1dWlVVjRyaDRRRFhKQ3JaSjZtRGxrUXo0Tk5WZWM0LXY3N3VOSWUtczlqd0Vhbw?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Curium raises $9 mn seed funding led by General Catalyst, Nexus Venture Partners",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUjdPQ0VJY2xENW85YWFrR2tOdmNEZUMwZ0dJOEg0b1FfYjlzUFJ5aTllSkU4ZzhISFB3OEZYMVpFSjFlVGFiMTRKaXFFUFFQeG9KM0hOVURQd1FyblFOLTcydUh6ZWNqSkl1bTA2VExETjdLcHhESTBEZlhyREZXaVRvUHVYM3ZWeHVmTjJ0UUFHOXlJUU9sLTFoTVdxeFVwNXhCVTR0OEFxUXVWNWtzSm9GWUp1Q19IZmk3Ty1MdDgxck1GQVJsRkwyVVpLcVpOaUlxUXBFY1QwbmNieWhjYXJ5TDFyQdIB6wFBVV95cUxOQVlHQ1FHZk0wLVpMYjkyR1k3bFhERVhHSl8ybVBOMzItR3hRakZxQWhzd0c5aEFnTG8zTTFoeDNLdWZNa0hqM1I5OEpaN1hiN3lsblNwNVJ1UjA5MFUtOG95RVB1Zmk5djdqWGJqVXpLUUNuUFk2Zzhielh5ODRkdWZPVExWZEh4VGpVemNsT253RjFsM1RZVkVETUcxTlpPVEdaRHZYdk9kbU1CbjlqZ19DTkd0aGJPQkZOeDdrUkxESGFFMHFtZi1HR0h5ZWREYUUxN3dzVG9WTTdMZFQ0ZGdZemhncFRGeHNR?oc=5"
    }
   ]
  },
@@ -116,6 +462,11 @@
     "source": "Indian Retailer",
     "title": "{Funding Alert} P-TAL Raises Rs 15.78 Cr in Extended Pre-Series A Round Led by Rainmatter",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlVGYXhqOTdoMHBKSDdvSzlsQVJfQm1XbklPYXhKSUQ4RFFGazFiWi1DUUZjaElOR1VXdWU0bnRmZ3RzZzl6MHNKUmpFUE1OS21VNWw5S0F2N29HUWl5VFUyQzhkV0lSQm1uNHg0Snl1c1JSUVhrRXJmTDIwejh3Zy1IMEdrblU1MFdIZnBJZmFLNmlscVpDLUlnblliLUtTV1VPSHI5X3RSVHhfcG5YSTI4akY?oc=5"
+   },
+   {
+    "source": "D2c Insider Pulse",
+    "title": "P-TAL Raises ₹15.78 Crore in Extended Pre-Series A Round at an Estimated ₹210 Crore Valuation",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaklZMXdjN3E4Rk9oUmNpcjVnVFpMTVhrVVpKTWtULWJ4TGt1TXVJaTZMUUtjcmtMeElBNGx4dGE3OHNhS2ZJSDhSZDlwNnFLeUxZbXNHOU9SYzUta0pJN3Yxb05Ja3pmNDlCZnYzSk0yN0pmVWItUUcyVWQ2bEVNdjRDeklfaEdUTU5JQzJma0dLeEdFQUwtOUhxcnBSN19aRTFEUjd5N0h1aXJGZDNXNVRwMGgyS1dxeDEtZktYb1ZiUkt0ZkVtaXhna0hVVUduX1p4UGNR?oc=5"
    }
   ]
  },
@@ -307,6 +658,11 @@
     "source": "Indian Startup News",
     "title": "Kids' lifestyle brand Basil raises Rs 60 crore from Vertex Ventures, Prime Venture Partners",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZV9MYXBQZHdTcnZMR1E3UDlLSFFBTWZKbVFERU1DSGNoakR5U2lkSmpmMjlrZDBkUng5bktTX2F3ekRkYkg2RjJUN3F2N3pmX1ZvY0w4TGhodXZ4OC02OXVRMy1VcW1hRHNJTk10c1VNVzdCZER6eW9vSDJScVEzYk1YN1pqR0tneWY4LTFMcFY0clpFYm4wTmVKekJLWHlzRFFWNXo1aTZORWlSWXhpTzdvSnJxRXFJMVZtZTJlSW80X3FfR3JkaDd0TjdoRlNRVkHSAdIBQVVfeXFMTmVfTGFwUGR3U3J2TEdRN1A5S0hRQU1mSm1RREVNQ0hjaGpEeVNpZEpqZjI5a2QwZFJ4OW5LU19hd3pEZGJINkYyVDdxdjd6Zl9Wb2NMOExoaHV2eDgtNjl1UTMtVXFtYURzSU5NdHNVTVc3QmREenlvb0gyUnFRM2JNWDdaakdLZ3lmOC0xTHBWNHJaRWJuME5lSnpCS1h5c0RRVjV6NWk2TkVpUll4aU83b0pycUVxSTFWbWUyZUlvNF9xX0dyZGg3dE43aEZTUVZB?oc=5"
+   },
+   {
+    "source": "D2c Insider Pulse",
+    "title": "Basil Raises ₹60 Crore in Series A Funding Led by Vertex Ventures to Expand Kids’ Lifestyle Portfolio",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORk5PSm10Z1BhRkFWN212R2hKTUdBZkk1NHBDVl9saVZCdjJKX3YxM2NnbjdkNmY5aEVYTlRySVg1d2MzekgzR2JWQlhZVDRGMk1LRGk5cUktcTlYUTVYbFBpbHYtTXUyNzUyTDhVejBHUE1rbWVqWkVDNXcwbmV4NlB1Vk5lM1E3OVRlUGc5c2NLZXVkeDQzbHNGQ0taeDE1akxHRGZJMnZoV18xcVNoYWlpbkVrU2wyZHhlVzJLaFNMWkRSZkJGNUd1M3hDVHFsaXFsUg?oc=5"
    }
   ]
  },
@@ -687,6 +1043,11 @@
     "source": "TechStory",
     "title": "Navi Raises Additional $100 Mn in Series B Round Led by Elevation Capital and Prosus",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWpnbzFXcEJlNGswcHFRRUpZZDhsZk5ndzZjYkd5UkV6dkVIYkJtNjFweDhZSkZmS3MwcGVEZHB1bjY4SVozNnVkWWJ1SlV3cU9LNjkwYWJkYi1oaVJrcl9sV2tZWlZWVlUyb3pieDhNX3lFaVJfWmROOFdtVjhsOElnVVc2UDRBWmNnOGctNVkwMFlxY015aFNOWDl0S3dBN2c3M3BORHo?oc=5"
+   },
+   {
+    "source": "MediaNama",
+    "title": "Navi nets $100 mn from Elevation Capital, Prosus in Series B round",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdUpxWmR5Q0Nfd2MyWFNLWGg5RGpMSHA3MEozZ3QydTNzNUpCYU1YdmNUZjZRVTdPUWRCSF9nQks0NHY3VXZtSXhNbDJCd1J0eEFGb3dsSmoyQnNLQkUxdGZ4dWtaTHZpeGVNOHhDNG5LS0N1SVR2VmtmYktGU05tTDZ2WHJQcWQyLWlQQmpST3RhenVvNjZ0NkJ5bko?oc=5"
    }
   ]
  },
@@ -847,6 +1208,11 @@
     "source": "Mercomindia.com",
     "title": "Battery Startup ARKLE Energy Raises ₹200 Million in Seed Funding",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFY4UVowY0prNVhIYjR0QU5FQjBBQ2t1SU9QdzV5RlU4U3FXcHVwNGFlc01CaWpQYVl0a0tEVFNlSWI1VzdtOWlGTU84Z0djY2Z5M3ZWTkhGQ1NPcHg4dmlEWG5nT3VOdHpBc2tKZVZkeTE1R18yREdvWUFSS3laMHZoN0pqTWdJUkpmOFg0azRWX1ZlTk54NHZFWncxdEVuWWc?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "ARKLE Energy raises ₹20 crore in seed funding round led by Nikhil Kamath’s Gruhas, pi Ventures",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVWZkejV4dWRsenlhRGZ1UTBicG1kSUszRHR1dDRLS3d3VzdVV25GTHVtbk42S2dWVi1lengwaVo0Q05weGh0ejE5Ri1PWVV3NXhja3lQUGQ0R1FxMTZUNms4TWhuTVNRd3plWW5xQXdzcE1scktUZEdYN2hQdllVb3dydXY5a2txUVVKWUQ3c0E4bEUtczZXakVndnFWVXdkZWZpYlBCR3ZrZVVFeWdSS2dlc0VIOHdDSThCMWRuLU5LSU4ybXFzYjJVdTFZZHgtRXo5YTRxeUswMFJLZGxBX01Obks1QkZmTW5YX0pjNFd1R2UxQWtB0gH8AUFVX3lxTFBpbDAzUkhZUlFuUl8xMmgxSTZPR2haSFdWRFI3bXpjRzloUlNhcUFQLUl6ajdhOWMzWGV3bWRYUXh3c05SbzNVaEtrb3daSkZNYWl4YzJ0N0tCY3R6ZTVvYTMyTzR6LU5sN1VrWV9OLU9RYV8waVRxUHRUdFpTSTdRaFNMUFY1eW5JUFlmbDd4Qlh3Z3MzV2E1UjRjV2dCc3U1dmlCeHk1R01ORmIwU2tVMkxPaEs3bVVETGQyZ0JtWXhYMWlhbE1EcGZ0NmxTRDJhLVJnVFdXZ0J5YlI2TDVHZk9ncWZBWmxMckc4R3RXdnBiNmlQREF2dkc3Qw?oc=5"
    }
   ]
  },
@@ -1505,7 +1871,7 @@
   "amount_text": null,
   "lead": "The Chennai Angels",
   "advisor": null,
-  "sector": "Other",
+  "sector": "Consumer",
   "headline": "Blur India Cosmetics Raises Funds in a Seed Round led by The Chennai Angels",
   "coverage": [
    {
@@ -1537,6 +1903,11 @@
     "source": "ANI News",
     "title": "Blur India Cosmetics Raises Funds in a Seed Round led by The Chennai Angels",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0FvYmVuMkhnbTVXV2JYWWpXck9FalZWalF4MEt2ZTlYVXplSEZIUWw0WXloclRtRDY5NW1KTllUZUZUTEhpRXVLYnQxMFZFV3Jtb3dzNW9GYVpLS2xGb285bVlZMmRpNFhJdzVYNkJyZ3RnWjVteDd1OERTOS1FTTBCcFJHR3laSUdFbENvWU14SUxNV05nMUtMYl8wNWhVREJxSXZVRURYOFBWSm9xX01yQmxZVnRCaUpRd2VVdkEtOWZO?oc=5"
+   },
+   {
+    "source": "D2c Insider Pulse",
+    "title": "Blur India Cosmetics Raises Seed Funding Led by The Chennai Angels",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV3hBdDAyMksyRGlyTkxSYW5MZEpOQ2FHdnQxcHpVWHp0NjlmZjY5dVQzelJHLWIxbmRqTDJGOU51THVWS3BQMHYtMU50bEtqcUQzUEtPVEpmM3d1OTZEdmdIS1NoMktfdk80STRaeEV3Y042TFZwWGx5dGFiaVo2TzhvWTVtWnNQeUttWlZSdHA4OVFSbmF4R3lZMjY?oc=5"
    }
   ]
  },
@@ -1786,6 +2157,16 @@
     "source": "Inc42",
     "title": "Travelstack Raises ₹298 Cr From Anchor Investors Ahead Of IPO",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZVRnb2pYeWVZR28zbDlvbURZa0YxRDFwUWFPa0wzU29GYTczS0VwWERtdDRDLWRvVXFJVUJXWWdjQlIwUkVyVXdhaTEwZ2xOQy04ZjFsRV9UMHlHTE91ZWFvdURJbWw0TGk3dTc5dE95R3JjX1BSQ1MyOFZJelhMc0R6UkhZLUZZMlN1Yk5QX3F1U0FaeWpGag?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "Travelstack IPO: Accel Rakes In ₹96 Cr, Anupam Mittal Mints 44.1X Return",
+    "link": "https://inc42.com/buzz/travelstack-ipo-accel-rakes-in-%e2%82%b996-cr-anupam-mittal-mints-44-1x-return/"
+   },
+   {
+    "source": "Inc42",
+    "title": "Travelstack IPO: Accel Rakes In ₹96 Cr, Anupam Mittal Mints 44.1X Return",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFJXMG1RcUU2VzB4Z0E5MlNFbXRHc0JLbjQzLUdHc0pHdHdiUzJLREVwSUJvajZzWjBmVERpUnV0UndRRjhNY1djX1JPRjJkMkU1TGFLQWlWWldmNGN4UG9qbjJBT3pfMnJucnhrcnU2cFhuaDgwNlVVa0FrNGNvQ29NbmRBZ0xmMjZqQ195XzhSU0I0Mmg2cHZjbzA0Rm41SkpyRg?oc=5"
    }
   ]
  },
