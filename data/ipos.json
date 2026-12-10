@@ -98,20 +98,6 @@
   ]
  },
  {
-  "id": "tablespace",
-  "company": "Tablespace Technologies Limited",
-  "stage": "DRHP filed",
-  "size_text": null,
-  "updated": "2026-11-29T16:40:44.104764+05:30",
-  "coverage": [
-   {
-    "source": "SEBI",
-    "title": "Tablespace Technologies Limited - Addendum to DRHP",
-    "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/tablespace-technologies-limited-addendum-to-drhp_105343.html"
-   }
-  ]
- },
- {
   "id": "oswalcables",
   "company": "Oswal Cables Limited",
   "stage": "DRHP filed",
@@ -263,6 +249,25 @@
     "source": "ETCFO.com",
     "title": "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbG9nWE5yMHpfaDhKMlBpSm1fa2R1QTdkT0dRaUdUbXR4MFdUbTByOWw4RGNKV3ZSdzh5YzBvMU5PY25rcjlYbzdUaE9vZjdhaTI4NU9rTUN1NFlsbzI0MmZ5eU90QnFoRUV6cC10Mml6Z1NvV3R4RTctVWNWeFJ5cjFremZPRGNDVzFPRHNkVDk3WWx3UG9oVmhTdThGZTE1cGpNVHlpQzhoQkF6QTVmSHd1MzFSVEpRRk1RNzQ1OHZEdHNHbEFnZ3FULXYxd9IB0wFBVV95cUxPWlJkbHBDUEMzalFESk9GS2k3djdVSjlrY1VuMkNxSm1JNlFRaDl3Q0IwSzlTakk2d290XzZqMDl6cDl1X1VaODNzYmw5S21VdExwV19WRWFPVGVocUVsNF9VNlNmT1B1UGpqVkw5Q1JTcllfWTEzQVR0Ti02bjhsRU9RS2xDT3pwZlB3bU1yQkJFbEdfTjBuVE9SNDBBSVB3eWItRGVLb0JXRk00dlNHRTB0T1k4ZDFsUWhjZHRmWUdLWlV4VkN4UWhuTjFmRWpoZ1F3?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "tablespace",
+  "company": "Tablespace Technologies Limited",
+  "stage": "SEBI nod",
+  "size_text": null,
+  "updated": "2026-12-09T23:11:06+05:30",
+  "coverage": [
+   {
+    "source": "SEBI",
+    "title": "Tablespace Technologies Limited - Addendum to DRHP",
+    "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/tablespace-technologies-limited-addendum-to-drhp_105343.html"
+   },
+   {
+    "source": "ET Realty",
+    "title": "Table Space gets Sebi's nod to launch IPO",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORTVLRElUOElFZGZRaW50dFNPcWxOWE92OEY2Z0ptSDQ4RDRDTWVGR1BrTTNnZGl4ZUROTVZrODc5bjVCMXdkbjlCUDI1TmZRMzNZMlVTUXVXcV9TNlNXWDFwWmJSdXJZaFR0eEx4RjdyUUhXRHJaV1hCc2ZaUEM0VGRPQ3VpSGRJaTlncm5VcGxrdXdaY3hfR0xBNXBLWFpZVUxKR3E2aEYwdFBnakxV0gG0AUFVX3lxTE95ckpuVklNSjNxSFRrZVUyMTlnY204MkNHNzd2Q1VfdWhXWW1mcVRNRTJNaXZqUDJWaU0yTEZfU19IU0JvbWpPRThJTmZBM3JkU0N0SkRyYlZEYnQ0bWtSQm00eFhCS3ZwSGVYcUJwbXl5cHVZcDJncHRMQ0VOZXlvQ3FZcngyZGYzSWhqdnNmVDdnZFN4eFdMMXBIQS0zWUFpakFBLVFZekVzWW1XTFB0UVo4eg?oc=5"
    }
   ]
  },

@@ -1,5 +1,145 @@
 [
  {
+  "id": "oolka|seriesb|2026-12-10",
+  "date": "2026-12-10T06:00:00+05:30",
+  "company": "Oolka",
+  "type": "Funding",
+  "round": "Series B",
+  "amount_usd_m": 45.0,
+  "amount_text": "$45M",
+  "lead": "Bessemer Venture Partners",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Oolka raises $45M in Series B led by Bessemer Venture Partners",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "Oolka raises $45M in Series B led by Bessemer Venture Partners",
+    "link": "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "Oolka raises $45M in Series B led by Bessemer Venture Partners",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVBob29xYlhFLWZwNWptZExEQW82QTJJUURXUzdzWGNLQldIYzlNUkdnam1FUXo0b2VEekRnWTFjYnJaZ1JNUzR6NHdLNmNWamVjb0JUUVJ6ZkJuQW1jOEtQV2VrLTdvczJlekUyWUttbXNLZFphanpXYXhaRGJjcnpRY1lybEZxNU0wVmF5dmYyWmstZDd1Zk5tMA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "ipoboundfibe|undisclosed|2026-12-10",
+  "date": "2026-12-10T00:28:43+05:30",
+  "company": "IPO-Bound Fibe",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 48.18,
+  "amount_text": "₹424 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "IPO-Bound Fibe Nets ₹424 Cr From Anchor Investors",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "IPO-Bound Fibe Nets ₹424 Cr From Anchor Investors",
+    "link": "https://inc42.com/buzz/ipo-bound-fibe-nets-%e2%82%b9424-cr-from-anchor-investors/"
+   },
+   {
+    "source": "Inc42",
+    "title": "IPO-Bound Fibe Nets ₹424 Cr From Anchor Investors",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS21nOWxSN3EwZFlHN0cxWTBfZEJYVUVQVXczNXZCNExrcTQyRzI2Y0ZTeXZOcnp1T0JNSUd2Z3ZncUFMNUVEQ1R5bE9BTEFwNWlHYTNLR253RGdPbWRjUmFkR0FiZjNScVlyYUdMVzV4OXN0MlBRNjg3QjdMc01XUjVnWV94V2gt?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "curium|seed|2026-12-09",
+  "date": "2026-12-09T20:30:54+05:30",
+  "company": "Curium",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 9.0,
+  "amount_text": "$9 Mn",
+  "lead": "General Catalyst",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Curium Raises $9 Mn To Aid Brands Improve Their Visibility On AI Platforms",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Curium Raises $9 Mn To Aid Brands Improve Their Visibility On AI Platforms",
+    "link": "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms/"
+   },
+   {
+    "source": "YourStory",
+    "title": "GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners",
+    "link": "https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbjA4WE15bTBKX3k5YWlBRURpQkloeGsyTE9rYTFzbHRRcDVNbXFENC1obGZ0WmN0NmcxeGV2UHRUR25OTkNTVi1SMXp4cExLSW5HeWF1QW4yVWpjZjltOE54VTFLT2pOeUtmZnJ4NGZtUUozLUZoa0pGZlZRTGIxdmlJSF8zUUw3b2czYmtfYk5ub1BnZkpfb2k2N05tN21K?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "clarcai|preseed|2026-12-09",
+  "date": "2026-12-09T19:33:45+05:30",
+  "company": "CLARC AI",
+  "type": "Funding",
+  "round": "Pre Seed",
+  "amount_usd_m": 0.37,
+  "amount_text": "₹3.25 crore",
+  "lead": "MGS Ventures",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "CLARC AI raises ₹3.25 crore in pre-seed funding led by MGS Ventures",
+  "coverage": [
+   {
+    "source": "ET Entrepreneur",
+    "title": "CLARC AI raises ₹3.25 crore in pre-seed funding led by MGS Ventures",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbXJvRnFxOW0zTFFIXzF4Uks4X0FBdGJXWDZ1UDMxYXRCQUNDbHFwQVFvMTVDSDF1UkJ1eTVVRHotRlhtV0JJUUxXRGJYU3FiZkdjS0NMaFkxSElfbzluT051UW9STGdhN2JiYUVVVDZQMHNMTlJPcTZ1TGZhVmRNYTUyUXJZamxhQnNhUHdRNkkyRE9jZHAzYkd1Uy13ck1vcldnZGZMZy1LZWdKWGxKVHExdjZTZnJXNkVLMFRJclVkUmVyay1MZmJ3NV85ZDFxb0VCWVpB0gHbAUFVX3lxTE5iTVIwV0tfNUNReFFwdE96VnMxc3kxeEJlR3d0YnlwZ3V4SGowSWdYMWNtV21Za0tZNlBmV3BLMFhPVmthQUxVU1JLX0tua0lnLXNqY0pfdy01RlBkMkdTN1pKNm1pWUR0djkzbE9haDlZS1hMYmlvWGRrRWR5RXFURWxLTHRKNVdKbGNMTU4yTWRBNVdycmFXR3FVS0JOQlhtR1g1alhZSm1YdXJMeE1PZTZTRWlfeTRKRWJMY0RtbS1YTklxdkJUdFp3Q0dDZXlBTEJ0TzdlbFpDOA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "ptal|preseriesa|2026-12-09",
+  "date": "2026-12-09T17:42:08+05:30",
+  "company": "P-TAL",
+  "type": "Funding",
+  "round": "Pre Series A",
+  "amount_usd_m": 1.79,
+  "amount_text": "Rs 15.78 Cr",
+  "lead": "Rainmatter",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "{Funding Alert} P-TAL Raises Rs 15.78 Cr in Extended Pre-Series A Round Led by Rainmatter",
+  "coverage": [
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} P-TAL Raises Rs 15.78 Cr in Extended Pre-Series A Round Led by Rainmatter",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlVGYXhqOTdoMHBKSDdvSzlsQVJfQm1XbklPYXhKSUQ4RFFGazFiWi1DUUZjaElOR1VXdWU0bnRmZ3RzZzl6MHNKUmpFUE1OS21VNWw5S0F2N29HUWl5VFUyQzhkV0lSQm1uNHg0Snl1c1JSUVhrRXJmTDIwejh3Zy1IMEdrblU1MFdIZnBJZmFLNmlscVpDLUlnblliLUtTV1VPSHI5X3RSVHhfcG5YSTI4akY?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "ayuhealth|seriesa|2026-12-09",
+  "date": "2026-12-09T15:50:56+05:30",
+  "company": "Ayu Health",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 6.3,
+  "amount_text": "$6.3 Million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Ayu Health Raises $6.3 Million in Series A Funding | Expands Hospital Network Across India",
+  "coverage": [
+   {
+    "source": "Tatsat Chronicle",
+    "title": "Ayu Health Raises $6.3 Million in Series A Funding | Expands Hospital Network Across India",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcGxKWkozeVBBOHl5eEVBakowOS11WXZBelotSFBaTVJZQ0Q5RGR3ZzFzdHFmdWNWNERKY2FuR2JteURuNk12MGpDcm5kSXlmMUZLMGVZOW9ZZkNzTTF4ODhGRS02Sk5MVmdaWE5MR3VZU21zaTdrU1gyS3dLdVVYbTdaLXN0MXhndXlSZTlMcFBGR1pzX1JxemR3UmlFZm83a1NvNXFVT2tpVC1sVUNjN3ZoRVIxWTUzLWVXLU8zWEY?oc=5"
+   }
+  ]
+ },
+ {
   "id": "synsense|seriesc|2026-12-09",
   "date": "2026-12-09T14:03:25+05:30",
   "company": "SynSense",
@@ -36,6 +176,11 @@
     "source": "bwdisrupt",
     "title": "InCred Holdings Raises Rs 445.2 Cr From Anchor Investors Ahead Of Rs 1,494 Cr IPO",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWjk4MU5YMEcxY1RzSERhZlJKMXYtdjRnOUdubVAyQkdKMEx1NGJ5eHgwRGl2UGR4ZDFKcGUtWlE2ckppR0RRUWUtLVJtQlpXOUNPaG5UYXZ5YmpBcjFtZXRmc3ZlemxnMk5aQ3ZDWGpJZHl6cUJGbm1VSmp1dGNKNGZQYnh4OGNBU0hGZ2ZZMmkzbVhXdHZTdnhGVEI0akowcldRMHQ5WnBmclpBNFhVeWlMTWk1R0JkSjhtNmxhWQ?oc=5"
+   },
+   {
+    "source": "ETCFO.com",
+    "title": "InCred Holdings raises Rs 445 cr from anchor investors ahead of IPO",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnBnbUdDR2pwdTlDakVwUFNic0tyVEpnWnpqOXJ4QXpjdHg5SEpLUWt4MUNYTm84ZEY5aVRNcWRZc2xLdXJKNTU4cE8wR0VIXzR2SFNFMVExdDFfS0xSNTl5cXJZbjBSOUl5Z1JWLXdaTDhmSUNMYTlfVmZnWkZZWHVnT0lDNkJNN3Y2RmI5cFh2U211cjZXRDY4Q0RvTllJRE5ldG15VXVHbWxwSGtiejZlZTFPS3A5dFNWd1NVSlNYM09TempOMXM5WmtYNUhHRHRpRGZ2cVfSAd4BQVVfeXFMT1I2UXlPZHVfNnVlVERzMUdfRzdNY2lHVmJSQkxCa3JXWW9SbGN3S1c3aVZpWlU4OFI0TnZZR2JBUnQ1MnREbGpEUE5meWdSdGJoQWRHYTVPNjFXYUJvSm51azZDcjlhT0lxOE5YSnI1czE4M2pKY0hxLXR3ZmhWYlk2Mm9HdVZDOWFmYTVaNVpPT1pKUjZuX2pkSUZGcTZudkw4T1FGUldFajI5bjMteE5HTko4ZEQ2VkJqcFkxTkFXcDhTRzZKakJiYjZyR2pIcFItTTBTX2ZPVlMzY0Zn?oc=5"
    }
   ]
  },
@@ -90,13 +235,18 @@
   "amount_text": "$4.2 Mn",
   "lead": null,
   "advisor": null,
-  "sector": "Other",
+  "sector": "EV & Climate",
   "headline": "EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions",
   "coverage": [
    {
     "source": "Inc42",
     "title": "EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions",
     "link": "https://inc42.com/buzz/earthen-raises-4-2-mn-seed-funding-to-scale-thermal-energy-storage-solutions/"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "EarthEn raises $4.2 million in funding to scale heat batteries that help factories cut energy waste",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdmt6ZFlGMl9Fblg4cWZ4QjdQNDI2WUE2bTlIRjRyQ0h6Tzh1eFlFUVpMZjM0RmliRkZPNnpyT2JDVkVjdTVpbTdnRkdINnN0cGNDOVZwZVUycE55MmpaQ1JZVElnd0dKTVdWc3dkM21oVjNoMk0tRzA3TmxxcFhwWnV1bXVzd2V3TDZDa3ZvczhxM2JwTHpzQmV3YkRoR2l1WExZVV9kT2hnRnBLb2V5VWJYQW8xWVB3N2JHUVZ1TWdyczBpd3Bsc1FBY2JIdlNJcGh5bHI5MmVHOWVh0gHcAUFVX3lxTFB2a3pkWUYyX0VuWDhxZnhCN1A0MjZZQTZtOUhGNHJDSHpPOHV4WUVRWkxmMzRGaWJGRk82enJPYkNWRWN1NWltN2dGR0g2c3RwY0M5VnBlVTJwTnkyalpDUllUSWd3R0pNV1Zzd2QzbWhWM2gyTS1HMDdObHFwWHBadXVtdXN3ZXdMNkNrdm9zOHEzYnBMenNCZXdiRGhHaXVYTFlVX2RPaGdGcEtvZXlVYlhBbzFZUHc3YkdRVnVNZ3JzMGl3cGxzUUFjYkh2U0lwaHlscjkyZUc5ZWE?oc=5"
    }
   ]
  },
@@ -147,6 +297,16 @@
     "source": "Indian Retailer",
     "title": "{Funding Alert} Kids' Lifestyle Brand Basil Secures Rs 60 Cr from Vertex Ventures",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa2tlcXdEMUhaOHAyVlQ0SHc2MmtlTlJjOUJSRm5aQXlGM2VtVEt1MlFXeTdGdjF6eFctMzA2c3pONTdoSDJ0TGJTY2lZT2YwZnFZYTFyR2tlNDdMNnAzSWgxaUlPTWxrYmsxVmVqcFdueWZWUjFrQjhDS01NU2FiVHB2ZmxVUFJfYVh4M2NUUTVzbko2dTIyLTFlbmN2VU9nc1dJNlc1VTNfaVBQdlE?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Kids’ lifestyle brand Basil raises Rs 60 Cr led by Vertex Ventures",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGhmb2JodTg2RVpORkY2VWotbEZaY0NlOHpZSDFpRmRNcmYyRUhVQ1hsVGVjRVVkb191WERzV0VNakp5LWtrVW9kRXBPdTF2cTF2S3NLNnI4VklZaFE5X0lkcWZ6enYyQ1BjbXZhTHFUcTFmdnN3MTdUUHI1OXI4cHFaak8wTy1NTUpfNUl6WS13dFc5ZmVsUzdLV2g4UHRzT0HSAaIBQVVfeXFMTXhoZm9iaHU4NkVaTkZGNlVqLWxGWmNDZTh6WUgxaUZkTXJmMkVIVUNYbFRlY0VVZG9fdVhEc1dFTWpKeS1ra1VvZEVwT3UxdnExdktzSzZyOFZJWWhROV9JZHFmenp2MkNQY212YUxxVHExZnZzdzE3VFByNTlyOHBxWmpPME8tTU1KXzVJelktd3RXOWZlbFM3S1doOFB0c09B?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Kids' lifestyle brand Basil raises Rs 60 crore from Vertex Ventures, Prime Venture Partners",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZV9MYXBQZHdTcnZMR1E3UDlLSFFBTWZKbVFERU1DSGNoakR5U2lkSmpmMjlrZDBkUng5bktTX2F3ekRkYkg2RjJUN3F2N3pmX1ZvY0w4TGhodXZ4OC02OXVRMy1VcW1hRHNJTk10c1VNVzdCZER6eW9vSDJScVEzYk1YN1pqR0tneWY4LTFMcFY0clpFYm4wTmVKekJLWHlzRFFWNXo1aTZORWlSWXhpTzdvSnJxRXFJMVZtZTJlSW80X3FfR3JkaDd0TjdoRlNRVkHSAdIBQVVfeXFMTmVfTGFwUGR3U3J2TEdRN1A5S0hRQU1mSm1RREVNQ0hjaGpEeVNpZEpqZjI5a2QwZFJ4OW5LU19hd3pEZGJINkYyVDdxdjd6Zl9Wb2NMOExoaHV2eDgtNjl1UTMtVXFtYURzSU5NdHNVTVc3QmREenlvb0gyUnFRM2JNWDdaakdLZ3lmOC0xTHBWNHJaRWJuME5lSnpCS1h5c0RRVjV6NWk2TkVpUll4aU83b0pycUVxSTFWbWUyZUlvNF9xX0dyZGg3dE43aEZTUVZB?oc=5"
    }
   ]
  },
@@ -280,6 +440,11 @@
     "source": "Dailyhunt",
     "title": "EarthEn Energy raises $4.2 Mn in seed round led by Transition VC",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPXzI0aC1xSHNsMm96SHNfbXVyN25DcVlQOW5ZbTFySGo5a19ucFR0ZkVmVEQyMUpTenR2N0lyeVBtVk9YREE5X2NkOHhPMFh6M21MUGJIb3gyWGVMeFJxWE8tVzdCS2lmYzRSX29QVWg2M0tSMUliNU1Fc0JsWmg3ajVnUF8tOU9mZm04T0swaEQ3ZEtfTEhidEZ1YXVmNDE2WHdacUJRbUdPWUVSQ3NFOGMwUVpkRGs1OG1oaGxyb1pkUGRyS2E3b3pqNHFUMTNrQlhwYVBlOGFXR0QxREdWUXVuUWxMUzdzMmc?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "EarthEn Energy Raises $4.2 Million in Seed Funding Led by Transition VC to Scale Thermal Energy Storage",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPazRTMi0zR0ZyUXhBdmtYNmdxQVNsd0N5dU9aWFR6Zk1KRVVBbklGRXYxd2dObHZ2ZDNKS0JtLXJCRFoyTTBqTjlmX2J4aWRxMmZvaXZsdDl2amptRUtsUlNZbWpmQlRwZ0pQUmVZckRvWHRyT1lubUFxUWF0NE50Q09hSXlmVEJ5eFI5bUxzNGc0OXpYOG5hU3dUaHpFRjdjWmRhUVhseEUwcTFpcWlySnJVLTZyQWtWY0xxVU0xbzl3clFwbEYyUzU2c21Gb0pMbU9WWlhFWkdaNjA?oc=5"
    }
   ]
  },
@@ -301,6 +466,11 @@
     "source": "Indian Pharma Post",
     "title": "Fortis Healthcare to acquire 99.2% stake in Gleneagles Healthcare India in Rs. 2,333 crore deal",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSHRiQmx5QmNDbmZVR0lNNVI1ZTVabTFrZ19DS25iVlk5U090c2ZOTkRSaDlfWWhpa3ZNNjYwX29vZFZRVFhnbGg0MThmYUtMZzdxS1lXOFNYeTViQ1RncjFxSGRfd0JBZEdWVkxNeFpzLUZ1d09lSENEcm9OUVdhQUJfWlN1YUpITzN6UUt3MGdXMUVaMEdyanZ1amM2ci1mYjFjd0RvaVZjMkxkSjEwaWZTZVhEOEU2cGtJQVJ1MGZ3ejNzT09YZUNtcGxtdGRFUlhmUUhIUdIB3gFBVV95cUxQZUd5Si1CR3RwQjlBNHpmUV95OGtpSUxVTUVQdzdCMWJsbFJ5RlY5ejlFN09CUGtTY1BQeE0tNTZDVDdyR0Etalc5Sk4tblBFUTdQbG41X2RjMXBrLWFQdkVhZnZkWDRTeld3c1pZeGlnRm9kYlhMa1ZuQzFpblpvN1V5RXNzUFdSRkFqNEJHRVltb0ZjdzNad0lRaHdXR3cyVTd5cnR5ZzFFbU9uSHFqbHFpVWpTX1BZQXRHR0xfbGRKdThDLWVPc01MejRJd1BoQWgxWkswNEdnbXhKcUE?oc=5"
+   },
+   {
+    "source": "Indian Pharma Post",
+    "title": "Fortis Healthcare to acquire 99.2% stake in Gleneagles Healthcare India in Rs. 2,333 crore deal",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTVVyZkxyNV90VWZDb19qNDlGSWQ0cXZfVUxxUkkwU0lfaHdXTW14eWt2cUcxZm1jcUNHcE1BQVVMZV9jYkVsSGdmNGRnclV2Qkp6QUVfQTJRbDd2NUxva0x6SDBVa0NvMlBDOXhKZDJGYldqSVdVZWxtQW9lZTBJLWEyRWFZX2RXTDZPcWQtU3ByNFhVMm1LSnVLSEd2Vk5wdDVTaUtUd0hkaDRlQTV1ZS1xYldhLUJYanBMaldjUU1xRDNkX3JRWXl3X19oR19O0gHeAUFVX3lxTFBlR3lKLUJHdHBCOUE0emZRX3k4a2lJTFVNRVB3N0IxYmxsUnlGVjl6OUU3T0JQa1NjUFB4TS01NkNUN3JHQS1qVzlKTi1uUEVRN1BsbjVfZGMxcGstYVB2RWFmdmRYNFN6V3dzWll4aWdGb2RiWExrVm5DMWluWm83VXlFc3NQV1JGQWo0QkdFWW1vRmN3M1p3SVFod1dHdzJVN3lydHlnMUVtT25IcWpscWlValNfUFlBdEdHTF9sZEp1OEMtZU9zTUx6NEl3UGhBaDFaSzA0R2dteEpxQQ?oc=5"
    }
   ]
  },
@@ -321,6 +491,26 @@
     "source": "Entrackr",
     "title": "Ecozen raises over $10 Mn in debt to set up solar manufacturing facility",
     "link": "https://entrackr.com/snippets/ecozen-raises-over-10-mn-in-debt-to-set-up-solar-manufacturing-facility-12877454"
+   }
+  ]
+ },
+ {
+  "id": "slicebank|undisclosed|2026-12-08",
+  "date": "2026-12-08T17:07:04+05:30",
+  "company": "Slice Bank",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 100.0,
+  "amount_text": "$100 Million",
+  "lead": "Goodwater Capital",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Slice Bank Raises $100 Million In Funding Round Led By Goodwater Capital, Neo Group",
+  "coverage": [
+   {
+    "source": "Sahyadri Startups",
+    "title": "Slice Bank Raises $100 Million In Funding Round Led By Goodwater Capital, Neo Group",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vLTAzYmhSUUlWLVVvd3dXTWMtcElSQ19NQ1RRVG5ycDdKUHdnMkVvZG1jWlNicEEyeU1QejFsOVZEcXYyNmxTbkxDUmN6X1ZiRG9ETDJUcGNzTzhkUjRqMTluUWdBd3J3aHVOUDZ4bXVmR1VjUzRFQw?oc=5"
    }
   ]
  },
@@ -371,6 +561,16 @@
     "source": "Indian Startup News",
     "title": "Curefoods raises Rs 125 crore in debt from BlackSoil to take Krispy Kreme to airports and theatres",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLUJJMlpGMXRjNkFBb1J4WThkQlcwUTNNcXpndTd3aHkwNHQ1eVFvakVvQ1BONU96R2JGbWdPQTY2Vjd2N1RQaGR2eUM4cm54ODRkWjlQMVd0VFBMZ3YyUlVRS0xFWlJfRFZZbXZwR0tYb1lWZGxqNmFRcHprWFhjaG0zQmZDNEItUjVicG5qRnB3ZnkyUlJCWHItb1lLN2pqTG9uZy1ZZjdyVFM2aWRNWGUzemhDZFdXeDlNSktMRU9ZbUZzVkwtZGREdEc3S1paeUF2cUhoVW5wVFRFcnfSAd4BQVVfeXFMUC1CSTJaRjF0YzZBQW9SeFk4ZEJXMFEzTXF6Z3U3d2h5MDR0NXlRb2pFb0NQTjVPekdiRm1nT0E2NlY3djdUUGhkdnlDOHJueDg0ZFo5UDFXdFRQTGd2MlJVUUtMRVpSX0RWWW12cEdLWG9ZVmRsajZhUXB6a1hYY2htM0JmQzRCLVI1YnBuakZwd2Z5MlJSQlhyLW9ZSzdqakxvbmctWWY3clRTNmlkTVhlM3poQ2RXV3g5TUpLTEVPWW1Gc1ZMLWRkRHRHN0taWnlBdnFIaFVucFRURXJ3?oc=5"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Curefoods Raises Rs 125 Crore from BlackSoil to Expand Krispy Kreme Stores",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNkN0LTNFR2prcUJfcTNMR2UxdENRNlJtLWh1cllsRzJFZFVRSHBnd015M2hiMUxEVUFqbGNWa19ZQTdvdFVsZkdjRk1YeWJzTTFpZC13MGFfeGI3ZGZ0OXVtMVpiRzBFVE9wcko2LTR3Q1dXWk5ITjVKMFB1Q2p3Wk9PZGlraU81MzlqaUo5bnNFRDBCdzFHNV82clF2Ym8?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Curefoods Raises Rs 125 Crore from BlackSoil Capital to Expand Krispy Kreme Stores in India",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTkEwZTNLR0ttOHNTSWZ5dnlLVUdYTVNya0tZOGt3Vk1yX2dRc2d5OENhVXpwQVdFR2pRZkRidWJoNEF6NnEzcGZFMU5lMUd3b01XN3hqbXUyWS1RUzRBZHdGbGJUbVJzbHNwbFFXd0p4LV9tN3E4LVVNd0dEMEZOTWhUV2htT1FOLUpwRjFKS3BEMXhNV1B1SUZLWkw2eVhFOHRzR1MzaFZHU0dVb1V4eHFSMU1LNUhIelFkN1lGVlRfNWRwY21yUjN2bmI?oc=5"
    }
   ]
  },
@@ -482,6 +682,11 @@
     "source": "ET Entrepreneur",
     "title": "Navi raises $100 mn in Series B funding round led by Elevation Capital, Prosus",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNenBPX0hodU1kRk9SX1NXRXRNZXpyM1RaRTdIeVVZbnQ3b202Y3otcGlLRjM2SmU4M0FOTzh6b3VJVy0wN3FaQkZoVENmRnZFR1hxcjFXeGFlQUE1NDZQMU1CTVB3MVJIazBJT3FmaEpLb251UFpFZzhhbXluUFlYWEpIcEk4dXVYSmo3SEFqV25seGtPb2NuVS0tNnNDRTBIdVRwQk9MbmRkSjhYeDQ5aHp1bjlEMTh3c2JwSXc1Wi1ZXzYtNElvelM2Q0tlVjFFUkR1V0xBVUZwaElCUFROVG1Jb9IB6AFBVV95cUxQOVA2T19Tak94dDBuUlcxV0FpNWxVWmlFTGNsTlR0eDVIcThRT1JYeEpoX0Y2U29oZkxNMXc3YWxoQjdxeWJ6WjZXdmUyanVyRFdSMVBCOE1GM0xEcFNHTjdjTXdQSXQ1cWpzX3A5Y1RyRlBGYkd4OTJTSnhyVkdwNllMX1NITnRtTHBYZFc2a3ItcmtWREg4V1F6UEhlVDk2ZWU4YlVmZmtpT0lWSjZlTzV4aDdDbUp5b3E0MXA2OXdPQmFsenRtSXpxczExRWlpTDRYeDJrc2p6MnEzXzZTbFczZWFjWnpZ?oc=5"
+   },
+   {
+    "source": "TechStory",
+    "title": "Navi Raises Additional $100 Mn in Series B Round Led by Elevation Capital and Prosus",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWpnbzFXcEJlNGswcHFRRUpZZDhsZk5ndzZjYkd5UkV6dkVIYkJtNjFweDhZSkZmS3MwcGVEZHB1bjY4SVozNnVkWWJ1SlV3cU9LNjkwYWJkYi1oaVJrcl9sV2tZWlZWVlUyb3pieDhNX3lFaVJfWmROOFdtVjhsOElnVVc2UDRBWmNnOGctNVkwMFlxY015aFNOWDl0S3dBN2c3M3BORHo?oc=5"
    }
   ]
  },
@@ -507,6 +712,26 @@
     "source": "Indian Startup News",
     "title": "Shravin Bharti Mittal's Unbound closes $200 million Fund III to lead AI and fintech rounds in India, US",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN19BRE45QkRVQVlYSjlpSGJIR2d5djI1S1Bpa2hxSEYzcDkwQjNYZlhRQXFlU2RDS2ZCMENkUEltTW16d0gyQnMtM2lIOXBDcDZmcHlxV3Zfengxc29zbnFOT3R2Nkh2enA2bm5oR2EtcFNObzdyOS1Od3ZlTzNnQWkwc1VqeXg2RnBqUjdUWTd4ZS1RUk4wUDN1RFNUeEVRamVURmV5Z0JHc1k1aF9PMXFrbFRUY2VPMkpPbFVnR2gxZVJ3dFRtS3ByTGl4S1V6QlNuUUpIb3pLOWRm0gHcAUFVX3lxTE03X0FETjlCRFVBWVhKOWlIYkhHZ3l2MjVLUGlraHFIRjNwOTBCM1hmWFFBcWVTZENLZkIwQ2RQSW1NbXp3SDJCcy0zaUg5cENwNmZweXFXdl96eDFzb3NucU5PdHY2SHZ6cDZubmhHYS1wU05vN3I5LU53dmVPM2dBaTBzVWp5eDZGcGpSN1RZN3hlLVFSTjBQM3VEU1R4RVFqZVRGZXlnQkdzWTVoX08xcWtsVFRjZU8ySk9sVWdHaDFlUnd0VG1LcHJMaXhLVXpCU25RSkhveks5ZGY?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "mehtahitech|undisclosed|2026-12-08",
+  "date": "2026-12-08T10:59:57+05:30",
+  "company": "Mehta Hitech",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 5.13,
+  "amount_text": "₹45.18 cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Mehta Hitech raises ₹45.18 cr from anchor investors before IPO",
+  "coverage": [
+   {
+    "source": "Inshorts",
+    "title": "Mehta Hitech raises ₹45.18 cr from anchor investors before IPO",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNanNCN2FudWp6c2VpR3FBcndrajRsRTJNbGlEd194b1pHWlhPVzQ3UDV1QTBpckZsTEczWE1Yc1BwY1NRYVdqMW5ienp0SzlaeXU2X0NJY3NVMFpPWGl5bk92WmtpdmtCYUhOLU1abFY5cjhsbFF4Y3U1dEFjbnM4QnMzQkJQaE5BRUhIMER4RXhlMGI5Y0FsT3g4X1EwSFV5bkVMTWRidw?oc=5"
    }
   ]
  },
@@ -617,6 +842,11 @@
     "source": "ET Entrepreneur",
     "title": "ARKLE Energy raises ₹20 crore in seed funding round led by Nikhil Kamath’s Gruhas, pi Ventures",
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVWZkejV4dWRsenlhRGZ1UTBicG1kSUszRHR1dDRLS3d3VzdVV25GTHVtbk42S2dWVi1lengwaVo0Q05weGh0ejE5Ri1PWVV3NXhja3lQUGQ0R1FxMTZUNms4TWhuTVNRd3plWW5xQXdzcE1scktUZEdYN2hQdllVb3dydXY5a2txUVVKWUQ3c0E4bEUtczZXakVndnFWVXdkZWZpYlBCR3ZrZVVFeWdSS2dlc0VIOHdDSThCMWRuLU5LSU4ybXFzYjJVdTFZZHgtRXo5YTRxeUswMFJLZGxBX01Obks1QkZmTW5YX0pjNFd1R2UxQWtB0gH7AUFVX3lxTFB4RTVYaV9jRTc0ZDluSmszRmtQcFVwbmNZNGdnMFdMcC1qSzVtQk92RTFpVm5zblBydFFITktKUHRqVHBMTEYyVVQ0SGtSVXhna05ZRHlOc2F5WXBNQ0tqdnhTOURZaXFCU01WUFdNS2xyeWNzTTZ2N1BDNEUwZ3FoZzUtQlV1ck1Ca2Q2Y25JZlcyRVllVlZtRjN2WVR2UlFaZWVDbjJCeTFudmt6RjljMGUzb1FrU19KUVBCNG1PSGxsSGNDVnFUVF9QLW5IeDF3dF9MY0xpRDJXNzNFcjZpcGRDRlpSQkp3ZWF6WFg2TXMwVmt0MzN0ZmdV?oc=5"
+   },
+   {
+    "source": "Mercomindia.com",
+    "title": "Battery Startup ARKLE Energy Raises ₹200 Million in Seed Funding",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFY4UVowY0prNVhIYjR0QU5FQjBBQ2t1SU9QdzV5RlU4U3FXcHVwNGFlc01CaWpQYVl0a0tEVFNlSWI1VzdtOWlGTU84Z0djY2Z5M3ZWTkhGQ1NPcHg4dmlEWG5nT3VOdHpBc2tKZVZkeTE1R18yREdvWUFSS3laMHZoN0pqTWdJUkpmOFg0azRWX1ZlTk54NHZFWncxdEVuWWc?oc=5"
    }
   ]
  },

@@ -1,7 +1,7 @@
 {
  "parser_version": 2,
- "last_sync": "2026-12-09T16:59:06.935422+05:30",
- "new_deals": 7,
+ "last_sync": "2026-12-10T08:37:13.640126+05:30",
+ "new_deals": 8,
  "week": {
   "deals": 17,
   "raised_usd_m": 208.81,
@@ -38,7 +38,7 @@
    "name": "Google News · raises",
    "kind": "news",
    "ok": true,
-   "items": 50,
+   "items": 47,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
    "name": "Google News · led by",
    "kind": "news",
    "ok": true,
-   "items": 48,
+   "items": 47,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
    "name": "Google News · M&A",
    "kind": "news",
    "ok": true,
-   "items": 30,
+   "items": 28,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "name": "Google News · IPO",
    "kind": "news",
    "ok": true,
-   "items": 57,
+   "items": 59,
    "error": null
   },
   {
@@ -77,17 +77,17 @@
    "id": "tvsweekly",
    "name": "tvsweekly",
    "kind": "newsletter",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 20,
+   "error": null
   },
   {
    "id": "sebi",
    "name": "SEBI draft offer documents",
    "kind": "filing",
-   "ok": true,
-   "items": 8,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 404: 404"
   }
  ],
  "inr_per_usd": 88.0
