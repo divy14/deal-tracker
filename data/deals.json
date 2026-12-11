@@ -1,5 +1,192 @@
 [
  {
+  "id": "flockenergytoexpandpresence|acquisition|2026-12-11",
+  "date": "2026-12-11T19:41:50+05:30",
+  "company": "Flock Energy to expand India presence",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Octopus Energy",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Octopus Energy",
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "Octopus Energy acquires majority stake in Flock Energy to expand India presence",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Octopus Energy acquires majority stake in Flock Energy to expand India presence",
+    "link": "https://entrackr.com/snippets/octopus-energy-acquires-majority-stake-in-flock-energy-to-expand-india-presence-12900108"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "Octopus Energy acquires majority stake in Flock Energy to expand India presence",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWmNoUmk1dkVLdHNkNWhybkhUcngyeC1XN184ajNIeWJkRkROLURIcHBnRFVVQ1ltVVpUbUF2Ukk1SWJoOFc0S0hVRmtOLVFpS3RjT3ZXaUlscUlQZWp2b1hpX1FkOV85X1U0WDJicFpOQTEyanhUc09WWmVuelFsb3U5SVVadE1ZeTZPeWkybS1ma1hvY0d4b18wcG50QXcyYWR2N2k2M0w0VkpTQVNtazlmdnd4bG44b2pDQWRvTmh4OVdHMFlRWTVjdlFmc2ZPeXVpdVNmSUgwT0ZHSkdDZXZNMWlvNlB1SW02M0pLTmhvVXA2WFNSQi1heHpOd0JCdGc?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "qpiai|undisclosed|2026-12-11",
+  "date": "2026-12-11T14:50:21+05:30",
+  "company": "QpiAI",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 5.68,
+  "amount_text": "Rs 50 Cr",
+  "lead": "Pennives Venture",
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Exclusive: QpiAI raises Rs 50 Cr from Pennives and other investors",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Exclusive: QpiAI raises Rs 50 Cr from Pennives and other investors",
+    "link": "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843"
+   }
+  ]
+ },
+ {
+  "id": "grokalph2cnt|seed|2026-12-11",
+  "date": "2026-12-11T14:20:01+05:30",
+  "company": "GroKalp H2CNT",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 0.72,
+  "amount_text": "₹6.3 Crore",
+  "lead": "YourNest",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "GroKalp H2CNT Raises ₹6.3 Crore in Seed Funding Led by YourNest",
+  "coverage": [
+   {
+    "source": "CIOL",
+    "title": "GroKalp H2CNT Raises ₹6.3 Crore in Seed Funding Led by YourNest",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWnBwWUZzSC1LNldhZGVHbDBBTkxEdVdlNHJwTFFaLWJvQ3VKa3J1S0d4RWhUQVdLb185ZmNPTHYya29VRjJwQm5pR04wVjNmTk5HVVgyYjJ3Sk5vM01TNTVrdkhIMzd0amVNSDVJZ2JnNHlnZ1FNbFlXRzBnNjR6U0pWMFJ2ZWFFSGFLaWNBZk9aRHRfSDVmbjB1ZXduWE1BMGNMYWJZT2tpOE1oYUg4ZV8zNXRxZG5G0gG4AUFVX3lxTE5acHBZRnNILUs2V2FkZUdsMEFOTER1V2U0cnBMUVotYm9DdUprcnVLR3hFaFRBV0tvXzlmY09MdjJrb1VGMnBCbmlHTjBWM2ZOTkdVWDJiMndKTm8zTVM1NWt2SEgzN3RqZU1INUlnYmc0eWdnUU1sWVdHMGc2NHpTSlYwUnZlYUVIYUtpY0FmT1pEdF9INWZuMHVld25YTUEwY0xhYllPa2k4TWhhSDhlXzM1dHFkbkY?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "sharktankfeaturedthehealthybinge|undisclosed|2026-12-11",
+  "date": "2026-12-11T12:10:03+05:30",
+  "company": "Shark Tank India-featured The Healthy Binge",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 0.85,
+  "amount_text": "Rs 7.5 crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Shark Tank India-featured The Healthy Binge bags Rs 7.5 crore from family office Avacado LLC",
+  "coverage": [
+   {
+    "source": "Indian Startup News",
+    "title": "Shark Tank India-featured The Healthy Binge bags Rs 7.5 crore from family office Avacado LLC",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX3U5VktlRG9fc2ZwTU9WV0Q5YVhsN3FpcWJjUWk1NkFnbHVtYzh6ajJBQ1cxVDB6dElDXzZDd3BYVE55blduWENpWXlpY0lUd1J5b1ozZ0EtYjA3aWI5OU5ILS10MDJKT3YwcXV1dFgxNHdaQnpVTlJRYTE2V3J2b1cyU21rdndmaTRxMFc4cHNXWnhsQnAzWlhINV83MzlkRzFfVnRqMFJsUGNkbG1MZ0pPZ2RJanhZakhNNkRVTHZRd21ZTXNsMDVqbHlyb0lMQXQtMNIB1AFBVV95cUxPX3U5VktlRG9fc2ZwTU9WV0Q5YVhsN3FpcWJjUWk1NkFnbHVtYzh6ajJBQ1cxVDB6dElDXzZDd3BYVE55blduWENpWXlpY0lUd1J5b1ozZ0EtYjA3aWI5OU5ILS10MDJKT3YwcXV1dFgxNHdaQnpVTlJRYTE2V3J2b1cyU21rdndmaTRxMFc4cHNXWnhsQnAzWlhINV83MzlkRzFfVnRqMFJsUGNkbG1MZ0pPZ2RJanhZakhNNkRVTHZRd21ZTXNsMDVqbHlyb0lMQXQtMA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "upswingstakes|acquisition|2026-12-11",
+  "date": "2026-12-11T11:45:58+05:30",
+  "company": "Upswing Stakes",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "UPL Revises Restructuring Plan",
+  "amount_usd_m": 150.0,
+  "amount_text": "$150 Million",
+  "lead": "UPL Revises Restructuring Plan",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "UPL Revises Restructuring Plan, to Acquire Upswing Stakes for 7.91% Equity and $150 Million",
+  "coverage": [
+   {
+    "source": "Global Agriculture",
+    "title": "UPL Revises Restructuring Plan, to Acquire Upswing Stakes for 7.91% Equity and $150 Million",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYnFpMGJSMEtWdlFPQkZpZG5qYjEyMU40Zjg4ZGVOeFZ3MzdXRC15LWhlXzRjbnVkNnhHalVlVEs0bVF6WUhfYnJxSVk0aFM3b0ktUkdRQnB3TnE0YUJSaWMyb2VoY0N1WndHdUlQSVNydGV4TnRuRjVpUGVOSjdWNUVxem5vaWlWWkZtOE5BUlFISUxzdTI1VEdnOExQWHc4Q0cyaEpldl96dVFadkswQWhUZ0xoQkVNZU9KbHpTYkEtOFI3cFFLRC1Od2N0cnFlc3o3SnNwVQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "zfunds|seriesa|2026-12-11",
+  "date": "2026-12-11T11:14:33+05:30",
+  "company": "ZFunds",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 5.68,
+  "amount_text": "₹50 Cr",
+  "lead": "Elevation Capital",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Wealthtech Startup ZFunds Raises ₹50 Cr To Scale AI Tools, Add Insurance",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Wealthtech Startup ZFunds Raises ₹50 Cr To Scale AI Tools, Add Insurance",
+    "link": "https://inc42.com/buzz/wealthtech-startup-zfunds-raises-%e2%82%b950-cr-to-scale-ai-tools-add-insurance/"
+   },
+   {
+    "source": "YourStory",
+    "title": "ZFunds raises Rs 50 Cr led by Elevation Capital",
+    "link": "https://yourstory.com/2026/12/zfunds-raises-rs-50-crore-led-by-elevation-capital"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "ZFunds Raises Rs 50 Crore in Series A Round Led by Elevation Capital",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1p5ZG5zd3JaanNhcVFqZ2JEN1B5eDJJeXF4V2p4RmR5MWpFWHJJNFhIcEI4cm9FRFdONDl0ZGtkX2ZSUV9WelZiVWlTVHFyOWFTWk5KWU1ETndQN1Jpd2V3V0c2OFNsUmZmYXF3bjUtT3hlakVpVjh5bWFXaGoxRzZETVRoc3NfNkk0MnFZVy1kM3kyWEl1VlE2SXhxQk40NnlBUWR6UnVicTlLQkE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "tbx|seriesc|2026-12-11",
+  "date": "2026-12-11T10:57:05+05:30",
+  "company": "TBX",
+  "type": "Funding",
+  "round": "Series C",
+  "amount_usd_m": 30.0,
+  "amount_text": "$30 Mn",
+  "lead": "Unbound",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "TBX (formerly TransBnk) raises $30 Mn in Series C round",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "TBX (formerly TransBnk) raises $30 Mn in Series C round",
+    "link": "https://entrackr.com/news/tbx-formerly-transbnk-raises-30-mn-in-series-c-round-12897855"
+   },
+   {
+    "source": "Inc42",
+    "title": "Banking Infrastructure Startup TBX Raises $30 Mn To Expand Into Middle East, US",
+    "link": "https://inc42.com/buzz/banking-infrastructure-startup-tbx-raises-30-mn-to-expand-into-middle-east-us/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Fintech startup TBX raises $30M in Series C round led by Unbound",
+    "link": "https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "TBX Raises $30 Million in Series C Funding Round Led by Unbound",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON29BZi1jNjhOVEpQWGlpTGZ2MmxQUThIc2J5bnpEMS1XOTJSZ2UtRWZiaFpXcEtxVUUzMFhlVlYyLVQ0NW1uV0RGY1E4ZnZYYTJyRWxfbWhaWnVjeWRaQkZHVGFZS3Y0VV9lc1VOS09vNzhsUUx2bFdQS1pEQV90UmpIWFotdGdocjRKUEhOejFabHVfaVZ2TTNFaG5oZnQwWHBLQjB3?oc=5"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "Fintech startup TBX raises $30M in Series C round led by Unbound",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVFROSHlvWjRzckJfTjQ1eHQ0NUpyeWNxeUJ6THc3VTViOUFwSkhkd0JaaUFTRWpQMWp3bHp3QU1kelB4Y0tsQ2RJeTdLRHRKYWtibEw1X2JDR2tTMElYeV9uUkp6dHpzck5mQXBObHgyaWFCSGlvNmIzX01QS1FTNUFLNDZJOENKakNPNzFMd2VQN3hmejkyOA?oc=5"
+   },
+   {
+    "source": "Moneycontrol.com",
+    "title": "TBX raises $30 million in Series C round led by Unbound",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkZYWVNkSnE4WnZsdU1RNGdOa21OWHZvTTF1ZnRQODkwVWxtc216SHg2UmpVWXpYaG95S1VqZ2w5R1BIS1FieEVER3ljX1pZSmFFd0pkTGM3ZTFtaW04dmtoX2p3aXlibnFLUDl5NGdOSHZPNXVRSVpZenRlUm1YWFhfS0tYSFJxRDF2ZTQtVmhMQ0pKZXphUU9rRWxvS0hLcF9FWEkxLW4yOWc1QjVsa00xSXlmMW52dVdv?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Corporate banking infrastructure startup TBX raises $30 million to expand into Middle East, US",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb3k0TkxqTjlKWHJzV3dGMXBTdDNGQU5EZnpIdFA2X3B5OGtkdnhoWnA4ZU1HakVhNWFFbGZLdDNKX0ZJT1BQQzE2OXFlcE9FeVRyWWxqSnB1YjRVTU1mUnh6YkQ1WENDMzdtMXZxeDJpWXhLQ19KWHcwNlVKc1EzTHdtMXBVeFNFN0hJYjdYN2Z0ZFRjNmtDYmRRUzY1VUMyUXBGbmZ5WURDZnNwcVlwdmZBN2pvMU1BQXoxQ1VCN1ZpWk43d3BGVlNYVFFHNXQxMVQ0UTdn0gHWAUFVX3lxTE9veTROTGpOOUpYcnNXd0YxcFN0M0ZBTkRmekh0UDZfcHk4a2R2eGhacDhlTUdqRWE1YUVsZkt0M0pfRklPUFBDMTY5cWVwT0V5VHJZbGpKcHViNFVNTWZSeHpiRDVYQ0MzN20xdnF4MmlZeEtDX0pYdzA2VUpzUTNMd20xcFV4U0U3SEliN1g3ZnRkVGM2a0NiZFFTNjVVQzJRcEZuZnlZRENmc3BxWXB2ZkE3am8xTUFBejFDVUI3VmlaTjd3cEZWU1hUUUc1dDExVDRRN2c?oc=5"
+   }
+  ]
+ },
+ {
   "id": "ipoboundatomberg|undisclosed|2026-12-10",
   "date": "2026-12-10T22:55:14+05:30",
   "company": "IPO-Bound Atomberg",
@@ -16,6 +203,11 @@
     "source": "Inc42",
     "title": "IPO-Bound Atomberg Nets ₹596 Cr From Anchor Investors",
     "link": "https://inc42.com/buzz/ipo-bound-atomberg-nets-%e2%82%b9596-cr-from-anchor-investors/"
+   },
+   {
+    "source": "Inc42",
+    "title": "IPO-Bound Atomberg Nets ₹596 Cr From Anchor Investors",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNk9mSzdhT29jeWdqaXVxSHFXX1JkM2NCSnFVZy02VXJZbVA4NlphR2tZQnZqQS1LY012Z3FpaHREbUhyVnM4NnJzVUE4OXJjdUVrbU81RExNVEdhNlY5WjdIMEI4NlYyS0tKaFNMa25adEROWmhuYXdWYm1pazVsZE9iWWRWMzhjb3JzWmRB?oc=5"
    }
   ]
  },
@@ -36,6 +228,11 @@
     "source": "Entrackr",
     "title": "Atomberg raises Rs 596 Cr from anchor investors ahead of IPO",
     "link": "https://entrackr.com/news/atomberg-raises-rs-596-cr-from-anchor-investors-ahead-of-ipo-12896916"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Loss-making but growing fast: Atomberg mops up Rs 596 crore from 53 anchor investors",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS3RUNUdLa01vM3NoZEhPdnZNNHkwbEQweDJ2X2ZXbnFxaV8tMmhEWFRlOFg0Smt0RzJiUU5jZVNlTXRoSFp5N0dmMVlzSHNKRUt3c2N6X0ZWMUVzWlZFSDVUMHlSbjQtZEZLVlVXYWFvNVdZazhqSE80d1VQRW5XLXhCRHVJVXQwOFpZRUM2dEpDOW5FS05CWWc2QUR0VzRxS0J6LXlRUi1QaEh0MjVubkdlZTlXLWU0TGExTUhZdHEzRjRjbnfSAcYBQVVfeXFMT0t0VDVHS2tNbzNzaGRIT3Z2TTR5MGxEMHgydl9mV25xcWlfLTJoRFhUZThYNEprdEcyYlFOY2VTZU10aEhaeTdHZjFZc0hzSkVLd3Njel9GVjFFc1pWRUg1VDB5Um40LWRGS1ZVV2FhbzVXWWs4akhPNHdVUEVuVy14QkR1SVV0MDhaWUVDNnRKQzluRUtOQllnNkFEdFc0cUtCei15UVItUGhIdDI1bm5HZWU5Vy1lNExhMU1IWXRxM0Y0Y253?oc=5"
    }
   ]
  },
@@ -81,6 +278,16 @@
     "source": "Inc42",
     "title": "Frido Raises ₹250 Cr To Expand Product Portfolio, Retail Footprint",
     "link": "https://inc42.com/buzz/frido-raises-%e2%82%b9250-cr-to-expand-product-portfolio-retail-footprint/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Consumer health brand Frido raises Rs 250 Cr from Claypond Capital, OrbiMed",
+    "link": "https://yourstory.com/2026/12/consumer-health-brand-frido-raises-rs-250-crore-claypond-capital-orbimed"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Consumer Health Startup Frido Raises $26.9 Mn to Expand Manufacturing and Retail Presence",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHVwVTA1dzFDUHI5MGpZZEpVTEhfUS1hd2hacktoUTNVaUY2dlFkRm80MHBwQVFMZ3lWTXlvZUQzLTNrVGxfNzlFTENFZExWOTJSdFN4OWVfMjl0YThrMGxkeXgwNU9pcWVYRFFDTU1PTTBzc09SRGNmc0NFVlZaREdEekxRQzV4OTBPZVhMYUdwdmJCa0lsV21OeTdFZVlMLXVnZ2tDcDczalNTQ0FkYnE4eks2R3JPUjJnVFNZWXZ1bm8?oc=5"
    }
   ]
  },
@@ -332,6 +539,11 @@
     "source": "MLQ.ai",
     "title": "Oolka raises $45 million led by Bessemer for its AI personal finance agent",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN19qQUwyeTU1NlVzaHgyNEhEbUhPckR6WVZYbGZPazZQQ3FRek1sYlNJei0yb1h1WUFsTGhYNjNJWnhuWk9oZG5TVFExVmVkR3R4RDY4cjZvUGZSTDczaUxsQVRqbVZYanozOGNVZzUtdjFmQnNUeEZNN2N5MTZraHAzSWZnVmlrMjY5OFJaeWZiYWRqSGVZRFFB?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Oolka raises $45 Mn in Series B round led by Bessemer",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYURjSWtsa1NxYTVqeEc0TGpfa1h0Rk80dVE1LTFVbm52TndwUTRMWG5SUkM1ci13eFZjemxGVllZNldpUzlrMldMSEFMRkJXdjBQQTZfS1FPcWFKdTk3VzduYTBub1VrMWRPOHZGb0JhSjVRYUhmZzAyR2wxZTNZa0t3VmJwSHZtTWRleHN2X2nSAZABQVVfeXFMTmFEY0lrbGtTcWE1anhHNExqX2tYdEZPNHVRNS0xVW5udk53cFE0TFhuUlJDNXItd3hWY3psRlZZWTZXaVM5azJXTEhBTEZCV3YwUEE2X0tRT3FhSnU5N1c3bmEwbm9VazFkTzh2Rm9CYUo1UWFIZmcwMkdsMWUzWWtLd1ZicEh2bU1kZXhzdl9p?oc=5"
    }
   ]
  },
@@ -532,6 +744,11 @@
     "source": "ETCFO.com",
     "title": "InCred Holdings raises Rs 445 cr from anchor investors ahead of IPO",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnBnbUdDR2pwdTlDakVwUFNic0tyVEpnWnpqOXJ4QXpjdHg5SEpLUWt4MUNYTm84ZEY5aVRNcWRZc2xLdXJKNTU4cE8wR0VIXzR2SFNFMVExdDFfS0xSNTl5cXJZbjBSOUl5Z1JWLXdaTDhmSUNMYTlfVmZnWkZZWHVnT0lDNkJNN3Y2RmI5cFh2U211cjZXRDY4Q0RvTllJRE5ldG15VXVHbWxwSGtiejZlZTFPS3A5dFNWd1NVSlNYM09TempOMXM5WmtYNUhHRHRpRGZ2cVfSAd4BQVVfeXFMT1I2UXlPZHVfNnVlVERzMUdfRzdNY2lHVmJSQkxCa3JXWW9SbGN3S1c3aVZpWlU4OFI0TnZZR2JBUnQ1MnREbGpEUE5meWdSdGJoQWRHYTVPNjFXYUJvSm51azZDcjlhT0lxOE5YSnI1czE4M2pKY0hxLXR3ZmhWYlk2Mm9HdVZDOWFmYTVaNVpPT1pKUjZuX2pkSUZGcTZudkw4T1FGUldFajI5bjMteE5HTko4ZEQ2VkJqcFkxTkFXcDhTRzZKakJiYjZyR2pIcFItTTBTX2ZPVlMzY0Zn?oc=5"
+   },
+   {
+    "source": "ETCFO.com",
+    "title": "InCred Holdings raises Rs 445 cr from anchor investors ahead of IPO",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUjZReU9kdV82dWVURHMxR19HN01jaUdWYlJCTEJrcldZb1JsY3dLVzdpVmlaVTg4UjROdllHYkFSdDUydERsakRQTmZ5Z1J0YmhBZEdhNU82MVdhQm9KbnVrNkNyOWFPSXE4TlhKcjVzMTgzakpjSHEtdHdmaFZiWTYyb0d1VkM5YWZhNVo1Wk9PWkpSNm5famRJRkZxNm52TDhPUUZSV0VqMjluMy14TkdOSjhkRDZWQmpwWTFOQVdwOFNHNkpqQmJiNnJHakhwUi1NMFNfZk9WUzNjRmfSAd4BQVVfeXFMT1I2UXlPZHVfNnVlVERzMUdfRzdNY2lHVmJSQkxCa3JXWW9SbGN3S1c3aVZpWlU4OFI0TnZZR2JBUnQ1MnREbGpEUE5meWdSdGJoQWRHYTVPNjFXYUJvSm51azZDcjlhT0lxOE5YSnI1czE4M2pKY0hxLXR3ZmhWYlk2Mm9HdVZDOWFmYTVaNVpPT1pKUjZuX2pkSUZGcTZudkw4T1FGUldFajI5bjMteE5HTko4ZEQ2VkJqcFkxTkFXcDhTRzZKakJiYjZyR2pIcFItTTBTX2ZPVlMzY0Zn?oc=5"
    }
   ]
  },
@@ -663,6 +880,11 @@
     "source": "D2c Insider Pulse",
     "title": "Basil Raises ₹60 Crore in Series A Funding Led by Vertex Ventures to Expand Kids’ Lifestyle Portfolio",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORk5PSm10Z1BhRkFWN212R2hKTUdBZkk1NHBDVl9saVZCdjJKX3YxM2NnbjdkNmY5aEVYTlRySVg1d2MzekgzR2JWQlhZVDRGMk1LRGk5cUktcTlYUTVYbFBpbHYtTXUyNzUyTDhVejBHUE1rbWVqWkVDNXcwbmV4NlB1Vk5lM1E3OVRlUGc5c2NLZXVkeDQzbHNGQ0taeDE1akxHRGZJMnZoV18xcVNoYWlpbkVrU2wyZHhlVzJLaFNMWkRSZkJGNUd1M3hDVHFsaXFsUg?oc=5"
+   },
+   {
+    "source": "Retail News Asia",
+    "title": "Basil Secures Rs 60 Crore To Expand Children’s Retail Lines",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbU5mLW1EeEdHcGhrWVQyb19kWlliVjczTko2YU1XX2MtSVFsRFpTRUxlTVlvamhqSGxLZVgwN2doS1ZpdDJGcVFYdmc1RGJhUF94dGE0bktuTEtRNXZvYTdBdVY2cXlwOVgtNlhBd0NiSDMxZUZGcnZxeWxzWjJVMWEtLVhRRkJPSVE?oc=5"
    }
   ]
  },
@@ -1048,6 +1270,11 @@
     "source": "MediaNama",
     "title": "Navi nets $100 mn from Elevation Capital, Prosus in Series B round",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdUpxWmR5Q0Nfd2MyWFNLWGg5RGpMSHA3MEozZ3QydTNzNUpCYU1YdmNUZjZRVTdPUWRCSF9nQks0NHY3VXZtSXhNbDJCd1J0eEFGb3dsSmoyQnNLQkUxdGZ4dWtaTHZpeGVNOHhDNG5LS0N1SVR2VmtmYktGU05tTDZ2WHJQcWQyLWlQQmpST3RhenVvNjZ0NkJ5bko?oc=5"
+   },
+   {
+    "source": "Inshorts",
+    "title": "Sachin Bansal-led Navi raises ₹926.3 cr amid potential IPO plans",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWjhZN3QyTHM4ZXZkOXFXcTB0Y05CN1hDS0wxbDVUQUZrZVNRbTRNSWFLNGpuUjBFNzVMS296RDh5VC1WUi1DejVia3R2dkRuN0dHT3ZZS0JTY2ZFd09TZWhBQ2hySUZLTE1RLVI1aE1iVGtudXZuTmtDSmRoRDgzUnc2YTZyNmNzX2ZPa3hVVS1QeHFtSTZTNXVtMTBJUE1pMVRpZXdoZTc1aDQ?oc=5"
    }
   ]
  },

@@ -1,7 +1,7 @@
 {
  "parser_version": 2,
- "last_sync": "2026-12-11T01:14:11.083837+05:30",
- "new_deals": 12,
+ "last_sync": "2026-12-11T20:41:24.430144+05:30",
+ "new_deals": 7,
  "week": {
   "deals": 17,
   "raised_usd_m": 208.81,
@@ -37,16 +37,16 @@
    "id": "gn-raises",
    "name": "Google News · raises",
    "kind": "news",
-   "ok": true,
-   "items": 52,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gn-ledby",
    "name": "Google News · led by",
    "kind": "news",
    "ok": true,
-   "items": 46,
+   "items": 50,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "name": "Google News · IPO",
    "kind": "news",
    "ok": true,
-   "items": 52,
+   "items": 53,
    "error": null
   },
   {

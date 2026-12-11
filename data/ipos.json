@@ -154,6 +154,35 @@
   ]
  },
  {
+  "id": "navi",
+  "company": "Navi",
+  "stage": "DRHP filed",
+  "size_text": "Rs 3,000 Cr",
+  "updated": "2026-12-11T11:25:00+05:30",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Navi files DRHP for Rs 3,000 Cr IPO; to infuse Rs 1,200 Cr into lending arm",
+    "link": "https://entrackr.com/news/navi-files-drhp-for-rs-3000-cr-ipo-to-infuse-rs-1200-cr-into-lending-arm-12897996"
+   },
+   {
+    "source": "Inc42",
+    "title": "Sachin Bansal’s Navi Files DRHP For ₹3,000 Cr IPO",
+    "link": "https://inc42.com/buzz/sachin-bansals-navi-files-drhp-for-%e2%82%b93000-cr-ipo/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Sachin Bansal's Navi files DRHP for Rs 3,000 Cr IPO",
+    "link": "https://yourstory.com/2026/12/sachin-bansals-navi-files-drhp-for-rs-3000-cr-ipo"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Navi’s files IPO papers; Oyo, Atomberg IPOs open",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd0t2SWFjdnNHNExOR0hUcm5lemFzcENBVHRLVjg4dGFqR0ZwcGxJZUE3UG93TzBydkZ0M0ZsZkU5NEZkN0t4SEJvd1hOWWpENkdRYTdGVUJ5TzVIdjFCRGlVNGc1MFA0Z20tWTNWMVpiYXNqcHhpdTlTdURyTGFEVTdFQ2tTRWpDb2dCUGFmaVFSUkNSZkRIY0hpV1BLYWVoNkZxbnVVanFRWTVSc3FmTTJtSnRsT2lNWF9DcGlZSXVzOGhXYnfSAcsBQVVfeXFMT29FeTdETE04ZFFjNC1SV0FkWVZqZ3MyeVpna1lTZWhhSGQxam4xMnlWYll1b0Fsai05WE1lWmpJTTZzcE5MQ250cnZiRDg4cnA3cDBVVU5yRHY4Z0xqZjM3bVAxMzEyM093Qm9xeGlLNEpGdFh3M3BhUlo2NjNOOGtiODVHSVpVQkhwRTRaLWF0ZGhLN3RWWFg3d2M4THNBUkVWLXFYanU4NDM4M0Z0N1BTcXhRcGJiSDdkZ1U5T2JNWlpLS3h0WnRhMDA?oc=5"
+   }
+  ]
+ },
+ {
   "id": "svatantramicrofin",
   "company": "Svatantra Microfin",
   "stage": "SEBI nod",
@@ -278,6 +307,11 @@
     "source": "ETCFO.com",
     "title": "Table Space gets Sebi's nod to launch IPO",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHc2cTJ1N3lJbUJMTDFWWFU5ZUt3M2prZFZJS1pyeC1CRE8tb2Ytb2lNRzAxNTNWc2hTUUdxLUxvdDVwcVB3aFNsVmJHVTlqMGNNbnlfTlNUclRMUEpyay1ybmp1ZEpzVXRCNlVWSVctWHNjZm81S0J4cWlucXZJclNKMXJlYVFUWXZXRllCa1dvaXRCdHU1ZUtpYl9ULVctYkkyVVlldnM1NXBfYmxpSDRtcVdMTXdxLVHSAboBQVVfeXFMUER3NnEydTd5SW1CTEwxVlhVOWVLdzNqa2RWSUtacngtQkRPLW9mLW9pTUcwMTUzVnNoU1FHcS1Mb3Q1cHFQd2hTbFZiR1U5ajBjTW55X05TVHJUTFBKcmstcm5qdWRKc1V0QjZVVklXLVhzY2ZvNUtCeHFpbnF2SXJTSjFyZWFRVFl2V0ZZQmtXb2l0QnR1NWVLaWJfVC1XLWJJMlVZZXZzNTVwX2JsaUg0bXFXTE13cS1R?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Table Space gets SEBI nod for Rs 800 Cr fresh issue",
+    "link": "https://entrackr.com/news/table-space-gets-sebi-nod-for-rs-800-cr-fresh-issue-12900154"
    }
   ]
  },
@@ -367,40 +401,6 @@
     "source": "IPO Watch",
     "title": "Italian Edibles IPO Date, Price Band, Issue Size",
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YUUNHNThwQ3cyM0JhRDlhbUQyRmJQaW5yeHJqN2xod0xtcWJCRnYxY3ZMTlh5YlF0Q21DME92LXhlT1liUElBeFc1ZEd4andERURmQ1dfZXl0bVhK?oc=5"
-   }
-  ]
- },
- {
-  "id": "travelstack",
-  "company": "Travelstack Tech",
-  "stage": "Open",
-  "size_text": null,
-  "updated": "2026-11-28T10:36:26+05:30",
-  "coverage": [
-   {
-    "source": "IPO Watch",
-    "title": "Travelstack Tech IPO Date, Price Band, Issue Size",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBISHlDN1k4ak10ZlAtZFdJQTJFTVFqWXd4clNod3hnbDZSY24tZVp2RWIzR2pEUmZRYkZPQ2pWbUdrTnBtbXhvQW11UTE0Nnk2N1dXZHFYczFHVHM0OGc?oc=5"
-   },
-   {
-    "source": "Inc42",
-    "title": "[Update] Travelstack IPO Subscribed 15% On Day 1",
-    "link": "https://inc42.com/buzz/travelstack-ipo-subscribed-15-on-day-1-till-now/"
-   },
-   {
-    "source": "Inc42",
-    "title": "[Update] Travelstack IPO Subscribed 15% On Day 1",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rbXgxWlBEeDlCZU5SZ1hfRkJ2Ni1hTEZNbEFJb2lVY0dsWHZzU19kaVczbnozVmhCNm1RcGlSeTRZOWdseFlOX1FDaWppRW0zclBRNExtb0puTUpBZTBNY2tHazJaeGo3WEdwRUFrSmVjUjh6TkJmeGM1Zw?oc=5"
-   },
-   {
-    "source": "Inc42",
-    "title": "[Update] Travelstack IPO Subscribed 26% On Day 2, QIBs Lead Demand",
-    "link": "https://inc42.com/buzz/travelstack-ipo-subscribed-17-so-far-on-day-2-qibs-lead-demand/"
-   },
-   {
-    "source": "Inc42",
-    "title": "Travelstack IPO: Issue Subscribed 65% On Day 3 So Far",
-    "link": "https://inc42.com/buzz/travelstack-ipo-issue-subscribed-65-on-day-3-so-far/"
    }
   ]
  },
@@ -549,6 +549,11 @@
     "source": "Inc42",
     "title": "[Update] InCred IPO Subscribed 69% On Day 2, QIBs Lead Demand",
     "link": "https://inc42.com/buzz/incred-ipo-subscribed-67-on-day-2-till-now-qibs-lead-demand/"
+   },
+   {
+    "source": "Inc42",
+    "title": "InCred IPO Subscribed 1.12X On Final Day So Far, QIBs Lead Demand",
+    "link": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/"
    }
   ]
  },
@@ -669,6 +674,11 @@
     "source": "Inc42",
     "title": "[Update] Fibe IPO: Issue Subscribed 31% On Day 1, QIB Quota Oversubscribed",
     "link": "https://inc42.com/buzz/fibe-ipo-issue-subscribed-13-on-day-1-so-far/"
+   },
+   {
+    "source": "Inc42",
+    "title": "[Update] Fibe IPO Subscribed 38% On Day 2, Receives Muted Retail Demand",
+    "link": "https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/"
    }
   ]
  },
@@ -726,6 +736,11 @@
     "source": "Business Outreach Magazine",
     "title": "OYO IPO 2026: Price Band, Dates, Valuation and Key Details",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PdlN2NjVDMEVkZFBtSWY5S1ZqN1NFNzNUVElBTHo5R1MwZ2N1RmVWQ1lSWUd6cEhjbDk3aktFSTVyTDU3TkhqT012aGh3ampOU01JZmVITWV6cGNKbjRhbTRyalBXUUZnM0FNYlZMMA?oc=5"
+   },
+   {
+    "source": "YourStory",
+    "title": "Oyo IPO subscribed 40% on day one of bidding",
+    "link": "https://yourstory.com/2026/12/oyo-ipo-subscribed-40-on-day-one-of-bidding"
    }
   ]
  },
@@ -774,6 +789,11 @@
     "source": "Inshorts",
     "title": "Atomberg IPO opens Dec 11 to raise ₹1,329 crore",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPem10cXAxRDY5bk1kMFdCbng3cE5IUUZ4Mm45ekx0cWdBTUNZcy1YN0J1SXJJRWZiN3FsbVNpR3hFdVE4MHRXcmEtbFpDbTlIOUlBR3FOb3dTRXlDbEdBeDgwSXRqWEEtNnBiTzF3Vk9RY2Z4U0VkVTU3d3hJU1FUSlUxQkRCa1Foc1hVMTNNR2Frc20y?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "[Update] Atomberg’s IPO Oversubscribed 2X On Day 1",
+    "link": "https://inc42.com/buzz/atombergs-ipo-oversubscribed-1-51x-within-hours-on-day-1/"
    }
   ]
  },
@@ -821,6 +841,34 @@
     "source": "Inc42",
     "title": "LIC & GIC Lead IPO-Bound PRISM’s ₹1,507 Cr Anchor Round",
     "link": "https://inc42.com/buzz/ipo-bound-prism-nets-%e2%82%b91507-cr-from-anchor-investors/"
+   }
+  ]
+ },
+ {
+  "id": "licsingaporegovtlead",
+  "company": "LIC & Singapore Govt Lead",
+  "stage": "Open",
+  "size_text": "₹1,507 Cr",
+  "updated": "2026-12-11T01:45:47+05:30",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "[Update] LIC & Singapore Govt Lead IPO-Bound PRISM’s ₹1,507 Cr Anchor Round",
+    "link": "https://inc42.com/buzz/ipo-bound-prism-nets-%e2%82%b91507-cr-from-anchor-investors/"
+   }
+  ]
+ },
+ {
+  "id": "prism",
+  "company": "PRISM",
+  "stage": "Open",
+  "size_text": null,
+  "updated": "2026-12-11T19:00:14+05:30",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "[Update] PRISM IPO: Issue Subscribed 40% On Day 1",
+    "link": "https://inc42.com/buzz/prism-ipo-issue-subscribed-20-on-day-1-so-far/"
    }
   ]
  },
@@ -1018,6 +1066,20 @@
   ]
  },
  {
+  "id": "phonepe",
+  "company": "PhonePe",
+  "stage": "Listed",
+  "size_text": "₹201 Crore",
+  "updated": "2026-12-09T12:20:49+05:30",
+  "coverage": [
+   {
+    "source": "Business Outreach Magazine",
+    "title": "PhonePe IPO: ₹201 Crore Profit Strengthens Listing Plans",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rVVpVQnVZX0tydXFRLURiMlVsTlk0Sk1wNzNMTUlUSnAxU2JrXy1TVndTc0gzemhOVjNvOVNmQWEweFI4UU5DaEhfQXZHVnVmRE5RVVlqVTBGOHlhaHUyRlR6YllaVmxDWTBxbHZRZEZOWWVueXc?oc=5"
+   }
+  ]
+ },
+ {
   "id": "swarababyproducts",
   "company": "Swara Baby Products",
   "stage": "Listed",
@@ -1048,6 +1110,45 @@
     "source": "bwdisrupt",
     "title": "FirstCry Parent Brainbees' Swara Baby Products Lists Nearly Flat At Rs 112 After Weak IPO Subscription",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNDh1dHo1WEthTUJRY2JNQTV2aGw4YnQwcjFzdzJ4ejdMYnl2ZExUMGFsdl9WaXJwTW1FTzBHWlhsZzhfM1cwY3Boc2l2OGlTNnZHMGtCWGUwZnNSTjdzd3c3bEtpWG1zOGFHZ1MtV0RyTGFYeGQzQktyU0puN1Q0REtDVTBiNjdqWlN1Z2NZQmNLQ0Z4bDAxWmpBX2ZIMkJzcXJQbDhhdTM4Vzk1OTBkTUJWajF5ZENmYXBtS1lZNGYtOElXVUx1MGZxZFVDc3dWdXpLc3hwVGpCZw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "travelstack",
+  "company": "Travelstack Tech",
+  "stage": "Listed",
+  "size_text": null,
+  "updated": "2026-12-11T19:05:51+05:30",
+  "coverage": [
+   {
+    "source": "IPO Watch",
+    "title": "Travelstack Tech IPO Date, Price Band, Issue Size",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBISHlDN1k4ak10ZlAtZFdJQTJFTVFqWXd4clNod3hnbDZSY24tZVp2RWIzR2pEUmZRYkZPQ2pWbUdrTnBtbXhvQW11UTE0Nnk2N1dXZHFYczFHVHM0OGc?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "[Update] Travelstack IPO Subscribed 15% On Day 1",
+    "link": "https://inc42.com/buzz/travelstack-ipo-subscribed-15-on-day-1-till-now/"
+   },
+   {
+    "source": "Inc42",
+    "title": "[Update] Travelstack IPO Subscribed 15% On Day 1",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rbXgxWlBEeDlCZU5SZ1hfRkJ2Ni1hTEZNbEFJb2lVY0dsWHZzU19kaVczbnozVmhCNm1RcGlSeTRZOWdseFlOX1FDaWppRW0zclBRNExtb0puTUpBZTBNY2tHazJaeGo3WEdwRUFrSmVjUjh6TkJmeGM1Zw?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "[Update] Travelstack IPO Subscribed 26% On Day 2, QIBs Lead Demand",
+    "link": "https://inc42.com/buzz/travelstack-ipo-subscribed-17-so-far-on-day-2-qibs-lead-demand/"
+   },
+   {
+    "source": "Inc42",
+    "title": "Travelstack IPO: Issue Subscribed 65% On Day 3 So Far",
+    "link": "https://inc42.com/buzz/travelstack-ipo-issue-subscribed-65-on-day-3-so-far/"
+   },
+   {
+    "source": "Inc42",
+    "title": "[Update] Travelstack Tech Shares End Debut Session 3.9% Below IPO Price On BSE",
+    "link": "https://inc42.com/buzz/fabhotels-parent-travelstack-lists-flat-at-%e2%82%b9175-on-bse/"
    }
   ]
  }
