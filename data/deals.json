@@ -1,5 +1,30 @@
 [
  {
+  "id": "raphemphibr|undisclosed|2026-12-12",
+  "date": "2026-12-12T10:02:02+05:30",
+  "company": "Raphe mPhibr",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 2250.0,
+  "amount_text": "$2.25 Bn",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
+  "coverage": [
+   {
+    "source": "BWDisrupt",
+    "title": "Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeDlvM0dteFI5TGlZTWRqUVp3QTU0TmhEbG56SF9WWmY1Qm96UFktdHliZ1FyOTF1QnAwUjJ3ZDN6UXgySF9MX3NOSmM5VEpjeTFTcWFRRmhDTHNXTVBSaUJrakFCdjAxRTIzUG5fRHFVNGl2aEdVaVNpYm5wbkVPWlpHd2txSE14YjQtZFNaQXdaYWF1NmhwWHVHVU5kM3F1a2FUaVZIbzhqcmVOTThqNWJoS1FvS0FWQzR5VTc1cE1KWk4tQ1JkS3JQWkdCRlU?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Indian startup Raphe mPhibr raises Rs 175 crore to invest in R&D, develop new products",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdmNhSHpHX2pTVW9hbDRlak9sRWxrVHduOVMySU9pVTJpZzlydWRqYTZhUUVjdWpfLVlYbGliOWlIZmYxbWtBckJJMGhPN1I5QklQLWRYT3hzQnN2VmNpbF9xUUo4cS1PUGkxT2ZEd2tDYUNPNDdESUxMT0xmNWdoT24zcktCUW1kR3p5U3cwdjd1cU9RLTNaZmR6SG5nV1VXd1l5OEpySU9yRzk0dWhKLU55NlRkVVhzZ3hvb29sblNManhDVGVVaV84cE10ZTVKeVd4Wlc1aEZGMnA3OFJ0V2JTQ01fRXc2NTFwZXNPVUdXUdIB6wFBVV95cUxOMzhoYXAtOEZMdmhnTi16N0xNVndwMEVwZ3Z6Um1qaThMSFgzbjR2c2dobHNudlVXZGlJMEtraEpONW5HWW5ZbFdoTTRrMGxRR3I2T0lnV2hMX2pWbEVVeGlVcGR3amJCd0UzUnVfRzgwOHJna2l6eEVzdGxFYWxzWFlpZDFCVnVPLU8wbmpwdFdJdTYyRFlqYUJMQmRYUHM0cVo5bDRKSFk2UHVzczlsaUJDVVNrTGl1U0xjZngzdU03eEFLM1A4emloZ2lzVUVVdHFVZXpldE5JdXF5WE9xLV9KR3Q5ZHRKU2Zj?oc=5"
+   }
+  ]
+ },
+ {
   "id": "flockenergytoexpandpresence|acquisition|2026-12-11",
   "date": "2026-12-11T19:41:50+05:30",
   "company": "Flock Energy to expand India presence",
@@ -133,6 +158,11 @@
     "source": "Indian Startup Times",
     "title": "ZFunds Raises Rs 50 Crore in Series A Round Led by Elevation Capital",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1p5ZG5zd3JaanNhcVFqZ2JEN1B5eDJJeXF4V2p4RmR5MWpFWHJJNFhIcEI4cm9FRFdONDl0ZGtkX2ZSUV9WelZiVWlTVHFyOWFTWk5KWU1ETndQN1Jpd2V3V0c2OFNsUmZmYXF3bjUtT3hlakVpVjh5bWFXaGoxRzZETVRoc3NfNkk0MnFZVy1kM3kyWEl1VlE2SXhxQk40NnlBUWR6UnVicTlLQkE?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Wealthtech startup ZFunds raises Rs 50 crore to scale its AI tool, add insurance and launch PMS platform",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVXNGRkJubkFwbUNISkdoQ0c4aEhQTzNDSWIzX2cybndxdWFHMzl3enNCQndsVHo0bUZZUE5QSElDRTdnR3dZdHpmZFU2V3pKbnNvd3J1VUNxVUZwcWV1Nm5RRDhfSVNKMlJzdHRUdmE4czc3X2I5eFBLQ2g0SG1mUkRzdDdmSzNKaFJpUThLemlZQWM3Sy1JZTFXZ1FUY0hnN0JhSW9QWHV6TzRMWWJScXliY3ZnX3M0NXFJWkNkN3lWQlp0dDlZOFJsTlpvSmowVHR4b3VjZEZoSnI4UVpkY2htSzHSAeQBQVVfeXFMTlVzRkZCbm5BcG1DSEpHaENHOGhIUE8zQ0liM19nMm53cXVhRzM5d3pzQkJ3bFR6NG1GWVBOUEhJQ0U3Z0d3WXR6ZmRVNld6Sm5zb3dydVVDcVVGcHFldTZuUUQ4X0lTSjJSc3R0VHZhOHM3N19iOXhQS0NoNEhtZlJEc3Q3ZkszSmhSaVE4S3ppWUFjN0stSWUxV2dRVGNIZzdCYUlvUFh1ek80TFliUnF5YmN2Z19zNDVxSVpDZDd5VkJadHQ5WThSbE5ab0pqMFR0eG91Y2RGaEpyOFFaZGNobUsx?oc=5"
    }
   ]
  },
@@ -183,6 +213,26 @@
     "source": "Indian Startup News",
     "title": "Corporate banking infrastructure startup TBX raises $30 million to expand into Middle East, US",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb3k0TkxqTjlKWHJzV3dGMXBTdDNGQU5EZnpIdFA2X3B5OGtkdnhoWnA4ZU1HakVhNWFFbGZLdDNKX0ZJT1BQQzE2OXFlcE9FeVRyWWxqSnB1YjRVTU1mUnh6YkQ1WENDMzdtMXZxeDJpWXhLQ19KWHcwNlVKc1EzTHdtMXBVeFNFN0hJYjdYN2Z0ZFRjNmtDYmRRUzY1VUMyUXBGbmZ5WURDZnNwcVlwdmZBN2pvMU1BQXoxQ1VCN1ZpWk43d3BGVlNYVFFHNXQxMVQ0UTdn0gHWAUFVX3lxTE9veTROTGpOOUpYcnNXd0YxcFN0M0ZBTkRmekh0UDZfcHk4a2R2eGhacDhlTUdqRWE1YUVsZkt0M0pfRklPUFBDMTY5cWVwT0V5VHJZbGpKcHViNFVNTWZSeHpiRDVYQ0MzN20xdnF4MmlZeEtDX0pYdzA2VUpzUTNMd20xcFV4U0U3SEliN1g3ZnRkVGM2a0NiZFFTNjVVQzJRcEZuZnlZRENmc3BxWXB2ZkE3am8xTUFBejFDVUI3VmlaTjd3cEZWU1hUUUc1dDExVDRRN2c?oc=5"
+   },
+   {
+    "source": "India News Network",
+    "title": "Corporate banking startup TBX raises $30 million in Series C funding",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaFZJb3RTcVVzSEMtZEtUQWtCbWRkcG9rTlVCMzVIRHJNWUJubXBmTXNjWWVreWZFeTdOUy1vbkFSckhLSzJzMzFoR3ptSkUtd1hnU3ZrWEJZTFhCSTdUVXVXQ25uR3dSTklzb19GbDhrbjlZaFRvWWVITGZpcFozTV8wMFlUVFJMeTZYeE1HRFB4QmJSbEZTdXB2Y3pUbUVIdXhjWmVJOVpwb0dpVlE?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "TBX raises $30 million in series C round led by Unbound",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWjJqQnVDbDczVnFoNFVKc2FGT2tQS210cEc1R1JNZUFDRlBCSHkzUlZaNHYzQXAyRmFKWHp3S3FCb0NpbzhJLVJZUXgtUEh2OFQtSWV2bE1BbGtObk56aFpnU0Z2ZUg1SFFuQThpNmVkUHR0TndKOC1lSXJwTHhKSWVSS0dTWi1keGJoZFpCaWZhR3p6Q2FZXzg0TVJxeEhNWV9VWURjeU1ubFl0cG9RY1c1dkJycGkzbW82R1ZkSUFwN05RY3fSAcsBQVVfeXFMTkVRZXU2VTd1RVZ5Q2RxMmVZUGllXzlLLVZXWTM5QTZUUC0xTmsxXy1kS1FxeWhvVWNRN0JwWHJKSkw3c1FBbGFhczc1aUw4bGl0ak5yQVJ6MzBYVjN4alZtVnVSREcwTEtvdkh5WnRJWG85amhEaDA2UDI3R3NnQjJmOG5sdzhDUGZKVzFVMVE5ZUJ5SWVNOUdDRU9ybnozbXU1TEotSmJTWG9PRW1XUXBtRERXTkhLQVl1cWxLVndGVVRfT2hneF82dzQ?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "TBX (formerly TransBnk) raises $30 Mn in Series C round",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbmM2bTB1N2NRNGxsX2ZlLTI4MUM1YzkwemVYdDAtZW5aZmVpdVpVODdDbEFmU28xbFZYWEdwRVJXMGR1MTFMSDlLcDV4anUtSkszTUpkaF96bW90d2lfS0x2d2tiNEhWdDN1alBWaHg2WWxTMzFSODFrVWltbTBYSjhOdldYSDRKb0RGcnpSNXPSAZABQVVfeXFMT25jNm0wdTdjUTRsbF9mZS0yODFDNWM5MHplWHQwLWVuWmZlaXVaVTg3Q2xBZlNvMWxWWFhHcEVSVzBkdTExTEg5S3A1eGp1LUpLM01KZGhfem1vdHdpX0tMdndrYjRIVnQzdWpQVmh4NllsUzMxUjgxa1VpbW0wWEo4TnZXWEg0Sm9ERnJ6UjVz?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "TBX (formerly TransBnk) raises $30 Mn in Series C round",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcUpGcGNsRjBSZWRrSS1IcGkydC0tTTJFbWVOQXA5UVRWcmM3Yl9aa1BJYUtGWmQ2LVRBMzV1TWJaNlo5cHJmS1NYZGJVMUJvbExvRXp4SExrQnpLX01SMW56ZENaakZXcERwRUhtU0JwYzYwblp2dEZCV3U4dDNaVi15R09aRnpKeE05NW1qZHZTdnY0dFl5ZVVOdDJxWWV1eEV4YlBMWHhPTTJlWUMtcFhCWGdiN3dQZ2UtYkhZck5lVjFtTUxIeWQxQWFMNmtUTEpNRENzMFJkSmFO?oc=5"
    }
   ]
  },
@@ -288,6 +338,11 @@
     "source": "Indian Retailer",
     "title": "{Funding Alert} Consumer Health Startup Frido Raises $26.9 Mn to Expand Manufacturing and Retail Presence",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHVwVTA1dzFDUHI5MGpZZEpVTEhfUS1hd2hacktoUTNVaUY2dlFkRm80MHBwQVFMZ3lWTXlvZUQzLTNrVGxfNzlFTENFZExWOTJSdFN4OWVfMjl0YThrMGxkeXgwNU9pcWVYRFFDTU1PTTBzc09SRGNmc0NFVlZaREdEekxRQzV4OTBPZVhMYUdwdmJCa0lsV21OeTdFZVlMLXVnZ2tDcDczalNTQ0FkYnE4eks2R3JPUjJnVFNZWXZ1bm8?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Consumer health brand Frido raises Rs 250 crore to expand manufacturing, R&D and brand stores",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX2gwVS04U2NLeXdzTlRFeXhFQ3JaZDdxRkE1THNIVXVxMTJCRmlMd1JNWlE4Vk9kYy1vVkU4TEo4NEJtN3EtQXhRaTJpeEl0TzlCNW5QVlFSTTRndWJJSzlUWkF5eE1uTDl6VVRIU25XaDRaQ1BCclhkczQ1cmpUcnpUTU9Tdy1pZWFnYnVVWWFPTFZEZFpFbEVJWkhGR2lGSTlGa1hudWw2UFZ3SkIyTFZyeWJLSXhPYmZ3YW5Yak1wRUhsOTNBcVZHSzZ1cmxKUzhTWNIB1AFBVV95cUxOX2gwVS04U2NLeXdzTlRFeXhFQ3JaZDdxRkE1THNIVXVxMTJCRmlMd1JNWlE4Vk9kYy1vVkU4TEo4NEJtN3EtQXhRaTJpeEl0TzlCNW5QVlFSTTRndWJJSzlUWkF5eE1uTDl6VVRIU25XaDRaQ1BCclhkczQ1cmpUcnpUTU9Tdy1pZWFnYnVVWWFPTFZEZFpFbEVJWkhGR2lGSTlGa1hudWw2UFZ3SkIyTFZyeWJLSXhPYmZ3YW5Yak1wRUhsOTNBcVZHSzZ1cmxKUzhTWA?oc=5"
    }
   ]
  },
@@ -424,6 +479,11 @@
     "source": "Indian Startup News",
     "title": "Deeptech startup AtomCrest raises Rs 10 crore to catch material defects before they cost manufacturers",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVjJzR3c3aFlhalo3NElVRmxNQTFObEs3NEY4dU92RlBMMXdKa1k3cXRuTTFtRXktUHo1S3g1UjlZY2xwaUNBTnhKbXRreTR3VXFON0dfWnFDSnpqYXBvNUkyVTVBZzRiUkNIeV82NUJ6ZWQ0VEpNdGI4cXdiWGlXcnNIVFVMWFN5bU0yd2h2bmRrZ2JzUVctZkVWMjlXTlROYlVmLTRWTl9jdm5aOFFwajRLUGVzX3pQU0pVLWRYN200c0FDS2o0SFdPX0VGcWZLQWstTS0wZ0I5NlJTdHFpdXl4MNIB4wFBVV95cUxOVjJzR3c3aFlhalo3NElVRmxNQTFObEs3NEY4dU92RlBMMXdKa1k3cXRuTTFtRXktUHo1S3g1UjlZY2xwaUNBTnhKbXRreTR3VXFON0dfWnFDSnpqYXBvNUkyVTVBZzRiUkNIeV82NUJ6ZWQ0VEpNdGI4cXdiWGlXcnNIVFVMWFN5bU0yd2h2bmRrZ2JzUVctZkVWMjlXTlROYlVmLTRWTl9jdm5aOFFwajRLUGVzX3pQU0pVLWRYN200c0FDS2o0SFdPX0VGcWZLQWstTS0wZ0I5NlJTdHFpdXl4MA?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "AtomCrest raises Rs 10 Cr in pre-seed round led by Speciale Invest",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPV3BOV0FMa1dFRGcxSlZnNExKeDNSNy1mNGNQVUxVUTBCaEJ5Ylg5b21JT2R2YTRxeTYxVC1MdDZYcVY3Tk1LbXAwVy0wV2RfU1hLQng2UlUxWmpYdXJMY2RvZWpPX0dQbktLZlJGSlpUNWw1OHFtM2RWdmhVY09oT0FWYURpelk0cjVWRThHQTNUaWRDWVdCUGFaOTh2cVAyVmhiRWpaYTVrcjc0cWZUMUdHb0tkZnNTSktMMDhlWG81WFFHRzRjTmI0TG14LU1iM3IzSm5vT2dJTVRuRG1CcTMwZ2dZLU53anZxNEh3?oc=5"
    }
   ]
  },
@@ -593,6 +653,26 @@
   ]
  },
  {
+  "id": "founderwhosoldfigtoamazon|undisclosed|2026-12-09",
+  "date": "2026-12-09T22:30:00+05:30",
+  "company": "Founder who sold Fig to Amazon",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 41.0,
+  "amount_text": "$41M",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+  "coverage": [
+   {
+    "source": "TechCrunch",
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbTQ4aHRwUEtBM20yeXVELWVQVzB2WjVUSTJFNDJWdVNqa0tFV2Q4TmVtcUNzbGR1QkxfY1NUZTJTTjRTa3FOYjA3Yk5Zdmp5R09jeUlUT0xwVzlVM0I0Q1Q3czhSa1B1SW5nMHRrcnMwQXdNM25ieG1RcW5qVFhEQ3p2aWVGemZFZGE4VUJkQjhVWi1ZSHF0ay1BazZ3aWx3VHlPZUhpdUtRVzJVUUNXdg?oc=5"
+   }
+  ]
+ },
+ {
   "id": "curium|seed|2026-12-09",
   "date": "2026-12-09T20:30:54+05:30",
   "company": "Curium",
@@ -634,6 +714,11 @@
     "source": "ET Entrepreneur",
     "title": "Curium raises $9 mn seed funding led by General Catalyst, Nexus Venture Partners",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUjdPQ0VJY2xENW85YWFrR2tOdmNEZUMwZ0dJOEg0b1FfYjlzUFJ5aTllSkU4ZzhISFB3OEZYMVpFSjFlVGFiMTRKaXFFUFFQeG9KM0hOVURQd1FyblFOLTcydUh6ZWNqSkl1bTA2VExETjdLcHhESTBEZlhyREZXaVRvUHVYM3ZWeHVmTjJ0UUFHOXlJUU9sLTFoTVdxeFVwNXhCVTR0OEFxUXVWNWtzSm9GWUp1Q19IZmk3Ty1MdDgxck1GQVJsRkwyVVpLcVpOaUlxUXBFY1QwbmNieWhjYXJ5TDFyQdIB6wFBVV95cUxOQVlHQ1FHZk0wLVpMYjkyR1k3bFhERVhHSl8ybVBOMzItR3hRakZxQWhzd0c5aEFnTG8zTTFoeDNLdWZNa0hqM1I5OEpaN1hiN3lsblNwNVJ1UjA5MFUtOG95RVB1Zmk5djdqWGJqVXpLUUNuUFk2Zzhielh5ODRkdWZPVExWZEh4VGpVemNsT253RjFsM1RZVkVETUcxTlpPVEdaRHZYdk9kbU1CbjlqZ19DTkd0aGJPQkZOeDdrUkxESGFFMHFtZi1HR0h5ZWREYUUxN3dzVG9WTTdMZFQ0ZGdZemhncFRGeHNR?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Who does ChatGPT recommend? AI startup Curium raises $9 million to help brands get picked",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVJUamc0UXRqZVZDYTJYWW5jMGU2WmZMbFVzbmRhNkxURmxxZVdndWY1YjRxSUNkUmlETWJqc2tteXRHNGRsSXN5VHpCZms3NlNheWk4YzFiUWtPSU16b3F6YnE0eE1XZTNiaS1zVEhWLWRNOEVWUW9ja0hacG92QXRYaVpaeTlEUjEzOWFqa3lVNFhrbGxNSmwxLU9uOWhmTFljY3BFQnFkSFBkcUNvRmtQdXlVWmpaSF9GdFdhUm1WOGdLSXRTNVg2aUJvN03SAc8BQVVfeXFMTTVSVGpnNFF0amVWQ2EyWFluYzBlNlpmTGxVc25kYTZMVEZscWVXZ3VmNWI0cUlDZFJpRE1ianNrbXl0RzRkbElzeVR6QmZrNzZTYXlpOGMxYlFrT0lNem9xemJxNHhNV2UzYmktc1RIVi1kTThFVlFvY2tIWnBvdkF0WGlaWnk5RFIxMzlhamt5VTRYa2xsTUpsMS1PbjloZkxZY2NwRUJxZEhQZHFDb0ZrUHV5VVpqWkhfRnRXYVJtVjhnS0l0UzVYNmlCbzdN?oc=5"
    }
   ]
  },

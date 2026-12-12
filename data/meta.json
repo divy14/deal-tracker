@@ -1,12 +1,12 @@
 {
  "parser_version": 2,
- "last_sync": "2026-12-11T20:41:24.430144+05:30",
- "new_deals": 7,
+ "last_sync": "2026-12-12T13:44:09.771350+05:30",
+ "new_deals": 2,
  "week": {
-  "deals": 17,
-  "raised_usd_m": 208.81,
-  "title": "Funding and acquisitions in Indian startups this week [Nov 30- Dec 05]",
-  "link": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261"
+  "deals": 28,
+  "raised_usd_m": 390.47,
+  "title": "Funding and acquisitions in Indian startups this week [Dec 07- Dec 12]",
+  "link": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-07-dec-12-12901403"
  },
  "sources": [
   {
@@ -37,9 +37,9 @@
    "id": "gn-raises",
    "name": "Google News · raises",
    "kind": "news",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 53,
+   "error": null
   },
   {
    "id": "gn-ledby",
@@ -54,7 +54,7 @@
    "name": "Google News · M&A",
    "kind": "news",
    "ok": true,
-   "items": 24,
+   "items": 25,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "name": "Google News · IPO",
    "kind": "news",
    "ok": true,
-   "items": 53,
+   "items": 56,
    "error": null
   },
   {
