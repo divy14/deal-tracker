@@ -1,5 +1,46 @@
 [
  {
+  "id": "icicilombard|acquisition|2026-12-12",
+  "date": "2026-12-12T21:11:37+05:30",
+  "company": "ICICI Lombard",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "IRDAI clears ICICI Prudential Mutual Fund",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "IRDAI clears ICICI Prudential Mutual Fund",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "IRDAI clears ICICI Prudential Mutual Fund to acquire up to 9.95% stake in ICICI Lombard",
+  "coverage": [
+   {
+    "source": "Moneycontrol.com",
+    "title": "IRDAI clears ICICI Prudential Mutual Fund to acquire up to 9.95% stake in ICICI Lombard",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbTJNZ2FUVXdNT2tsbjF0MDhKRFdBSVBERkhUSmNJbE9tWjNXY2Y1VHRCTGlLc19sVHhkU0VBb2dGSVlyNXFzQnc4NXpLVTEwN09hWWZUcl9JLW1OYUo3YmtldkdfdGdGX0EtR19uYmQtRGhFNnNERjlITDdCeTlQbUtiQ05qd19Ic2o1bEZJUHVnMzBuaU1DT0w0SzJaWmxrQVJxWUFiN0hlS2hrTElpUlp5emY5RW4tMmZYSXFqS3ZlS0VwaEtvVEpvMFVseVFhYVI3WnI0ZkNxdjlKV3lSY01pOW1qUdIB6wFBVV95cUxOa2pXWGdfQ0FrYkRhTW5pX0xUS0J4UU5keU5hRW5IakdlMmwxNzlvZ045RmFxZ1VJMlN2Rjg3a2Q2SWJ5WFRaOHFES0JjRzJMcGw5OFh2VjIwVmswcldXQlFMdVN2RzM5YmJORTlQRmE2U0RnT05DUFlpMFpHOFNjUlI1eUd4bnRMTEplM0lLNlR4S21kXzVQenJjV090ZVRwRy1paWowMzdaVC1ESy1nS0l6VWNNWENRamY2czk1R0VGanZWSW1SSGpKOXFQaDFPNkMzUF91SjJzS3hhRjEtc3YtRkFwTy1ONkdZ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "raphemphibrhas|seriesc|2026-12-12",
+  "date": "2026-12-12T16:57:02+05:30",
+  "company": "Raphe mPhibr has",
+  "type": "Funding",
+  "round": "Series C",
+  "amount_usd_m": 21.6,
+  "amount_text": "$21.6 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man",
+  "coverage": [
+   {
+    "source": "Instagram",
+    "title": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YcC1RYmJ6SDRWcTFCU1M0TXluTnBwVEFRcGNraW9BS1BKTVFmUGRRTkRaUTdFWHEwUUJFZWV4VFlFVTJYSEZGZkVkZjFCUl9YbWc?oc=5"
+   }
+  ]
+ },
+ {
   "id": "raphemphibr|undisclosed|2026-12-12",
   "date": "2026-12-12T10:02:02+05:30",
   "company": "Raphe mPhibr",
@@ -87,6 +128,27 @@
     "source": "CIOL",
     "title": "GroKalp H2CNT Raises ₹6.3 Crore in Seed Funding Led by YourNest",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWnBwWUZzSC1LNldhZGVHbDBBTkxEdVdlNHJwTFFaLWJvQ3VKa3J1S0d4RWhUQVdLb185ZmNPTHYya29VRjJwQm5pR04wVjNmTk5HVVgyYjJ3Sk5vM01TNTVrdkhIMzd0amVNSDVJZ2JnNHlnZ1FNbFlXRzBnNjR6U0pWMFJ2ZWFFSGFLaWNBZk9aRHRfSDVmbjB1ZXduWE1BMGNMYWJZT2tpOE1oYUg4ZV8zNXRxZG5G0gG4AUFVX3lxTE5acHBZRnNILUs2V2FkZUdsMEFOTER1V2U0cnBMUVotYm9DdUprcnVLR3hFaFRBV0tvXzlmY09MdjJrb1VGMnBCbmlHTjBWM2ZOTkdVWDJiMndKTm8zTVM1NWt2SEgzN3RqZU1INUlnYmc0eWdnUU1sWVdHMGc2NHpTSlYwUnZlYUVIYUtpY0FmT1pEdF9INWZuMHVld25YTUEwY0xhYllPa2k4TWhhSDhlXzM1dHFkbkY?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "capenhurst|acquisition|2026-12-11",
+  "date": "2026-12-11T12:55:15+05:30",
+  "company": "Capenhurst",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Nazara Technologies",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Nazara Technologies",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Nazara Technologies acquires 100% stake in Spain-based Capenhurst for EUR 3,000",
+  "coverage": [
+   {
+    "source": "Business Upturn",
+    "title": "Nazara Technologies acquires 100% stake in Spain-based Capenhurst for EUR 3,000",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdkVaSVJFMFRoMzJtYjJ6YkpzQjJ6TUhoQ3g3TFVuNXV0cHM3V2Vsa005cVUzZU1FamROV0Itc3dZYUtLeTNXSTdlYUx6RFBObWlWczhjZFFrX1NwZ0tDb3N4WGl2aDFqNXVzaW1JYUdHUS13UGVDcGpQSjdORVpGZHZRWFVqVWZyMEtMV1FvNjNvLXVibjZ3UU1GZU9sWjFNRDA5cHdxaWgxQTJVb1Q2SWRRWXZrZXRMVmF3VEhIVExNNjlE?oc=5"
    }
   ]
  },
@@ -233,6 +295,11 @@
     "source": "Dailyhunt",
     "title": "TBX (formerly TransBnk) raises $30 Mn in Series C round",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcUpGcGNsRjBSZWRrSS1IcGkydC0tTTJFbWVOQXA5UVRWcmM3Yl9aa1BJYUtGWmQ2LVRBMzV1TWJaNlo5cHJmS1NYZGJVMUJvbExvRXp4SExrQnpLX01SMW56ZENaakZXcERwRUhtU0JwYzYwblp2dEZCV3U4dDNaVi15R09aRnpKeE05NW1qZHZTdnY0dFl5ZVVOdDJxWWV1eEV4YlBMWHhPTTJlWUMtcFhCWGdiN3dQZ2UtYkhZck5lVjFtTUxIeWQxQWFMNmtUTEpNRENzMFJkSmFO?oc=5"
+   },
+   {
+    "source": "BWDisrupt",
+    "title": "TBX Raises $30 Mn In Series C Round Led By Unbound",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNemdTN2dHMEFCaUozZlp2MDRyZzRFRWtTTVhJSG9ZSGNNR2VVdkJwdElPNElrcWVTT0JPa2JKVlFTcVdrNW9DbU53Ni1yVC0tU2xmS3NkbFVROUpsUVl1anNmYTNyYWRNbzlEeGpqY290ZnlzZ29ud3FtREJ5ZWhJUWZxUk8xc29XeVNoLTV5MUdnc0l0?oc=5"
    }
   ]
  },
@@ -408,6 +475,11 @@
     "source": "Inc42",
     "title": "Ninjacart Raises $6 Mn From Flipkart At $700 Mn Valuation",
     "link": "https://inc42.com/buzz/ninjacart-raises-6-mn-from-flipkart-at-700-mn-valuation/"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Ninjacart Secures Rs 57.28 Cr Investment from Existing Investor Flipkart",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZlhRT29EWnA5STd4WVUza2JGMTBHZnRxSml6Unc3V3AxRVIyd3ZHNHBIdERaMnJ0aWk0aVo5b2xXSXBEdzRndVVha0NLZkxGell0eldiaEFpNHlvczBXdFh6V3Y5b0llbGw0c0swd2xWX1FzODhTaGM2dXFMcDBZV0QtaEZwUlRSSTU2ZFVxSWw0OW5DUkVBZmltUUF6LTZJQVpYUDdnRGlxMVdVR1lqRjJ3?oc=5"
    }
   ]
  },
@@ -484,6 +556,11 @@
     "source": "Dailyhunt",
     "title": "AtomCrest raises Rs 10 Cr in pre-seed round led by Speciale Invest",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPV3BOV0FMa1dFRGcxSlZnNExKeDNSNy1mNGNQVUxVUTBCaEJ5Ylg5b21JT2R2YTRxeTYxVC1MdDZYcVY3Tk1LbXAwVy0wV2RfU1hLQng2UlUxWmpYdXJMY2RvZWpPX0dQbktLZlJGSlpUNWw1OHFtM2RWdmhVY09oT0FWYURpelk0cjVWRThHQTNUaWRDWVdCUGFaOTh2cVAyVmhiRWpaYTVrcjc0cWZUMUdHb0tkZnNTSktMMDhlWG81WFFHRzRjTmI0TG14LU1iM3IzSm5vT2dJTVRuRG1CcTMwZ2dZLU53anZxNEh3?oc=5"
+   },
+   {
+    "source": "https://www.mvapulse.com/",
+    "title": "AtomCrest Raises Rs. 10 Cr for AI Energy Storage Inspection",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFg5WFRvTlFkbUo2aXp6U08zdWtBSU1ta09CdUMxVWZBVjhfSXpYQU9aRGsyMDYzV2E0U3F6OVdGSGN4azJlamdVU2hJNkNVYnM3QjNsQmxDb2xQUzRfWDNpV2V3V2dSaDM5dU9lWHdmRlpfVEowd2szQ1JFT1l3elR0Nm9ObFA4d1kxSA?oc=5"
    }
   ]
  },
@@ -509,6 +586,26 @@
     "source": "bwdisrupt",
     "title": "Freshleaf Tea Raises Seed Funding Led By Mount Judi Ventures, With IPV, Growth91",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0E4QllPeEp4LU5QTFpScjVycWdRRmhqa3IyTGo1cC1reENUeHEzc0p2ZkE4SURtZUVsTlZuY0REaWE1Z29Va2QyZDZZd2daM3VEZ2tHajlob2JybERUcXBaQmt3TWZ6T0RDV1p0S3JQVTNtZDMydUVaSkZUZnNWVEZrNmV2TGFLd1VmemFuMWd3MTAzVS1jaGRjRHFFYUlKS2lTckNNNWRWdUNSS2FZZl9ERmJOUVpXdTNj?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "animocasubsidiaryminds|undisclosed|2026-12-10",
+  "date": "2026-12-10T13:07:30+05:30",
+  "company": "Animoca subsidiary Minds",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 5.0,
+  "amount_text": "$5 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Animoca subsidiary Minds raises $5 million for AI agent platform",
+  "coverage": [
+   {
+    "source": "Tech Observer Magazine",
+    "title": "Animoca subsidiary Minds raises $5 million for AI agent platform",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMzhqMGJlZUhDTU1XbFpuX2hiS0dYQUVuVWtnSEFmdUlPTzBHRTJfaUpadVFvd0MwRGNUR3dFa2dRcElySUdCMS1SWTJXWE4xWU83WVhUYllFMGtXRGRvWk1xRmF0YkR2dGt6UDJGZkVVWFZxel9iWmNpdFBJVGhLNVRGSlZrckpwVWhEb25RVWVxU2hKVjY2T0pkREFpb2PSAZ8BQVVfeXFMTTM4ajBiZWVIQ01NV2xabl9oYktHWEFFblVrZ0hBZnVJT08wR0UyX2lKWnVRb3dDMERjVEd3RWtnUXBJcklHQjEtUlkyV1hOMVlPN1lYVGJZRTBrV0Rkb1pNcUZhdGJEdnRrelAyRmZFVVhWcXpfYlpjaXRQSVRoSzVURkpWa3JKcFVoRG9uUVVlcVNoSlY2Nk9KZERBaW9j?oc=5"
    }
   ]
  },
@@ -604,6 +701,16 @@
     "source": "Entrackr",
     "title": "Oolka raises $45 Mn in Series B round led by Bessemer",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYURjSWtsa1NxYTVqeEc0TGpfa1h0Rk80dVE1LTFVbm52TndwUTRMWG5SUkM1ci13eFZjemxGVllZNldpUzlrMldMSEFMRkJXdjBQQTZfS1FPcWFKdTk3VzduYTBub1VrMWRPOHZGb0JhSjVRYUhmZzAyR2wxZTNZa0t3VmJwSHZtTWRleHN2X2nSAZABQVVfeXFMTmFEY0lrbGtTcWE1anhHNExqX2tYdEZPNHVRNS0xVW5udk53cFE0TFhuUlJDNXItd3hWY3psRlZZWTZXaVM5azJXTEhBTEZCV3YwUEE2X0tRT3FhSnU5N1c3bmEwbm9VazFkTzh2Rm9CYUo1UWFIZmcwMkdsMWUzWWtLd1ZicEh2bU1kZXhzdl9p?oc=5"
+   },
+   {
+    "source": "Ventureburn",
+    "title": "Oolka Raises $45 Million To Build an AI Finance Agent That Acts for You",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6X2RJVHNnMWJuTmZTdFFraGgxeklRa0gwcE9qeGFSYTlTRDAwUEtUNnVwLXZLbmZSbzZDN3BsSURpV0NvNjFhVkt6cEJUelVhRXpxbXJ4bTBBNS16TWVCZ2RHZU83ak5kc01VcEFOVGJNRk14M1dUZGV4ZXJiRlHSAX9BVV95cUxQel9kSVRzZzFibk5mU3RRa2hoMXpJUWtIMHBPanhhUmE5U0QwMFBLVDZ1cC12S25mUm82QzdwbElEaVdDbzYxYVZLenBCVHpVYUV6cW1yeG0wQTUtek1lQmdkR2VPN2pOZHNNVXBBTlRiTUZNeDNXVGRleGVyYkZR?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Oolka raises $45 million in funding to scale its AI personal finance agent Dhruva",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNekZIZ2hRdWJTUi1WejQtZHk3dGVnT3BqMHVFVnBJejNoRkdFS3pIbDVVN3Bid1FiX0ZaclRNV1FCQXdPQWxGMHF4b0xiWUh2NkItZGdMdkxyZHVETnhaZlVqajdrdEdPM1UyamstTmd1bi1oT2QyQ05qM3VsUTE5Rmk1TFRSNV9RdnZiWXNSUllqdkFNaUhDUFpFdWV4a18yTkItZVFwc1dET2RxM0pCLWhjX040U3lxQS1IY3lPN2lIekw3VmfSAcYBQVVfeXFMTXpGSGdoUXViU1ItVno0LWR5N3RlZ09wajB1RVZwSXozaEZHRUt6SGw1VTdwYndRYl9GWnJUTVdRQkF3T0FsRjBxeG9MYllIdjZCLWRnTHZMcmR1RE54WmZVamo3a3RHTzNVMmprLU5ndW4taE9kMkNOajN1bFExOUZpNUxUUjVfUXZ2YllzUlJZanZBTWlIQ1BaRXVleGtfMk5CLWVRcHNXRE9kcTNKQi1oY19ONFN5cUEtSGN5TzdpSHpMN1Zn?oc=5"
    }
   ]
  },

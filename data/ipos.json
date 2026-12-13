@@ -179,6 +179,11 @@
     "source": "The Economic Times",
     "title": "Navi’s files IPO papers; Oyo, Atomberg IPOs open",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd0t2SWFjdnNHNExOR0hUcm5lemFzcENBVHRLVjg4dGFqR0ZwcGxJZUE3UG93TzBydkZ0M0ZsZkU5NEZkN0t4SEJvd1hOWWpENkdRYTdGVUJ5TzVIdjFCRGlVNGc1MFA0Z20tWTNWMVpiYXNqcHhpdTlTdURyTGFEVTdFQ2tTRWpDb2dCUGFmaVFSUkNSZkRIY0hpV1BLYWVoNkZxbnVVanFRWTVSc3FmTTJtSnRsT2lNWF9DcGlZSXVzOGhXYnfSAcsBQVVfeXFMT29FeTdETE04ZFFjNC1SV0FkWVZqZ3MyeVpna1lTZWhhSGQxam4xMnlWYll1b0Fsai05WE1lWmpJTTZzcE5MQ250cnZiRDg4cnA3cDBVVU5yRHY4Z0xqZjM3bVAxMzEyM093Qm9xeGlLNEpGdFh3M3BhUlo2NjNOOGtiODVHSVpVQkhwRTRaLWF0ZGhLN3RWWFg3d2M4THNBUkVWLXFYanU4NDM4M0Z0N1BTcXhRcGJiSDdkZ1U5T2JNWlpLS3h0WnRhMDA?oc=5"
+   },
+   {
+    "source": "BWDisrupt",
+    "title": "Sachin Bansal's Navi Files DRHP For Rs 3,000 Cr IPO",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVmgydElocEpUTFpGdTgzM2cyUjEtejR6bDFSV3BzbHRrejc3ZDVHMGtPMEhmWUtXMndVMVZiZlhPVWQweUNvR2EwUmRrdDU2d2dyOUpHelF4LWFQQXRCNVJxeE9oQllqM0tmaFFydGgycDZDMmlhS0lWWVFUa0VpZEg5MGN1UjhRX3FQanp1ckhHUFZYbjVN?oc=5"
    }
   ]
  },
@@ -554,6 +559,11 @@
     "source": "Inc42",
     "title": "InCred IPO Subscribed 1.12X On Final Day So Far, QIBs Lead Demand",
     "link": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "InCred IPO Subscribed 4.41 Times As Institutions Bid 13x, Retail Sits Out",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT3RCVlhoNklwMzlFSFdTeXR2QzFvR2s5Q2RUc243ZjZ5SnZSMFhOSTc0dDJ2ZWx4MnJuN1BZWmFfYlJRLV80SFFwcWNFdG5jOFNlRWlYVy1qNldYNnE2TGJLZ243S3dIYlZyUHVjM19GNDdWbC1qZUJxZUxwdXVOUHhBMnVDZw?oc=5"
    }
   ]
  },
@@ -679,6 +689,11 @@
     "source": "Inc42",
     "title": "[Update] Fibe IPO Subscribed 38% On Day 2, Receives Muted Retail Demand",
     "link": "https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/"
+   },
+   {
+    "source": "Inc42",
+    "title": "[Update] Fibe IPO: Issue Subscribed 31% On Day 1, QIB Quota Oversubscribed",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yU1pCYnE0ZlFheTF3OUFTY3F1aUhxUjZMZkFYMXE4WDZsSnR1dlNrR3kxY0JFcVpnUzRzcnhhSUVPYmVjclBqYkxfS0ZhOU5zTV9oS2RYVWdhZHpJRXhSUnR3bGVFd2FaaXNxMUJtQ09tZlVQdWFF?oc=5"
    }
   ]
  },
@@ -1149,6 +1164,20 @@
     "source": "Inc42",
     "title": "[Update] Travelstack Tech Shares End Debut Session 3.9% Below IPO Price On BSE",
     "link": "https://inc42.com/buzz/fabhotels-parent-travelstack-lists-flat-at-%e2%82%b9175-on-bse/"
+   }
+  ]
+ },
+ {
+  "id": "inside",
+  "company": "Inside",
+  "stage": "Listed",
+  "size_text": null,
+  "updated": "2026-12-12T15:43:29+05:30",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Inside IPO-Bound Navi’s Cap Table: Sachin Bansal Holds 81% Stake Ahead Of Listing",
+    "link": "https://inc42.com/buzz/inside-ipo-bound-navis-cap-table-sachin-bansal-holds-81-stake-ahead-of-listings/"
    }
   ]
  }
