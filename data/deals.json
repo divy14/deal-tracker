@@ -1,5 +1,56 @@
 [
  {
+  "id": "nabhdrishtiaerospace|undisclosed|2026-12-14",
+  "date": "2026-12-14T10:07:56+05:30",
+  "company": "Nabhdrishti Aerospace",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 8.75,
+  "amount_text": "Rs 77 Cr",
+  "lead": "35North Ventures",
+  "advisor": null,
+  "sector": "B2B & Commerce",
+  "headline": "Nabhdrishti Aerospace raises Rs 77 Cr from 35North, Ronnie Screwvala and others",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Nabhdrishti Aerospace raises Rs 77 Cr from 35North, Ronnie Screwvala and others",
+    "link": "https://entrackr.com/news/nabhdrishti-aerospace-raises-rs-77-cr-from-35north-ronnie-screwvala-and-others-12905998"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "Nabhdrishti Aerospace raises Rs 77 Cr from 35North, Ronnie Screwvala and others",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTGFXRi0wSi1yMFRkbTNKdkVIUktubmtGampFV1l1R3lUZmwtSDk4QmhHSkdyT0UybUhBRGx4M2ZISkRpcm5qcmRhSmw1a1JUd3hOc09FTnlRYU1yb1EwWGpQRlJYNGpLWFZDVmdzVnVNT2x5R2xFWkJiZXBTbWJRS18zdVBUSElwX1ZBYVQxNmNnMndQcEpnTnNmVDZILVYtSTQwQUNCZ2I0dGtkSmk5OG9YQkg2d3Vsc3VkelNJUkNBeXNDbXZMWHZNQ0lGQW1YM0lQNzJ5dnk5cTR5alU1VEF3R1FRQkdQRVNYcXdtYUdCWVFsWi1QOTJZbHhPRGJG?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Nabhdrishti Aerospace Raises Rs 77 Crore To Build Jet Engines",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZll6bmlFbzFOS3RnZDhoeG1jN1EtbmZERDB1MW5jR3Z6eERFaXE3ZHNibkJONXhFWkVncTBqR2xDUjFPa3ptYy1LSFRxNll6T3FwbS1jNWxYZXRmNzREZFdJSElFZFM2VWxkRG5VUG5WVDc1bEhvQ1NRbFVwM1RzcFp2WHVCY3RzOUNWdTFPaU5hQ0FSY2tZ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "flockenergy|acquisition|2026-12-14",
+  "date": "2026-12-14T04:56:01+05:30",
+  "company": "Flock Energy",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Octopus Energy",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Octopus Energy",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Octopus Energy acquires majority stake in Noida startup Flock Energy",
+  "coverage": [
+   {
+    "source": "TechGig",
+    "title": "Octopus Energy acquires majority stake in Noida startup Flock Energy",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBlUHQ0aHo0eVUtQmxnUHlaTDAxN05sU2pSa01iQXM1MU1uMXBJeldnMktDaUFDcXhuUjlMTUNaZkJlSXg3bjhHYm5pNFJoREpxSk5vcUdzRTIzUWE0c3RBbHlERzN2bjhxMVRpNlZlU2tic2NCT00yb240LUU2VlNFQWppVzVhblMxTC1oQkVoMDF2aTVMSGF3VVBleWpsLTJ3UUtIdjlnQUF0U3hWZXVtMXNyQ3fSAbcBQVVfeXFMTk5QZVB0NGh6NHlVLUJsZ1B5WkwwMTdObFNqUmtNYkFzNTFNbjFwSXpXZzJLQ2lBQ3F4blI5TE1DWmZCZUl4N244R2JuaTRSaERKcUpOb3FHc0UyM1FhNHN0QWx5REczdm44cTFUaTZWZVNrYnNjQk9NMm9uNC1FNlZTRUFqaVc1YW5TMUwtaEJFaDAxdmk1TEhhd1VQZXlqbC0yd1FLSHY5Z0FBdFN4VmV1bTFzckN3?oc=5"
+   }
+  ]
+ },
+ {
   "id": "icicilombard|acquisition|2026-12-12",
   "date": "2026-12-12T21:11:37+05:30",
   "company": "ICICI Lombard",
@@ -97,6 +148,26 @@
   ]
  },
  {
+  "id": "koyalturnsaudiotovideo|undisclosed|2026-12-11",
+  "date": "2026-12-11T19:20:44+05:30",
+  "company": "Koyal turns audio to video",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 3.5,
+  "amount_text": "$3.5M",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Indian siblings' AI startup Koyal turns audio to video, raises $3.5M, Forbes 30U30",
+  "coverage": [
+   {
+    "source": "FlipItMoney",
+    "title": "Indian siblings' AI startup Koyal turns audio to video, raises $3.5M, Forbes 30U30",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVmlJSHVvMTZJbHpfT2FpOG5qTkZMRDRVbmRNbmtGQW04NkF4bWN1WnluRUVOQWlJMUhuR2xleW1UbDRYOXZVeERLSTIxYklkN3FKei1iakotaVBOY0JYTy1RTE9vQ3h4aG1PRmt6TFJmUzRFaTRuVmlOSktoZXFlOEdIeWNlNWMyOS1TSUZwOEdCVVJ1MWlJaVFDVHFubEFnVEhSVTFYdw?oc=5"
+   }
+  ]
+ },
+ {
   "id": "qpiai|undisclosed|2026-12-11",
   "date": "2026-12-11T14:50:21+05:30",
   "company": "QpiAI",
@@ -154,6 +225,26 @@
     "source": "CIOL",
     "title": "GroKalp H2CNT Raises ₹6.3 Crore in Seed Funding Led by YourNest",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWnBwWUZzSC1LNldhZGVHbDBBTkxEdVdlNHJwTFFaLWJvQ3VKa3J1S0d4RWhUQVdLb185ZmNPTHYya29VRjJwQm5pR04wVjNmTk5HVVgyYjJ3Sk5vM01TNTVrdkhIMzd0amVNSDVJZ2JnNHlnZ1FNbFlXRzBnNjR6U0pWMFJ2ZWFFSGFLaWNBZk9aRHRfSDVmbjB1ZXduWE1BMGNMYWJZT2tpOE1oYUg4ZV8zNXRxZG5G0gG4AUFVX3lxTE5acHBZRnNILUs2V2FkZUdsMEFOTER1V2U0cnBMUVotYm9DdUprcnVLR3hFaFRBV0tvXzlmY09MdjJrb1VGMnBCbmlHTjBWM2ZOTkdVWDJiMndKTm8zTVM1NWt2SEgzN3RqZU1INUlnYmc0eWdnUU1sWVdHMGc2NHpTSlYwUnZlYUVIYUtpY0FmT1pEdF9INWZuMHVld25YTUEwY0xhYllPa2k4TWhhSDhlXzM1dHFkbkY?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "rogo|seriese|2026-12-11",
+  "date": "2026-12-11T14:11:16+05:30",
+  "company": "Rogo",
+  "type": "Funding",
+  "round": "Series E",
+  "amount_usd_m": 400.0,
+  "amount_text": "$400 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "AI financial startup Rogo raises $400 million Series E, valued $3.75B",
+  "coverage": [
+   {
+    "source": "NewsBytes",
+    "title": "AI financial startup Rogo raises $400 million Series E, valued $3.75B",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUnljS0lQNjY5aXM0VnJyTklZREhlQ3plYnpEOUpFelFFQnVXb29GNjZwQlN1ZHRLRWpIX1Q1MGZYSWVTV0NnNTVTWksxMGdlM2tpQVYzOHlFcVpYTEtQRjNiOTY2X0JzODF4dTAtdnBwZ19uQ3d2c09WdVlQM05wYjJYU2ZnS2RmVDJ1akhEYUtxWE12c3A1azJNbThoSmVEYUxLMWtDb0U5eXpIMzd0Mi1Kaw?oc=5"
    }
   ]
  },
@@ -251,6 +342,11 @@
     "source": "Indian Startup News",
     "title": "Wealthtech startup ZFunds raises Rs 50 crore to scale its AI tool, add insurance and launch PMS platform",
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVXNGRkJubkFwbUNISkdoQ0c4aEhQTzNDSWIzX2cybndxdWFHMzl3enNCQndsVHo0bUZZUE5QSElDRTdnR3dZdHpmZFU2V3pKbnNvd3J1VUNxVUZwcWV1Nm5RRDhfSVNKMlJzdHRUdmE4czc3X2I5eFBLQ2g0SG1mUkRzdDdmSzNKaFJpUThLemlZQWM3Sy1JZTFXZ1FUY0hnN0JhSW9QWHV6TzRMWWJScXliY3ZnX3M0NXFJWkNkN3lWQlp0dDlZOFJsTlpvSmowVHR4b3VjZEZoSnI4UVpkY2htSzHSAeQBQVVfeXFMTlVzRkZCbm5BcG1DSEpHaENHOGhIUE8zQ0liM19nMm53cXVhRzM5d3pzQkJ3bFR6NG1GWVBOUEhJQ0U3Z0d3WXR6ZmRVNld6Sm5zb3dydVVDcVVGcHFldTZuUUQ4X0lTSjJSc3R0VHZhOHM3N19iOXhQS0NoNEhtZlJEc3Q3ZkszSmhSaVE4S3ppWUFjN0stSWUxV2dRVGNIZzdCYUlvUFh1ek80TFliUnF5YmN2Z19zNDVxSVpDZDd5VkJadHQ5WThSbE5ab0pqMFR0eG91Y2RGaEpyOFFaZGNobUsx?oc=5"
+   },
+   {
+    "source": "FlipItMoney",
+    "title": "ZFunds Secures ₹50 Cr Funding to Expand AI Offerings and Launch Insurance Products",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYkVzekJLNEx2UUFORVRjdGYyMS1IcGRYWEp0Y3FHWHFDYk9iOC1UVGZIYkZ2d3hiZEhaWVBIYkl2ckk2dnJuNXYxV1hyanZUZUtZTVZVdHBpYUhOUHpLMHRzNnRoVHY5TVZ2STVFT3BQX2gxUDRVYXA3YmhBS21mRzJGWHlGbVhTY0FGSW5qNExzOTdDREFoQmY0bHVvLU1GVGQ1SmQ5VFhyenhSMEhZ?oc=5"
    }
   ]
  },
@@ -326,6 +422,16 @@
     "source": "BWDisrupt",
     "title": "TBX Raises $30 Mn In Series C Round Led By Unbound",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNemdTN2dHMEFCaUozZlp2MDRyZzRFRWtTTVhJSG9ZSGNNR2VVdkJwdElPNElrcWVTT0JPa2JKVlFTcVdrNW9DbU53Ni1yVC0tU2xmS3NkbFVROUpsUVl1anNmYTNyYWRNbzlEeGpqY290ZnlzZ29ud3FtREJ5ZWhJUWZxUk8xc29XeVNoLTV5MUdnc0l0?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "Banking Infrastructure Startup TBX Raises $30 Mn To Expand Into Middle East, US",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUG5TZjQ1dzYxdjlqV1BzYWs3TmI3M1VTejR0SThKOTBqc0dZREh2UFRKYmstclBwV0pFcHZ4VWQ3QjlYQXE4dlMyS0tqSXo5V01ETEFfeHlreXpERUpqclAxdTh0emo5X3lUT0hCNDJVSzRMUHUxdkVaQmhMVG5NYXZxaVRPbllCTmlGQ0V1d0kwSFkxS1hfMmlGaktZUDBDOUpz?oc=5"
+   },
+   {
+    "source": "Elets BFSI",
+    "title": "TBX Raises $30 Million Series C Led by Shravin Mittal’s Unbound",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiN212aFpoTUZWekd4WWxtTWd6Y0JmMU9kdzUzcGxhTGktYmZwbUtOZENBMm1lUlBXTE9fbXZSSll5eUF6QzU2R2xwYUJnQVJab1lReUFEYVZxNmNKYndr?oc=5"
    }
   ]
  },
@@ -436,6 +542,11 @@
     "source": "Indian Startup News",
     "title": "Consumer health brand Frido raises Rs 250 crore to expand manufacturing, R&D and brand stores",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX2gwVS04U2NLeXdzTlRFeXhFQ3JaZDdxRkE1THNIVXVxMTJCRmlMd1JNWlE4Vk9kYy1vVkU4TEo4NEJtN3EtQXhRaTJpeEl0TzlCNW5QVlFSTTRndWJJSzlUWkF5eE1uTDl6VVRIU25XaDRaQ1BCclhkczQ1cmpUcnpUTU9Tdy1pZWFnYnVVWWFPTFZEZFpFbEVJWkhGR2lGSTlGa1hudWw2UFZ3SkIyTFZyeWJLSXhPYmZ3YW5Yak1wRUhsOTNBcVZHSzZ1cmxKUzhTWNIB1AFBVV95cUxOX2gwVS04U2NLeXdzTlRFeXhFQ3JaZDdxRkE1THNIVXVxMTJCRmlMd1JNWlE4Vk9kYy1vVkU4TEo4NEJtN3EtQXhRaTJpeEl0TzlCNW5QVlFSTTRndWJJSzlUWkF5eE1uTDl6VVRIU25XaDRaQ1BCclhkczQ1cmpUcnpUTU9Tdy1pZWFnYnVVWWFPTFZEZFpFbEVJWkhGR2lGSTlGa1hudWw2UFZ3SkIyTFZyeWJLSXhPYmZ3YW5Yak1wRUhsOTNBcVZHSzZ1cmxKUzhTWA?oc=5"
+   },
+   {
+    "source": "BMI",
+    "title": "Frido raises Rs 250 crore from Claypond Capital, OrbiMed to expand consumer health business",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbWJaUnJwOTNDYzE0Z1BqV1BGUS1rSnd0XzMyMHpXVURHeUhsVGtEbWtiaGFhamtDVi1PeTdIZGU4WDRxSGZ6NkZLemU1TDc2VXBJSkNuSWI4U1ZZcHVVd21IYVhORHIwemVlemI5NTNNZldjMEdua25URzBoWHRZc2FtRExGcFljdkhUc0h2UVFjQ0VjZE12R1hRUDdNNFFfMzJnVi1BZ3E4Wml1OFNpUUltV1l6blJxSFEzWjdZRkVjVXhMQUxrVElfRHY5U3JyZ18talcxbVoxNW9PT2s5ZldzWXR6NFU0WUMw0gHrAUFVX3lxTFBtYlpScnA5M0NjMTRnUGpXUEZRLWtKd3RfMzIweldVREd5SGxUa0Rta2JoYWFqa0NWLU95N0hkZThYNHFIZno2Rkt6ZTVMNzZVcElKQ25JYjhTVllwdVV3bUhhWE5EcjB6ZWV6Yjk1M01mV2MwR25rblRHMGhYdFlzYW1ETEZwWWN2SFRzSHZRUWNDRWNkTXZHWFFQN000UV8zMmdWLUFncThaaXU4U2lRSW1XWXpuUnFIUTNaN1lGRWNVeExBTGtUSV9EdjlTcnJnXy1qVzFtWjE1b09PazlmV3NZdHo0VTRZQzA?oc=5"
    }
   ]
  },
@@ -587,6 +698,11 @@
     "source": "https://www.mvapulse.com/",
     "title": "AtomCrest Raises Rs. 10 Cr for AI Energy Storage Inspection",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFg5WFRvTlFkbUo2aXp6U08zdWtBSU1ta09CdUMxVWZBVjhfSXpYQU9aRGsyMDYzV2E0U3F6OVdGSGN4azJlamdVU2hJNkNVYnM3QjNsQmxDb2xQUzRfWDNpV2V3V2dSaDM5dU9lWHdmRlpfVEowd2szQ1JFT1l3elR0Nm9ObFA4d1kxSA?oc=5"
+   },
+   {
+    "source": "CIOL",
+    "title": "AtomCrest Raises ₹10 Crore to Build AI-Led Material Inspection Tech",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZFV6MmJRejA5c1RNNHRFMkxuUHljUVdEU2V4VFg2LTc4RDVzeklSeDlVY1NiWnhXU1duNEJjdlRkXzBkWUVUUk52Z29OUjhMODJtcFZRekZSWWh2Ykw0ckxQdXREcUNodWFWQ21oRXBZNllsQVVKM2h1SkdNSDdJSEF2T2xvTWxkLWpDaGdsekFzbksxMDNodFg4U2l5a2NHeGl1R1hIRF9qSTR1LTg1TG85WndvS09IUTBNTGwxQdIBvwFBVV95cUxNZFV6MmJRejA5c1RNNHRFMkxuUHljUVdEU2V4VFg2LTc4RDVzeklSeDlVY1NiWnhXU1duNEJjdlRkXzBkWUVUUk52Z29OUjhMODJtcFZRekZSWWh2Ykw0ckxQdXREcUNodWFWQ21oRXBZNllsQVVKM2h1SkdNSDdJSEF2T2xvTWxkLWpDaGdsekFzbksxMDNodFg4U2l5a2NHeGl1R1hIRF9qSTR1LTg1TG85WndvS09IUTBNTGwxQQ?oc=5"
    }
   ]
  },
@@ -737,6 +853,11 @@
     "source": "Indian Startup News",
     "title": "Oolka raises $45 million in funding to scale its AI personal finance agent Dhruva",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNekZIZ2hRdWJTUi1WejQtZHk3dGVnT3BqMHVFVnBJejNoRkdFS3pIbDVVN3Bid1FiX0ZaclRNV1FCQXdPQWxGMHF4b0xiWUh2NkItZGdMdkxyZHVETnhaZlVqajdrdEdPM1UyamstTmd1bi1oT2QyQ05qM3VsUTE5Rmk1TFRSNV9RdnZiWXNSUllqdkFNaUhDUFpFdWV4a18yTkItZVFwc1dET2RxM0pCLWhjX040U3lxQS1IY3lPN2lIekw3VmfSAcYBQVVfeXFMTXpGSGdoUXViU1ItVno0LWR5N3RlZ09wajB1RVZwSXozaEZHRUt6SGw1VTdwYndRYl9GWnJUTVdRQkF3T0FsRjBxeG9MYllIdjZCLWRnTHZMcmR1RE54WmZVamo3a3RHTzNVMmprLU5ndW4taE9kMkNOajN1bFExOUZpNUxUUjVfUXZ2YllzUlJZanZBTWlIQ1BaRXVleGtfMk5CLWVRcHNXRE9kcTNKQi1oY19ONFN5cUEtSGN5TzdpSHpMN1Zn?oc=5"
+   },
+   {
+    "source": "NewsAffinity",
+    "title": "Oolka Raises $45 Million Series B to Expand AI-Powered Credit and Personal Finance Platform in India",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmxKbGpPd0N2RXEtSGRzaUh3Y3FmREF5VHBjVklieVZwa3JqWEhqQUFtbUlYamFqOWlWbFFPYmRJdm9XbXU5VWpTTHZzRl9lZnQyd25nei1vcXdNb3I2YjFPa1J2YVliR2Z1UTYyZHltdUFhMFh1T2Y3S2I4VS1BUGdhc2l2ZG9EVEs5ekREUDlKbnhkb3ZncUdhQ1F4UXRwRXgtaGVsVk5yR3BFZkxtdHBOQzNsVlBpWWdIUHFfVGlkTEU?oc=5"
    }
   ]
  },
@@ -4552,8 +4673,8 @@
   "company": "Matters.AI",
   "type": "Funding",
   "round": "Pre Series A",
-  "amount_usd_m": null,
-  "amount_text": null,
+  "amount_usd_m": 13.07,
+  "amount_text": "₹115 Cr",
   "lead": null,
   "advisor": null,
   "sector": "SaaS & AI",
@@ -4563,6 +4684,11 @@
     "source": "Dark Reading",
     "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTElseHVOU19KbkVsTVlfTVVzMXh6N1FySElESHg1UVo0bWVsdWFzajJndVRiVDNKaGlJTHg1NDhGdHR6TUxLcFdQU2thN1NKbHZmcS1qN3pHUVRGaEdCOHhWVmRSTTJlX0ZfaDR0azVWWjBoYXN1UDNHdERybjFGXzZYTDhJWXgzOVZmYl9PckZ6MXRLMHc?oc=5"
+   },
+   {
+    "source": "shattered.io",
+    "title": "Matters.AI Raises ₹115 Cr in Pre-Series A Round",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYVc2MWctMm1xWURESnhpcEp0aEJ4VF8yamZicHhFREw0TkR0OWhwRHVLRHZlTGFaMzh4WS1OZUxJbEJ4U2p2MXNKX3B0TFZzX2thcjROVVBrOVZERGMwdmN4djhtdFM4TTdMcjJwaFNVVzd4a2xzOUVESW1yRXlJRk51emphWm5tVXRsOVFSM1YzLXVnTy1NSlF5MEZhYVdPMVlz?oc=5"
    }
   ]
  },
