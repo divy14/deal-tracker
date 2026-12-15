@@ -1,5 +1,499 @@
 [
  {
+  "id": "aktoria|seed|2026-12-16",
+  "date": "2026-12-16T02:43:07+05:30",
+  "company": "Aktoria",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 6.0,
+  "amount_text": "$6M",
+  "lead": "Accel",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Physical AI Data Startup Aktoria Raises $6M Seed Led by Accel",
+  "coverage": [
+   {
+    "source": "Wowtale",
+    "title": "Physical AI Data Startup Aktoria Raises $6M Seed Led by Accel",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aZFdhSU5RUWNRQWt2aDRWSncxOUhtcy03dVJKOVhpYWhUN3EzYWhtX3dHb3VJU29zQVV2TXlkMUNuUHhCcVUyeGJMblY4cThkNVI4?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "bajajhealthcare|acquisition|2026-12-15",
+  "date": "2026-12-15T21:38:48+05:30",
+  "company": "Bajaj Healthcare",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Vijay Kedia",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Vijay Kedia",
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Bulk Deals: Vijay Kedia buys 2.9% stake in Bajaj Healthcare; Alpha Alternatives acquires 1.72% in Yatra...",
+  "coverage": [
+   {
+    "source": "Moneycontrol.com",
+    "title": "Bulk Deals: Vijay Kedia buys 2.9% stake in Bajaj Healthcare; Alpha Alternatives acquires 1.72% in Yatra...",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOTJ5dzAyV3dhdDNCdlhGZ0NzSVM2Slk4bFdybVFTX3pFR0tyNUlSai13RmRzczVqYzJsRzlDRVRnSDk3YmhuRzgtRVF2TGNpUVBtYjNLaEVmUkluLXZDWTFTY3dhcFV4NEpoOWRhaV9PamVlTjNiWFJXQnN6SExCcUhQRHkxWUNZalJFTm9saGdXQnd2MXVGWEF5dGJDeHJfWEF1SFlpeks2S09oaFVGdFZNNHlJY1g0Sy13cFAxZ1RpM3VTQ2l2X2dTa2FRTXlWQWpfaFVYektRZk5pRG0yRm96MmZCY1hCdEUyZm1OWDhwYmF6UUJsTy0xOFlfdzhh0gGGAkFVX3lxTFBkWjNtdFVMcVJrWnFrUGEwSWQ1R2xEdnpIZkFNUk9hSFFmUEhtVnlqVi14NTdxSi0ydmo5WkFUNTJaMEc5cC1TcVRXaXdKUEVPWUUtT1ZUUFlVaGRkRHdDVERUTDBReGxxbjVhUHJHU2dfd3BOMWxnWml5Z3ZGZEp3clYzX29qLWxPdWRxc1VpdWVZamQ4Qk5EYkNWeTVuYmV4cmZreE41T3ZGdjBmUUl5NlV5NU9uNXF4WV8zaHNMX2w0S0szeWdxTkF5RWV3NnBkY3BKSktXTHpLLWktZWpRTUxqek5adTM5R0RBWXpTa3A2Tk9kdFNjWktZMnE5YzJ5clYybUE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "dpkauniversalconsumerventures|acquisition|2026-12-15",
+  "date": "2026-12-15T21:03:50+05:30",
+  "company": "DPKA Universal Consumer Ventures",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "FSN E-Commerce Ventures",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "FSN E-Commerce Ventures",
+  "advisor": null,
+  "sector": "B2B & Commerce",
+  "headline": "FSN E-Commerce Ventures to acquire 55% stake in DPKA Universal Consumer Ventures for up to Rs. 40.4 Crores",
+  "coverage": [
+   {
+    "source": "Business Upturn",
+    "title": "FSN E-Commerce Ventures to acquire 55% stake in DPKA Universal Consumer Ventures for up to Rs. 40.4 Crores",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRXNtY2dZbDlJeEYtQkl6QUx0VFU2WTBSSEtiX1hlaVRQT2ZFTkNQbVNzbzZObjM0QVB3TENJd18yaVg4Q01KOEVpVk5ORGNWU2xmVzFxU1ptWkh3eGYtY0hNazhrY0Q3UEI0SHZMOGRVRzcxYl9KdnhhUlBreVhyX09aaTNKdWkzUGxYN0hmUGVBU1RrQ0FsUlRsZXROME9MWkwxMnpOa2Y3M3pKd2VQbGkxSXI1bGNveENMRkhiVDE2UEVaSjFXS2FtMUJDTXhEWmVzMmJOb1M0MXBaV2c?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "aktoriarobotics|seed|2026-12-15",
+  "date": "2026-12-15T19:30:00+05:30",
+  "company": "Aktoria Robotics",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 6.0,
+  "amount_text": "$6 Million",
+  "lead": "Accel",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Aktoria Robotics Raises $6 Million Seed Round Led by Accel to Build Robot Training Data",
+  "coverage": [
+   {
+    "source": "Analytics India Magazine",
+    "title": "Aktoria Robotics Raises $6 Million Seed Round Led by Accel to Build Robot Training Data",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVTdDMWJfT1ZvSHkyajlrQUJLeVhOUE9sb1ZoTWVFbFBnZXEycnRkYld4SzdhS0k3a2xhZlNoZzVsVjhYclRPMDMyZ2pWR1RFVnhRSWVuZ0dzbE95UXItTmtCbFpDNHBsOXFQWWVOVi1pa0tLUGVMbXRJWDEwcW9melE5XzZvWVFYMThUT1NuckFyOGNFVVRzQ08xUWl3LU52aU4yRWhIWXNtMVpwb0VneEV6Vk5wUDMxT1ZMVi1ZYzBQRXhwX0xodndlUVVPclhJNUZxb3NuUWdnR1lieWc2UzJTNGFHTTU1?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "irregular|undisclosed|2026-12-15",
+  "date": "2026-12-15T19:22:00+05:30",
+  "company": "Irregular",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 200.0,
+  "amount_text": "$200 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Israeli AI security startup Irregular raises $200 million at $1.5 billion valuation",
+  "coverage": [
+   {
+    "source": "CTech",
+    "title": "Israeli AI security startup Irregular raises $200 million at $1.5 billion valuation",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rX2RXdjZQT0piOUYyR0ZiTXNCdmtmdUY5eU1aVEljMGJyU3pESkY2X29CTkRWMEZXQkY3SUJLcGdBNWFXODVhR1U2cVhOZElIbXFEM1lWTnRVZ0VyZ042cFVQMlZmTHc?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "whitefox|acquisition|2026-12-15",
+  "date": "2026-12-15T19:15:05+05:30",
+  "company": "White Fox",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Zee Entertainment",
+  "amount_usd_m": 3.07,
+  "amount_text": "Rs 27 crore",
+  "lead": "Zee Entertainment",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Zee Entertainment acquires 51% stake in White Fox for Rs 27 crore to expand live events business",
+  "coverage": [
+   {
+    "source": "Moneycontrol.com",
+    "title": "Zee Entertainment acquires 51% stake in White Fox for Rs 27 crore to expand live events business",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONm8yMHN4LTR4a0hOS0tKaGtuNHpYTk9wSjdkR1MzOFRQOGtrWFVfOGlGY0ZQalFSTFdDaVF6VXdob1prZTVMQV9mbjBRWTgzcVZQMTNoSTBlbU15akdMOHFtZGNFMjlyQXJhYVNObDUtNjdsYTItVFpfbzdFQUR4TXFXRnNsMUU2Qm9VZTRjUHdlMFBDMEliYnpWdTBNQVctWFczelVUTHBDQlZHdE55cFNYamZDemRaWXFaajM2MjRERWhSdGlIa000UFdEdlJxY1kxSm96NzdlOWVtalBSU0FBd01NUEJuSFdoT2J0aGtEQQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "astrm|undisclosed|2026-12-15",
+  "date": "2026-12-15T15:04:51+05:30",
+  "company": "ASTRM",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 8.3,
+  "amount_text": "$8.3 Mn",
+  "lead": "Elevation Capital",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform",
+    "link": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/"
+   },
+   {
+    "source": "Business Standard",
+    "title": "ASTRM raises $8.3 mn to develop AI battlefield system for Indian defence",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQODRNeGxlVjVrUW1ieWsyeUxkV1BSX2JyeGJYdGo4UnZTWjVRWWZmbFhYOUFtM05WSGNlZmRObFd4N0t6UUxOZ1o1cG5kaEZHdmhhQnBPb1RnM3kyMWJKd190Vk45Z3FKeVp1QzR6T0dFcFZlYkI1am9NRVVWTm1nSnVzTUk0MjdxS2JRVjNSVExhdDdBQUZna3ptTng5TXBQYmU4cE9iUWhRRzN2cUNZVVlKSlFhbzcyR3VoOExKVGp3bGFOcVlPUWl2cXV3Qzhqc3RnaGdoQmljUjFrR3c?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Deftech startup ASTRM raises $8.3 million led by Elevation Capital",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaVVfSGVzOElzWEp0NzlDbm00VTNJclk4YklLODB4dDlyQVc2ZjRsRjBuVUZBeW1hNmxBMHhhWGhqQzU2UnZYam1RMXNEemZaSjR0TVVYZFBMMlNXdkJkaHZuYUswb2xhc3NCMWJpalAyNTNBLXc5ZVAyVlNPeFZ0bDJ1cVkxdW9DWl9fSXVBM2FGRmdmUGdCWXB0MUpKdVlJYjBZdlZ1Z2ZGRkt4WWZOeWRrTkRuSTZKY1VYWjJDZnBMVzVndF8zWWd0Y03SAdIBQVVfeXFMT290RktFX0ZKSlpYSGhjVEtLLTdVY3N1R1hGYVQycTc5c0pkbUw4cjdXQ1JCNG1sdi1ZQ3ZpTmkwS25TbWRjekQ1bjg5X1VNa0o2MjdjTF9jSEk5bU1aVEg2LW1ESVgzUDU0YlFTa0FOeGVwdTFDNGNsQ3ExYmt0RnhNSEtqTGNxY2pqSkxjR1pEOVMtLVpVcjd3WTRQeHVSTFkxbl9nTmhvcVlBYkNRNlNTcjhJSzlIM2pOU0pfZGZod2dIVi1zdkRvMm9IQ0JEQnZ3?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "ASTRM Raises $8.3 Mn Led By Elevation Capital To Build Defence AI",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0wxdUV3YWtGSlRoLTdjaEQ5cWstdUtmeXV3QlBfWUtHa2VuUWpfVE5FOFJicnE4MU9IYVhMV3NiVlRPVmp5bjVZbzZZUWExNnZIWjRyMkVwU05xLTF2cGNtb3NPcU1sWmszVFlrODR5RUw5VTkzQ1ctLTV0d19OUXVpanU4ZkJFdGhJUEhMYmI1anloOGhsYjdwdzVlak4xUDZNeDU3UjI?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "unmannd|seed|2026-12-15",
+  "date": "2026-12-15T14:54:19+05:30",
+  "company": "Unmannd",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 5.45,
+  "amount_text": "Rs 48 Cr",
+  "lead": "Speciale Invest",
+  "advisor": null,
+  "sector": "Logistics",
+  "headline": "Exclusive: Unmannd raises Rs 48 Cr in seed round at 6X valuation premium",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Exclusive: Unmannd raises Rs 48 Cr in seed round at 6X valuation premium",
+    "link": "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Unmannd Raises Rs 47.65 Crore in Seed Round as Valuation Surges Over 6X",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQay1LX0JTcVVDb0pCNkNmSm0zZUtnX0VGai13MzMwNk9EdTg0aUszeHRWVm1oQmVSWjlnUmtuMmFWQjhsVWtYRk0tWVpXZUtqUENFci1GbjQ1bm5nRzNmZGFBOHAxRFp6enEyYS1vcHhvREFFMGhfNHhQVVp5M0RQWG5pZ05WdkdMd2dkWERnNnEzVmZHQWZLWjZuVV9zajJQRlUzcUNxN3NOR1k?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Exclusive: Unmannd raises Rs 48 Cr in seed round at 6X valuation premium",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS0JqNDB4c2hiZDF2TUN5T3QxRW5FVkJ2Um5oVHRjenMyeFgtZ2RMUGZRYlBOdkNSMF9DaEVjZENVMDJ4R3JVc2lXa2ZNNWgtb0FwQWNwTmRKZnd2ZHhQUlhGOHVIY2Z1bHdfUU04aHB1QzE4WDdKYzB1enh0TUl1MnFIWWRZSzRYZC15TnJLWklBNTVYX1JsSGlickpMOHpGd21uRnJBMU5mdXRlc3UtT9IBsAFBVV95cUxOS0JqNDB4c2hiZDF2TUN5T3QxRW5FVkJ2Um5oVHRjenMyeFgtZ2RMUGZRYlBOdkNSMF9DaEVjZENVMDJ4R3JVc2lXa2ZNNWgtb0FwQWNwTmRKZnd2ZHhQUlhGOHVIY2Z1bHdfUU04aHB1QzE4WDdKYzB1enh0TUl1MnFIWWRZSzRYZC15TnJLWklBNTVYX1JsSGlickpMOHpGd21uRnJBMU5mdXRlc3UtTw?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Unmannd Raises Rs 48 Crore From Accel",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFdCcWpwLUMwR3RHVFp5cDVMSVJhLW93ZTlWNjJvMGVxVG1IWE9aalI1LVNQamxHVzNSVldOSUtGdkY4YnRCNHlNWU5ZTTdmdUhyeVhhb09JT1JabTFLS2d3LXhyR2RPX21BQTNhZW5zdTlqWjFrdFJKekRtQTYxclRyRkw1V3RjdHVaOA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "ycombinatorbackedkara|seed|2026-12-15",
+  "date": "2026-12-15T13:43:57+05:30",
+  "company": "Y Combinator backed Kara",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 8.2,
+  "amount_text": "$8.2M",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Y Combinator backed Kara raises $8.2M in seed funding",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "Y Combinator backed Kara raises $8.2M in seed funding",
+    "link": "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding"
+   }
+  ]
+ },
+ {
+  "id": "probus|undisclosed|2026-12-15",
+  "date": "2026-12-15T13:35:06+05:30",
+  "company": "Probus",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 7.39,
+  "amount_text": "Rs 65 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Insurtech startup Probus raises Rs 65 Cr from Pentara Capital",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Insurtech startup Probus raises Rs 65 Cr from Pentara Capital",
+    "link": "https://entrackr.com/snippets/insurtech-startup-probus-raises-rs-65-cr-from-pentara-capital-12910875"
+   },
+   {
+    "source": "YourStory",
+    "title": "InsurTech platform Probus raises Rs 65 Cr from Pentara Capital",
+    "link": "https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital"
+   }
+  ]
+ },
+ {
+  "id": "conclave2026|undisclosed|2026-12-15",
+  "date": "2026-12-15T13:31:15+05:30",
+  "company": "Conclave 2026",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 31.82,
+  "amount_text": "₹280 Crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Gujarat Startup Conclave 2026 Secures ₹280 Crore in Investment Commitments Across 73 Startups",
+  "coverage": [
+   {
+    "source": "Indian Startup Times",
+    "title": "Gujarat Startup Conclave 2026 Secures ₹280 Crore in Investment Commitments Across 73 Startups",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQXzkwYWZid0tyNmdtbWxCVjBDTzl5QWJ3b2xrVVFhT2N3VkFXYXRUU1h5YkV6dDFjMl9CWi15T1BfRnNYNWRqNk9tUm9sZ3c0WEVyUGNabkxQclZQMjdYOU00NFJuT1l1WnUwdE5KZjBnNXl1Vms1Q1NRMF93UlFYSFJMNjRTeVd0czd1RW1CMGFHdnNWVTZYWlhNblRmd1dRTmZTbGJZSUlaYzdXeHZJZjdGTnM2UEdRMUthZkstVGZkY2MxTFZBWFNMcGFieWJSTjFnTzFpclpCZw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "astrmintelligence|undisclosed|2026-12-15",
+  "date": "2026-12-15T13:04:01+05:30",
+  "company": "ASTRM Intelligence Labs",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 8.3,
+  "amount_text": "$8.3 Mn",
+  "lead": "Elevation Capital",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "ASTRM Intelligence Labs raises $8.3 Mn led by Elevation Capital",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "ASTRM Intelligence Labs raises $8.3 Mn led by Elevation Capital",
+    "link": "https://entrackr.com/snippets/astrm-intelligence-labs-raises-83-mn-led-by-elevation-capital-12910817"
+   },
+   {
+    "source": "YourStory",
+    "title": "ASTRM Intelligence Labs bags $8.3M to build AI-powered battlefield tech",
+    "link": "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "ASTRM Intelligence Labs Raises $8.3 Million Led by Elevation Capital",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSzlrWVFwQ2tkUDd1dkZ1aTlEUks2VnZhOU9aV1B4dGpiUUM5bXdsSHZHYlQtcGlqV3J1a2Q2b1lUSlZHczkzN1lfOEZqUW13NFlBdDdSM3hBMm51cGxMWm55NFgxVHkycVV6a09scHJza3BtX3Y5ZVkwYThCMWtXVmJyNlVrdFZqLUlKSlB1dmRRUUJuR09JeHVtcXZvNTF1anYzNXJpT3NOa2JvaVJQVmliZ25IYWxqRlZxNjJ6RU1PNUUwcm1id09WYmszU3E3?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "ASTRM Intelligence Labs raises $8.3 Mn led by Elevation Capital",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdko5dTFiX3dDUmI5cUs2ejdJaUg5MktoaTJ0cFpkZzBPVGZJMVNGR29xM01uckZaS3BVUGlvMEFGTDhpUEtiQTE4R2d2dXppb3Z4SDB5NWhhMjJ0Vmo1NWFXTTVjUWYycExDbEZDRi1MN01UTjNYLTFoV05pT2YwTEZwUG10VGtIWDNYNTkwTVBNbkh4U2Z1YnEtOTJMajF6MGfSAaIBQVVfeXFMUHZKOXUxYl93Q1JiOXFLNno3SWlIOTJLaGkydHBaZGcwT1RmSTFTRkdvcTNNbnJGWktwVVBpbzBBRkw4aVBLYkExOEdndnV6aW92eEgweTVoYTIydFZqNTVhV001Y1FmMnBMQ2xGQ0YtTDdNVE4zWC0xaFdOaU9mMExGcFBtdFRrSFgzWDU5ME1QTW5IeFNmdWJxLTkyTGoxejBn?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "ASTRM Intelligence Labs raises $8.3 Mn led by Elevation Capital",
+    "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOQ3pFdzdjc2Z4Yl9JWTZQYk5BbjE4RktYZC0zN0R0NnpYM09ONDdBZjVoZlpnbjhnYWZObU5SSmpram5QSXdhY3MyQ2Z2VGpoUUV0RV8tbkxPRzdlTFNPS0xBX3JfVU80ZEpENm9KZmNEY1BYZ0hRemtpZVJJQjloWFA3NTZnaGliRnpDaUMtWUdWMkl2RDlFaFY2V29MVURfSFhuMnM1amYySUxsSTEyUUUxSy1lVXhpaUZoNnMweEZ6QmM1bWg3WlFNRlZlaHkzdEsxMk5JWXFnVE9NVkNHVGhYblNXTEhlaEpvbUVZdURjSWRhTGFBc0RxZ21hUmw3TmxFX2dubXB2cFMxZ3ZBRlpvbGF3ZktHWVE0UFQxY2dPZHUyY3hRTGtyWEE2d2NPYWdvVFp1OHUzLVdoelB0OHo3THpJVTV0SmpRWg?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "countrydelight|undisclosed|2026-12-15",
+  "date": "2026-12-15T12:37:57+05:30",
+  "company": "Country Delight",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 25.0,
+  "amount_text": "$25 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Country Delight raises $25 Mn from Temasek",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Country Delight raises $25 Mn from Temasek",
+    "link": "https://entrackr.com/news/country-delight-raises-25-mn-from-temasek-12910649"
+   },
+   {
+    "source": "Inc42",
+    "title": "Country Delight Bags $25 Mn From Temasek To Scale High-Protein Dairy Business",
+    "link": "https://inc42.com/buzz/country-delight-bags-25-mn-from-temasek-to-scale-high-protein-dairy-business/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Country Delight raises $25M from existing investor Temasek",
+    "link": "https://yourstory.com/2026/12/funding-country-delight-25million-from-existing-investor-temasek"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Country Delight Gets Fresh $25 Mn Funding From Existing Investor Temasek",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVRYOGp5b19rZm4yZWplV1p4X291VnoyQTluVUY5akx0MklTZDRqTU1mQXFmLTR0azFBRTNmX09yZVVnZWlQRzl3M3A2ejRrLUtXQkk1MTc3Q0N4d3ZWcS1vYkZEcFJabUJKYllpVzR0NjZYTUVCUHJ3Sm5CRkVvOHFXOFZnM2hLeWtrUmFqQll6Y2p1clhhSENKVkVycUlhd0JFWXVxOGdtQmNPSm0wMVFHYnBEX0U?oc=5"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Country Delight Raises $25 Million From Temasek Ahead of Next Equity Round",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGxVMm5QTHYydllhbzJUUmUwSUgtLTFaQS1aSkxQaTVONjQ2MnRwVWNIeFI3dWpGSVJpSzB4YTFYUlNzQUxaTFg2V1JBOTBEaFhacFBUZlhMREhuWUhwaFlQVUtEdlBBODhtS0ZtNkdISmxwNFBVWHVVczBucy14cGFraU5fNXh5emxfLTJxaVdMeldRbzhja3k0elFGNlNG?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Country Delight Raises $25 Million from Temasek Ahead of Next Equity Round",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM0w0Vi16M05Oc3NjVUwwZnhzYmowaDBtNW5jWGNHNXprT3lKZlRyZVQ3RWtJUk0zT1JPSGpPRThhWkVWaFV5SGF6WktZUGRVQkpwd3h5SnIyQUlMeVM2Y2FWSXh0NzFCV3hMS2RVb1Rxck9hZUI0a0ZiZ1pMSDYwbThYLVU5NVVTN0N0X3gtbWJWdzg0S2Q5cFBvQkRRbmVDc3I1UlNrYVFoQlB5dlQ0dVl2ckhHTnhVbnllZ3pKNC1GSDkzdWZVSXMyZEZkUGVsbl9HOUQySE5kUQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "humanize|seed|2026-12-15",
+  "date": "2026-12-15T12:24:02+05:30",
+  "company": "Humanize",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 2.71,
+  "amount_text": "$2.71M",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Humanize raises $2.71M seed to make enterprise software \"plug-and-play",
+  "coverage": [
+   {
+    "source": "Dealroom",
+    "title": "Humanize raises $2.71M seed to make enterprise software \"plug-and-play",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0wtUmNub2pTYkRvd1o2czIzTHo3NlhMdWxWaVBGRUlBTWd2TTI2b1N5Z3ppbnJhY25NMm1ZSjdrU0M4WVcxUGxuejYxbFdabVBvMXNNRWQ2S3lmX0xEbG51bnhmMGNfeEFvMkVoU2dBd3I3WEtCMzhnc3gyMzRqamw2X04wdE1pUGZndVdtVTFIeVN2MTJUYVhYeWF3blpnd1piQw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "hazenai|seriesa|2026-12-15",
+  "date": "2026-12-15T11:41:27+05:30",
+  "company": "Hazen.ai",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "IMPACT46",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Saudi road safety startup Hazen.ai raises Series A led by IMPACT46",
+  "coverage": [
+   {
+    "source": "Goa Chronicle",
+    "title": "Saudi road safety startup Hazen.ai raises Series A led by IMPACT46",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX241VGl3T1RWRVNtc2gyNWkxSDU0bUtIUkxGVFZJWmlkSEFxZjdYUnlURnd1QlJ3VzlMQkN2YkI1N2cxR3Uwbk5pM1lCSFFnTU5meUl5enJZVFpGV3FYOTJkSEs2WjBmV2piVXZEbEtrX0ZqTkJ2b1Z3bEdYdVptRmVVY2szellJV3NGZ2lDQW5lM09ZeUVV?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "zinco|seriesa|2026-12-15",
+  "date": "2026-12-15T11:09:16+05:30",
+  "company": "Zinco",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Madrid’s Zinco raises €23.28 million in Series A funding to expand AI-powered professional services for European SMEs",
+  "coverage": [
+   {
+    "source": "EU-Startups",
+    "title": "Madrid’s Zinco raises €23.28 million in Series A funding to expand AI-powered professional services for European SMEs",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmVsNk9IUU03akhWbVNmZk03MnZoZm9lTkduTlhuVTRNNFhCb01QWlE0anB6djdQQ2tBSDJFWnFGY1Z3aG45c0ZtSGdjMVdSWXEzRnkxdDJNb1BVQ1Q0RXhFalo3ZjVYaDFMdC1QX0czbi1EVXdKX1FTVndHQ282V2hZWTVrcC15a0dGYnFFd0l3RUlxcmMyWW85NFdEb1EtZUJvM2VFdllCdHFlTVhsUGd5US0yM0tsc3FfWWtaTjQ3WS1KOVdUTlRfUVF6aDk4V1FCMmRJREt2SHNvZkFBZnBBaE5uVy0t?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "solara|undisclosed|2026-12-15",
+  "date": "2026-12-15T10:47:34+05:30",
+  "company": "Solara",
+  "type": "Funding",
+  "round": "Growth",
+  "amount_usd_m": 27.0,
+  "amount_text": "$27 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "D2C appliances brand Solara raises $27 Mn from Faering Capital",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "D2C appliances brand Solara raises $27 Mn from Faering Capital",
+    "link": "https://entrackr.com/news/d2c-appliances-brand-solara-raises-27-mn-from-faering-capital-12910157"
+   },
+   {
+    "source": "Inc42",
+    "title": "Home Appliances Brand SOLARA Bags ₹250 Cr For Manufacturing, Offline Expansion",
+    "link": "https://inc42.com/buzz/home-appliances-brand-solara-bags-%e2%82%b9250-cr-for-manufacturing-offline-expansion/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Kitchen appliances brand Solara raises Rs 250 Cr in growth equity from Faering Capital",
+    "link": "https://yourstory.com/2026/12/kitchen-appliances-brand-solara-raises-rs-250-cr-growth-equity-faering-capital"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "SOLARA Raises ₹250 Cr From Faering Capital in First Institutional Funding Round",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM3hudDlsOHhFMnNweG9YWmZzeEZZek44X3QwY2JKV2h1ZFBvVTQ0MnBKUExlRVFUcE5zQnZ5Y2NMaG9fUlV0aEpUaFlydlFzRjlWS3g4Y3dscDdCcDByVUVKLThmcUJUXzlyb1ZWREVFXzQ5dmNDQVRNVGxYQnAzcDQ4V3AzeUtEbmdOdHVKbWw4SUh5UDI5ZzFnMUhzMm1HLWgxT29scUoyN0U?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "D2C appliances brand Solara raises $27 million funding from Faering Capital",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeXpvODQ4TG1GYTdiN1ZOMjMwc0ZnNU9fYXVLY1dXREprc0xldnFPTFFCVTJtR0xfeEpoY0V4b2s5TUQ3WmUwUC1qQkx2R3QteHdlbndOU29WVHN2SXBoUWwyVWNzTlV0dkFlcXRGc1hSaExIU09naVlRTHhzVWp0d0dETmVWM215T193OTRhZnYtSlVHU2tqcnE5eDFVN0llRVNLRlZtWGx3aFFzX240ckVUYnA5STAwdTRhOTRTYnNDMm9NMWZ3MC1ILThrajZhUm02WEpfYl_SAd4BQVVfeXFMTXh5UnJpaEwwV29uMXFJOVR1Y2pMY0t0dFZzWTBTMGVaRGRKd0cxSDlFZTdfNW1HaUg3UWtLT19SMy14S01MeXh4dmlUSE9QMHpHVnJvZ0MxZjJkOHFMdl90elFnVFhxUFRnd1dWS0JJYzBxQjVGV2FqMDVvWjZySk9mSkFxcTJtQWlZMFJRZXNUUzN1SE5mOEZDR081aXN5UFRlNVFJY1RQbGxaZldjRUttMy02VDRVSll3RDI2S2RPWjZJLUItcnNMcTA2UFlVUXdfU1JPT0hTUWdFVWtR?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "SOLARA Raises Rs 250 Crore in First Institutional Funding Round from Faering Capital",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRVVHT1BUTVJXSDNOM1pIZFBkelBqNThhTzBObXctZHpYVmQ0QzMxdW9HaVI4VVlBanNCUDdpVlNYNS1jR0VtcllLb19uMUNhakd5aUhPRUtuaFBjaTVValFQX0N5SkItRXZHSjU3S0JuUlJMNDdwR0JGMU1Qcy02bm04alA2MDllZkpYWVNjMWJZNTVTTmN6X09Ca0ZoVnIwd1BKVWhyRm90eWIzS2RvRFJkaGtXSXY0U1hCNFFCd2hQR0tVVl9hWDdNUXpwZ1NUVzEzQjF5WVgtVTVuYUVWSnNjLXQ1TEpR?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "makershive|bridge|2026-12-15",
+  "date": "2026-12-15T10:43:09+05:30",
+  "company": "Makers Hive",
+  "type": "Funding",
+  "round": "Bridge",
+  "amount_usd_m": 1.2,
+  "amount_text": "$1.2 mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Makers Hive raises $1.2 mn bridge funding to take Indian-made bionic hands global",
+  "coverage": [
+   {
+    "source": "ET Entrepreneur",
+    "title": "Makers Hive raises $1.2 mn bridge funding to take Indian-made bionic hands global",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTDJ5TGI0MmZOQTYzUnBWMVFkTEk0SGx2b2hqdWh2cFlieGNSN2JkSzFtUTdZcFg1eHZnRFh0R0xWUzFfelZOUjduaHFOSEpzZ2FtY05vMVlLaUEtOW9BME1YMk02SmlzczlMN3ZaOGJxQ0EtZ1JNem1pTmg4N1VSNExOLU5qT3hUSk9vc3F5ZlFYamNwQllQS3FfbThTd2xaaTQ1WGphV05od0dlY3ZZSk44aGp5NlhaMG5OTkRSS0hLaURRVXhLLVBmR3RKMUZyMTQyUk5nZDJCVVBEaGNtNFBETU8wdnE50gHuAUFVX3lxTE5ESU4yZjJKckliN0pTamRwckNMNlVBRlZXV2l6NE96UXVSSHFQWkJWMUxyTVhqYm9MbGdsSjRYSk45bXVPemJpcDRvODJtV1JFZWtkS193TXpXMWRCNnJBelN6TGpzSlRWU01jS1NKNS1EeWRTOUZkSG1rUW5ySXdrVXQ2RkRqejE5M1pXX3pGLWg0SjBUWjJZU3llb3dpOERhbDEyd08wUy0yN3RVMUg3OXFUUUpqZ2JvVC00aFFBaDA0ZTJMWnFKc1NEai14QVNzZElWb0dOQ0p6aW1LY3h5TlBoR2NCTUUxc3hJbHc?oc=5"
+   },
+   {
+    "source": "Dealroom",
+    "title": "Makers Hive raises $1.2M to take India's KalArm bionic hand global",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlVOQkt4cUZkRlRMMk5OeE92UjFVbjQ0cVJWQVM0QlhTWmlhQk1vWWhZRXd5Y2NLV0dGZEltdVdDNHFRUHJxeWdjZDR6V2FHd3RzaUxhVXl6RkJzMlNvZ1dLb1F6aEFQRnp3SUFfc0pJNC1ESHAzU3Q2M1ZJelY3TXgzLVZOMy0xWV9GNVNxeVJDdUtQTHpXdEwzSFM0ZWRL?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "aiinfraventure|acquisition|2026-12-15",
+  "date": "2026-12-15T09:54:06+05:30",
+  "company": "AI infra venture",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Nvidia",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Nvidia",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Nvidia acquires 14% stake in L&T’s AI infra venture for Rs.219-Cr",
+  "coverage": [
+   {
+    "source": "Venture Intelligence News",
+    "title": "Nvidia acquires 14% stake in L&T’s AI infra venture for Rs.219-Cr",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRDQ3Y0Rmb3RGclA4YjVSOC1GbEdoNDhDbVFrSWp1c0trOWJjcXRUMDJsQmQwbHRNbTFUT21NeEFISTI5YkkzUnNJODV3VDliTnlKQ1E4eVFySzNZaVh0THd5UWQ2ZzZ6d3RqdkJWTHZseUEzNlViMTZQSXNzN2RIOXJ6X3pzTHg0dlh2MnFGOHptZ1FUd0VrVjlFaVNKNzVfSHE0cEtaTEswSUJSVGFScWxwZFZyTlVhUllvNzJDODJGUDFSemc?oc=5"
+   }
+  ]
+ },
+ {
   "id": "cremecastle|seriesa|2026-12-15",
   "date": "2026-12-15T06:00:28+05:30",
   "company": "Creme Castle",
@@ -21,6 +515,41 @@
     "source": "YourStory",
     "title": "Dessert brand Creme Castle raises $5M in Series A led by Sharrp Ventures",
     "link": "https://yourstory.com/2026/12/dessert-brand-creme-castle-raises-5-million-in-series-a-led-by-sharrp-ventures"
+   },
+   {
+    "source": "ET Retail",
+    "title": "Creme Castle raises USD 5 million in Series A led by Sharrp Ventures",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbVctU2lCXzE4aGpNWXFkSVQxdVUxaXlkeWlhbGpReEJtdVlWQ1JwYnlZTWlrUXYtTVVsVWpkb3ZrY1RVUUhJZ3MzWkZXY1pQalRaUnFRanpvSjBiMkFJSnBhaGhNZkxUamU5VF9jOW9NRUJxZ21ubEVwTUFLc1hlZlpGSHhHVkZCaTJ4WGYtTlZjZVNYUWlNRjI4amo4VXVtZGhVei13TDVCRWJyX2paMjVMZVRDMjhXUVdDSEdPbmRqbFZFNndITFhneWNTOWhuOXhPZnRfbDN6ZlJZOVdiMVhBdFdXQ204YlVWcjJPemZ6QdIB9wFBVV95cUxNUjVHdUdMcGh5eE0zWGhOTnpCNlBMNkUyQXlGMS1xeHRjUmdiX2duVTZjUUl6Y3ltM1hUQy0xbEM5SVVzZWRqTnE0RVZ3S1l6RU05cG9XalBTQVgxYS1BQnRycHlHWkJEaEc1OHRNdWVDZUw1NlFTRWdQQ0JmUE1aX2JVQ25PcEJZZkZOVXFLQkJ2cEkzRk9hYloyN0tCc1ducGdqMUswajBOSzZETDVrRVI0SU5wbXFnM0VRWGRWVFJXM2NQYTdtdjIyM1Z6c21jUnpDMnNfNU9BbHYxcWM5YmlxOGtGNkswRlNlMTVLOGhTQmtBT0xV?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Creme Castle Raises $5 Million in Series A Round Led by Sharrp Ventures to Expand Bakery Business",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWHQ3aE9YZXZfb0NoNldpZExPZk5HaDdHRzJmZkpoN3FsdlBmZElLdUR2RUszT0I3VWVuRWVKNk11VmV3MHZ4T1dMRS1CZXRwb05pTm9aLTBtZDJvQkVVSGg3SFZvaFdRWjQ2ZktfLUJRT0R5V1h3RTRNOXV4ZkMxM1c0Ym82blNSUklJRHg1OGpyRXRFcERtbmxIb3dmZDgtLXZobzV2cnhYc2RUSnJrVWx3V2d3N0duTDlGR2VDT3ZKeWUyZ3ZyMFd5ZmxUREhURWZZ?oc=5"
+   },
+   {
+    "source": "Goa Chronicle",
+    "title": "Creme Castle raises $5 million for Bengaluru entry and first stores",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdjdSdnpseUxRLS1UOG4wLXZOalQ2YlhlUUdZTUhubk5hYmNjc1dzd01Jc2QyRExaRkdJT0lUeTFUaXJfQ3NRZ2NfWDItMHFKMHBHOENRUU5ta1ZmcnkwMDMwNllpYk9XaWNVMnNEMmtIdldsaHB0TDRCTHRyVm1TaHR1dDFzZ3RRRlJaM3lKaFp5R1dRWkVB?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Creme Castle raises $5 mn series A funding led by Sharrp Ventures",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbTZ6WHhURnhha1lhQXNoVms2eGR5NWl2ZWEzSmxnclYtejZnRkVScXV5Z1VRTF9EMFNnX1VlMmlkekhYYnczdVViY0lTT3Vta1NwckdRR19HQlVXNU1DMDB0TnNwS0ZveXI4UjNWN3c4dklNcXpFMFBHYVpaM1EtTXpibDlKUEVJcmx0R2hLTUJzNEJ1Q3RkZndfWmpxal9pdk5vTVpjSUluMnJfQXlWVFdjaW1Cb0JBTG1oR1FTVGdoVVZJYVBOZURQNnM4c0E1YURj0gHYAUFVX3lxTE95X3FQY3JJeS1OZkJKVnJnUEFKUlhXVURkMG1YRnlyd255cGZmcHBUeFkxQ2tXMWVZWi1DNFhCVlMwdnBPRXlkbXNZQmRhaGFHbU1GUFJHamllZ2wyM2NVZUZfbVBWTGdKUGUyN0NBOVRVcm1zbFhEZFVmczJxR2p6Y0xlN3NJdm92WkdMSFFoRE9oTVh3R1RHRF90ZGg5dk8wTmEzZ0FRRkFxSW5NZG1MQnBjVU1CeWVVYVNIZHFmUWNTZDhETHBvVzgwQklBSHN5VEtYSWE2eA?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Creme Castle Raises $5 Million in Series A Round Led by Sharrp Ventures",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaFV6M2JrQWR3ZEg0WW1CX0NQN29GQ2ZjVThfM2duNENPU3k4cUIxajFTOVFBOFhyN1IwR25IckF2RjR5TFNfX0o2ZlE0UTYtWmR6RzZFQUdUY2RRcWNsYldOcWdWRW5NVmNYcEkzdWZZZkRGa1JmY2lmTERUZXVjazlNMzVrS3p0azdnNmVVaUVJS2tnM2xLMmRQWGlWLVpoUGZQQTJqNDEzSGVSRGszOVRHbWpxbW5HUVNuMWdQaGMzOU9nSGNjekRhZmo5bWoyUFpRRW9n?oc=5"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "Dessert brand Creme Castle raises $5M in Series A led by Sharrp Ventures",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNWZiVEtNa2RiMTUzM3dIQllqN0ZrN1FLN21rZ3hGUzNYMHF3VDZ3T0lPRVB0anpsUUFJclJhbno5MkJfUi1vQklVSFhXdjJTbkhHQ3JUb2VKMnNWaFhTZGNsNFdJdjJxU0dISl94NUpqckJaY3N5UDZUUVJEMG9Vc2lpZzVnN19fQWxjd2h0NlZVQloydUhPSUEzdG5VNlE5YlRpSUdmQTd6eFhy?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "Creme Castle Bags $5 Mn To Build A Multi-City Dessert Brand",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON3FUQjhySzg0b0paSkVlWVRDQVRMdHRPblQ5TUpaR21sdmpfYjA1dkVDS1M1ajYxWFI4djVQLXp4QTlmb3VweWJnOVhORHF3cTBrcG1nb3A1N1dRcXBRenU5QnRCUjVPcGFUUTBGWllNTDRaWFVmM28zbkhua0VSeEdlczY3U194N1E?oc=5"
    }
   ]
  },
@@ -32,7 +561,7 @@
   "round": "Seed",
   "amount_usd_m": 8.2,
   "amount_text": "$8.2 million",
-  "lead": null,
+  "lead": "Initialized Capital",
   "advisor": null,
   "sector": "SaaS & AI",
   "headline": "Kara raises $8.2 million seed round to cool AI chips with diamond",
@@ -41,6 +570,31 @@
     "source": "TechGig",
     "title": "Kara raises $8.2 million seed round to cool AI chips with diamond",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV0ZheldTOUJKclNYZ080ZnQyMDNpLXR2czlYeWswdnZHUlRnejRwNzE1d3FqM2N1OERQNW1YUm03WmFfbmtWa20yZHF6NGJQQ0pCOVVhRmlJSUJpcWRPTHhNVnppNll0Y0xrOVE4WVhvcUQzR0w4VjdWWkJXelg2NGVqSnN0VXc4Qk82ZXYxVjBSZGoyRU1nTXl5dmpPQ2JpdV85T0tsMnVuSUNGZ1VmYmVrU1BEeUVPa203MmpLZEtjTWktVmZzaWNTdF85eUw4WFlhVnpoQ2VHSXlhWFBBNkpn0gGyAUFVX3lxTE9KbGZDVWFmWm83anFocFBrdGgySEQ2VmVZVlZZUkU5aWt1MzFONmVaYmQtbW1OcEJaQlhQTGhGU3J1TnlVc2FadXBsaGhyTVhrTS1YNmoyN2hBOXVwVU1pVGZMNFhZYjZNeDFnRF9SZERuUmFWUTYyUExjZ1BzWE9tYUVseHk4VlBjeFhVWFdSNkpjZFFydHNzeFVTZzltaHVDNlRWYWhQUTVTeFhKSVFGcXc?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Y Combinator-backed Kara raises $8.2 Mn seed funding from Initialized Capital",
+    "link": "https://entrackr.com/snippets/y-combinator-backed-kara-raises-82-mn-seed-funding-from-initialized-capital-12910554"
+   },
+   {
+    "source": "TechGig",
+    "title": "Kara raises $8.2 million seed round to cool AI chips with diamond",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLU5Db1pheUo3X3NCMDVlSXl3TXJzSnFSTVdQWXRtMnlnRVNJbG82S0ZfQVJxNEpyeXNhRWhOdHRGWGJwM1ZyMW95SkNUSERRaGdFaWUzdF9SbUNER1RnM2VGcGp4eEFmeDJ3TDNicHp5dUlkMWFoNktnb0xHTFpraWlUS0FLc09ramxxNHBXR3dodzV0RHlQYXBqbEVIN0k3RUVwZGdBb3ZJZGtCY1RwNWpZS185UndFU2tCNEJFbndOUdIBsgFBVV95cUxPSmxmQ1VhZlpvN2pxaHBQa3RoMkhENlZlWVZWWVJFOWlrdTMxTjZlWmJkLW1tTnBCWkJYUExoRlNydU55VXNhWnVwbGhock1Ya00tWDZqMjdoQTl1cFVNaVRmTDRYWWI2TXgxZ0RfUmREblJhVlE2MlBMY2dQc1hPbWFFbHh5OFZQY3hYVVhXUjZKY2RRcnRzc3hVU2c5bWh1QzZUVmFoUFE1U3hYSklRRnF3?oc=5"
+   },
+   {
+    "source": "The Times of India",
+    "title": "YC-backed Kara raises $8.2 mn to develop diamond-based chips",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcmN2RmdRZ2UyZW9faEFBZDJ2V1I1ZjZBbk5PM0NoWks5UFpkUHVZZlZ3TnlZSTZNd1dzRUtWZ192OFNEM1Z1bzBjdmpmZUtuWWUwdlM2T3BQa0xDYjBKcWZuSjhEbFVmbnRFQkhrNG81VXBMeGM4V0Jyd2stbV9fUzJqT2t3TmhDVW1kS1ZaT2ZHR3pNbzh5bTBEVVBCaTdfTGVJZ3BlZktxRkJQcURycUF6Qi1IYXJtN0wtM2VONGZja1pWMjlTR2NnQjRlT0pDUnZjcEpjZ0wyMVAtbmfSAeMBQVVfeXFMTmR5eG1hM1ViTWJVS0lERmhOMHd2SVNCdGZRbmVYNUZqNHJ1WGt3aFlGdndTWDlFVFF4a3dFcFlYNHNGQVRvdWlVQWNTYTJTY0liSDk1RlYwQWZmU2dUMS02b2NpSFZNOEFsZG1wOXUtOGJZMVhrV2swWFJOOXV2WXZXZXlob04tVlBmOEw3cnBzOHZqYmVPVU1yUFcyQnVMOXdSNWw5cm85aVU1NzhDTWZPYnpxS3hYWUVSTEhrQU1KUmFuVGxLSHlVeHMwb3M1dXN3YjlOQmpPWHBhQkM1TURKV2s?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Y Combinator-Backed Kara Raises $8.2 Million to Develop Diamond-Based Semiconductor Technologies",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWhyallhek9LeHlya1ZZREF2M2xYSTVmYjJWSFc1TkwyUnZMR21wNDl6Q3ZRaUxwcS13Z0ZGaTlzOG5VcTNDaDhOSnVKai11bVJFTC0xRHBWcjJxNGwtcTlCNmxVdE1RM3pFVzVqNnBNLWZrVHdXNTB3aXNvTHc2b1JMd1U1VTBabE44WkJHeWFfOHZUdEJaYi1ya3JtLTFucUR4aHFYdXRna2NWZFlEenlPNmM1aTJWMnNaQzBDXzM5NHk2aFd5TmZPRzdwSGZOdnc?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Y Combinator-Backed Kara Raises $8.2 Million in Seed Round Led by Initialized Capital",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSVdiSnVyUm1fTGtkMm82Y0hlcE56WEd0bzVCWlY3LTdoRTE5aWdyVUJWQnk5Umw1c05LaXlIU0ptVmg5SXJ4Y24ta080ZU1Pbmt5ekFDRlJBMnM5cW5QX0ZHaVpmeXFpZ2hCSjBpd2hMejV5R01vUjFJbE5EejZGREpPcEVmMjJvUnc0VDFNZVFxN3lkcFI4Y3hMM0lwRDB5UDRKUEtMTW9fNnF6UlRtX0g4WDlKUEN3Ymo5RGt2UFZ1R3otbWdmUTR0WEFHX0wyZU1wdkJjbXFRYkhOQXkzeFgzSEhKZw?oc=5"
    }
   ]
  },
@@ -173,6 +727,11 @@
     "source": "Bharat Fast",
     "title": "Toys Brand Skillmatics Raises Rs 600 Crore From Premji Invest",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHZIWWdScVd4X1R3b3QwVWFta2d5b2NRZ0NTR0hVd3dvOEQ3UmE0TDhIajFuRmllZGVwWldZbGNlVXV1TmVUR0ZzdmN0NDJOTDBSQS1HdzB5d2txMmo0dTN5MjBUZ0xzSGxLVmVyUjRNZGRVVnBaX3g5VlFtVDkyNExNV1RDTlRFV0ZKVUx0WUNRd1JIZFh5cW5qS3U4Zw?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Skillmatics Raises Rs 600 Crore in Funding Round Led by Premji Invest",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWTJnaGpIUWdzbDVycHQ3QnR0MHRJcGduQmdhUm11bGhCMUpCOW1kRkFIeXRHUmF6QkVjSlNhaHNXZ0lzQlJsREJhaDVxN1N5YUw0RDhlY0NnM3FFZ1NYdXJsazBVNHU5dlBuNENncnF3UUU0QXItSWFHNW85eXBYNi1oU1oxRXdrVWFhdFF1cUN4czNadXI2b1JQLTdFVzI1NnRKekJDcnBVNWJVLV9qOWlEeXZmSHl0OGRTQkI2ckJOU3psZzBNNUhIU2s3MVduWTNJOA?oc=5"
    }
   ]
  },
@@ -218,6 +777,11 @@
     "source": "Bharat Fast",
     "title": "Ex-Swiggy Executives’ FreeFly Raises $2.2 Mn For Session-Only Studios",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRuMlQyVUZiNXg0MEo2ZHE3b1Zmbk1aTDR3U09vR25FT1VQbm5sbDJUN1VTdzRDd3JPamx0YVBlWlN5Y3VGU1RBOXJUMS03MmxELXl4X3o3eWlFNERlaDBXUnpGVm96ZHZfbFpjWlBEaXlzd0R0RXhSalhYTHJER3o3Z3VxQnNuUkY0UzR4U05XTFN6dGJSX3FNLXktdw?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "FreeFly Raises $2.2 Million in Pre-Seed Funding Led by OTP Ventures and Centre Court Capital",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQXVJcjd6LW90RkFibHFXR3NTN2o4M0lFQlUyMVZEd3hidnBtbWlvbXdUcGR4M3NXM1BkaXhSRHl4TnlMT045VDBJOGZfMFpkLUdPa0NiTm9scDRqUkh1dHlmVDlXWlZ2MElRWEU5emVER3pmNkswR3gxbkJ0OXRST0lza2hocGxhOVMtb050NDhjZUFMZW1tQUlVdzJlV2Q5a2ZWb3ZlTThXNkNlNGdjZ0liVXN6SlR3QXRHMzlzekZBOVRzUUhhTFdxN3c?oc=5"
    }
   ]
  },
@@ -259,6 +823,11 @@
     "source": "Entrackr",
     "title": "Melento acquires enterprise AI startup OneCap",
     "link": "https://entrackr.com/snippets/melento-acquires-enterprise-ai-startup-onecap-12906729"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Bengaluru-based Melento acquires OneCap, a startup that has process over 21,000 crore in transactions",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMXV4VVJ4T1pKTTVNZzYzaEwza2dUSm50aVlaZG51Q0lYUHk0eHgtMll1X1RLa0hWdlc4U1NGOXRNblVCSHZLQ2JudmJNbW9oblY2cy1HZHlia2tFRkpnejNvd21CN3A4aE13VklGWUxqV1BEQW9hVjNydXA4enpCWlh3VllTdExtMW5ybzF6aVUzYk9hN0I2SmdKNW9MMURfMUI5VE02aHVVYnJTMDh5bkszTFJiVVZBTFhxODJBMlRmbEtYU1M0QWRfRnBfVEVhTEgtTUJKMGZzUDTSAdsBQVVfeXFMTTF1eFVSeE9aSk01TWc2M2hMM2tnVEpudGlZWmRudUNJWFB5NHh4LTJZdV9US2tIVnZXOFNTRjl0TW5VQkh2S0NibnZiTW1vaG5WNnMtR2R5YmtrRUZKZ3ozb3dtQjdwOGhNd1ZJRllMaldQREFvYVYzcnVwOHp6QlpYd1ZZU3RMbTFucm8xemlVM2JPYTdCNkpnSjVvTDFEXzFCOVRNNmh1VWJyUzA4eW5LM0xSYlVWQUxYcTgyQTJUZmxLWFNTNEFkX0ZwX1RFYUxILU1CSjBmc1A0?oc=5"
    }
   ]
  },
@@ -2172,6 +2741,11 @@
     "source": "ET Entrepreneur",
     "title": "ARKLE Energy raises ₹20 crore in seed funding round led by Nikhil Kamath’s Gruhas, pi Ventures",
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVWZkejV4dWRsenlhRGZ1UTBicG1kSUszRHR1dDRLS3d3VzdVV25GTHVtbk42S2dWVi1lengwaVo0Q05weGh0ejE5Ri1PWVV3NXhja3lQUGQ0R1FxMTZUNms4TWhuTVNRd3plWW5xQXdzcE1scktUZEdYN2hQdllVb3dydXY5a2txUVVKWUQ3c0E4bEUtczZXakVndnFWVXdkZWZpYlBCR3ZrZVVFeWdSS2dlc0VIOHdDSThCMWRuLU5LSU4ybXFzYjJVdTFZZHgtRXo5YTRxeUswMFJLZGxBX01Obks1QkZmTW5YX0pjNFd1R2UxQWtB0gH8AUFVX3lxTFBpbDAzUkhZUlFuUl8xMmgxSTZPR2haSFdWRFI3bXpjRzloUlNhcUFQLUl6ajdhOWMzWGV3bWRYUXh3c05SbzNVaEtrb3daSkZNYWl4YzJ0N0tCY3R6ZTVvYTMyTzR6LU5sN1VrWV9OLU9RYV8waVRxUHRUdFpTSTdRaFNMUFY1eW5JUFlmbDd4Qlh3Z3MzV2E1UjRjV2dCc3U1dmlCeHk1R01ORmIwU2tVMkxPaEs3bVVETGQyZ0JtWXhYMWlhbE1EcGZ0NmxTRDJhLVJnVFdXZ0J5YlI2TDVHZk9ncWZBWmxMckc4R3RXdnBiNmlQREF2dkc3Qw?oc=5"
+   },
+   {
+    "source": "EMobility+",
+    "title": "ARKLE Energy Raises INR 20 Crore Seed Funding To Expand Flow Battery Manufacturing Capacity To 100 MWh",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNE52dllNR1Ztc0VCTW1JMTlvZXc0b2JWUm1wbUZQT3NyOGd3dUhDUWgtblZHaHk4aVBKUHdSVEh3NUxxMWF0a3JyREZYUFJFQzI5cjhTQ0o5TlVfNnpISjhDWmtBS3ZWSkxKMklMX0VabFB4cUJmV201RHU2R3ZrUU1fZ0ItSkpnd0hWS3FrcHJaX0hrbDYySEdweEVkWlBONF93UjlYbFljTmtEdC1uZTlmcnJEMUhoTFZNSE1rcEJrSWxCN19vRWRKNDIzeDNTTFhKMllXVdIB3AFBVV95cUxNelc1My1SMnNXYjhEa3FjWWlDV1IyUzF2QklnQVZJZ2FqWHNvOTJxSmdpWnJFa1pWYkFuUk9lbXB3Y0lqREN2VGNmc1I1M1oyY2dfNEQ0M0pYQUNOQW9xWjVKbmEyXzR5aTV6TkYtMzI2M3ZtMGRTU3Y5UlNaNzlmbUF2UVFfUzZEekY2d0tDV1RVLXFxMlZTNGY3d2wwNXUtNi1DY2ZKclJOVG1rSmZXZzFyZUZRRURLU2ZyUWxMd3ZhaTUzeXpjOGlnTWdsT2FnZklXb0VYMFhHYm5M?oc=5"
    }
   ]
  },
@@ -3706,6 +4280,11 @@
     "source": "ET Entrepreneur",
     "title": "Baaz raises $5 mn in funding led by BIG Capital to scale EV infrastructure",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaW9OR3p2U2FWc3JKT3NSUlp5Vl8zTDV2aGJaSWxfRkp1a05LNWd2UU9FR0FJeElEdS1oOGg2cElPbFlkczM2cFhZMUtuOEtLUS1kdWFfYVZMa0U5WmwyeEVnaElpamdnYmplaEpjZERTTDRkTHhyQWRWSUpZb2lKVXNBdzV4VDdpVm5NQldDbU9WNE1NQXY1cERwcjBfS2gtOG90MFJqd3U1eGgzbkFLekU2c0FwTWVIZ0c3T3pkbUZJdjdtSHhpdVE4ZmtTUlBBRXZVVkhSLUY4SkZmbmpJ0gHkAUFVX3lxTFBPVFp6anl2dVp1SlZIeVpOLUE3c2tPTTEwNlM0ZTBPaC1tUmFtWWlpelZRVUVhaGU5MnhFYmthLW1jRmRHYWE3Z2pMZE5yVHBWcnppR1VfT2RYclNIMHhOb0xaVHJsWG1uLUl5alFDQlpiek9tVnRNZmprbmtMUVY5QzJBYkYycE0xeUg5S0hwVUg4RFVOYUJ4MHNpS3RrWWh1aWN2NHVfdjRNOGYyMENReGliMVV1d0xXRnlKcFdMaVNRRGpZVGJHeWhsUWotMWtfX2hYUjRwVEk2cVpncjVGZDV4UQ?oc=5"
+   },
+   {
+    "source": "Know Startup",
+    "title": "Baaz Raises $5M Series B From BIG Capital, Rapido's Sanka",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXJvR0ZlajFQbk1PT25DWlVQU3JuRElVTlU1NEg0MVdJWXMxMWJmbTA0QkRCVTFBY1Voa1pmdEFYQzdscmJRcXVWSmg2MUlvdlQ0NFUxNHNhLWFaUUZ2YTV4SGlXWVZLWXhtSkp4NXRTVll2TmFKU1JnSm9hUVRRY0FCaXBPTzd0Mlp3S3d1bw?oc=5"
    }
   ]
  },
