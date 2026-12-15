@@ -70,20 +70,6 @@
   ]
  },
  {
-  "id": "sillvertonindustries",
-  "company": "Sillverton Industries Limited",
-  "stage": "DRHP filed",
-  "size_text": null,
-  "updated": "2026-11-29T16:40:44.104764+05:30",
-  "coverage": [
-   {
-    "source": "SEBI",
-    "title": "Sillverton Industries Limited - Addendum to DRHP",
-    "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sillverton-industries-limited-addendum-to-drhp_105681.html"
-   }
-  ]
- },
- {
   "id": "oravelstays",
   "company": "Oravel Stays Limited",
   "stage": "DRHP filed",
@@ -189,6 +175,11 @@
     "source": "ET Now",
     "title": "Navi IPO: Sachin Bansal-led fintech files drhp for Rs 3,000 crore issue",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMjctdENlaGJiWVVUMDNFYzhIY2RHVldCcTd0WHJrZUR5anBCOHpQUVV4MXZvOVFjQ2FiYnJOZXkxaW54QUNVcGpTM2t3R21RemZGTUlfcHFPMWZjSnNiLVA2eGx1U2puV2NxM3FPdFV4aklqY1BWcV9KOUUyQ0FKMG1XR0pMUjFYUlpLSkoyM0tlaEtpc2ZVSEM3TmhnbTdZb2QyMFhQN05vMDFnaUI1V0FqSXZETjZFeWN4ZFVR0gHDAUFVX3lxTE95Q25mb0VuajhnVTFFNURHRmhwQWJ5NGJnNnlwUTVTRWJkczZpclRpTU1lQmszWjlEdmlMOFpNMHJwSGV4VjdzQzFyUGYxSzUxOV9OcXNxSUx2SDlUeDkwQW4tQXpQVmI0Vy05ckV3NW5Mc3hLeDdjcWtTX2pnNmJXN2FEaWhyME1wM0FtOGZjbUxCMnlkcnRzRGFEX0Z1VHZXSmpUeTNlVUdmdFdvYW5KWEhlTjBVbzAxclRfUDY1b0Y3UQ?oc=5"
+   },
+   {
+    "source": "TradingView",
+    "title": "Sachin Bansal's Navi Files DRHP for 3k-crore IPO",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUnBRNHNpNTBTTTZnQ3JNOFhBQnV6LWFheE44MnJvbXQ0bEZ4c0w4MU5Qejh0UVA5V1k4d3U0cDlxYmhQR1FLSU1fV2cwcWxTVjQ5cVc1ZTBycXB4TDRwNWxsNkgwUFJuVE5uNXZDOFNBV3htM0NQSVl4c05KNFlCZk1OMVdvVGU0b1B1UEJraGhKMGVfQkpYRF9OaVNoSzhjWEJUSmRyUUc?oc=5"
    }
   ]
  },
@@ -569,6 +560,11 @@
     "source": "Bharat Fast",
     "title": "InCred IPO Subscribed 4.41 Times As Institutions Bid 13x, Retail Sits Out",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT3RCVlhoNklwMzlFSFdTeXR2QzFvR2s5Q2RUc243ZjZ5SnZSMFhOSTc0dDJ2ZWx4MnJuN1BZWmFfYlJRLV80SFFwcWNFdG5jOFNlRWlYVy1qNldYNnE2TGJLZ243S3dIYlZyUHVjM19GNDdWbC1qZUJxZUxwdXVOUHhBMnVDZw?oc=5"
+   },
+   {
+    "source": "BWDisrupt",
+    "title": "InCred IPO Subscribed 4.41X, QIB Portion Sees 13.05X Demand",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWVNmU29NU29FQXRJS1AxVHdPNU9DUWdSSkJpY3hCbXNpdUZ4RU45ekVkU0ZPbWVNY2Nfd2VuZHlESFhtM2ZVLVYzQlNOQ3VNeWhHa3haUzFmOUVzeDdzR1FWTkpMN3c4d2lXaU9Td3FqZVZZS0RxbExndDVyTjA2bml4WmFQekxFMjFWaDJhejJ0Z1kwNDNJclV6YVZabVA0?oc=5"
    }
   ]
  },
@@ -819,6 +815,16 @@
     "source": "Inc42",
     "title": "[Update] Atomberg’s IPO Oversubscribed 2X On Day 1",
     "link": "https://inc42.com/buzz/atombergs-ipo-oversubscribed-1-51x-within-hours-on-day-1/"
+   },
+   {
+    "source": "Inc42",
+    "title": "[Update] Atomberg IPO: Issue Subscribed 16.79X On Day 2, NIIs Lead Demand",
+    "link": "https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far/"
+   },
+   {
+    "source": "Inc42",
+    "title": "[Update] Atomberg IPO: Issue Subscribed 16.79X On Day 2, NIIs Lead Demand",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeFFKSGkxQnNNYUNFNVI0THRWZDYwWEt3WFRIcF9LbXhSTUhsSUZFejhVb01fWVMzLXVrM0RvZDBua01ZcnZCZ0NkSF9GWkFaaFQwcERzY3phNmxWaHM0ZjNqQV9hQ09sQWtYeWRZMjA2MV9sTVRmd0Y0ZmhJZGVNVXBn?oc=5"
    }
   ]
  },
@@ -894,6 +900,16 @@
     "source": "Inc42",
     "title": "[Update] PRISM IPO: Issue Subscribed 40% On Day 1",
     "link": "https://inc42.com/buzz/prism-ipo-issue-subscribed-20-on-day-1-so-far/"
+   },
+   {
+    "source": "Inc42",
+    "title": "[Update] PRISM IPO: Issue Subscribed 80% On Day 2, Retail Quota Oversubscribed",
+    "link": "https://inc42.com/buzz/prism-ipo-issue-subscribed-61-on-day-2-so-far-retail-quota-oversubscribed/"
+   },
+   {
+    "source": "Inc42",
+    "title": "PRISM IPO: Issue Subscribed 61% On Day 2 So Far, Retail Quota Oversubscribed",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS2wtNm1QYzJDaUJQRUVoTzVpdGhCSlp0QWlnTVFHX1lUNk1QdWJWd2I4NnpNX19lcUE1dV9JcVZnOHRKeE55X2RqOThGN0k0b29MYllYSDFKcThuejF2enk4T2RiR1FJTW5DZzhyMDVPRlNjMXRzcXdXVjNYeDI4ZkhtQkZxNjJuazRtajVaUEprNHZ3VnRnZDNaTU82Zw?oc=5"
    }
   ]
  },
@@ -908,6 +924,63 @@
     "source": "Bharat Fast",
     "title": "Carlsberg India IPO Opens December 17, Parent Sells 15% At Rs 24,500 Crore Valuation",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONW52UUYwTGFqV3hrMjJEczFXTkZ1OENuSDFGaWZmeWk5enBJWDFTX29TZEZGc2xJbnlIS2RvMU1hM1VVOURKam0weUY5VnJmdDZtLVNoSjhmRzNnTEEyNGVlLTFXNEFMeHRJSWNfREZPMFkzZGptQlZhM1BNdjZXN2J3OXRDdw?oc=5"
+   },
+   {
+    "source": "Fortune India",
+    "title": "Carlsberg India sets price band at ₹404-425 for ₹3,673 crore IPO; issue to open on Dec 17",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeVJRdjBWanoyZFRlS243eTV5aVRKbXR3eEEzTURodXJ5WDhEQ1ZwRkN1ZWpMV0FyWkVGZDVLVFVWSEw4YVhkd3dxVWg3ZEpyNWF4bjdYTGlOS2ZReVBVejNUTDMzX19jS0hMdUtRU0pyUml5QzFvdEo5SmtoMVBGdTYxTC1laXhQZ3J6XzNSMkViUXh4Y3dCOUo1N0o1WFFTTVJXSUlOb2JVOWt4V19jbXdtMENSZGhUeGZmMDRuMTVrQW5WUi0tcjV4SmkxQdIB2wFBVV95cUxPd1d3Q0pQNkhjZUZBTVJuREVGdEpnQktZc2IwbDhDeVBVTTRzMThFWHlmdk9vX2xHbVRCUEU4OHVMM2FtWXdzcFBXajM2a1NWbl9XSElLd0dhMXptOGVqUEJGQmZ2dm4xQWVqWVFLTmo2Q0NBdDJLcDctVUJxeGRXLTE0ZVRDbDFNNUR5ckNsSnUzMGtpd2k0aHY1OXExc2szZ1QxYXAtVmVjLUE4TlJwWVNqUmI1RWNvLTlGWWxtNWVZWENFbERVUWlLVGg5ZkhTanAyWlNSd2NWbGM?oc=5"
+   },
+   {
+    "source": "Business Today",
+    "title": "Carlsberg India IPO opens on December 17; check price band, issue size, valuation & key details",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWElHMWM3SmFNVFU2bVJYRzk3Nm1DX05sMzdJUjdWc2hzZnFnTEh1YnBJSjYzb0JkekdQaHIxamUwUXZGMVhxLWU0eEFJY0NxNTAzZFFobG1CZ3BWTjM1anJOeTBlbjd6RWhFU055Vy1mYzIxRFd2enJ5OXBsOEFWMEctVFdxd054bWI5TGRVeTFTOUw4QWtNaGxDSlVnYy1mV3BIeWNCbFgwa245VjlKVHpEYzN4QVlRbkkyMWd1Qk5HZXNobEpwVm4zMlREazFncWJ3MGd4Um96VnM5X2ZGTnlyUFh6czR4QjQ5UdIB8gFBVV95cUxNS0lEaVlFejNZUU5wTldtTVpkbXdEWDBJbEFZS1l1U18ya0xXdTlHdWd6TEU4S0U3T3M1ZVlrZE00WDJMd3dRTHdZc3d3N2g1NlBLcURXb2FuMy10NTFNUkMyck8zaEFUaU5yTmJMMUVfZE5HTDg5NDZpcy1tOTlVWFplcW9oMGc0UHYzd19nTVVSLUpKbDFMZjIzV0ZhY1EwUjdKMzFKdjA3a1l0UVpIVlNmSkdPakVKekdKV2ZOMEhhVFNGcjJ6LUNIdE1hWE1JeE9heUFwdlBVZG90c3dWek51MG9SOG53bVM3YXRWT0c3Zw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "sillvertonindustries",
+  "company": "Sillverton Industries Limited",
+  "stage": "Open",
+  "size_text": null,
+  "updated": "2026-12-14T11:15:17+05:30",
+  "coverage": [
+   {
+    "source": "SEBI",
+    "title": "Sillverton Industries Limited - Addendum to DRHP",
+    "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sillverton-industries-limited-addendum-to-drhp_105681.html"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Sillverton Industries IPO - 12 IPOs to track this week. Check price bands, issue sizes before subscription",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcERsYmpWUnRKSUFDUW42SEpqMFRyOUJyWjgyOWJ3LWVEemhIelhKMVpRTzQtdlUtOFNJcTFlYW1xT2pfajZ1YWViVGxlU2FYb0p4dmJNSl9vaUNvWkpONGpxckZUTkxIOF9zQnhMaThEb083czdyZU9Ra1NZUEJKenJmZ2NzeHJuRFZzTllSelFrR2J5SjZzUXpud3hidVV2NHNodjhyQXhCUlZlOWxzdDdSRlNUMEpMMEtKQ0R3a3Y4aXVDclQtYjdXZllsRmM4SG5QazNZRWRhR1Y1SG1vTmNUTC1YeW5FaFp5RzdyRDBWS3dQTEVUV2FOYm1kYWpqM3pnVA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "carlsbergfixes",
+  "company": "Carlsberg India fixes",
+  "stage": "Open",
+  "size_text": "Rs 24,485 Cr",
+  "updated": "2026-12-14T14:08:17+05:30",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Carlsberg India fixes IPO price band at Rs 404-425, eyes Rs 24,485 Cr valuation",
+    "link": "https://entrackr.com/news/carlsberg-india-fixes-ipo-price-band-at-rs-404-425-eyes-rs-24485-cr-valuation-12906861"
+   }
+  ]
+ },
+ {
+  "id": "rapido",
+  "company": "Rapido",
+  "stage": "Open",
+  "size_text": null,
+  "updated": "2026-12-14T16:12:04+05:30",
+  "coverage": [
+   {
+    "source": "Bharat Fast",
+    "title": "Rapido Opens IPO Talks With Bankers For $300-350 Million Issue By FY28",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNzBDSVllcDZXN09Hd1UxNXhQZW9BT2RoejBVYmJNRDUyc1JIZjBwRm5NZU9HZG9pSHBXVGVxTkRQQ1gwbzllZ1BKYmZqTVdGTU00R2Mzek1JbUNZeG1ENV82TnRQT0wzalViNHVROUhCYXFqZkltd0FkTkx2d0N4RA?oc=5"
    }
   ]
  },
@@ -1207,6 +1280,20 @@
     "source": "Inc42",
     "title": "Inside IPO-Bound Navi’s Cap Table: Sachin Bansal Holds 81% Stake Ahead Of Listings",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaXJtTURwbXBhczF5TF84ZFlxYmtWX1VkVUFENFdDbWVOaHpOTWRLWDVZNVFiWXNTR1V5QUMxSFh3dTcyS0NYbjdGcHJKVnI2MEJaWWJhSU91dmNmdElZZkFmdlFwdE5rTHZXeTJsejRlLU9ZcFREZ2hNd2pUMk5fSGM3WWRyTWtBU2hFSkdUM1FOV0hiMmh5QkFBV3Qxd05fSlZSZGlR?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "gujaratvictoryforging",
+  "company": "Gujarat Victory Forging",
+  "stage": "Listed",
+  "size_text": null,
+  "updated": "2026-12-14T07:53:31+05:30",
+  "coverage": [
+   {
+    "source": "The Economic Times",
+    "title": "Gujarat Victory Forging shares rally 6% after making a flat market debut",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNE0tMGI4QlBEMWxqY2xEMXU4WVl1WDRtMEliN2NBb2JCSHNRcEhfOGQ3bEhQblk1WEJoV1FWSEJoUlQ1R0ZUdGttVVFtamI2ZXRWeXBsOWx0R3hlLVBacXpDdFZ3b3dsVUFXbVZnNVduZDRzTHdVQ183LWtkNkpaa2xwZk9qWDNVZXduVTFJMmtIb1lUYWNwWFpRUkRCUVVJdnA2Tkk3NDdUTi1UYzczbzhvWHJPdFdMdkN6RFlkUU45S2ZtM2Q2aHQxcW55WGRqcDg0WWRLR1ZEanZCc3VsZ3lPVDDSAeoBQVVfeXFMUGFmWkVvY1BvZTMtSVVUZWxWVG1mZ0w4Y090MHV6RE1TbDVqYTMtdTBVRFhFZG4taTdvNEdybXhXcTI4M0l5Zm1Od3cyVnpMM0d4NTBnMDBKSEVRcXg2UGFEUU14WDBQQWVWZGUzQVEtYktVNEFaTUIxLVh2Y3MxN3lpUk1FUUVpdVBvTFd0RTBjOEJUQVNoMFRoY1FuY3RUX0V0R18wQzJBdjBqNnpHalcwQ3Y1SHVJRzBFeHdwby1tVWN6TEJYenlXbmFJaUJmR2xmX0ZHLXliYVhaWEpQZXpQMmxEckhGdmhn?oc=5"
    }
   ]
  }

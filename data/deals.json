@@ -1,10 +1,343 @@
 [
  {
+  "id": "cremecastle|seriesa|2026-12-15",
+  "date": "2026-12-15T06:00:28+05:30",
+  "company": "Creme Castle",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 5.0,
+  "amount_text": "$5 Mn",
+  "lead": "Sharrp Ventures",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Creme Castle Bags $5 Mn To Build A Multi-City Dessert Brand",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Creme Castle Bags $5 Mn To Build A Multi-City Dessert Brand",
+    "link": "https://inc42.com/buzz/creme-castle-bags-5-mn-to-build-a-multi-city-dessert-brand/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Dessert brand Creme Castle raises $5M in Series A led by Sharrp Ventures",
+    "link": "https://yourstory.com/2026/12/dessert-brand-creme-castle-raises-5-million-in-series-a-led-by-sharrp-ventures"
+   }
+  ]
+ },
+ {
+  "id": "kara|seed|2026-12-15",
+  "date": "2026-12-15T05:53:59+05:30",
+  "company": "Kara",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 8.2,
+  "amount_text": "$8.2 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Kara raises $8.2 million seed round to cool AI chips with diamond",
+  "coverage": [
+   {
+    "source": "TechGig",
+    "title": "Kara raises $8.2 million seed round to cool AI chips with diamond",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV0ZheldTOUJKclNYZ080ZnQyMDNpLXR2czlYeWswdnZHUlRnejRwNzE1d3FqM2N1OERQNW1YUm03WmFfbmtWa20yZHF6NGJQQ0pCOVVhRmlJSUJpcWRPTHhNVnppNll0Y0xrOVE4WVhvcUQzR0w4VjdWWkJXelg2NGVqSnN0VXc4Qk82ZXYxVjBSZGoyRU1nTXl5dmpPQ2JpdV85T0tsMnVuSUNGZ1VmYmVrU1BEeUVPa203MmpLZEtjTWktVmZzaWNTdF85eUw4WFlhVnpoQ2VHSXlhWFBBNkpn0gGyAUFVX3lxTE9KbGZDVWFmWm83anFocFBrdGgySEQ2VmVZVlZZUkU5aWt1MzFONmVaYmQtbW1OcEJaQlhQTGhGU3J1TnlVc2FadXBsaGhyTVhrTS1YNmoyN2hBOXVwVU1pVGZMNFhZYjZNeDFnRF9SZERuUmFWUTYyUExjZ1BzWE9tYUVseHk4VlBjeFhVWFdSNkpjZFFydHNzeFVTZzltaHVDNlRWYWhQUTVTeFhKSVFGcXc?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "yatra|acquisition|2026-12-15",
+  "date": "2026-12-15T03:51:00+05:30",
+  "company": "Yatra",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Ixigo",
+  "amount_usd_m": 160.0,
+  "amount_text": "Rs 1,408 cr",
+  "lead": "Ixigo",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Ixigo to acquire Yatra in deal worth up to Rs 1,408 cr",
+  "coverage": [
+   {
+    "source": "The Times of India",
+    "title": "Ixigo to acquire Yatra in deal worth up to Rs 1,408 cr",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRWZYdXQ4UWY5TVk4aUMtUi1kUFp4N2RxR2ZxcjBhQVhsVE5qeC1BdGw0aDVJbVB5dUhiTXVERlI0QlIzb0JUaENNZnhfSGVxNUtoUmxIc2p2enlxMFhpVjZfY3hXYklZVW9rcjlFTVFyQ0hFUVVES2tTQnQwM19xLXZETGtfNm5wNHJqR1BxMmpqX0liV3E0SkdrUGFnbkRrT3VQZkotd0FKd0JmUVBDcnFhQi1tS0VqQzBkWDNOd09IbVM2Z1B4RVpqaW1GTWhVMkxkalRR0gHbAUFVX3lxTE5qVXdsT0FGUlpXcFo2T1dvc2s1dE1Qbl85TE12SUFKczF2WnpKVlJJWUxQWXRDRW4wRGxKVG9PRC1iQ2ZqTFlJYllMZFlyVl9oWk5BVjhQUFlQWmVtSWYzY3U0dmE5YVVTQ0FWOXE0OHdQa2ZNcU0zQmc0SXA2M2hDWHJPOFhiaFh2T3lBN0JVUFJQb1J6cXlRZWc1WU1DYWhzSTk4SU5QczNST1RoQkZwYkhvbDJuZEl4ZVR6Z3JzelFkMnB3SHdzaVd2UmdyQzNMR19CWmI2bWlQOA?oc=5"
+   },
+   {
+    "source": "PhocusWire",
+    "title": "Ixigo to acquire controlling stake in Yatra for $104M",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY0I5SzE5eUNNazZXSURkR2Z3ekRONjl2bkhCMnFKZUxmTEdYOXZEZHZNc1Q4aWhrSm01Smx3b3VMdDdjYWZDYjJ3bF8zQkpFNUdoZ0NGNkxneVdheVp6SW1fQjJ5UExiaE5VQkkyMWdzUHhMZm5zd0UtakRKaUNuS0g4NmZhTFROMWc?oc=5"
+   },
+   {
+    "source": "Skift",
+    "title": "Ixigo to Acquire Yatra in $150 Million Deal, Betting On Corporate Travel and AI",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYnpZQ2hsUU55QlpJeF9DcktTXy1hWXhpVXFOaERpRmQ4YURGblU1S3huSUJweTBJWGNTcERDRWhxakNqWTZPOENPNXJWRVlSQzZ4eC16SDgxLWJyZ3hPdUozNmswQkRWd1hxZmZ5MDVIR3JJUDRUR3RFSWJCS1Jfa1MySjh1WE1wRnpvY2JTeGNveHNNMzZMYU52b2pJekkxLUNN?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "ltncompute|acquisition|2026-12-14",
+  "date": "2026-12-14T22:22:13+05:30",
+  "company": "LTN Compute",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Nvidia",
+  "amount_usd_m": 24.84,
+  "amount_text": "Rs 218.60 crore",
+  "lead": "Nvidia",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Nvidia buys 14.04% stake in L&T's LTN Compute for Rs 218.60 crore to boost AI infrastructure in...",
+  "coverage": [
+   {
+    "source": "Moneycontrol.com",
+    "title": "Nvidia buys 14.04% stake in L&T's LTN Compute for Rs 218.60 crore to boost AI infrastructure in...",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMDdBQnhYNFgwVTBMTml1ZVA5UzZzTzZBSkNEX1ZOSHNhQVVic2xCUGRnSW03WW9BamlNajNLSVZ1Y21PRVlwRW5ET0ctbzIzTzJNdm81YVhRSzBuMFJ4aHlMelAyNUktM2tIdHFoX19CN291V0U3NFR0cjVacnhWRVdRdGpEMHMzZjNobjFlTUx1SmQ4VDI2a29Bd2tHQ2lURk5YZjBwZlNTVWF1aG1NSkxSZmtNTkJNUUdBazBCQWd0Wm1Jb3o3d0Zpd0RjYW9SZDZWMFZFUENHeFUyeEh3TVJxYWhxWTRiRXhnMHEtVnpldzZkRk00YXNta9IBgAJBVV95cUxQV0JnUVNIbFJiekRjTjVKQ3E5TXRrdE9TTm9kZC1mdkhEdGE5cWctVjdjSE9TTFlHeVRmZ1VmMU9JOFJaTGNyZ2tzajFqbF9fZ24xTnFnMkdNMDdhZkR4LW1Lb1BMSHRJQVItUXNoX2E1clhoS19iR25iSlktWnNjXzVwUjdhWURIM09VMW10MXFQMnN0RDFNRlF5OXpmQVNqN1RXZEkxcEhKb3RNZU8yeThSejRBZjBJcUh0a2U2d2IyRFd1ZklrQlhFOUVUQXM2d2VlM042aExVaWNGeEphYzAzQ3VtRlZJMkFfRzlKa00zYUdUcmY5dFdaSm4zejBJ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "saudideeptechhazenai|seriesa|2026-12-14",
+  "date": "2026-12-14T21:24:28+05:30",
+  "company": "Saudi deeptech Hazen.ai",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "IMPACT46",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Saudi deeptech Hazen.ai raises Series A funding led by IMPACT46",
+  "coverage": [
+   {
+    "source": "Wamda",
+    "title": "Saudi deeptech Hazen.ai raises Series A funding led by IMPACT46",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUUxSSFpGMG9nWHljZ1RUWjNXY1RxaGp5MUNna0pNTkpEMkUzN3lJYld3UHRWUUVyS1dvUnhidXlJUDhXQVowdmJEZGR6eUQxUHhIUXNrX3U5anZHbWtoWUVnNDBiWjVsX2ZYSzZrczBPU2VsazVIUElYY19SbDhCczI4UU8zMEFBWmZPLUhJbUdaams?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "trefoilpackaging|undisclosed|2026-12-14",
+  "date": "2026-12-14T19:13:44+05:30",
+  "company": "Trefoil Packaging",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 34.09,
+  "amount_text": "Rs 300 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "B2B & Commerce",
+  "headline": "Hyderabad-based Trefoil Packaging raises Rs 300 Cr",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "Hyderabad-based Trefoil Packaging raises Rs 300 Cr",
+    "link": "https://yourstory.com/2026/12/hyderabad-based-trefoil-packaging-raises-rs-300-crore"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Trefoil Packaging Raises Rs 300 Crore From HealthKois, Edelweiss",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd2tFOUxYMFkxaXdjZmQtUnhWM2F3TGhXQklOa0gxQmdGN3BGcEtkdEJmUFQtZlI2UmJteTBlZE1ta3R0SjlVQzVPeURqdWtMZEZtbmQ3WlZMLXFIaXIwbkJrZ0pYT2ZUUTVXeTd6cnNkanlfM0c1QUJjWXpnc0djcnhrYVRXWE4zV3ZxRk9CdTVZOV9BWGN3?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "skillmatics|undisclosed|2026-12-14",
+  "date": "2026-12-14T15:52:53+05:30",
+  "company": "Skillmatics",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 68.18,
+  "amount_text": "₹600 Cr",
+  "lead": "Premji Invest",
+  "advisor": "Avendus Capital",
+  "sector": "B2B & Commerce",
+  "headline": "Toy Maker Skillmatics Raises ₹600 Cr From Premji Invest, Sofina",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Toy Maker Skillmatics Raises ₹600 Cr From Premji Invest, Sofina",
+    "link": "https://inc42.com/buzz/toy-maker-skillmatics-raises-%e2%82%b9600-cr-from-premji-invest-sofina/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Toys and games brand Skillmatics raises Rs 600 Cr in funding round led by Premji Invest",
+    "link": "https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest"
+   },
+   {
+    "source": "Inc42",
+    "title": "Toy Maker Skillmatics Raises ₹600 Cr From Premji Invest, Sofina",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUnNBU0NRQmFMTHdnMmo2MG9aWUtjLTBVdklPU19sTGxvQlJKS1VQbE04bHZvZzdTdWdCOUU4eDNrU2xqbGdPR1g3TnZQc2E4UTJ4cGxqVHZla2E0NElxREtFLUg2d1FVRUlKZW9NXzJ4U3BKQ3Y5RXZEeEVzQktNOG9MdjJDMHZCYkNGWUQ4Z3l5WlgzTGpxeU9R?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Toys Brand Skillmatics Raises Rs 600 Crore From Premji Invest",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHZIWWdScVd4X1R3b3QwVWFta2d5b2NRZ0NTR0hVd3dvOEQ3UmE0TDhIajFuRmllZGVwWldZbGNlVXV1TmVUR0ZzdmN0NDJOTDBSQS1HdzB5d2txMmo0dTN5MjBUZ0xzSGxLVmVyUjRNZGRVVnBaX3g5VlFtVDkyNExNV1RDTlRFV0ZKVUx0WUNRd1JIZFh5cW5qS3U4Zw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "freefly|preseed|2026-12-14",
+  "date": "2026-12-14T15:21:52+05:30",
+  "company": "FreeFly",
+  "type": "Funding",
+  "round": "Pre Seed",
+  "amount_usd_m": 2.2,
+  "amount_text": "$2.2 Mn",
+  "lead": "OTP Ventures",
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "FreeFly raises $2.2 Mn in pre-seed round led by OTP Ventures, Centre Court Capital",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "FreeFly raises $2.2 Mn in pre-seed round led by OTP Ventures, Centre Court Capital",
+    "link": "https://entrackr.com/snippets/freefly-raises-22-mn-in-pre-seed-round-led-by-otp-ventures-centre-court-capital-12907180"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "FreeFly raises $2.2 mn pre-seed funding led by OTP Ventures, Centre Court Capital",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMTRHZlpyQmQ5bU1DWGdPSy16VkptczdqV09PSWFzcVhiQThReXRJcFJaVUhKcVozeF9MSHhzZmt1SlB0cS15Z18zZ3VoTWpDakt3YkFCcGtjcnZoQ2pXS1d4NHdxNFM2UVZiYWNLaFFnejlCckt5WnR0UGFfNkxDQV81bkFvQldLakpqQm1HaU43SnExN0RKdDVQVGhqemFJcFFuZ1FHN09xWFZpVzdnYXJENHJtV19LdlNhVFFlc0RKT0RvQy11b3hfcldwWXo5NGtfTFZyemk1NThSenRmV3hvLXAzNk3SAewBQVVfeXFMTTRvNGRKQk03ZzNlLXJBZHE3T01UOGE1bzh6Y3RtckstcXBRLVdld3E2Ym1QZHRBMWxzVGNzV01SbHlnb1dWdUZtN1VxenFXS2dYalFXTkJEeWwySWQ1RVowTHI0UHBfbkNaRnk0VG40X1FjdWlleUo0M055WTR4Y0xoN3pnRUdzelBQMndjOUV4LXo0dlAtSU16Ny14N2FCRW9kV1p3SDJobGxrdm5HUjYwMU1IbGs5M2tQNDduX1J6bUVCbTFBbm50TXVleVgzNXBRakk5ei02MEhydVQ5cVdlRGRLeWlWNFlSMEQ?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "FreeFly raises $2.2 Mn in pre-seed round led by OTP Ventures, Centre Court Capital",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQei1iLW1xNFFVUmJyVm9jUWN0SEFmRzdxUUxlTEdpNmRuT0c1ZUVnbU82S3NDdVptUF9PYzk4ZFVTMzlBNkNuUDhCbm9uajJVWjVYWkFIN1ZJZjdaSjQtOHlHR3AzazZxUjJmWUlDSkF4eGE4QTltZGFkQklLUjQ4dnJ2TzV1c0Z5QmpTTUFPY2tUOTlzaUtTbEFtbVcyY1V0NHViY09pN2tqZ1dzSnAwa2tRZTlMWTlkbVHSAboBQVVfeXFMUHotYi1tcTRRVVJiclZvY1FjdEhBZkc3cVFMZUxHaTZkbk9HNWVFZ21PNktzQ3VabVBfT2M5OGRVUzM5QTZDblA4Qm5vbmoyVVo1WFpBSDdWSWY3Wko0LTh5R0dwM2s2cVIyZllJQ0pBeHhhOEE5bWRhZEJJS1I0OHZydk81dXNGeUJqU01BT2NrVDk5c2lLU2xBbW1XMmNVdDR1YmNPaTdramdXc0pwMGtrUWU5TFk5ZG1R?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "FreeFly Raises $2.2 Mn In Pre-Seed Funding Led By OTP Ventures, Centre Court Capital",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc2Q3T1NsazdnR2RMVHFtMVgwb1NDS1Y3Qk94VzBFeEdhT3MwdGt3bGZsY3g2dENWNkVvb0ctQlBMdVJNLTRNOHFBS01JaVQ5Smh0VzlHRDJTbWJnTVRURmdZNFRhOGY4ZnZMTkcyb2hKd1g0MlVDWFlybkw4c1ZqSGZwM1N4aG9vZHJOTUVqcHFfNUdHWjB6Zm1tVGMwVmVKb0pLM0xsQ0ZqcFhXandzS3UwM0RELUFJVExfdThHakE?oc=5"
+   },
+   {
+    "source": "Zee Business",
+    "title": "Fitness startup FreeFly raises $2.2 million funding",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRU5Bd2VvakdfM2hVTHVBejZYc0V3UHMzcGdCWkpnOW14aGJwQ1RNNUdQZGRZSUl0QzJfQ25TYUNXdkxTQlA0WTZDY0g1QzI4TUU3cUFzZV9pR1FmVzhKUkNacG96aExrc2R2LWk2NFRDVVdUcExEV1FRMERkMWZreGVEdzZOWkdHam9aZ3B0M1IxakFFcjVYWjFKSHFJd0JhRUdfZGNYOUhuUWlJdVlLejN1MXFicmpHdERUcXR0YlRXajJVSHpwZklFaHd1OThCWmxTcUlpQ212OFJRc2VMd2xGQW9QeWJnaEo0SnVDM1pxRXIweHBsRERBdHNBd0xJTUdzeQ?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Ex-Swiggy Executives’ FreeFly Raises $2.2 Mn For Session-Only Studios",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRuMlQyVUZiNXg0MEo2ZHE3b1Zmbk1aTDR3U09vR25FT1VQbm5sbDJUN1VTdzRDd3JPamx0YVBlWlN5Y3VGU1RBOXJUMS03MmxELXl4X3o3eWlFNERlaDBXUnpGVm96ZHZfbFpjWlBEaXlzd0R0RXhSalhYTHJER3o3Z3VxQnNuUkY0UzR4U05XTFN6dGJSX3FNLXktdw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "bharatsemi|undisclosed|2026-12-14",
+  "date": "2026-12-14T14:25:43+05:30",
+  "company": "Bharat Semi",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 24.0,
+  "amount_text": "$24 Million",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Bharat Semi Raises $24 Million to Build AI-Enabled Image Sensors for Global Markets",
+  "coverage": [
+   {
+    "source": "Vocal",
+    "title": "Bharat Semi Raises $24 Million to Build AI-Enabled Image Sensors for Global Markets",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGtTREkxRWYxbGJsTjVlalg2alh4REdvYzBxTWh1eWRqR1ZVRG92ZWlCZDIwQ1hBd1lSOFM4b1FLRWEzejdyaVNjbFNNaURWZWNFWXc3YVRqaEdMZHZ3V0U2a3NrdWlJdkJmNExTR1hlajFINEZnRml0Nlh4SnpLVHAxOWpqd3FTa0pkbGwybnZoakZfeExSOVBsdThOMmRQb3N4U2dKRzM?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "onecap|acquisition|2026-12-14",
+  "date": "2026-12-14T13:33:26+05:30",
+  "company": "OneCap",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Melento",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Melento",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Melento acquires enterprise AI startup OneCap",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Melento acquires enterprise AI startup OneCap",
+    "link": "https://entrackr.com/snippets/melento-acquires-enterprise-ai-startup-onecap-12906729"
+   }
+  ]
+ },
+ {
+  "id": "usheatpump|undisclosed|2026-12-14",
+  "date": "2026-12-14T13:05:43+05:30",
+  "company": "US heat pump",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 320.0,
+  "amount_text": "$320 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "US heat pump startup raises $320 million in funding round",
+  "coverage": [
+   {
+    "source": "pv magazine Global",
+    "title": "US heat pump startup raises $320 million in funding round",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc2RBMl8xOXZ2S2RhX3h1VXI0RGtXMlVzSXoxWnlWeUFxbTF1Y2Y1T1B5Q2JVVmlYSE92MFIxYkxLdUp2aWl3c3JqVUw4YUZyeDFyRmxRQkVqOTRGOTJCWnQzWEFJdW02dko1cjNjdURKMzRiaW5LRW9XME92MlVNMEJodWRJTmVBblVoZ2xoQ0JCLXhwYTJOQjlpanQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "constl|undisclosed|2026-12-14",
+  "date": "2026-12-14T11:42:21+05:30",
+  "company": "Constl",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 60.0,
+  "amount_text": "$60 Mn",
+  "lead": "360 ONE Asset",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Constl raises $60 Mn led by 360 ONE Asset to expand AI-ready network infrastructure",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Constl raises $60 Mn led by 360 ONE Asset to expand AI-ready network infrastructure",
+    "link": "https://entrackr.com/news/constl-raises-60-mn-led-by-360-one-asset-to-expand-ai-ready-network-infrastructure-12906281"
+   },
+   {
+    "source": "Inc42",
+    "title": "Constl Raises $60 Mn To Scale Fibre Connectivity For AI, Data Centres",
+    "link": "https://inc42.com/buzz/constl-raises-60-mn-to-scale-fibre-connectivity-for-ai-data-centres/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Constl raises $60M in equity from 360 One Asset",
+    "link": "https://yourstory.com/2026/12/constl-raises-60m-in-equity-from-360-one-asset"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Constl Raises $60 Million Led by 360 ONE Asset to Expand India’s AI-Ready Network Infrastructure",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlVneUREcXBrRTBCRlZpWUxNVnlQU0IxUU9xbjRaRC1ZU1ZJaXdsWHB2RkZnZnVZaEstWFZHZUt1b0trNHZaZkZDTVYyeDlpNDRNd0ZzNWRoS2UzSmUxRHZHbWZtOEdoQkhhY2FVc3hoN3FHTmZXOVFaNkIzRkdhcHdLYzlBZTlJcTBfTEctZjY5MS1EdS0waFFSYkJodWNfcVNLenh1TnJKQQ?oc=5"
+   },
+   {
+    "source": "BWDisrupt",
+    "title": "Constl Raises $60 Mn Equity Funding From 360 ONE Asset",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWGV5Zl9XLTZRTi15VmhyOEExNzd2c2xCa0tWa0RDVzFhdmFDN0tWT1JfcXMwTGNkdXgzaTNGbXlaSXJGQXRqbHpqWnVMeFRfN3JXWmcwSl8wVFhQNXNJVUdnTkQ1WmtYSXZZeHRha1dlZ2RKb0ZlUDJlck8wTldwWlJIM3NjWHg2TllnZ0NheGhsZk5aTzB2TUln?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Constl raises $60 Mn led by 360 ONE Asset to expand AI-ready network infrastructure",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjE2RnljRGR4RDBCUl90enJiVUhhTUdjbUJKVWhiTllla0w1ZGVmczdQMjRURE5TeUVKSVVVeE9TcDlYNkxNY0JDb2x2b1V3c3FXc0J3RDYzb1l4M1dBSFJQYnpaRlY1aVh3bmNoU1dSdzhYWkk4V2FJcXhXYVJ4bVJiYUVYQ19jaGh2RWROb2xVWUdwYlhqNHY3SHBnbUZNYk1zaEdPRE1zNGphZW5iSU9CallDelZL0gG4AUFVX3lxTFAyMTZGeWNEZHhEMEJSX3R6cmJVSGFNR2NtQkpVaGJOWWVrTDVkZWZzN1AyNFRETlN5RUpJVVV4T1NwOVg2TE1jQkNvbHZvVXdzcVdzQndENjNvWXgzV0FIUlBielpGVjVpWHduY2hTV1J3OFhaSThXYUlxeFdhUnhtUmJhRVhDX2NoaHZFZE5vbFVZR3BiWGo0djdIcGdtRk1iTXNoR09ETXM0amFlbmJJT0JqWUN6Vks?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Fibre Startup Constl Raises $60 Million Led By 360 ONE Asset",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR1BEWWRNdkp4V3FNVHhRbFM5ZVpqdHh4YXNaREFHbjM4Nzg3LXJCWG9BWVlZY1pySWVITThFRGMxbmJZWDlmNW50N051SnhzYWE2a1BjRFhlZUVJTm95TlVfMWFrOEZJcnBKdkZOUXlvMWtmb3FZMDdyRWh5M3JmQm5neW8xang0TC1FXy1HM2hQUlFNb2hRQw?oc=5"
+   }
+  ]
+ },
+ {
   "id": "nabhdrishtiaerospace|undisclosed|2026-12-14",
   "date": "2026-12-14T10:07:56+05:30",
   "company": "Nabhdrishti Aerospace",
   "type": "Funding",
-  "round": "Undisclosed",
+  "round": "Pre Series A",
   "amount_usd_m": 8.75,
   "amount_text": "Rs 77 Cr",
   "lead": "35North Ventures",
@@ -26,6 +359,46 @@
     "source": "Bharat Fast",
     "title": "Nabhdrishti Aerospace Raises Rs 77 Crore To Build Jet Engines",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZll6bmlFbzFOS3RnZDhoeG1jN1EtbmZERDB1MW5jR3Z6eERFaXE3ZHNibkJONXhFWkVncTBqR2xDUjFPa3ptYy1LSFRxNll6T3FwbS1jNWxYZXRmNzREZFdJSElFZFM2VWxkRG5VUG5WVDc1bEhvQ1NRbFVwM1RzcFp2WHVCY3RzOUNWdTFPaU5hQ0FSY2tZ?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing",
+    "link": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%e2%82%b977-cr-to-scale-jet-engine-manufacturing/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Nabhdrishti Aerospace bags Rs 77 Cr to scale indigenous jet engine manufacturing",
+    "link": "https://yourstory.com/2026/12/nabhdrishti-aerospace-bags-rs-77-cr-scale-indigenous-jet-engine-manufacturing"
+   },
+   {
+    "source": "BWDisrupt",
+    "title": "Nabhdrishti Aerospace Raises Rs 77 Cr In Funding Round Led By 35North Ventures",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkdTR0tFUVJvSUNSQUsyakdLSVE2bnZVVDI4YTNuRXFpejFnT2JpLVp5emNRazRvZG9HckJXcHFWYjZVLTZ1cE5WSXpxVWctTHZwQW9LNjAyYnZBdEdjOThYTVdMR201cHI3LTNsVHZHSEFZWWFzY0lzM0tzckFDeTRPM3VxYmJ0TTVTUi10TllJcVlZOWpqaTNkczZlRTJ4akJ3QW05ZzhNWldiekFyV3NjSzlSWERvM3RF?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "Nabhdrishti Aerospace raises Rs 77 Cr from 35North, Ronnie Screwvala and others",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbk5FNE5DS1hFN2F4aFRycjBWUHctSW9XSUplRV9LX3hyU09uSEgwWnE2QlFNYlU1enVMYVNNVW9BXzlaQk9wR1g1Rkk4dnNxVE5QMnZ2a25nUGFYVjNMYkhnUUJSQnhxVFRna0FHQzVKRVcwb1Vwc3RuSFFTNktzdTRvRS1sNTAzSjhOU3VIWXRFZFNXcjBRQmFwYmNFVVVJNlNjZU9xa2NGSEphUndoTFJHNEdyWUJvTnNSQ2haYzhKM21XU0JkZjJaeUlHNWpFQ0phRkZTT2piQnZXLXpqVlZBX3ljNU5MQ0pXUUt0WVRVaHpXQW5oalNfc1dDcnc?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "tbxreportedly|undisclosed|2026-12-14",
+  "date": "2026-12-14T05:51:39+05:30",
+  "company": "TBX reportedly",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 30.0,
+  "amount_text": "$30M",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "TBX reportedly raises $30M to take its banking plumbing abroad",
+  "coverage": [
+   {
+    "source": "Digg",
+    "title": "TBX reportedly raises $30M to take its banking plumbing abroad",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9iOTVCbjJfTGNfT3ZKT1M1QXFMdDB0WGtjZkRwTVVaUzd6d2JLcDF2MjBlWmRqYUtoaC1CVXNIQmRGME1O?oc=5"
    }
   ]
  },
@@ -218,13 +591,18 @@
   "amount_text": "₹6.3 Crore",
   "lead": "YourNest",
   "advisor": null,
-  "sector": "Other",
+  "sector": "EV & Climate",
   "headline": "GroKalp H2CNT Raises ₹6.3 Crore in Seed Funding Led by YourNest",
   "coverage": [
    {
     "source": "CIOL",
     "title": "GroKalp H2CNT Raises ₹6.3 Crore in Seed Funding Led by YourNest",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWnBwWUZzSC1LNldhZGVHbDBBTkxEdVdlNHJwTFFaLWJvQ3VKa3J1S0d4RWhUQVdLb185ZmNPTHYya29VRjJwQm5pR04wVjNmTk5HVVgyYjJ3Sk5vM01TNTVrdkhIMzd0amVNSDVJZ2JnNHlnZ1FNbFlXRzBnNjR6U0pWMFJ2ZWFFSGFLaWNBZk9aRHRfSDVmbjB1ZXduWE1BMGNMYWJZT2tpOE1oYUg4ZV8zNXRxZG5G0gG4AUFVX3lxTE5acHBZRnNILUs2V2FkZUdsMEFOTER1V2U0cnBMUVotYm9DdUprcnVLR3hFaFRBV0tvXzlmY09MdjJrb1VGMnBCbmlHTjBWM2ZOTkdVWDJiMndKTm8zTVM1NWt2SEgzN3RqZU1INUlnYmc0eWdnUU1sWVdHMGc2NHpTSlYwUnZlYUVIYUtpY0FmT1pEdF9INWZuMHVld25YTUEwY0xhYllPa2k4TWhhSDhlXzM1dHFkbkY?oc=5"
+   },
+   {
+    "source": "NewsAffinity",
+    "title": "GroKalp H2CNT Raises $680,000 Seed Funding to Scale Carbon Nanotube Manufacturing for Battery Applications",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM092T2Z0cjRZclg2SDFXcjZlWEN4TUN6Y1JVcnBRYnFBQ2pmUEllcXdvS0VlcFlsd0dNYVh0WXVycFpyazZSRFZXQ090X2hucS1TVkpMaTFYZnJTUTQzN01lR19EdzZZVFB5b2h5NWkxbjRXTmNCanFKcWMzVVdtZXJ0TnJybjdkOEJrRUxzYThMWlNDMEFJS2NFWXp0YUVCSEFNSEdxZUJGcWlhU0w0VWFya1pKbGp6cTNQYzEwMlF1b2UyZmt0LTBn?oc=5"
    }
   ]
  },
@@ -347,6 +725,11 @@
     "source": "FlipItMoney",
     "title": "ZFunds Secures ₹50 Cr Funding to Expand AI Offerings and Launch Insurance Products",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYkVzekJLNEx2UUFORVRjdGYyMS1IcGRYWEp0Y3FHWHFDYk9iOC1UVGZIYkZ2d3hiZEhaWVBIYkl2ckk2dnJuNXYxV1hyanZUZUtZTVZVdHBpYUhOUHpLMHRzNnRoVHY5TVZ2STVFT3BQX2gxUDRVYXA3YmhBS21mRzJGWHlGbVhTY0FGSW5qNExzOTdDREFoQmY0bHVvLU1GVGQ1SmQ5VFhyenhSMEhZ?oc=5"
+   },
+   {
+    "source": "NewsAffinity",
+    "title": "ZFunds Raises ₹50 Crore Series A to Expand AI Wealth Platform and Launch New Financial Products",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQal93eHJUNnJHUThRTkswNzAwR3NwZDBUTDBZd2l4b1ZPQW9iWHBMZ2RvemlUWWlBcmtuX3ZaWDRhM0Qxb213QUdGN2E1cTdWLWRrUVpnTTNYQ09rWXpQQ2Z4Q09nMDZrbEJMSFFDOVdJR3RUZlo0Q3EzVGowRmVzcXVRWHpIQm9ia2F4OVFOeEFGaU13a3pfUmtfS0ZqVU5YMUtGbFJIWG1helAzbXFycXFwcmJWNG1QbFRfNW5RS0R6YnBteVdaRQ?oc=5"
    }
   ]
  },
@@ -703,6 +1086,11 @@
     "source": "CIOL",
     "title": "AtomCrest Raises ₹10 Crore to Build AI-Led Material Inspection Tech",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZFV6MmJRejA5c1RNNHRFMkxuUHljUVdEU2V4VFg2LTc4RDVzeklSeDlVY1NiWnhXU1duNEJjdlRkXzBkWUVUUk52Z29OUjhMODJtcFZRekZSWWh2Ykw0ckxQdXREcUNodWFWQ21oRXBZNllsQVVKM2h1SkdNSDdJSEF2T2xvTWxkLWpDaGdsekFzbksxMDNodFg4U2l5a2NHeGl1R1hIRF9qSTR1LTg1TG85WndvS09IUTBNTGwxQdIBvwFBVV95cUxNZFV6MmJRejA5c1RNNHRFMkxuUHljUVdEU2V4VFg2LTc4RDVzeklSeDlVY1NiWnhXU1duNEJjdlRkXzBkWUVUUk52Z29OUjhMODJtcFZRekZSWWh2Ykw0ckxQdXREcUNodWFWQ21oRXBZNllsQVVKM2h1SkdNSDdJSEF2T2xvTWxkLWpDaGdsekFzbksxMDNodFg4U2l5a2NHeGl1R1hIRF9qSTR1LTg1TG85WndvS09IUTBNTGwxQQ?oc=5"
+   },
+   {
+    "source": "Indian Chemical News",
+    "title": "AtomCrest raises Rs. 10 crore in pre-seed funding led by Speciale Invest & IIMA Ventures",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUDJfdFNvQWN3ZUstNWltbjR5VTJZcURrVXRTLUdMTklWODB3TVJnTGhOd3lxaVJSZm05ODdwdWZMa181NnV5cmN5bEtuX1RCamt2TGl4Sm9sTFpRajlpYnQyVWtyM2RIS2FxTEcyaTFkVlRMZ01UcnItRWl6VjZLV0VjSG1hSWlKZi0zZEpKQ200OXB4alllNXc5UU41SV81UlRGMjZHM3pteE16dzF4QnRmcHBON3dyNXRYYzQxYURsQVpxRDlna09LdzNXb0szcTNR0gHaAUFVX3lxTE9XZkRJM0ltMnRUdVdYZDg1UkZLbHItWlQ5dnBaVm1JS0pZcE9Wdkt4VzVGT1ZETGxqWWtRb1VFZDBScFlDRGVUa0JacWNPSnlrcjRVb1J0WTNWYWx1T0NEMTlJZjgzOGMwamw0d1JJWXF2VmFsNktuUU5DclpqVnhwbm44WEQzcGhxUlpxcFo3TTVndGVRNThZQmF6eF9IMVhyREw0WWZBRXF1WXNFWFlWZmU1bVkxX3hiQ2RpUm1ZX3pvOW5Fa09Rbk5VOW5rMTRCRjNTUDR2amlB?oc=5"
    }
   ]
  },
@@ -858,6 +1246,11 @@
     "source": "NewsAffinity",
     "title": "Oolka Raises $45 Million Series B to Expand AI-Powered Credit and Personal Finance Platform in India",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmxKbGpPd0N2RXEtSGRzaUh3Y3FmREF5VHBjVklieVZwa3JqWEhqQUFtbUlYamFqOWlWbFFPYmRJdm9XbXU5VWpTTHZzRl9lZnQyd25nei1vcXdNb3I2YjFPa1J2YVliR2Z1UTYyZHltdUFhMFh1T2Y3S2I4VS1BUGdhc2l2ZG9EVEs5ekREUDlKbnhkb3ZncUdhQ1F4UXRwRXgtaGVsVk5yR3BFZkxtdHBOQzNsVlBpWWdIUHFfVGlkTEU?oc=5"
+   },
+   {
+    "source": "BW Businessworld",
+    "title": "Oolka Raises $45 Mn In Bessemer-Led Series B Funding",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGYyUVBheFZqYmxyYm5ZaUxobzN5d2l2bzJNUk1DSHkzcEstZDRfZ2RkNmhsbUtjdUpzSDNoSXdzdkVrVlhIU1dheUxTeWpYWEVaWG5SZGlVQlZjVVJ3VlBEQk4zeWlUdFpELVdZVmpqa3M4SEs1V0lQTS1ydjVvYldocWZjNUdkMUF1SDJhVGI0YnB2Z0doWUR1Yw?oc=5"
    }
   ]
  },
