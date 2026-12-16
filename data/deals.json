@@ -1,5 +1,46 @@
 [
  {
+  "id": "lessiusnv|acquisition|2026-12-16",
+  "date": "2026-12-16T20:52:56+05:30",
+  "company": "Lessius NV",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Apar Industries",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Apar Industries",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Apar Industries acquires 50% stake in Belgian company Lessius NV for EUR 60 Mn",
+  "coverage": [
+   {
+    "source": "Business Upturn",
+    "title": "Apar Industries acquires 50% stake in Belgian company Lessius NV for EUR 60 Mn",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU0Y4bV9ZYUZ4d2Jiem9mZkk5SGFlQjJiYTVDRTkzeDBGM2c1TUdLNnpwcnVuYUJad2ZZSWZoSGFjZFJwUEpmWjEwYzNhdFVXMUZLdDF4UnBrdzZ6dGRxcWJqZXBZd0lwUWFKMWdBRzhkaF9JbVpubTVNZTNBU3lTdjRUMmlET01CS2xvdWFpWUplQmtlcTdlUll4a0JUM3BYd1hlRDR4Qi15TFhzdDhYNmJMcWc?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "airecruiting|seed|2026-12-16",
+  "date": "2026-12-16T18:10:43+05:30",
+  "company": "AI Recruiting",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 3.71,
+  "amount_text": "$3.71 Mn",
+  "lead": "Peak XV",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "AI Recruiting Startup Bags $3.71 Mn Seed Funding Led by Peak XV",
+  "coverage": [
+   {
+    "source": "Analytics India Magazine",
+    "title": "AI Recruiting Startup Bags $3.71 Mn Seed Funding Led by Peak XV",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON3FnT0hlcXJEQ0VjYlRadHFGZjVBOXRFTXhXbDBvV0NSLWxZaGNLN3BTR0pGVkh1dkx0eDVTLUtjbnJNUnF4MGFBWlh6UUZyUWQ4OERvOFl6M0dLRHRIMk9YVDVBc2Z2MldGNVNwbExkby1SX045RnNXMTZaTl9FX1FEUEVCdmo3LS1maENXaElRamxrc1F5Q29nMVJGRE1RUW95a2dRX3pxOU5SZ3ZGR3p1VHh1VU9XcGU0?oc=5"
+   }
+  ]
+ },
+ {
   "id": "vyomic|undisclosed|2026-12-16",
   "date": "2026-12-16T17:00:17+05:30",
   "company": "VyomIC",
@@ -9,7 +50,7 @@
   "amount_text": "$11.5M",
   "lead": "Rainmatter",
   "advisor": null,
-  "sector": "Other",
+  "sector": "B2B & Commerce",
   "headline": "Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter",
   "coverage": [
    {
@@ -36,6 +77,41 @@
     "source": "Moneycontrol.com",
     "title": "Space-tech startup VyomIC raises $11.5 million from Rainmatter, eyes in-orbit demonstration in 2027",
     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZVZHZUtRMEhVTHhRQks5YTZyS1U4YnRMVEplRVppcXJBUjBwemhyOVBvWEh3RGd1SW8yVVZaVjI2RDlGSFVsaHJVT19GNTJDRlFNeDRPMkFuZ0tXcEUxMklnWVNyUTNvNEMtejV2XzRNU2FSVGZGU01lZGVQT2RZNEdTdDNLSjRMbFNHZEdrajFSbE1CZ28xMXlzMEFabnNLdkdzVVhKaTc4TU81dldINGFXRmljcHRuUW1tRU5QM1hOcmQ1aFQ1Z2E0Q05Qdmp4dWNrSXN3NU9BMm10a2RpckRMOTVHNGpLMG1WOERVWmV4WGFVeHpWUURn0gH6AUFVX3lxTE1lVkdlS1EwSFVMeFFCSzlhNnJLVThidExUSmVFWmlxckFSMHB6aHI5UG9YSHdEZ3VJbzJVVlpWMjZEOUZIVWxoclVPX0Y1MkNGUU14NE8yQW5nS1dwRTEySWdZU3JRM280Qy16NXZfNE1TYVJUZkZTTWVkZVBPZFk0R1N0M0tKNExsU0dkR2tqMVJsTUJnbzExeXMwQVpuc0t2R3NVWEppNzhNTzV2V0g0YVdGaWNwdG5RbW1FTlAzWE5yZDVoVDVnYTRDTlB2anh1Y2tJc3c1T0EybXRrZGlyREw5NUc0akswbVY4RFVaZXhYYVV4elZRRGc?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "VyomIC Bags $11.5 Mn To Manufacture Satellites",
+    "link": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/"
+   },
+   {
+    "source": "Inc42",
+    "title": "VyomIC Bags $11.5 Mn To Manufacture Satellites",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRUVZVUExCbjFhaG9RZHdqR0JCOTJVVTZnbTJUelV2SEJXcG1hQkVLZTBzd1U1RUhKQWwzc3JXLV9UdFlzRDI0bUFuRFNIM1ZyZjV3SllxY0NiWHZ2dFQwa0ZqS0hpaGd4THFkOGhOTkNkcFdFVkpPTA?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "VyomIC Raises $11.5 Mn From Rainmatter",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa21TT0RDUWtLaExyNmVUWTdtU3FqUm92OXliOXpqMERfU1NLeGVSamticzdTZGNwcURITThQbjNtVDFuMGM0U3BsSUtjM0h0TXZEaktIV1I4RlhhakxSMlVMM0ZYck5keFJXWkt1ejcyZzg4d1prYXBhYVlaTkl3d2x4WDZFX0xfTzZmQzBfbGRYNnFDaWpB?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "superdial|seriesb|2026-12-16",
+  "date": "2026-12-16T15:06:22+05:30",
+  "company": "SuperDial",
+  "type": "Funding",
+  "round": "Series B",
+  "amount_usd_m": 38.5,
+  "amount_text": "$38.5 Million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Health",
+  "headline": "AI Revenue Cycle Automation: Healthcare Startup SuperDial Raises $38.5 Million In Series B",
+  "coverage": [
+   {
+    "source": "Sahyadri Startups",
+    "title": "AI Revenue Cycle Automation: Healthcare Startup SuperDial Raises $38.5 Million In Series B",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYkkzVDZScE80OXNiUUZaeVRNZkl2T0dUT25sUWxOZWVGb21CZ1RsV095NGEtZ29VOWRyNHlZTGN1Mm5fU0wzczR2T3N2akNkdGxJTTVtaVlqbEc4M3FxRDB3OVBhQmVPVnNjc2M4Z2d6eGQ3QmhNQzJFbXdIX3o0dzZ3?oc=5"
    }
   ]
  },
@@ -106,6 +182,16 @@
     "source": "Dailyhunt",
     "title": "SpaceRelays raises Rs 8.58 Cr in pre-seed round led by Campus Fund",
     "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOSEFPWGd1dmF5OVd4QndVU00tbE9Sa0lHM1BReWpoYkk5YnlKNTh4bHRSa3l2QjctbkU3N1pxZ1NmaHgzd3Y3NnhsY09mdTlRcUkwdXBrZUlWNllDdGdXQ0tSd1BTOVJocnhwcTFHUUViajdEdmk2cmJHcnp6NkpIQVBQRHN0T1ZaRms3U3MwS1pYNE9sYy01VGZ6UkV3S0ZPWlFkdi1HUWxsU2JDcjd0ck9GTDdrYUpZWXlzODlBWW15MWM0UG5OVzVzYnoyWHBaY2ZMUU5RM0JOUERKUldoTEd0T3U0cE9YRFhkTUNQd3V0cHJoOE12M255aHY5WVRSSWdDd0dia2dncVFPOURBMXpSWFFJVGtHNm15MW9nWFo4bTUzMlhIR2w4aTVMaWdjbnlEeGRTeEhPRFkwSHRFMnlXRUVxSkc5WVl1N0pfb1plWUFEa0tV?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "SpaceRelays Raises Rs 8.58 Crore Pre-Seed Led By Campus Fund",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUlYtQnZ0czdNUW4zLURDZjh3RFBub3cycU51VUhZOTUxWmVjRkdrMEJBU1lTY19ReXNCY1BsY2N3NWNkV0VOU196QTB3cDhIVHNEbnZKenNqcDR1RHktWmFnSHl0Q0hXNElkRnFOd1VJMmw1cmp5LVZWTlNUa2hXSUlYMkt0akYzWXdyQVk4Y0F4Ui1IRkFJUg?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "SpaceRelays Raises Rs 8.58 Crore in Pre-Seed Funding Round Led by Campus Fund",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMlRKdmRaOHRjQjRqVEFCbHFaQTZjaGhYWUVsOFdvclZlNXZvTnZwelpfQ0h0clNDdjZQVVFQZFpWRy0yak9ZLTB5WXo0bktwMU1GZllMaGV1cDFZT0RrbzgxMksxbzhTdnhjWk84dFVsMWVDcUM0YTdiU2pqVDV1QkdyWTFGZE1lb1dfUXk1eHBTeWgxRkg3eEgzOExubXlLbXRnNTgta01jZzBVWjRBN0laLU1wRDR1Z0o4a2J3QjZ2bU5ST1lNSFNpMy1tQ2did3dKRHUzR2JXNVpm?oc=5"
    }
   ]
  },
@@ -127,6 +213,11 @@
     "source": "Business Upturn",
     "title": "Samvardhana Motherson to acquire 74.8% stake in Philippines-based IMI for $200–220 million",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSElFS0FuYm5YZmp6eFVvRDE1dHg4QWlrbUZnZW5vOTY1WGdrRnViWkVnTkRmRXAyTXo1WDFmVWJYM3ZOVXIwNU9vRkNteFZ4UG9QRlZkbWV5NVdOWjhoOHVwcGpQMUYwSVByZDNhbkZYMDVFYmVFWFhHV3ZvS2Q4R0JXVmNUamVkSktfSU8zOThRRFI3NlVCb3BrYjdvZ1gtZGFzV3NOWVlBY1VsV2I0Mnlpdk41SnZiSC04VUN5ZFdLS1F2RHI4R2VEZFBfMnNHU05YQXJfN1k5aWtET1AyZkZYSQ?oc=5"
+   },
+   {
+    "source": "Business Upturn",
+    "title": "Samvardhana Motherson to acquire 74.8% stake in Philippines-based IMI for $200–220 million",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORGdrbF9VN1dydWFnMl9hUUpKWThISGZ0UVZCRV9JeVlUdmJKdm93bktNZ0h0MDlCYkV3eHRNdnhWQXRsNlF5LVNXVFVzaFA0MldsZV92QXFYcDhSdUR6NFRDeWlIV3dKeUc4WlJsOEE1UFhxZ2tZX29DZDZfc0VNQlBQQjZFS2l1Y0RLZkQxZnpBSHdOQTZ3ckdOZUtzamZ1Y1FGR2xMa1lwV3hqZVJicVdwZ2JIR1NUUEp4bGRaWVJDUWFNTkhGM2UtN1lPb1VoOG1XUk1nMDFmVDYwb2c?oc=5"
    }
   ]
  },
@@ -167,6 +258,11 @@
     "source": "Dailyhunt",
     "title": "Dynolt raises $5 Mn in pre-Series A round led by Transition VC",
     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS1R5VGpfcTR4N1hFcFlNT1Z2b1FnYS1RU2xubmlUM0ZmMTIweE5pc1Bia3dvN3pDOFd6SlRoLTRoeTBvUFB0VDAyZXNNWTYtSFpkVjE4S25FdEktMEFWT0dGZTBaV09Kdk84Yi1oVVJhdGtwTG5VN0F1RjVHZUo4Z01ENmY5bTBSRE5NWUE4MjRrbmdNbVdUSWVvZEE3aHZRV2ZUdmdoS1NDSEthZ0hiUlhNS2tONlFod3VHVk1LLWJIQmxhSUx0alRxaWJOdkZrWVY0SUx0RHdLYVhrR0VCWFVOSVppVlZw?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Dynolt Raises $5 Million to Expand Power Electronics Manufacturing and R&D",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORU9LZHRnODFTNlF2aVk2d3VwbEVxOVNIUmRGLWZtTzJhQWUtSklnTndidUE0S25HUTBMbzJoUTNpU0VfMUprWi1QWHBGWXUwcGVrMndObEhBSTNBOTItTUFZQTZFV05XbjhTUEFITmpvSkhyU085S1NSdFRPTU1CV1dGU3cxdVZRZDVRejdSRndrM0twVUM3OWZjOXh4dUJTb1M1VnJ6M2EtMUlvRkVPRHJ5T2VhZkt4SUpF?oc=5"
    }
   ]
  },
@@ -197,6 +293,16 @@
     "source": "Bharat Fast",
     "title": "Kello Raises $3.7 Mn Seed Led By Peak XV",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTGhjbVR6RHhVWGVvWW1kUXZONHZ5aXNFOHZNdmNWZmppbHVYYXhlM0FuVmFLU3pYTURkd1RHRzZ1NVpTbjBndnlMa3lwOFhFRTJIa0szZF9hcjFvRGNsMnpPVHlrLXVCcmR1Y25YSFNYbTJRamlwc2JscDZiRkgxNFIzUDNpRlE4N0E2ci02Z3RoQ3ZYREdV?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Kello Raises $3.71 Million in Seed Round Led by Peak XV to Expand AI Recruitment Platform",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPX2RVUGNrSU5MVlMyOTAza0taUjNUcnhrYzA3dkYwdWNJdjNRNFNjcVpaNVVualk3cUVWVklyUVpjUzRBVV9BeG15THRNVzhhVVE2a1cwb2RtaU50MmRVZnR2QktIS3hBcmZoYmEyc2ZGM01vdTRWUEpLSHpoVjRxdFRqVVlyU0lQOHdfVENGWTdnekNnQ2R6RzF1WHJaNV9UZFdjOWpxdk9LSjVMb3I5a0VacTRuajFZbWx6emNJaEFsZFNFZGxSd0tYaXRlMmxoX3JhLWVmbWw0OHlFY0EyeURSbi0wWVBRdW5ZdA?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Kello Raises $3.71 Million Seed Funding to Expand AI-Powered Recruitment Platform",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPam5uWFVpRE50TjdwNlJPYmRKRkdNdFVMN01Fb3N6WTEwa2d3cGxMcmtzXzhGTDY3TXBWc3ZNaWpRZ25nUUxtdC00c3laS3pwbVdnb1pZZWhhaXQ2a2RZdFE1dURERU5kb000Wi1EWm5DUE9YTV9oZDhuV1Rkb3RqQ3FBQ0xNSXRwSXJTQUI5ZzNlZ2s0eVVPNTR4NzZzUWJKUDZicmRsOF9lM3FZdjRKbFk2d2xBSGpYcXVyRVF3?oc=5"
    }
   ]
  },
@@ -339,6 +445,11 @@
     "source": "Dailyhunt",
     "title": "Plush Miles raises seed round led by Climate Angels",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY28xcXMxdnBxNU5uY1ZKUTJFTU9VRUYxajBFVm84NG5VZDlWV3JPRWZiWUEzbU1DNEk4UHlrOEVMcDIyVlo1QWlqUkc0YUotbFBYYUQ3bzJmMHY4THB6NDIzNjFFNHlJamx1WF9vbXktTXk0eU11TG9HdGFRRnpFckFrZmgtNDNrcU84cWE5MnlFRzF6b2ZmanZ2MXJqMmt5LTdUSDdwUk9QLVJnV2VmNE1nT3BhUEZmbnhhbWNGZjdBY29RNU5wS3pDTGtkek91UlRHNi1sQTREcGp3?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Plush Miles Raises Seed Funding to Expand Premium Electric Mobility Services",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWlUbmRHR0dQekFhazlMNVRwamJXUVY5Z0lKZU5HdG5ZbFhwSGhtU0VacURyRDRHNWJOdXpQbXMzbU1uWlpSazl0a1dKemgtSGJYbmxFWk9DY2xMSUhZYTBlR1pQUzFndFA2SUtqa0VnVE1uV0R1eXBjVF9RMy1KbUJkaWtxYXFvRkFiUWpMWGFyYVNCQTJOekhlUzltbEhXb3JQcFlSTjFuR1IydEtsZ21PemlFRHU5?oc=5"
    }
   ]
  },
@@ -389,6 +500,11 @@
     "source": "Bharat Fast",
     "title": "Aktoria Robotics Raises $6 Mn Seed Led By Accel",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV2phN2VnYXNrTDJMQ1dZeVZwaUpMbjZGOWdwbGthOVBWTzR2QW9Gd0FnRDR3REFWT2pIQVBnS0lCbGRyWTg0R1BadkMtcXNmT25YU29ZanB4LW9NZGdiTW81WGxrUU5kY1R3eV8wSHdLa19VUmEtU0lHMmlFeDlFMU5oLV85RFpyNXdrMVZmMTE0ZklJckg0bA?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Aktoria Robotics Raises $6 Million Seed Funding to Scale Robot Training Operations",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUWprbUF1RGk5UUZDSEc3RkdnY1cyc1phRlI1YTRGcmU5am92cFI1X3RzSW8yNEc1SEIycTh6b3M3dElTdi1SX0ZGdzZaRFEzNnJVVldBOVhNNDBrdGpoZENnOGRvNV9MU3gxZnc0cEJ6bUladDFuLUVFV2tKdWNPTkNKdDM2UmtFcVZiaGJKUlZtNlk1ZXFjQ2hER0pPWVhnd2RzLU50NmdzSmttb0FmUU9uQ2Y3emJfTXM0eFNDek5Zd1I4Y19pUVBLT3hLSU1Rbm9ta3g1bTNGTDhrTE9INGV3TWE?oc=5"
    }
   ]
  },
@@ -961,6 +1077,11 @@
     "source": "Indian Startup News",
     "title": "YC-backed Kara raises $8.2 million to cool AI chips with lab-grown diamond",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSlhjWHFCQVVReURsdzU4UTEwN1RhMmpOQXJVcHB1Q2xUTlpwMFExSGFPU3VrV0RBN2MxaFNaRzlvNzZHNjNXb193OXRwaV9peEc0Nm4wWlVJQTBwbXJ2LWRGWW1YTGk5bmI1N3NNUmtobDNkZ1A0cExqZTEtUU9vUjZORlVTSWdxWE1mNkhhOGtodXpDUkFDZ0E4YXpVbjRBbnlHMmNMTU10d0VJdVRJeER4TTd4akVtNmNn0gG7AUFVX3lxTFBKWGNYcUJBVVF5RGx3NThRMTA3VGEyak5BclVwcHVDbFROWnAwUTFIYU9TdWtXREE3YzFoU1pHOW83Nkc2M1dvX3c5dHBpX2l4RzQ2bjBaVUlBMHBtcnYtZEZZbVhMaTluYjU3c01Sa2hsM2RnUDRwTGplMS1RT29SNk5GVVNJZ3FYTWY2SGE4a2h1ekNSQUNnQThhelVuNEFueUcyY0xNTXR3RUl1VEl4RHhNN3hqRW02Y2c?oc=5"
+   },
+   {
+    "source": "TechGig",
+    "title": "Kara raises $8.2 million seed round to cool AI chips with diamond",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLWJxN0cyZVpWbERUWk4xc1RQdUxCYWhyN05YS1NvNWtadEJIQTVzTGROeVFBM3dUUmJXalZHNnQ4T0xPdGR4eTRjRXBTYVFyOElLN1RqWWdnSXlBbkZtNms5SHBzVVRtVmpLNVI1aDJ3M252Vzl5RGNjVVN2VzVXYUFFSnFhUnpyNVZTZHljcFdRelNDemlXRFNpandWN3NKX2FHSEZVYnU3aEFl0gGyAUFVX3lxTE9KbGZDVWFmWm83anFocFBrdGgySEQ2VmVZVlZZUkU5aWt1MzFONmVaYmQtbW1OcEJaQlhQTGhGU3J1TnlVc2FadXBsaGhyTVhrTS1YNmoyN2hBOXVwVU1pVGZMNFhZYjZNeDFnRF9SZERuUmFWUTYyUExjZ1BzWE9tYUVseHk4VlBjeFhVWFdSNkpjZFFydHNzeFVTZzltaHVDNlRWYWhQUTVTeFhKSVFGcXc?oc=5"
    }
   ]
  },
