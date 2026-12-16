@@ -1,5 +1,251 @@
 [
  {
+  "id": "vyomic|undisclosed|2026-12-16",
+  "date": "2026-12-16T17:00:17+05:30",
+  "company": "VyomIC",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 11.5,
+  "amount_text": "$11.5M",
+  "lead": "Rainmatter",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter",
+    "link": "https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM0RNWjh1V0lBUEhGX2JuSmhJLTV2M3A0aTNaSUVRTDF0b1pXVWpGTjRlZk9lNHJvOTRoZGl2MGtPMXJKWjc4MTZPWjdYUDVncE9fZzU0eFY2OXZMYUc1bGpIQ3duZFZ0T1Mybm9NcXZ3aDE4Q3YycEc2YnJzUWxUaDZjUTZIdEVPZk1pbFJzZElqM2VFQ2pwZW41dGxSU00?oc=5"
+   },
+   {
+    "source": "Business Standard",
+    "title": "VyomIC raises $11.5 mn to develop GPS-jamming-resistant satellite network",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZjdmWm9yQ25ocW5kNkZqZmp4WHNxUTQ1aEVwd1NhQ0wwc3hHRmY4dGowQ1lqbDlISGRWU3g3dVltdzVleURhME1ZQ1lXWS10dWVqZTJuaENLQ09NX013cmw4UG41bGN1RjVjQ0lZSjJjY0J3SnpxQ0lmanhrLUNwR2thOGJ6eGZDZkU5M3pNUXU4SWpDOTFkM0pmRzlJTVpObE54SkRVdlB0VlNZQkI5TWV6OGg4eHRxbHJzR2tqV1ViOHBaaUhxTFZCN2d0UdIB0wFBVV95cUxQcU5UQ0VkMkZ4ZWU1b3hoNEFQQTdPUTJSVHVXSk8xZUVGZWZmTlZ5elNtTWRZRXJoRkJ0MHhGd1RSZ2dFYnAwYlFnUU9hdEJqWE1hZkdyQkVXR2xWT0RMbjlvZmlSSjB0cWhXRDhoVGN1Wk8tQk14UkI2T01HMHRyTWRVeVVyNlJCT3hWZWxUdHVrczNpUjRaR2c3SE9sWVJRVWx1OG55cVg0ODBxMWx2bE9ONFZPOXdybENsQjVsaFVXZzBZVGV5VkU4ZVBIX0dYU280?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "VyomIC raises $11.5 mn funding led by Rainmatter",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZE1sMmZYYlRoSG5mT3dqTGJCdzRmajBKU0RORjZNLUwwSkgtc05mQ0NjR1YxWkRXcGRieHp3Y1BSM3I3RGNUSm9uLVhaVmJSY1lqYWNLcjZfc19aNHZhUkdPYnp2enhOMDAtZlEybW5OTlJUQURfd0xoelotN19qcTBFaHpfYWlpOVpXVV9IekRoMWk3X2pZMHQzV2RsMEZremRQOVFsLWFPSkRsOXRxcUF2VWdzMkplZktqZ9IBwgFBVV95cUxOeTR2QVRGREtQNE9paGktREJRTGxFLTNlODRlMUprUHY1ZWl5YkNSV0txN0JMNFpWeVlhSXhLVllXVEM5VlEzbHo2Ry1ENC12WnJwclBOX1FJaS1XOEdmZTRvTmNCcGFmNjh4SGNlb2RzLVktV2l3eS03VTVMN3NYUmo4bnM3M0k2UEczclZoMzJNVFJCRFVEcmNNYUEyRm5tNjNKaEwwWXNVWEh3aE1yd3dzOF9XSENmemdRRnZJdkE3Zw?oc=5"
+   },
+   {
+    "source": "Moneycontrol.com",
+    "title": "Space-tech startup VyomIC raises $11.5 million from Rainmatter, eyes in-orbit demonstration in 2027",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZVZHZUtRMEhVTHhRQks5YTZyS1U4YnRMVEplRVppcXJBUjBwemhyOVBvWEh3RGd1SW8yVVZaVjI2RDlGSFVsaHJVT19GNTJDRlFNeDRPMkFuZ0tXcEUxMklnWVNyUTNvNEMtejV2XzRNU2FSVGZGU01lZGVQT2RZNEdTdDNLSjRMbFNHZEdrajFSbE1CZ28xMXlzMEFabnNLdkdzVVhKaTc4TU81dldINGFXRmljcHRuUW1tRU5QM1hOcmQ1aFQ1Z2E0Q05Qdmp4dWNrSXN3NU9BMm10a2RpckRMOTVHNGpLMG1WOERVWmV4WGFVeHpWUURn0gH6AUFVX3lxTE1lVkdlS1EwSFVMeFFCSzlhNnJLVThidExUSmVFWmlxckFSMHB6aHI5UG9YSHdEZ3VJbzJVVlpWMjZEOUZIVWxoclVPX0Y1MkNGUU14NE8yQW5nS1dwRTEySWdZU3JRM280Qy16NXZfNE1TYVJUZkZTTWVkZVBPZFk0R1N0M0tKNExsU0dkR2tqMVJsTUJnbzExeXMwQVpuc0t2R3NVWEppNzhNTzV2V0g0YVdGaWNwdG5RbW1FTlAzWE5yZDVoVDVnYTRDTlB2anh1Y2tJc3c1T0EybXRrZGlyREw5NUc0akswbVY4RFVaZXhYYVV4elZRRGc?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "genworkshealth|undisclosed|2026-12-16",
+  "date": "2026-12-16T14:59:34+05:30",
+  "company": "GenWorks Health",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 7.39,
+  "amount_text": "Rs 65 Cr",
+  "lead": "Somerset Indus Capital Partners",
+  "advisor": null,
+  "sector": "Health",
+  "headline": "GenWorks Health raises Rs 65 Cr from existing investors and Wipro GE Healthcare",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "GenWorks Health raises Rs 65 Cr from existing investors and Wipro GE Healthcare",
+    "link": "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853"
+   },
+   {
+    "source": "Inc42",
+    "title": "GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform",
+    "link": "https://inc42.com/buzz/genworks-health-nets-%e2%82%b965-cr-to-scale-healthcare-solutions-platform/"
+   },
+   {
+    "source": "YourStory",
+    "title": "GenWorks Health raises Rs 65 Cr in funding round led by Somerset Indus Capital Partners, Evolvence Equity Partners",
+    "link": "https://yourstory.com/2026/12/genworks-health-raises-rs-65-cr-somerset-indus-capital-partners-evolvence-equity"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} GenWorks Health Raises Rs 65 Cr in Funding Round Led by Existing Investors",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMGtDSElXOWhVUlJLQ2Z1MmI1UGpiWUZtZUhLUllNVzRYNW9FMjZodEVWbVNFcHd3aWRGSUZBZzI3cUFSVWhKX01vdEVlMEpBSnZ6VkQ0VU8zYnBaLXNlUkdpbk1jVTh0bVdFR29zTlFkSkNTaTNPYVpvYjFlOEhDaDllR1NlbkRrNnptd1ZxVkRNWU81RjR6QlYxeThYQUZSaXc2VWJOMVVPUTdXYVhEeEFIaU1RWm1LSWc?oc=5"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "GenWorks Health raises Rs 65 Cr in funding round led by Somerset Indus Capital Partners, Evolvence Equity Partners",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1RJbkFiQ05vMkdRY2lSUm1kYTdjMGN0SWFzUllGZjcxNDVsRnNsTTR6bGxpZVJZdWRlVlZ0OGUxQ2JraGo1ZTRQbld2b1VvVHpCbS11SW5zSlpoY29MYlZGWVFmYmppVWFVNkhLUVVENFU5RE1kRTZjWmtTRktPNnMyVl94ckdqSHV6RDFTTHNKWlFKMC1kWV9wMWJZVXJRdC1KVVNRLVJ2bWNtdS04?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "spacerelays|preseed|2026-12-16",
+  "date": "2026-12-16T13:21:40+05:30",
+  "company": "SpaceRelays",
+  "type": "Funding",
+  "round": "Pre Seed",
+  "amount_usd_m": 0.97,
+  "amount_text": "Rs 8.58 Cr",
+  "lead": "Campus Fund",
+  "advisor": null,
+  "sector": "B2B & Commerce",
+  "headline": "SpaceRelays raises Rs 8.58 Cr in pre-seed round led by Campus Fund",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "SpaceRelays raises Rs 8.58 Cr in pre-seed round led by Campus Fund",
+    "link": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "SpaceRelays raises ₹8.58 Cr pre-seed funding led by Campus Fund",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRUxRX2s5SUF5T1M5ZEhNYU4zZnlFY0JldjRaTEtyZjlQeFhWRHRDbHpET3U4TzZDaTNkZUVRMUVlWmszQTBENzZNemxxeVp3Z2MzOFpFdjZRSDZZVWVIdk94bl9aSzhmdG5SZDIydUNpSzM5bDBPdUpWdUxyWFFpb244V1NtaWQ5cHNMNzB6WEdnT3lmN3hKWnZnMWlPaTYtVUZZNXU4WlZQcDNXLVdadHBzZ2drR2pubnRocmRwNW1BVF9YamlYUnFqWW5CNS1I0gHWAUFVX3lxTE5ERTU0bUVQVGJqdGVBeV8xcHFhX3BSdTltYXdMMXdSdG5HYnVmWGhGRDB1czc3Skx2dlhKVUI5bEFRa3k5LUtYcm5ZY2pIMU9MdHNCSUs5eTcwRzBHT29pdjA0SmU3aUhkQzNpODJVTk03QWtnRV9ELU11ejFMcWtiTTFCa2dxbjcyM3RfVFpNYjBIV2JlbldCUEFuRTFYU0hvNnZxcXp4ZkJVYkdMenVCeFN5TExsajFkZXdnakZ3NGpMaUZsUWNRTFFWdlFqR2Z2bF9OX2c?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "SpaceRelays raises Rs 8.58 Cr in pre-seed round led by Campus Fund",
+    "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOSEFPWGd1dmF5OVd4QndVU00tbE9Sa0lHM1BReWpoYkk5YnlKNTh4bHRSa3l2QjctbkU3N1pxZ1NmaHgzd3Y3NnhsY09mdTlRcUkwdXBrZUlWNllDdGdXQ0tSd1BTOVJocnhwcTFHUUViajdEdmk2cmJHcnp6NkpIQVBQRHN0T1ZaRms3U3MwS1pYNE9sYy01VGZ6UkV3S0ZPWlFkdi1HUWxsU2JDcjd0ck9GTDdrYUpZWXlzODlBWW15MWM0UG5OVzVzYnoyWHBaY2ZMUU5RM0JOUERKUldoTEd0T3U0cE9YRFhkTUNQd3V0cHJoOE12M255aHY5WVRSSWdDd0dia2dncVFPOURBMXpSWFFJVGtHNm15MW9nWFo4bTUzMlhIR2w4aTVMaWdjbnlEeGRTeEhPRFkwSHRFMnlXRUVxSkc5WVl1N0pfb1plWUFEa0tV?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "imi|acquisition|2026-12-16",
+  "date": "2026-12-16T12:00:36+05:30",
+  "company": "IMI",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Samvardhana Motherson",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Samvardhana Motherson",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Samvardhana Motherson to acquire 74.8% stake in Philippines-based IMI for $200–220 million",
+  "coverage": [
+   {
+    "source": "Business Upturn",
+    "title": "Samvardhana Motherson to acquire 74.8% stake in Philippines-based IMI for $200–220 million",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSElFS0FuYm5YZmp6eFVvRDE1dHg4QWlrbUZnZW5vOTY1WGdrRnViWkVnTkRmRXAyTXo1WDFmVWJYM3ZOVXIwNU9vRkNteFZ4UG9QRlZkbWV5NVdOWjhoOHVwcGpQMUYwSVByZDNhbkZYMDVFYmVFWFhHV3ZvS2Q4R0JXVmNUamVkSktfSU8zOThRRFI3NlVCb3BrYjdvZ1gtZGFzV3NOWVlBY1VsV2I0Mnlpdk41SnZiSC04VUN5ZFdLS1F2RHI4R2VEZFBfMnNHU05YQXJfN1k5aWtET1AyZkZYSQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "dynolt|preseriesa|2026-12-16",
+  "date": "2026-12-16T11:57:49+05:30",
+  "company": "Dynolt",
+  "type": "Funding",
+  "round": "Pre Series A",
+  "amount_usd_m": 5.0,
+  "amount_text": "$5 Mn",
+  "lead": "Transition VC",
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "Dynolt raises $5 Mn in pre-Series A round led by Transition VC",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Dynolt raises $5 Mn in pre-Series A round led by Transition VC",
+    "link": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131"
+   },
+   {
+    "source": "Inc42",
+    "title": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
+    "link": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Dynolt raises $5M in pre-Series A led by Transition VC",
+    "link": "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Dynolt Raises $5 Mn In Pre-Series A Round",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd05CVlRuN0FPQ2lVbU8wUVpITldQYjc2d2lqOTNwMGppM0xWeVNULTV2bVhRek1odW1TWkxPMnd4cDBqVTZ0MG93cS1HSlZHWTFQRlZhLUFEMENxbGpWY1Y2c3RqN29GMW81ZGhVd3NOYzRWR1lsZDRpWHl4c3l2azVOZEVNVFFLZGY4NTlUbEpjZlZuSGc?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "Dynolt raises $5 Mn in pre-Series A round led by Transition VC",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS1R5VGpfcTR4N1hFcFlNT1Z2b1FnYS1RU2xubmlUM0ZmMTIweE5pc1Bia3dvN3pDOFd6SlRoLTRoeTBvUFB0VDAyZXNNWTYtSFpkVjE4S25FdEktMEFWT0dGZTBaV09Kdk84Yi1oVVJhdGtwTG5VN0F1RjVHZUo4Z01ENmY5bTBSRE5NWUE4MjRrbmdNbVdUSWVvZEE3aHZRV2ZUdmdoS1NDSEthZ0hiUlhNS2tONlFod3VHVk1LLWJIQmxhSUx0alRxaWJOdkZrWVY0SUx0RHdLYVhrR0VCWFVOSVppVlZw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "kello|undisclosed|2026-12-16",
+  "date": "2026-12-16T09:00:16+05:30",
+  "company": "Kello",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 3.7,
+  "amount_text": "$3.7 Mn",
+  "lead": "Peak XV",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Kello Nets $3.7 Mn To Build An AI-Powered Recruitment Platform",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Kello Nets $3.7 Mn To Build An AI-Powered Recruitment Platform",
+    "link": "https://inc42.com/buzz/kello-nets-3-7-mn-to-build-an-ai-powered-recruitment-platform/"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Kello raises $3.7 mn seed funding led by Peak XV",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR2E1aXhzcVN5MUw5RWRPZ3Y2N1dRU1k1VFFSdzROVzJxZnFtdlVBNkVMZ2Ric3VNX2F2SHBDSXdkclBaVWRRUzRzMlJVelpDb054dE5ES2JwZVNLYTJFbEN2X1BNT1JBcHI1Wm9QY0FmMnR5TWtNTWRJMVpvdkpERjBzS2xaNlRRcUktOTdLMll5LW5oWG43bUM2MFN3SHZqaGZYNFRQbzAtNjlrSEstT09wM3FzcHN4THZjVtIBwgFBVV95cUxPbV9zTjVvOG04RVZTdEc0UHZzcW9XXzZYTlFSNnd5Tlg5aGZKa0VSREs4aUtiSzM4Rzk2V3BoMEloc2RJdnprXzZyU1dSNE0zUHczNVloaWl1R0YwUTRoeTlvV3FTWUR6N1dXTWdGMll4enBKTTZpMzBEbDdmTURCaWh6UG5iS2RwZm82TGlyVS1oaTR3Ujl2aEp1dzNfNHBzWjRaSV9xRmEyYmtjQUZNbk9ycmh6ZklsM0U5eU9lVndhdw?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Kello Raises $3.7 Mn Seed Led By Peak XV",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTGhjbVR6RHhVWGVvWW1kUXZONHZ5aXNFOHZNdmNWZmppbHVYYXhlM0FuVmFLU3pYTURkd1RHRzZ1NVpTbjBndnlMa3lwOFhFRTJIa0szZF9hcjFvRGNsMnpPVHlrLXVCcmR1Y25YSFNYbTJRamlwc2JscDZiRkgxNFIzUDNpRlE4N0E2ci02Z3RoQ3ZYREdV?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "exsequoiatrio|undisclosed|2026-12-16",
+  "date": "2026-12-16T08:15:08+05:30",
+  "company": "Ex-Sequoia trio",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 335.0,
+  "amount_text": "$335M",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Ex-Sequoia trio raises $335M debut fund for Indian startups",
+  "coverage": [
+   {
+    "source": "Dealroom",
+    "title": "Ex-Sequoia trio raises $335M debut fund for Indian startups",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ21YSTl4MTBsV3AyR3lKUWZZMDJMSnpMaVg1ZGdVcHpTdU80ak15S0xra1JPWWZidkpvZkRoSk1tRXBMMXNhMmdUZmFmNmkwY3lxV291VENtSTBlNXp6N1JoUERDU2FNbkVjdng3NzBLSWJoZ3dvTnRKZVZyS19xbDdwRV9JNXAtaFRaNTFhOEVsYjJQODcw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "mettlecapital|undisclosed|2026-12-16",
+  "date": "2026-12-16T07:57:28+05:30",
+  "company": "Mettle Capital",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 335.0,
+  "amount_text": "$335M",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Startup News Today: Mettle Capital's $335M Fund, FreeFly Raises $2.2M",
+  "coverage": [
+   {
+    "source": "TICE News",
+    "title": "Startup News Today: Mettle Capital's $335M Fund, FreeFly Raises $2.2M",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQSjl5MFR4d2tkVXgxbFY2LWlLZ2hYbmpaR2UtaXlkcGxabVhOSHpQMk1EX1dxTnZJQTFqUUZtOURwSGVvX0ppczdGLVRhckpoWjkxRUlZV3NjZTU0eDhaQ19wZW1iNnJROHpqZjRmYU9Ba2cyODg0TnhpSVR5ZjDSAX9BVV95cUxQUEo5eTBUeHdrZFV4MWxWNi1pS2doWG5qWkdlLWl5ZHBsWm1YTkh6UDJNRF9XcU52SUExalFGbTlEcEhlb19KaXM3Ri1UYXJKaFo5MUVJWVdzY2U1NHg4WkNfcGVtYjZyUTh6amY0ZmFPQWtnMjg4NE54aUlUeWYw?oc=5"
+   },
+   {
+    "source": "Business Standard",
+    "title": "Mettle Capital closes $335 million debut fund to back AI startups",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSEFQNFZDcm1UY2prazYyeWtjLTFyV0pvMC1pSDY1a0oxak1NOC1rRE9oSnVLTGtrVXZRalhIVzIwdVlyUjU0MEhNcDNUUWFBMWFyVFhTTzNybDF4RDh2eXFOcVpKSmNlYlJ3ZXZIdkxDT2FXcm9mZ29uRl9kYVhMcDdaRUVQcFAxS3NBeG44Y2dFSUFRQVgxdXZQd2lVcGRiMjNIVmxxMHVxbkJ4OExJblR1UmN3ZjVFcWZLVjc5SWYtaUhmdFE3emVZMl80LW9lZzZvStIB2gFBVV95cUxNMlFSUmFENHlUWkY3akktTENpeGxIVVFHQWRRWmVFNFlzZmV2RnhXcjJPdjRTamxyN21zLWdxczRhRXp0LTJybTFOSUp2TU5KRlVteG5rVjJrVjQyRGVyNzJFd2pkdHEzem8ybnRXM2FoZmdRc3l5Z3kwbDVQM1hsVUNaMGRMQUY4NzBKUUVfWWxOOXM3c05SSlJfOUNXTlFnVDRQRDJ3VzRSWGNuNjdmOTFNVjRkRllLcGE2ZTM3YUFTNDVyenRFUXVNb0dPZEc2SjVQdXhwZG8zdw?oc=5"
+   }
+  ]
+ },
+ {
   "id": "aktoria|seed|2026-12-16",
   "date": "2026-12-16T02:43:07+05:30",
   "company": "Aktoria",
@@ -58,6 +304,41 @@
     "source": "Business Upturn",
     "title": "FSN E-Commerce Ventures to acquire 55% stake in DPKA Universal Consumer Ventures for up to Rs. 40.4 Crores",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRXNtY2dZbDlJeEYtQkl6QUx0VFU2WTBSSEtiX1hlaVRQT2ZFTkNQbVNzbzZObjM0QVB3TENJd18yaVg4Q01KOEVpVk5ORGNWU2xmVzFxU1ptWkh3eGYtY0hNazhrY0Q3UEI0SHZMOGRVRzcxYl9KdnhhUlBreVhyX09aaTNKdWkzUGxYN0hmUGVBU1RrQ0FsUlRsZXROME9MWkwxMnpOa2Y3M3pKd2VQbGkxSXI1bGNveENMRkhiVDE2UEVaSjFXS2FtMUJDTXhEWmVzMmJOb1M0MXBaV2c?oc=5"
+   },
+   {
+    "source": "Business Upturn",
+    "title": "FSN E-Commerce Ventures to acquire 55% stake in DPKA Universal Consumer Ventures for up to Rs. 40.4 Crores",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS1J1Z3B1cjU5c1hPSkFJc1ladGZfelFic2xDc3J6UUR5cmdfZUxscGVWWVlaSERVMThkY2dDM1VSSXFuV0lHZmtNZDdPWUZJMlZpaHRXZXNIZktmMTNFRGVobnliRU1vbUlFVFhaY0J1UXI3OFRqRVFPYmlBOXJOSkdrdXdVTlFSSUNoSkdyTnV4WU1mSEt6Z2NsOVZ5MzFxU3JmemMwZDc3akMxUDgycU9RSkdZU3hOeTlHd2RCYXdlYXY2NWpJX0VUcjFYOGkxVlVHNFJUTWg?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "plushmiles|seed|2026-12-15",
+  "date": "2026-12-15T20:44:07+05:30",
+  "company": "Plush Miles",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Climate Angels",
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "Plush Miles raises seed round led by Climate Angels",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Plush Miles raises seed round led by Climate Angels",
+    "link": "https://entrackr.com/snippets/plush-miles-raises-seed-round-led-by-climate-angels-12913426"
+   },
+   {
+    "source": "Dealroom",
+    "title": "Plush Miles raises seed round for its premium EV cab service",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNODVZdVJLcEl6WnNSZngzbFlxaTRRM01LeTlNNjZlTjRuMHFuNlY2eUpvZ2FEcy1GRnQ0b1pTM3ViY0xSdjV0RkVGNXpVVEstWDJHUmhjYmhOYWgtOHF1OTNYRU5wZFItcFA0Y1BmRndaY1Q5cjVqdlNrOTItcF9YWnRGM0hORTVZTjhsV3MyQWhmRzVWR3N6bUV3?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "Plush Miles raises seed round led by Climate Angels",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY28xcXMxdnBxNU5uY1ZKUTJFTU9VRUYxajBFVm84NG5VZDlWV3JPRWZiWUEzbU1DNEk4UHlrOEVMcDIyVlo1QWlqUkc0YUotbFBYYUQ3bzJmMHY4THB6NDIzNjFFNHlJamx1WF9vbXktTXk0eU11TG9HdGFRRnpFckFrZmgtNDNrcU84cWE5MnlFRzF6b2ZmanZ2MXJqMmt5LTdUSDdwUk9QLVJnV2VmNE1nT3BhUEZmbnhhbWNGZjdBY29RNU5wS3pDTGtkek91UlRHNi1sQTREcGp3?oc=5"
    }
   ]
  },
@@ -71,13 +352,43 @@
   "amount_text": "$6 Million",
   "lead": "Accel",
   "advisor": null,
-  "sector": "Other",
+  "sector": "Logistics",
   "headline": "Aktoria Robotics Raises $6 Million Seed Round Led by Accel to Build Robot Training Data",
   "coverage": [
    {
     "source": "Analytics India Magazine",
     "title": "Aktoria Robotics Raises $6 Million Seed Round Led by Accel to Build Robot Training Data",
     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVTdDMWJfT1ZvSHkyajlrQUJLeVhOUE9sb1ZoTWVFbFBnZXEycnRkYld4SzdhS0k3a2xhZlNoZzVsVjhYclRPMDMyZ2pWR1RFVnhRSWVuZ0dzbE95UXItTmtCbFpDNHBsOXFQWWVOVi1pa0tLUGVMbXRJWDEwcW9melE5XzZvWVFYMThUT1NuckFyOGNFVVRzQ08xUWl3LU52aU4yRWhIWXNtMVpwb0VneEV6Vk5wUDMxT1ZMVi1ZYzBQRXhwX0xodndlUVVPclhJNUZxb3NuUWdnR1lieWc2UzJTNGFHTTU1?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Aktoria Robotics raises $6 Mn seed round led by Accel",
+    "link": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627"
+   },
+   {
+    "source": "Inc42",
+    "title": "Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection",
+    "link": "https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Aktoria Robotics raises $6M in seed round led by Accel",
+    "link": "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Aktoria Robotics raises $6mn seed funding led by Accel",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORU41ZTloMHRobFl4elgxRFduSnBnUWRBb3VySEN6QUxEeHlrM0JxZDZuUHBLTWJrV19wdGRSRENJdHJwdU9FU29BbkFBQ2wxRURHQmszbkxoZnYzTzg3VzA3R1pLc1BySEhqNTRHNTA0dGgtSkJZV1ppWGxQeXI3Q3d5MEN5cmpuUkY0WnZEUGF0U21jeWxlVTJheGJSTzBJakZKQ2REbjRNTDdQN1E4N3FqQ3VvRGU5enMxcmk3M1IxUGZL0gHKAUFVX3lxTE5uU2dFdmdFSXVFX1NaX1lCLWM1eGE0aHBIcVI2YjE2NWUxVjREVWhiVnBObE1oVl9fRm1RQUVicGp4ZXRaSTN5N0k4NmxlY3pyY2pXMDhWSU9xOURYb2NPN25SUnFQaVZndEw4T2MzMEtqX0NIRk91STRsQUZiZ3I1dlFHZFBnckUtRHR5ZzczSF8wQU1fYXNqbDI1a3F1c3FaN21WLTFXWTQxMnpLQ2dyRHhpSWxiQjZyODk3NW5EWmo5U0t6RjBqbkE?oc=5"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "Aktoria Robotics raises $6M in seed round led by Accel",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUENSaXlJVFBUZHlMdWtaMVpvMWtFV2dzQ0wwQktveEtydUtqaHYtUmt2ZU9KQzFUNXBMSEV5YWtsbTZ1YzY5T2Q4a0JBR3VSQ01qU2NtZEZhbGNVTF9MS2tGZnBqaDNuNmpOb0Z2VEMxajFReFc0TGlVWndxRmZ4NlU5d0MwVU90VXc1WA?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Aktoria Robotics Raises $6 Mn Seed Led By Accel",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV2phN2VnYXNrTDJMQ1dZeVZwaUpMbjZGOWdwbGthOVBWTzR2QW9Gd0FnRDR3REFWT2pIQVBnS0lCbGRyWTg0R1BadkMtcXNmT25YU29ZanB4LW9NZGdiTW81WGxrUU5kY1R3eV8wSHdLa19VUmEtU0lHMmlFeDlFMU5oLV85RFpyNXdrMVZmMTE0ZklJckg0bA?oc=5"
    }
   ]
  },
@@ -123,6 +434,26 @@
   ]
  },
  {
+  "id": "shinefusion|undisclosed|2026-12-15",
+  "date": "2026-12-15T16:30:00+05:30",
+  "company": "Shine Fusion",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 300.0,
+  "amount_text": "$300M",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+  "coverage": [
+   {
+    "source": "TechCrunch",
+    "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakFZaHY0Ny1YNHVKMG9rdEFZd2VQRDVqQzFWdlZyUVBqU2ZiOGJFTERBTjBVNmtVS2FnQnNldi1qdHV1QWdKcHZTZWtVVG1HQkhVZ3ZhRW1RQzlHZVF6QkhCN0ZOVUo4UUxZU2xULUpva2pFbjN4QmFyVjlNZGN2LXY3eUxZekd6dG82Z2VaTTJxVkJQZjNlcDZ0YVdpTmJSNnVtMUZQTQ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "astrm|undisclosed|2026-12-15",
   "date": "2026-12-15T15:04:51+05:30",
   "company": "ASTRM",
@@ -154,6 +485,21 @@
     "source": "BW Disrupt",
     "title": "ASTRM Raises $8.3 Mn Led By Elevation Capital To Build Defence AI",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0wxdUV3YWtGSlRoLTdjaEQ5cWstdUtmeXV3QlBfWUtHa2VuUWpfVE5FOFJicnE4MU9IYVhMV3NiVlRPVmp5bjVZbzZZUWExNnZIWjRyMkVwU05xLTF2cGNtb3NPcU1sWmszVFlrODR5RUw5VTkzQ1ctLTV0d19OUXVpanU4ZkJFdGhJUEhMYmI1anloOGhsYjdwdzVlak4xUDZNeDU3UjI?oc=5"
+   },
+   {
+    "source": "Business Standard",
+    "title": "ASTRM raises $8.3 mn to develop AI battlefield system for Indian defence",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQODRNeGxlVjVrUW1ieWsyeUxkV1BSX2JyeGJYdGo4UnZTWjVRWWZmbFhYOUFtM05WSGNlZmRObFd4N0t6UUxOZ1o1cG5kaEZHdmhhQnBPb1RnM3kyMWJKd190Vk45Z3FKeVp1QzR6T0dFcFZlYkI1am9NRVVWTm1nSnVzTUk0MjdxS2JRVjNSVExhdDdBQUZna3ptTng5TXBQYmU4cE9iUWhRRzN2cUNZVVlKSlFhbzcyR3VoOExKVGp3bGFOcVlPUWl2cXV3Qzhqc3RnaGdoQmljUjFrR3fSAeMBQVVfeXFMTWQtb29qWk45RHNNcnN6anVsanQxQXhrZV9PUXpwRzN5cFhzQlFJWmVJX0szdHJvZm1FT2s4Z3NOSXBaLVNONDEwVmg5SmlBblF6ODZFYm5pM1doOHd2bFMxalpCTklMMjlfRDl4WVpnSU1IUEpxZnl0Z1dNWHVhdEwtSjdHa0plNDQ4MEZvTkVNU21UN3BaMWpJT1VFS253cjNTUUZ1WGV4QVc3QVJQTXN4X1drZDdVQk5qVGt2SFpEZW93SzdRSnhycDRPWDJoSFRqM2lzeU1ibWc1SUpQdjYtSHc?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0kyWlZTY09yRkxVQnFXWHRGQlpqdUdjbS02OXQ5aWR1UTRWcjZucjJhYTl3VXJWOVNsWEFUQ0dKMXdxYXBsanFmSldRemhCLWQ1VTRPeldBc09WZkhodXBDSm1zQWdzUlh2VjAwZURFRk9IVnRYZnJMb1owZnhnT3NSWnFtZkxYTm1DOU1MOXhEVlBZMUp0YjRoM2dYdw?oc=5"
+   },
+   {
+    "source": "CXO Digitalpulse",
+    "title": "ASTRM Raises $8.3 Million Led by Elevation Capital to Build an AI-Powered Battlefield Intelligence Platform for Indian Defence.",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYjFzdUNPbDlKNFJ2ai1nUXFwWFJQYVFPdUYtUVBrc09sV2NNMzRjb21JdnJfYlBaSWdNVE9HSFlKeFJ0Y1ZYQVluWjdZQmQxdV9kcHZnZm04SmZRckNPaGgzd0VGUDVoVlN4Q09Od1V4S25oRERQY2hSaGkteXhwRnYwR3VoOW43TmxLQWNxcWlSdTVOcGpjemVsXzBKMnhlSU9ibEhmczB3enZES0FQeWh0WkI5RnJJeWZtb1paTW1hQ0szTk83d3R2emJZOHZ5SXZWbHFkQzI3aTk0T1pyeGl3dG5UX1daa2txZld1aw?oc=5"
    }
   ]
  },
@@ -189,6 +535,11 @@
     "source": "Bharat Fast",
     "title": "Unmannd Raises Rs 48 Crore From Accel",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFdCcWpwLUMwR3RHVFp5cDVMSVJhLW93ZTlWNjJvMGVxVG1IWE9aalI1LVNQamxHVzNSVldOSUtGdkY4YnRCNHlNWU5ZTTdmdUhyeVhhb09JT1JabTFLS2d3LXhyR2RPX21BQTNhZW5zdTlqWjFrdFJKekRtQTYxclRyRkw1V3RjdHVaOA?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Defence Tech Startup Unmannd Raises Rs 47.65 Crore in Seed Round Led by Accel at Rs 306 Crore Valuation",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlFtZWhxbnNXTXota3lUaXVZVGdiTXg0VmhsSTNyXzJfQm1GTjBkU2puQmJnUEZicTdZd1E2LWUxWXdzR3NSVHBralVOQVJlNW1fTlFtbUt6RTlUY3FXX3kydkJQSGRScHN3S0xBTC1VLTRpcFZjeTJ3ZUZvUGxONEhPM0NaSEI0OTJJeXRxRlRXYzdHTzhXdTRWbENFQVp5MDUwQm5JRmUycmFXYlVKcHgwOVozVGwteGk4Ymg2Tkh4Y3liMVQ1RVJXbzdZb1BLQldFanp4M0tJbXdESVhFMWZyc1A4MUxDT1JSdEljdzdNQTVBdXRJLUsyMnNLX1Zz?oc=5"
    }
   ]
  },
@@ -234,6 +585,16 @@
     "source": "YourStory",
     "title": "InsurTech platform Probus raises Rs 65 Cr from Pentara Capital",
     "link": "https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital"
+   },
+   {
+    "source": "Inc42",
+    "title": "Probus Raises ₹65 Cr To Expand Beyond Insurance",
+    "link": "https://inc42.com/buzz/probus-raises-%e2%82%b965-cr-to-expand-beyond-insurance/"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Probus Raises Rs 65 Crore from Pentara Capital, Secures Option for Additional Rs 155 Crore",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEhoSWZHS2FQaTZXWjBQRDAwamZFaDBfRlFUZ2hlSjZYMzJCeWdDbkNaZUxKVFdldkk3S3hjUXpSVnYwbVpKQWFOOVgyOEZONXlpNlVpVmZCNUtCUS03QTNsOGtxR0lheW05d0tpaXFKOGFUQVowNnE2UjhDOEZ6WDRYQi1qeUFPdi14ZVZlbHpTZ1psc2dqQlNpMW5DZEZBQnhsSERYaERDUlZxaUNkY3NIbGJBY25wMFRwei1KUjBKZk9IMEk5dEQ0UF9iWnp6SkdiZFhNZHB0aDJRbXFPQkNEUk81TE9OMGRiOWFFcw?oc=5"
    }
   ]
  },
@@ -595,6 +956,11 @@
     "source": "SiliconIndia",
     "title": "Y Combinator-Backed Kara Raises $8.2 Million in Seed Round Led by Initialized Capital",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSVdiSnVyUm1fTGtkMm82Y0hlcE56WEd0bzVCWlY3LTdoRTE5aWdyVUJWQnk5Umw1c05LaXlIU0ptVmg5SXJ4Y24ta080ZU1Pbmt5ekFDRlJBMnM5cW5QX0ZHaVpmeXFpZ2hCSjBpd2hMejV5R01vUjFJbE5EejZGREpPcEVmMjJvUnc0VDFNZVFxN3lkcFI4Y3hMM0lwRDB5UDRKUEtMTW9fNnF6UlRtX0g4WDlKUEN3Ymo5RGt2UFZ1R3otbWdmUTR0WEFHX0wyZU1wdkJjbXFRYkhOQXkzeFgzSEhKZw?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "YC-backed Kara raises $8.2 million to cool AI chips with lab-grown diamond",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSlhjWHFCQVVReURsdzU4UTEwN1RhMmpOQXJVcHB1Q2xUTlpwMFExSGFPU3VrV0RBN2MxaFNaRzlvNzZHNjNXb193OXRwaV9peEc0Nm4wWlVJQTBwbXJ2LWRGWW1YTGk5bmI1N3NNUmtobDNkZ1A0cExqZTEtUU9vUjZORlVTSWdxWE1mNkhhOGtodXpDUkFDZ0E4YXpVbjRBbnlHMmNMTU10d0VJdVRJeER4TTd4akVtNmNn0gG7AUFVX3lxTFBKWGNYcUJBVVF5RGx3NThRMTA3VGEyak5BclVwcHVDbFROWnAwUTFIYU9TdWtXREE3YzFoU1pHOW83Nkc2M1dvX3c5dHBpX2l4RzQ2bjBaVUlBMHBtcnYtZEZZbVhMaTluYjU3c01Sa2hsM2RnUDRwTGplMS1RT29SNk5GVVNJZ3FYTWY2SGE4a2h1ekNSQUNnQThhelVuNEFueUcyY0xNTXR3RUl1VEl4RHhNN3hqRW02Y2c?oc=5"
    }
   ]
  },
@@ -626,6 +992,26 @@
     "source": "Skift",
     "title": "Ixigo to Acquire Yatra in $150 Million Deal, Betting On Corporate Travel and AI",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYnpZQ2hsUU55QlpJeF9DcktTXy1hWXhpVXFOaERpRmQ4YURGblU1S3huSUJweTBJWGNTcERDRWhxakNqWTZPOENPNXJWRVlSQzZ4eC16SDgxLWJyZ3hPdUozNmswQkRWd1hxZmZ5MDVIR3JJUDRUR3RFSWJCS1Jfa1MySjh1WE1wRnpvY2JTeGNveHNNMzZMYU52b2pJekkxLUNN?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "nvidia|undisclosed|2026-12-15",
+  "date": "2026-12-15T00:15:00+05:30",
+  "company": "Nvidia",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 24.89,
+  "amount_text": "Rs 219 cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Nvidia picks up 14% stake in L&T’s AI infra arm for Rs 219 cr",
+  "coverage": [
+   {
+    "source": "The Times of India",
+    "title": "Nvidia picks up 14% stake in L&T’s AI infra arm for Rs 219 cr",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWUhPYTNpbGxYd3NKT2ZrOHlUUGlISmlFMnBpLTV0cnFJTDFOV3kxTmtBdUNjbmJwNVdKSWtJeEdYRnowQVA1alJaaHJKRnV2LS00SnR4VTY2akh0UDBxc21nQ1gtejJUdmNFOXhIYkRvdUFqUmEwdGJrTnBVaW1iczM2Ty1MN1RYeUt3Nk1LZlVRd21lazd6S0ppVGRaMlR3YkRvR0c0NDNVeWZ4Umk5Z1JqbloxYmhlRktPSTBaVVlIMU43NWdzMUVhT1Z1VHRtSGhpczdQcDJwbUpP0gHiAUFVX3lxTE9OSm1Sc0Ewc2VIRDJfdnpiRjJ6SktGbnk5UUZRUkgyUmpMYlR5MXlwS1M4LWpsY3pHSFhaSHUzb0NNZGNXQ1o1QU5CbTlBMUUteFU4M044MDVNbVBtbGY3dUFoQnJLbEZuWGJLbGxjWGJTYzF4VjlTZGdaUHMyMFVQb2otQ29OZ01rN3pGNFdHWlE1bUVpVGdkU2dNVUQyNTVZVjZmZWdEZzBNSF9BOThOMlloQ3ZqQ2Ruc2I0WGxPVkZ0eGVEMUFVRjkyQTRNQmZXem1McWlTWXp5ODdEVEZLT2c?oc=5"
    }
   ]
  },
@@ -782,6 +1168,11 @@
     "source": "Indian Startup Times",
     "title": "FreeFly Raises $2.2 Million in Pre-Seed Funding Led by OTP Ventures and Centre Court Capital",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQXVJcjd6LW90RkFibHFXR3NTN2o4M0lFQlUyMVZEd3hidnBtbWlvbXdUcGR4M3NXM1BkaXhSRHl4TnlMT045VDBJOGZfMFpkLUdPa0NiTm9scDRqUkh1dHlmVDlXWlZ2MElRWEU5emVER3pmNkswR3gxbkJ0OXRST0lza2hocGxhOVMtb050NDhjZUFMZW1tQUlVdzJlV2Q5a2ZWb3ZlTThXNkNlNGdjZ0liVXN6SlR3QXRHMzlzekZBOVRzUUhhTFdxN3c?oc=5"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} FreeFly Raises $2.2 Mn to Build Fitness Studio Network in India",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSERraVpfMTVMUlNYVElyQW9xX2YtZWJWWTVMdVJNRkVLWE1GaW9DZDlMTlFxR2o5VTNHTVp4N2F3anEtMEJJRm0yQ1EyUGtIUTJoQUlRZXowSjVTSU13RGhCQmJQUnRYajY2OFhzYjEyN0lYLTQzeXlSSHR1ZVdlLVJWLWc0d0RGNjZtTWVleHJzZG5kMkpUcnhsdWlXRlB4LVI1bldqSTE?oc=5"
    }
   ]
  },
@@ -989,6 +1380,11 @@
     "source": "TechGig",
     "title": "Octopus Energy acquires majority stake in Noida startup Flock Energy",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBlUHQ0aHo0eVUtQmxnUHlaTDAxN05sU2pSa01iQXM1MU1uMXBJeldnMktDaUFDcXhuUjlMTUNaZkJlSXg3bjhHYm5pNFJoREpxSk5vcUdzRTIzUWE0c3RBbHlERzN2bjhxMVRpNlZlU2tic2NCT00yb240LUU2VlNFQWppVzVhblMxTC1oQkVoMDF2aTVMSGF3VVBleWpsLTJ3UUtIdjlnQUF0U3hWZXVtMXNyQ3fSAbcBQVVfeXFMTk5QZVB0NGh6NHlVLUJsZ1B5WkwwMTdObFNqUmtNYkFzNTFNbjFwSXpXZzJLQ2lBQ3F4blI5TE1DWmZCZUl4N244R2JuaTRSaERKcUpOb3FHc0UyM1FhNHN0QWx5REczdm44cTFUaTZWZVNrYnNjQk9NMm9uNC1FNlZTRUFqaVc1YW5TMUwtaEJFaDAxdmk1TEhhd1VQZXlqbC0yd1FLSHY5Z0FBdFN4VmV1bTFzckN3?oc=5"
+   },
+   {
+    "source": "TechGig",
+    "title": "Octopus Energy acquires majority stake in Noida startup Flock Energy",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONEFpaVNIa2ZHbmYtRnpvM3BHU1JXeDNPNmNKVHMyajhOdE1sRFA1ckZKQWpIS0xqZWRtMW53bGdqak1ldmJ0elAwWnA4bllRcmpKRllpYWlWeExXdGduMVg2ak54OU93NGxGU2QxUG1WUEV2Mm9kdzU2RVN2VDI0WEFOYzJDWUJBZjR2OGFJbjc5bU40WUpuQW5IVG43UHNnQXh3N3N4XzJ5elluRlJkaFk3emh2QTg4WjdhTEJFZElWd2Q0Tjg1Zi1OdDhwMUVOWWd0MnZxdjhkaDNYcHVUU2lsWWNVTnPSAbcBQVVfeXFMTk5QZVB0NGh6NHlVLUJsZ1B5WkwwMTdObFNqUmtNYkFzNTFNbjFwSXpXZzJLQ2lBQ3F4blI5TE1DWmZCZUl4N244R2JuaTRSaERKcUpOb3FHc0UyM1FhNHN0QWx5REczdm44cTFUaTZWZVNrYnNjQk9NMm9uNC1FNlZTRUFqaVc1YW5TMUwtaEJFaDAxdmk1TEhhd1VQZXlqbC0yd1FLSHY5Z0FBdFN4VmV1bTFzckN3?oc=5"
    }
   ]
  },
