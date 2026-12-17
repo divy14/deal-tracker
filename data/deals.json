@@ -1,5 +1,185 @@
 [
  {
+  "id": "dripclub|seed|2026-12-17",
+  "date": "2026-12-17T17:30:15+05:30",
+  "company": "Drip Club",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 9.0,
+  "amount_text": "$9 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Men’s Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Men’s Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
+    "link": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/"
+   }
+  ]
+ },
+ {
+  "id": "plutasai|seed|2026-12-17",
+  "date": "2026-12-17T16:49:16+05:30",
+  "company": "Plutas.ai",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 1.42,
+  "amount_text": "Rs 12.5 Cr",
+  "lead": "Next Bharat Ventures",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures",
+    "link": "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Plutas.ai Raises Rs 12.5 Crore Seed Funding Led by Next Bharat Ventures",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaWV4bWU3X05fejVyd1Qyc0JienVzd2pzcGkwOTFPUVZiR0stWHJ2UFJKMFU3WjBIeVlfMW9HTDA0cnhFdXJpSWJpc3BIWDlFVTRTNkx2cUx1ZTljTE16TUFhOWgzNDZTYlB6ZUVUSUhjV3lLeWlVWlZRb3dpN2Q3UW5VNjM2ZUdFYWZkOVYtYS03YWxlc29DaUl6NGVLU3h6NlBWZDFWZVBWVW5nTVRPX2xuTXduZEdJc2c?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWFPUG50MmpsaWFRM1NkT1VOSTdLdU1vcWNTTTVOSWxUTnplaUgxdnRSUV9BT2lTVEloakt2bVp4eGtRMHVTemJTQWhoYlFuV01hc2NDZ2lHLVNxcWRRTDF5RHhNa0tTTDlvMjN3SmVSOWZJelp5REdCc1Mxb1VwT2p2RHA4UWt0UkVSLXFReXpOVlRtM3EzcXE2QzZZQ0RubE5sZVVkLVFuQdIBqgFBVV95cUxPRWFPUG50MmpsaWFRM1NkT1VOSTdLdU1vcWNTTTVOSWxUTnplaUgxdnRSUV9BT2lTVEloakt2bVp4eGtRMHVTemJTQWhoYlFuV01hc2NDZ2lHLVNxcWRRTDF5RHhNa0tTTDlvMjN3SmVSOWZJelp5REdCc1Mxb1VwT2p2RHA4UWt0UkVSLXFReXpOVlRtM3EzcXE2QzZZQ0RubE5sZVVkLVFuQQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "arthaventures|undisclosed|2026-12-17",
+  "date": "2026-12-17T15:55:37+05:30",
+  "company": "Artha India Ventures",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 70.34,
+  "amount_text": "₹619 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Artha India Ventures Closes Deeptech Focused Fund At ₹619 Cr",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Artha India Ventures Closes Deeptech Focused Fund At ₹619 Cr",
+    "link": "https://inc42.com/buzz/artha-india-ventures-closes-deeptech-focused-fund-at-%e2%82%b9619-cr/"
+   }
+  ]
+ },
+ {
+  "id": "fund|undisclosed|2026-12-17",
+  "date": "2026-12-17T15:54:02+05:30",
+  "company": "Fund",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 70.34,
+  "amount_text": "Rs 619 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Artha Venture Fund closes Fund II at Rs 619 Cr",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "Artha Venture Fund closes Fund II at Rs 619 Cr",
+    "link": "https://yourstory.com/2026/12/artha-venture-fund-closes-fund-ii-at-rs-619-crore"
+   }
+  ]
+ },
+ {
+  "id": "chk|undisclosed|2026-12-17",
+  "date": "2026-12-17T14:04:17+05:30",
+  "company": "CHK",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 3.41,
+  "amount_text": "Rs 30 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "{Funding Alert} CHK Secures Rs 30 Cr Deal to Build Indian Sneaker Brand",
+  "coverage": [
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} CHK Secures Rs 30 Cr Deal to Build Indian Sneaker Brand",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTzNKamlPQVlBV1lycElGTGxMd0dVQWUxM0pLbmRMaGhCamRsQWZCaExhTk1fUkNKS1cyNnZySGtZZnVjdVAyczRQRVBMWnVlWFdzSnptQWVCU0h4YTdTbzRXYl8xVWt2MkpiOTlXUk8wakxuQmxNTDVwNDB0eHRPczVGVXdveDNqR0NvNmduOVFUNFYwb1hNOU9ZTUZYTVFvUGh5OQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "fincfriends|debt|2026-12-17",
+  "date": "2026-12-17T12:06:23+05:30",
+  "company": "FincFriends",
+  "type": "Funding",
+  "round": "Debt",
+  "amount_usd_m": 44.66,
+  "amount_text": "Rs 393 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "FincFriends raises Rs 393 Cr in debt",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "FincFriends raises Rs 393 Cr in debt",
+    "link": "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt"
+   }
+  ]
+ },
+ {
+  "id": "fundii|undisclosed|2026-12-17",
+  "date": "2026-12-17T11:53:44+05:30",
+  "company": "Fund II",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 70.34,
+  "amount_text": "Rs 619 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Artha Venture Fund II closes at Rs 619 Cr",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Artha Venture Fund II closes at Rs 619 Cr",
+    "link": "https://entrackr.com/snippets/artha-venture-fund-ii-closes-at-rs-619-cr-12917444"
+   }
+  ]
+ },
+ {
+  "id": "incoresemiconductors|seriesa|2026-12-17",
+  "date": "2026-12-17T11:41:12+05:30",
+  "company": "InCore Semiconductors",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV",
+    "link": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399"
+   },
+   {
+    "source": "ascendants.in",
+    "title": "InCore Semiconductors Raises Series A Funding from ENRISSION India Capital and Peak XV",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYU1aSG03S2hYZUxyWEcxMTU5bHJ5YzducmN5eV95ZkppbUdPYlZkM1l4UzR5RGhCNnY5aVF0TV80QWRIeGM1RXJKOHBVcUxoQko0SkJxcWdNTFhfWGpyeTVSamI4dWFvTlBZc0M3M0swaXJGY0g2NFVXX21yamJCMDlfMU9tSDNEQTB6TkNMOHcwclQzSm5xU2VWZjdxOEtyV0g2YUJ6ZmUyZ0szakVUbEZDdnVwVk9tQjJOaEJLTE1NQ3Rpc2FkRkFkM0I1M0ZVSWt6ODV1UQ?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdEpaMXNQZ1NzTFk4WXNQdlN4U1NCcTJUZVh1Z2I2SFF0X1l3UUZxaEFldVlxajhLa0xGTVhVQWV3UExXTzRuaFJOcy1VS3Z2VzF5V1d1VGY1WTF5d3Y2YVA0ZVVUQkZpM0d5QUlURm96bVdYNnE2bWNPd0JLNEM3NXRzbWgyT3hmV3NEbVZ1TzNTel9hM2JON04tY2thOTdLTGVJcV9VSHQ2QWZRMDB2SE5BVVY0X202M1k40gG7AUFVX3lxTFB0Sloxc1BnU3NMWThZc1B2U3hTU0JxMlRlWHVnYjZIUXRfWXdRRnFoQWV1WXFqOEtrTEZNWFVBZXdQTFdPNG5oUk5zLVVLdnZXMXlXV3VUZjVZMXl3djZhUDRlVVRCRmkzR3lBSVRGb3ptV1g2cTZtY093Qks0Qzc1dHNtaDJPeGZXc0RtVnVPM1N6X2EzYk43Ti1ja2E5N0tMZUlxX1VIdDZBZlEwMHZITkFVVjRfbTYzWTg?oc=5"
+   }
+  ]
+ },
+ {
   "id": "jewelbox|seriesa|2026-12-17",
   "date": "2026-12-17T10:30:51+05:30",
   "company": "Jewelbox",
@@ -21,6 +201,41 @@
     "source": "BW Disrupt",
     "title": "Jewelbox Raises $3.9 Mn In Series A Round Led By Physis Capital",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHp2Q0ViaHpDenM5eHJrdk5DenFnWkdFWnNMcE1kWVpqc1pZenlISHh4c0xfeXE0TE02RjliZjhjSXpxSVEtRlF6SkdSanBPYkNmWWI0dXQ3bnZ3bU5UdXZqTS1Ia1l5R3RncEp2ZE4wc0R2S1V6SlIzeEY1cHcyMWdpTU1yLTBYQ1k4TUhRTENHU1E4NW1aeUxsODU5TnNDRjVZRGhR?oc=5"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Jewelbox Raises $3.9 Million in Series A Round Led by Physis Capital to Expand Retail Network",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMlRpei1leTY5bExYdVFkSUZ0WG95RWRuZTdZTENiTnpwZzl3VW9KcktUOThodW9zMW9XSlY2SFR6ZHc1SGUwTFJZV09lNDZTTC1jUmlkc0xOVzNBSmJvWkNzN2lJM25kRW1oRERoYVBMMEkwQXdnUHY4U2dSWTVzcmlFNU5qOVZRblpjQmpHNjFtbjhZVS1LRUhlM042bEhybWtFWHhJcy12dEdJWDNMLUVsMlRUVGFmZHc2M0x5Ukk?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Lab-grown diamond startup Jewelbox raises $3.9 million led by Physis Capital",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWlF3SU1sdExpWnJrS1ViYTZaVWtsWUtnZ3BDWVQxcm1BTjQxWk9NSnhEX3BITVBTcXFYZ1FGUUgwb252ZmFzQUo3S05DWTZzbnFaajM0Tk1JNC1Gc2FJZnFBZjZCWGFZNk9DZzBJR3lIVmxzeDBkUFJNcGxzZUZiVFAzbFpFVHdQcVF1V2xwRHJiV1RaZVRHQzRYeTVoQUpyaEhwbkhwMnZkTWNiWFRreUhnR2xLSnFjMG1hckQyXzNYYzdvaWljNHNvNnJxSU0tQ1k0enRPRzB1NHfSAeABQVVfeXFMTl9RQzVPbXR4eWxvQ2pXY3dWN2ZtTFlvV2JGQ20xb3AzOXpxOFlhSUJwU0JFTElXcUlscEk3a2lXRGJ5RHZmRWNiS25La0RDVTdUZjdkd25sQU1PNGJacHZlclVWU1JjSE5WRVpVSWp6eDBteEFvWm9GNGJ1S041eUlSZlZJazFnbGk1aXRWMnBXaXl0OW1RakE4Y0xrN1dYWjc4OUxOVmk4WmhNa2l3YjJSdEZMbnVDbVNUTUk5N3lPSEgwdGlHMTA4N2g1Q1JMdmx1T3dkNFlsRVpIclFsMHA?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Jewelbox Raises $3.9 Mn Series A Led By Physis Capital",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR1lRRktkWjQ5cTVDRVdnbU5UWHMzZGlNZlozMm50TnpvOGp2UzRjTFE4a2E5ZHJaYnBYZy11aFotRURPb25yYktyNkhZVElZVzFXRHVib2dxdk96dnRpcE5rS3BLMmN5UGFFbDl2aS14NVB4WVVibnBKWVhjcnIxRS1PRWNpdjBjZnBKeFR3aEFuUEpfX3c?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "ujinpharma|undisclosed|2026-12-17",
+  "date": "2026-12-17T10:10:16+05:30",
+  "company": "Ujin Pharma",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 10.0,
+  "amount_text": "Rs 88 cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Ujin Pharma garners Rs 88 cr from anchor investors ahead of IPO",
+  "coverage": [
+   {
+    "source": "cfo.economictimes.indiatimes.com",
+    "title": "Ujin Pharma garners Rs 88 cr from anchor investors ahead of IPO",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLW13YTRXZV9NLXNrUHdLMlRCN3ZueXEzZWJ2TkJibFhvcGtOYjZlOHhfNHFUeDJjUUNLYU92TUh3SW1UNER0TU1tREZSZ0lZUEF2WnpueFFhVkVjY2RxX1pJWjAzQkF5cVlQREhBX09zLVF3VEpaMVRPMEo5d3A2VENYd2I0UENTcWJaUW9VamhtRnBCRVpkakVMOGhMSFNJcVNOZlR3aUJoanBUQ0Z1dGRVdWF2VjQ3bk5MMVlfVnRHVmZIeDBPSnBCVXI1eERUTWJB0gHYAUFVX3lxTFBwN3VZdHI3NGJxUWQ1VnB6RU1KYWFGMXNmci1yaXJjcGlTaGEtMlRybTJLa0RhdzBlbWhoTG5oQUpqRG1pcldnclMyNXNrSldXNjc0cGlTRlZ2LWVhaGRRQW14aFM0bk15alVnYUNrZ0VxNUxJM0Frd0pJVDVmMmoxOWQza0g5VFRnYUtCRXpQRUotRVQ4NEdOSzNkZ2l4UGNfX1hVWm5CaXlORERpUy0xbFdjRzRvUmVHbGNMNnFGTmZJcHh0RVlsM1laLTVnOE1EZFhKWmdzbw?oc=5"
    }
   ]
  },
@@ -319,6 +534,11 @@
     "source": "SiliconIndia",
     "title": "Dynolt Raises $5 Million in Pre-Series A Round Led by Transition VC",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOWpUZFg1emdTbFhlTFpjekNPaERWQjFKMmFvaUMzTWhKRDV0RUtkc0NSd1BKX0RfV3c2RlhUdFlKUkltTlpsb2RrOEVUMXNqLXdfSG1hWmowLTF1d0QyeTk4Z25HYWdVMDItQktOOVdiejY5M0RielJKdVZVTFFqZ0lieS1PM3hzVG9TR0tsSkV4MHJGVnUxR0pzWW5lbTN1ZXVoSXh4cVFVUG1TSE05ajVlWmdMcWF1c09fNkt3eUNiZEdXU0tPbThTNy1vMzA?oc=5"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Dynolt Secures $5 Mn to Expand Power Electronics R&D and Manufacturing",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdkhMWUF3TGt5V0kyUjNZRFJJaU9NYVF1SWpxYjRZOWZmR2Uzb0lwWFpaeUJ2TWpiSnVSZmo3SFNIc1djUElENGpTWXRBRlptU1hyMFZqc1FxdGZ5WGNQMTA4dFMtRlMwWHgwWV9sYnlmOVU0NE9TeTBqZjdLU2JMYTVYQUUxTUNoLVU4S1FrNTQydUhlVnVEMWxWQlBnQlF1S3YtazM2bTVPbzRtSnJuYkE4QlRoUQ?oc=5"
    }
   ]
  },
@@ -359,6 +579,11 @@
     "source": "Indian Startup Times",
     "title": "Kello Raises $3.71 Million Seed Funding to Expand AI-Powered Recruitment Platform",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPam5uWFVpRE50TjdwNlJPYmRKRkdNdFVMN01Fb3N6WTEwa2d3cGxMcmtzXzhGTDY3TXBWc3ZNaWpRZ25nUUxtdC00c3laS3pwbVdnb1pZZWhhaXQ2a2RZdFE1dURERU5kb000Wi1EWm5DUE9YTV9oZDhuV1Rkb3RqQ3FBQ0xNSXRwSXJTQUI5ZzNlZ2s0eVVPNTR4NzZzUWJKUDZicmRsOF9lM3FZdjRKbFk2d2xBSGpYcXVyRVF3?oc=5"
+   },
+   {
+    "source": "Analytics India Magazine",
+    "title": "AI Recruiting Startup Kello Bags $3.71 Mn Seed Funding Led by Peak XV",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON3FnT0hlcXJEQ0VjYlRadHFGZjVBOXRFTXhXbDBvV0NSLWxZaGNLN3BTR0pGVkh1dkx0eDVTLUtjbnJNUnF4MGFBWlh6UUZyUWQ4OERvOFl6M0dLRHRIMk9YVDVBc2Z2MldGNVNwbExkby1SX045RnNXMTZaTl9FX1FEUEVCdmo3LS1maENXaElRamxrc1F5Q29nMVJGRE1RUW95a2dRX3pxOU5SZ3ZGR3p1VHh1VU9XcGU0?oc=5"
    }
   ]
  },
@@ -5654,6 +5879,11 @@
     "source": "Indian Startup Times",
     "title": "FURRMATE Raises Rs 1 Crore in Pre-Seed Funding to Expand Plant-Based Pet Nutrition Business",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWndvVVFBUDN6T3VHTE8zdktqbnNHS29LeUFEOU1NRDc0amRIanJnNmFrMVBGS0loMFZpTkZzV1M2T0pSS2lSbnZueWxPOTgzM3FoWWtvOHQxSXhOQ3FaaFVhWlEzWkZVVXFNMnI2YXJWUnpmQVpjQWNHZ1FDZHUtVEIweURJdmcybW8wNmZMZWJCWlVDT2FfMFVVTkZqYnBWcFNSRzRnM0FXdnRKaFZUUjNOdW8xeFBrSnFnUUhEb3dGdklsVjY2NkYxTEE?oc=5"
+   },
+   {
+    "source": "Dealroom",
+    "title": "Plant-based dog food maker FURRMATE raises $108K pre-seed",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU1JVYXBfT1M4MWtVeFh1bjQyU3pFa0dyWFNDcFpCLXVCcDhIRENJLWVMRi15cU5KLXZwdGRvZTFaSEdiT1ZJYlAyY1FkNm5OWWV2MmRIdVBNclAzOXdHbFQ3NmlZUFRaUUZHQUNXc1FpN01fZ2I1YzRjb1Z2ZXNkeWNZVDVYbjF6Mnpac1VZcElIbFZt?oc=5"
    }
   ]
  },
