@@ -659,40 +659,6 @@
   ]
  },
  {
-  "id": "fibe",
-  "company": "Fibe",
-  "stage": "Open",
-  "size_text": "₹6,800 Cr",
-  "updated": "2026-12-07T09:49:28+05:30",
-  "coverage": [
-   {
-    "source": "Inc42",
-    "title": "Fibe Sets ₹170–₹179 IPO Price Band, Eyes ₹6,800 Cr Valuation",
-    "link": "https://inc42.com/buzz/fibe-sets-%e2%82%b9170-%e2%82%b9179-ipo-price-band-eyes-%e2%82%b96800-cr-valuation/"
-   },
-   {
-    "source": "Inc42",
-    "title": "Fibe Sets ₹170–₹179 IPO Price Band, Eyes ₹6,800 Cr Valuation",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUhGNllPWFNHam1ERU1XMm02X28yVlpOLXFMZ25wZ1Y2Ujl4YUoza010a1hYQ1pQS3BEbHZrQnQ4dndxN2hHTkV5NjdRVnBpcXRJeXBlbHloODI0M2ZBdEVGdEpoMUtnN3p4blFJMm5XSDlQTGVxQnlCZHF4cXlJdl9UZ3FKR0l5N01MN0EtOGpzMVNxV2h5aFdYYW1Jb1htb0NYakt5NjZwdw?oc=5"
-   },
-   {
-    "source": "Inc42",
-    "title": "[Update] Fibe IPO: Issue Subscribed 31% On Day 1, QIB Quota Oversubscribed",
-    "link": "https://inc42.com/buzz/fibe-ipo-issue-subscribed-13-on-day-1-so-far/"
-   },
-   {
-    "source": "Inc42",
-    "title": "[Update] Fibe IPO Subscribed 38% On Day 2, Receives Muted Retail Demand",
-    "link": "https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/"
-   },
-   {
-    "source": "Inc42",
-    "title": "[Update] Fibe IPO: Issue Subscribed 31% On Day 1, QIB Quota Oversubscribed",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yU1pCYnE0ZlFheTF3OUFTY3F1aUhxUjZMZkFYMXE4WDZsSnR1dlNrR3kxY0JFcVpnUzRzcnhhSUVPYmVjclBqYkxfS0ZhOU5zTV9oS2RYVWdhZHpJRXhSUnR3bGVFd2FaaXNxMUJtQ09tZlVQdWFF?oc=5"
-   }
-  ]
- },
- {
   "id": "kolkataheadquarteredlalbabaengineering",
   "company": "Kolkata-headquartered Lalbaba Engineering",
   "stage": "Open",
@@ -953,6 +919,16 @@
     "source": "The Economic Times",
     "title": "Carlsberg India IPO - 12 IPOs to track this week. Check price bands, issue sizes before subscription",
     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVS1xaE5qUE1UNUJlUGhOSjRWQTE2QlNfNFJQOXhuR1FIeVV6MEZpT3dObF9laVY5WGVmZG4zd1JTZ3duRnBLQ01faXNYWU9ER1loYTJ4UjMtaVZNc0JtWFk2ZjllWHRtNjlYTUVFRHp1MVFiQ0tKZm02OGdMV2ZaY3lMVGdua3hCS1FLZHhfU3RLMDEzMk1VZHNab2NpRlJtRWcyNm8tSU52dG0xZWRJeUw5MjN3dGJvakF6aC1jUWdSUUZVcFJkVnlHRFAtUG5uNDVTTENVSU9rTmVhNzB0YXMxdnAwcEFqbGFfNzF0UjR1VUlFMUxvRV9mMW4?oc=5"
+   },
+   {
+    "source": "ET Retail",
+    "title": "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open",
+    "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOSFhwRko5S25TblhTSW41MTN6LURZMDZDTGtBaW0zbjJmUUQ1eE0ya0VNdE0teUIzWEVzTHduaGxSekRXZzd6cFRnWVh2T2MzUjFoR3N0Q2hSYm5Ea3VCSFpqaW1EVkhoTkhrUmQ5ZDhzYThQU0JoeVdocUNDcklKOUo3cFpaTm5NdFZWT3Fqai1oLTdtN1dfRkpRQlFFNVUza1Ataml1N1A2V1VwSHFLZ1Y2QV9zbVNYeHdESHhyY1VjQ29nVTRtVjZjSVNpWHp1NG5XSTgyeF9KcW9NeHp0TFJtUkgwY2F1RU1TVG9WZkRoYnc5dG9ZYk9pZHpLLUJuaTVmWkl2RkZRSTdIaGRoSlYxNi0xMW5ULXc5aFRfb0hMR0JkbVZ3akNjRGpwd9IBswJBVV95cUxPYWlrSDVnNUNsTURrQlRaU3J4SFVJUjJweFlZMDZrMkdweUZVd2VTZHFUVXdJakxlQXZORjFydGh6emlZdTh0S1JWcEZrQnB5XzJrRmJMbmRoS1NaMUNZMHFQSVVnYmN3RXV0S3VPdEo4VWZ5aDU3RGpwMmhLVEZmeVhfRzluTWJmdUdoWjhrY2JyQTEyU2FoWmhIaUtUcDhHQUxSOE9VRlhyY0tDSVVoZ3FPejRZUEhyZ1JZNWxKb2NTYVVwSlpxSjV5ak00czNiYlB3bE9aNU51SVp4eW9YMXNXUVJCbTVtWG1nSlIyWWVPYnBQMXZBeVFiYTB0NGhqNS1lb00ycjJzcVBRUk1CVWhDVDJQNFdaU0RKT1B0Z0xrZTVzVTEycjlBNHF0Qzhzb1Nr?oc=5"
+   },
+   {
+    "source": "Business Outreach Magazine",
+    "title": "Carlsberg India IPO 2026: Price Band, Dates & Key Details",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tU1ZpN3pITzJKcUUtUEc5V2o0VFJZQzJ3aWJfRUh5ZFpiNVdXZ2ZieXpTYkZFR2JkTm9qYzZxdjJPUHR5OUNjdDNwcFpROGFQVW8xV3FaSmFNdzJYcW1EbEx5MmNIZEh4?oc=5"
    }
   ]
  },
@@ -1414,6 +1390,45 @@
     "source": "Inc42",
     "title": "[Update] InCred Shares End Debut Session 8.53% Above IPO Price On NSE",
     "link": "https://inc42.com/buzz/incred-holdings-shares-list-at-0-77-discount-on-bse/"
+   }
+  ]
+ },
+ {
+  "id": "fibe",
+  "company": "Fibe",
+  "stage": "Listed",
+  "size_text": "₹6,800 Cr",
+  "updated": "2026-12-17T11:07:06+05:30",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Fibe Sets ₹170–₹179 IPO Price Band, Eyes ₹6,800 Cr Valuation",
+    "link": "https://inc42.com/buzz/fibe-sets-%e2%82%b9170-%e2%82%b9179-ipo-price-band-eyes-%e2%82%b96800-cr-valuation/"
+   },
+   {
+    "source": "Inc42",
+    "title": "Fibe Sets ₹170–₹179 IPO Price Band, Eyes ₹6,800 Cr Valuation",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUhGNllPWFNHam1ERU1XMm02X28yVlpOLXFMZ25wZ1Y2Ujl4YUoza010a1hYQ1pQS3BEbHZrQnQ4dndxN2hHTkV5NjdRVnBpcXRJeXBlbHloODI0M2ZBdEVGdEpoMUtnN3p4blFJMm5XSDlQTGVxQnlCZHF4cXlJdl9UZ3FKR0l5N01MN0EtOGpzMVNxV2h5aFdYYW1Jb1htb0NYakt5NjZwdw?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "[Update] Fibe IPO: Issue Subscribed 31% On Day 1, QIB Quota Oversubscribed",
+    "link": "https://inc42.com/buzz/fibe-ipo-issue-subscribed-13-on-day-1-so-far/"
+   },
+   {
+    "source": "Inc42",
+    "title": "[Update] Fibe IPO Subscribed 38% On Day 2, Receives Muted Retail Demand",
+    "link": "https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/"
+   },
+   {
+    "source": "Inc42",
+    "title": "[Update] Fibe IPO: Issue Subscribed 31% On Day 1, QIB Quota Oversubscribed",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yU1pCYnE0ZlFheTF3OUFTY3F1aUhxUjZMZkFYMXE4WDZsSnR1dlNrR3kxY0JFcVpnUzRzcnhhSUVPYmVjclBqYkxfS0ZhOU5zTV9oS2RYVWdhZHpJRXhSUnR3bGVFd2FaaXNxMUJtQ09tZlVQdWFF?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Fibe shares list at discount to IPO price on NSE and BSE",
+    "link": "https://entrackr.com/news/fibe-shares-list-at-discount-to-ipo-price-on-nse-and-bse-12917299"
    }
   ]
  }

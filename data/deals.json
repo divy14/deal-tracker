@@ -1,5 +1,56 @@
 [
  {
+  "id": "jewelbox|seriesa|2026-12-17",
+  "date": "2026-12-17T10:30:51+05:30",
+  "company": "Jewelbox",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 3.9,
+  "amount_text": "$3.9 Mn",
+  "lead": "Physis Capital",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network",
+    "link": "https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Jewelbox Raises $3.9 Mn In Series A Round Led By Physis Capital",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHp2Q0ViaHpDenM5eHJrdk5DenFnWkdFWnNMcE1kWVpqc1pZenlISHh4c0xfeXE0TE02RjliZjhjSXpxSVEtRlF6SkdSanBPYkNmWWI0dXQ3bnZ3bU5UdXZqTS1Ia1l5R3RncEp2ZE4wc0R2S1V6SlIzeEY1cHcyMWdpTU1yLTBYQ1k4TUhRTENHU1E4NW1aeUxsODU5TnNDRjVZRGhR?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "gozero|acquisition|2026-12-17",
+  "date": "2026-12-17T09:25:38+05:30",
+  "company": "Go Zero",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Kwality Wall",
+  "amount_usd_m": 48.86,
+  "amount_text": "Rs 430 Cr",
+  "lead": "Kwality Wall",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Kwality Wall’s to acquire 63.7% stake in Go Zero for Rs 430 Cr, eyes full buyout",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero for Rs 430 Cr, eyes full buyout",
+    "link": "https://yourstory.com/2026/12/kwality-walls-to-acquire-637-stake-in-go-zero-for-rs-430-cr-eyes-full-buyout"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero for Rs 430 Cr, eyes full buyout",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWnEya3U1ejJsaTNQNWZiZFpYcjA4UnBUZkF6cU1MOVpYdEFhQ0RIM0RDd0I0UlgwMEVQUF9admdNZ3NwdDJqQUZpRUVPTWtmQnpzNFpxT0J2YUpqTTlveUFFa21TRDZid1AyZmlnVUkyYkt6NUlUY2Q2alF0UFQ1Y21uRTFOSnFCc1l2bTV3SUw5Z3FhRG1LNnNfOTV2YzVqb3lMWnRFTHZsQQ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "lessiusnv|acquisition|2026-12-16",
   "date": "2026-12-16T20:52:56+05:30",
   "company": "Lessius NV",
@@ -263,6 +314,11 @@
     "source": "Indian Startup Times",
     "title": "Dynolt Raises $5 Million to Expand Power Electronics Manufacturing and R&D",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORU9LZHRnODFTNlF2aVk2d3VwbEVxOVNIUmRGLWZtTzJhQWUtSklnTndidUE0S25HUTBMbzJoUTNpU0VfMUprWi1QWHBGWXUwcGVrMndObEhBSTNBOTItTUFZQTZFV05XbjhTUEFITmpvSkhyU085S1NSdFRPTU1CV1dGU3cxdVZRZDVRejdSRndrM0twVUM3OWZjOXh4dUJTb1M1VnJ6M2EtMUlvRkVPRHJ5T2VhZkt4SUpF?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Dynolt Raises $5 Million in Pre-Series A Round Led by Transition VC",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOWpUZFg1emdTbFhlTFpjekNPaERWQjFKMmFvaUMzTWhKRDV0RUtkc0NSd1BKX0RfV3c2RlhUdFlKUkltTlpsb2RrOEVUMXNqLXdfSG1hWmowLTF1d0QyeTk4Z25HYWdVMDItQktOOVdiejY5M0RielJKdVZVTFFqZ0lieS1PM3hzVG9TR0tsSkV4MHJGVnUxR0pzWW5lbTN1ZXVoSXh4cVFVUG1TSE05ajVlWmdMcWF1c09fNkt3eUNiZEdXU0tPbThTNy1vMzA?oc=5"
    }
   ]
  },
@@ -450,6 +506,11 @@
     "source": "Indian Startup Times",
     "title": "Plush Miles Raises Seed Funding to Expand Premium Electric Mobility Services",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWlUbmRHR0dQekFhazlMNVRwamJXUVY5Z0lKZU5HdG5ZbFhwSGhtU0VacURyRDRHNWJOdXpQbXMzbU1uWlpSazl0a1dKemgtSGJYbmxFWk9DY2xMSUhZYTBlR1pQUzFndFA2SUtqa0VnVE1uV0R1eXBjVF9RMy1KbUJkaWtxYXFvRkFiUWpMWGFyYVNCQTJOekhlUzltbEhXb3JQcFlSTjFuR1IydEtsZ21PemlFRHU5?oc=5"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Premium EV Mobility Startup Plush Miles Secures Seed Funding",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1F0bFhBcW5aSk84eVJ2akVUU3JGV1FyUlIwTWluYzZYV0l1Uk5qNUhSTFVDNV9takJZN3cwak5pQ3RNanpKUzlGWXVWeHFHT1RZdzdFMUFWaDFyZEdHbk5jNmN5cVhETXNhajdxMzVHU0gzeThQcy1tUFVfSGNITlFNeXBjcGZELTZxNHJYQ2hEZEo0aW9peUdfUnNsX2hNb3UzMFdhLTdBRFROaExF?oc=5"
    }
   ]
  },
@@ -656,6 +717,16 @@
     "source": "SiliconIndia",
     "title": "Defence Tech Startup Unmannd Raises Rs 47.65 Crore in Seed Round Led by Accel at Rs 306 Crore Valuation",
     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlFtZWhxbnNXTXota3lUaXVZVGdiTXg0VmhsSTNyXzJfQm1GTjBkU2puQmJnUEZicTdZd1E2LWUxWXdzR3NSVHBralVOQVJlNW1fTlFtbUt6RTlUY3FXX3kydkJQSGRScHN3S0xBTC1VLTRpcFZjeTJ3ZUZvUGxONEhPM0NaSEI0OTJJeXRxRlRXYzdHTzhXdTRWbENFQVp5MDUwQm5JRmUycmFXYlVKcHgwOVozVGwteGk4Ymg2Tkh4Y3liMVQ1RVJXbzdZb1BLQldFanp4M0tJbXdESVhFMWZyc1A4MUxDT1JSdEljdzdNQTVBdXRJLUsyMnNLX1Zz?oc=5"
+   },
+   {
+    "source": "Manufactur3D",
+    "title": "Defence Drone Startup Unmannd Raises ₹47.65 Crore Seed Round",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CckV0OXdYV0cxa1lXY1k1ZlJjb1RIRWJJU0VRSlNhZWVIaVdDQ3BhaTJaNmQ3bnRpak9rU3V0ME5rQlF5N2dKd1FXZkQyRG9GV0ExYmJmWjZTYjZEWHpnMlZIMnNEWUwzWjgxMkpSN1BhTEpQTFN1M3ZUbV8?oc=5"
+   },
+   {
+    "source": "Dealroom",
+    "title": "India's Unmannd raises $5.17M seed at 6X valuation jump",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWjFGUEVyNUpvdWlLU2RKd0pfdVM1c0gyNjJFUVdPVGtfOWg4Um9ES1JPcVlXdDhTTllteU4xTnBRajZEeVp3VWNWb3p3bUxuWW9wWk4yYzJTMjVsblZacXFQLTJ3c1pkOHM0VWMwUUpucTFGaXRnMTZ1dzNPQWNFa3MtQVVXOVJ5aTlaOU9Ea0JPdw?oc=5"
    }
   ]
  },
@@ -4918,6 +4989,11 @@
     "source": "Wisevoter",
     "title": "Startup Raises $100M at $2B Valuation",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzV3S0tHNndycE53Qnl5RVNCNXJSTzZ1MHV3eVI0cXVmc2xobk82R2JyOGEtWko1Z0ZaNGNSZnM1YjVxZ2wxb09KeWxfZHhOcXJpYm9FREJBSlhkd3BoeC1odjFSVXBkQjhMMWNjcVhOTHFadllib1JxN2RtT1RmeWZHNzdfb28wZW5xb20ydlgzZw?oc=5"
+   },
+   {
+    "source": "TICE News",
+    "title": "Startup News: VyomIC Raises $11.5M, SpaceRelays Gets ₹8.58 Cr",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEJ6UEdBNEo2S3F6OWlrTWdZY3dOVVdDdjRNVzl5dm9IU0tHRk9JYjNHWEFmSWtuR1NNZVN1WDhiWmkxNzVLOW1kQWF6bi14ZEFDOXNUejRQUjYxWTJNSXlVX0E0N3pRc1lselE0TlFsQjVpOE5meDFULUM1WXBfM2xaWTNLN1pXZGpVNGM5NExKYnQ0dldSWVJQdDBDcy00Y0dLcnRoRG5OcG43M2lz0gGvAUFVX3lxTE9UQnpQR0E0SjZLcXo5aWtNZ1ljd05VV0N2NE1XOXl2b0hTS0dGT0liM0dYQWZJa25HU01lU3VYOGJaaTE3NUs5bWRBYXpuLXhkQUM5c1R6NFBSNjFZMk1JeVVfQTQ3elFzWWx6UTROUWxCNWk4TmZ4MVQtQzVZcF8zbFpZM0s3WldkalU0Yzk0TEpidDR2V1JZUlB0MENzLTRjR0tydGhEbk5wbjczaXM?oc=5"
    }
   ]
  },
