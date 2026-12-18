@@ -1,5 +1,181 @@
 [
  {
+  "id": "wealthq|seed|2026-12-18",
+  "date": "2026-12-18T14:53:12+05:30",
+  "company": "WealthQ",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 2.5,
+  "amount_text": "Rs 22 Cr",
+  "lead": "Chiratae Ventures",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
+    "link": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429"
+   }
+  ]
+ },
+ {
+  "id": "taskgenie|acquisition|2026-12-18",
+  "date": "2026-12-18T14:01:14+05:30",
+  "company": "TaskGenie",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Truecaller",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Truecaller",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin",
+    "link": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223"
+   },
+   {
+    "source": "Inc42",
+    "title": "Truecaller To Acquire AI Calling Startup TaskGenie",
+    "link": "https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
+    "link": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin"
+   }
+  ]
+ },
+ {
+  "id": "prozo|seriesc|2026-12-18",
+  "date": "2026-12-18T12:58:32+05:30",
+  "company": "Prozo",
+  "type": "Funding",
+  "round": "Series C",
+  "amount_usd_m": 37.5,
+  "amount_text": "₹330 Cr",
+  "lead": "L Catterton",
+  "advisor": null,
+  "sector": "Logistics",
+  "headline": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
+    "link": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Prozo Raises Rs 330 Crore in Series C Round Led by L Catterton and Oister Global",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMDFhN0V4V0ZuRnE3a0hQUTN2MmNDUWU4dTFWUzVGSVAwUTBNS09lcURIakZfUlhDVm5MYWZkbjB2dWxETTQ1cUh5M2d4Z0h1TVBiaXFTb2I5d0VaNE9KUXBlaHJfdkgwSnZ4aG5oTGFqVFI4c2J0NVZGWlo3VGFTcWtKM3lidDVJd3lMUWNGbV9TaWxiNnFMTF83MkxJQWx2WHRxMEtjVkl2c3NYaURTN2JkT3c4OWlNRFhMZU13?oc=5"
+   },
+   {
+    "source": "Livemint",
+    "title": "Prozo raises ₹330 crore from L Catterton, Oister Global",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVFkwMVhUYndCM0VCNERmTU02bXVrNF9YZS1wNFh2MGVRS2Q2a2hpVlY2WlV1MWFCUFVDZnpOd2J5X2ZTd2d6clhORGNXM3VWMFN1dzNKcldibmk2aUU0RkI0U3VKV29uVUd0aWtIVGRsOWV2NE4wWUhGZnBCOGduaTkzbEwxdHRHWkE1bXh5ZFlScjRvRlpwZ0ZiNk9jbm5LT3FUNnRzSnh5bG92ekljRNIBtgFBVV95cUxQZjdNUUlnQXRYOW9Xek0tN1NVNHhYaVZkeFlIOXlPelhnZFhhem1sYmtxWktOY094RVVXV0lfQXNNd2ZsLXpHbGxzdG04c2Y4SzVqMlhCdWZTaFlwZjJ4dFdPZXd6d0RCNENXMV9pV0FoRHhGYmZmekpyejNvZEoxdW9YbzJXdXNFNC13TDJ4NnJPbHdSREY1YmV3cFRUM3RLc1VYS0N3NmplV1J3a3pzTndTT2xTQQ?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Logistics startup Prozo raises Rs 330 crore in funding round led by L Catterton",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaHVBMkRIV2NNcEtGMmRCbFVrYndLZ0lDV2g0OGF5blNSTEFtYnhvVWNUanJTV293UzFtSF9ZRkFJSEx5RDdYRFF4blRHTzd1dEZIWnhkUnRjQnZyWWZBdTNxYjRFclJxdUtPcXl3TEswcHZvc3RjVktuUG1pS0o4eGxheWJGVUlXMWx0REIxRVI5RTQwaUdUdjNlUHpjdUQ5cFUzdFBXUTFIMGhQWEdHTEF1eEFqZWFrX1dlT29Fcmx1YllqMHBZWFZYLTFyUXdFVV9peVVRRkJGUkxHdmlENjNHeUdOd9IB5gFBVV95cUxNaHVBMkRIV2NNcEtGMmRCbFVrYndLZ0lDV2g0OGF5blNSTEFtYnhvVWNUanJTV293UzFtSF9ZRkFJSEx5RDdYRFF4blRHTzd1dEZIWnhkUnRjQnZyWWZBdTNxYjRFclJxdUtPcXl3TEswcHZvc3RjVktuUG1pS0o4eGxheWJGVUlXMWx0REIxRVI5RTQwaUdUdjNlUHpjdUQ5cFUzdFBXUTFIMGhQWEdHTEF1eEFqZWFrX1dlT29Fcmx1YllqMHBZWFZYLTFyUXdFVV9peVVRRkJGUkxHdmlENjNHeUdOdw?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Logistics startup Prozo raises Rs 330 crore in funding round led by L Catterton",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRWoydVIydUVmZzJDZS1qTVUxVE9mNDlDLTBOSzMzYkpSTWh3S1RuN2d4RTBURjB3QnJOOHdjNjF4NDA0UlJKQmJSY1U4VEtCNjloY1ljWHh5UWRmWXJPMzRwWWRuUE1BQklKOXhueDVrY2FDeDdaOENGaVBlYVdwaS1rWG9jbWg3ZWRCTnkwQzZnNHRqRzJaNG5ZazRqREdqWkl3QmVDS1VrU0FJb3N2UGNPbDg0NkxiRXZKaEtjUUlKZDBMUXJUVnA4dTJNSGZJOS1oMFBTV2RCSmltSFJJNtIB5gFBVV95cUxNaHVBMkRIV2NNcEtGMmRCbFVrYndLZ0lDV2g0OGF5blNSTEFtYnhvVWNUanJTV293UzFtSF9ZRkFJSEx5RDdYRFF4blRHTzd1dEZIWnhkUnRjQnZyWWZBdTNxYjRFclJxdUtPcXl3TEswcHZvc3RjVktuUG1pS0o4eGxheWJGVUlXMWx0REIxRVI5RTQwaUdUdjNlUHpjdUQ5cFUzdFBXUTFIMGhQWEdHTEF1eEFqZWFrX1dlT29Fcmx1YllqMHBZWFZYLTFyUXdFVV9peVVRRkJGUkxHdmlENjNHeUdOdw?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Prozo Raises Rs 330 Cr Series C Led By L Catterton",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSVNNOTRPbkJvX3BWSldZT0VGcGx6bk9aLVN2a09RNUpWX1VxcGRRbWl6QVc1VGgxS0VXbjVSS05QSDFzVzJtcm5Bb2NSa3JfSXp6UlNoUjRxZ3dTYWRTQ0lBaFF6QnM4bGV3S3ZWT29VTzUxOG1YZVdvQVU4OW50S0MxNi1COXdsX1p5S1M3WQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "arthagroup|undisclosed|2026-12-18",
+  "date": "2026-12-18T11:42:26+05:30",
+  "company": "Artha Group",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 70.34,
+  "amount_text": "Rs 619 Crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Artha Group Raises Rs 619 Crore for Venture Fund II to Back Early-Stage Startups",
+  "coverage": [
+   {
+    "source": "SiliconIndia",
+    "title": "Artha Group Raises Rs 619 Crore for Venture Fund II to Back Early-Stage Startups",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVG5oSFR0Q0JnQnJORTFzQnZZMG5YZDFfT202eTVzOVJNNm1wTUllRmNVQkdHZ244a3BSN25vVWlRTGhYR2Nyc1lnb0RmbFh4N051cnp5emtuM3lqb3pfaHFpaHR3MUI4ZXJFT0NPZEZleTJXQnk5cE5PTzFReXdXWVhjMXlOV0tOQmRMUHdTaGNMUVBjaTVyRWhucnBUYW9NT3FYbmVTbGl5SjJNRTFVVFVJdTVsVnFKMzdfNmFHNTExWmlsbHpNR1lOTEE3dEo5QUZwUW5nenQ4VnZiSGl5YU53?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "incore|seriesa|2026-12-18",
+  "date": "2026-12-18T11:42:04+05:30",
+  "company": "InCore",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Indian Semiconductor Startup InCore Raises Series A Funding to Expand AI Chip Development",
+  "coverage": [
+   {
+    "source": "Bold News",
+    "title": "Indian Semiconductor Startup InCore Raises Series A Funding to Expand AI Chip Development",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUGE0TzBKTzVGekRMZlBoSWpLb0ZIUmRoNG1TLWRrN080b1ZSUG5xSTZGWXdlT1gzMTVoTTU3RWNPRXFCVXNYZjRkWGR1VktwZHRBYWlpWWd2ZGl1UkRFUFlMNHcydWJWdWMzQnV5VkdNcVA1Z0pRV1VOSXBXd0NYdUd4bldtTXQwZ2s2S0dsaGM1V2RRaUctMlVhT3dCZzNRb1BCTDlsemVQU1JDYWJkZHNqbzlLNmRj?oc=5"
+   },
+   {
+    "source": "TradeFlock",
+    "title": "Incore Raises Series A to Develop RISC-V and AI Chip IP",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjVWZjBGM0FhU3lqQU5uU3VuTWw5SFVWM3k1ZUJiZ1gyU3hrMDJtakRHQTFXaGRYNXlZc0Rlck1VcHRYbktfTzJ1aGJtN0p0cEFRNlVyeFhrZkhETElRY2ViRF9xYjd1eXJTVTcyVy1CTDk3VzU1YmpUNk1WNjd2WlNnbERZQjFwWTc4?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "blumeventures|undisclosed|2026-12-18",
+  "date": "2026-12-18T11:18:30+05:30",
+  "company": "Blume Ventures",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 260.0,
+  "amount_text": "$260 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Blume Ventures closes fifth fund at $260 Mn",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Blume Ventures closes fifth fund at $260 Mn",
+    "link": "https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601"
+   },
+   {
+    "source": "YourStory",
+    "title": "Blume Ventures closes Fund V at Rs 2,400 Cr",
+    "link": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Blume Ventures closes 5th fund at $260 million",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYkxLOFFHQ092RjlMaUl0LUdkNXFOSmFGNFBOZmlMRDhMMktRN1QtRG9fNUxhTS1yVDBoUGRXaG5zb3hjWXhpQjB0YlRueXZFZ044ek5vc0FCd2piSTFnYXlaNlNkb1ljY1I1MHJUREtlRnJxTlMtNk5Kb2wtMU0tNnJHTmo3bFVEYzNKNzQ2ejdER0o3N2xEMWxZMnR5Q2FfNXRHSnoyNF9qdFFobFVZNnd4bVM5d1hQcGfSAb8BQVVfeXFMT3gwTS0zY294eEZncW9UbUpsZHdTbTQwSkNwYW5BeTNrY3BRdzc5bGtjUlJjM3Ayb1lNeEYzZElLTVRLbnFrSGptMHhSVW90Uk5EcjRqSElJRnljekNGQS1ld0NVWmFBN3cwRHNveV9Zc0JacXFqX1Z2SmVmTExLa2tlcWZKTHZ4bDQwaGhxejVSeDZGMzRfV2ZucHRwN1dsM1hKd0JiNVpiOENNbjB0MkdnQ1NvQ2k2Mm5tQzNlTjA?oc=5"
+   },
+   {
+    "source": "CXO Digitalpulse",
+    "title": "Blume Ventures Closes $260 Million Fifth Fund, Strengthens Deeptech Investments and Eyes IPO-Led Exits.",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbXM1ajNDSkxzNGNoUVZkM2N5WW1ORTByT0kwRVlXMlJMeHNjZlpiMC1tcTlmcXVmZm9zdkxPZDgyRnhVVENsRkNsVTJPMDJHeW1ySldyMjVCVjR2Y25Zd01OeXRoWnRSNDNOaE9GRE1ROEJCd3drbk94RV9mcU9YUzdTR04xemRzcFJtQVg3U2pTLVVyRGQ1M3RNZUszdDRuVFJVcjFKQVJfUVBodUJhQnhqSE9VVjRfRUNwdWxJUE1kZjVRUS1rbi05bDhiQQ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "sugarfit|seriesb|2026-12-18",
   "date": "2026-12-18T10:38:41+05:30",
   "company": "Sugar.fit",
@@ -46,6 +222,36 @@
     "source": "The Economic Times",
     "title": "Cult.fit-backed Sugar.fit raises $17 million led by Bertelsmann India Investments",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdjQ2V2ZIZHdVQktyMHZ2bHVfOXFWb3JjSlZyM3NUdTNFUDZBRm9fUkY1ZjZCUnprcVY2QTNZZ28xcThZb3lCNy1zcG1RZG1EVDRBalplRTF2bjBNRHJrWWkxel9OekE2Zm1xN29ZZGkwTHdhU3JTR2V1M2JNRXk2bGdjVTNDZjVjeVlCZmN5S0NlRkZLbmczT09iODFsbGRIb1FiODNEVk9WV250V1laenRWNnl4Z3luLXBFSWdNcy1kd0lpaFV3cXVpa3Jva3loU0pLQjhYakI2QklvaUpXN9IB5gFBVV95cUxNS01PQTlRYmFYNFprTjkzVlR1QW51XzN6TW5nNGdOckprTTdoWExZT1RRTDFMMjFBcHdYYXBYSG93U25nd2h4RHBTUGxLYnQxR1ZkVnRYQlMtZDZXQXYzRERSNG9GRlpJZDJnUFR4b0lGTzJab09nVlUxRzNrSjFEcUduanpPY3dIU202d0dNQWdZNVJOVWdjclJ5OTdQd2NhaGlJRG9Dc2NmZWFqRVBrNjI5dGRRLURkRENnSlJ6bmJRb1F2U1NIVk81bzEwY2tXMGUyN2U3T3owSHB1dXQzTEZqaFpJUQ?oc=5"
+   },
+   {
+    "source": "Tech in Asia",
+    "title": "Indian healthtech startup Sugar.fit raises $17m in series B",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRk1CUVVqOFlPTUpKbml2Y3JMUUJxUDhQV2FEWkZjNVNxTjh6cVpXc0FTS1lid3NiRkpPOTBic3pSWFI4alhIWlpKc2F1TkJVczRVTnRaOXA0aUdSVndQM2kxR0tXNFJFaERLa3d5WktQX1N1dzZPYVM1Z2tDMjZrQTVnOU5UZFFTYU9yQw?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Sugar.fit Raises $17 Million in Series B Round Led by Bertelsmann India Investments",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMTRjZ2hCT09abXhZY0tEak5wU0xIa2J2RUZMUkxMSFZXN0dYTEg5SE1XeE1KNUFtVUNEMllnYU1pakpTWUl6NFB6UEFYdU5tdFRIZnFlenRFdjQxcFlSYlNUSTNXYVZjZ3JKZmNSQW9NcjkzdS1jamkyemN0cFdzQ2FJWmlRUFhXZnBzdEplWndkSUJhZF92TDJGZS1ZczltdWtNdkRzWTdFdUtjMjNJQUlYbWN2cVNSeVVla3RNeGo?oc=5"
+   },
+   {
+    "source": "Digital Health News",
+    "title": "Sugar.fit Raises $17 Mn in Funding Led by Bertelsmann India Investments to Scale AI Clinic",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRDk0S3NVbnMtLTNaVmhYN1o2OF91a1hIUVR5eDVRWjUwMU9lWEhrRUs0aEVkdFVCS3hDS0dDNFVrc1J2X0s3dUVaUjU1cDBmMXgtc0FsSXlDUVRFaEQ2dThPZXNoNTd1ekhXRlZVNzRKdFFRNy13bVNiT1lsYmdITXpJZGxMTzNwNW4zeTR0akNWQjZIbnhqQm9QS05oT1phcmFDQkxvU1puRVRwTEtVTXJPOWF5Szl3c0lWczhUeEE?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYXFhVWxjNnJGYmZ6OGNoNE95MmZTMUtibkY2TnEtN1hWNklidElQNjhRdU5uaFdQV1VtTWhLM3MxcDNXZmVqLWNpaGhUMFB6YjBWa1I4S09PLUdVWkdJQzBjTlRvSXNEbzNPZUhWcXZkQjFyMjV6WWZsOTQ0RC1Jcm1NUUM3Nko3b1hET2xXVF9keUo4a09xNUNxa3VKQXNF0gGgAUFVX3lxTE1hcWFVbGM2ckZiZno4Y2g0T3kyZlMxS2JuRjZOcS03WFY2SWJ0SVA2OFF1Tm5oV1BXVW1NaEszczFwM1dmZWotY2loaFQwUHpiMFZrUjhLT08tR1VaR0lDMGNOVG9Jc0RvM09lSFZxdmRCMXIyNXpZZmw5NDRELUlybU1RQzc2SjdvWERPbFdUX2R5SjhrT3E1Q3FrdUpBc0U?oc=5"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Sugar.fit Raises $17 Mn in Fresh Funding to Expand Healthcare Operations",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVDJGWnFqVWlSaTZuQjZ6cHA2Y1R0VFZ6SVBhLUJZUjRUNHRndWgxMmc4VnJNMF82bWJmWktISW9uZS1WSGVKdFg5ZVdibGIxTC03MU4tZ2ZNOGVFMXFpWmRnNWhRZGV0TzhLYTJPZHpYZU5QalNGdjZqcEhiYnRibTBGdUtkREZFX0tsNmIzLXllQzNSUHllRkpVZlhObHBYcjFQaHllNHNSeWtEVFJtNTlYNXE?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Sugar.fit raises $17 mn series B funding led by Bertelsmann India Investments",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX3VrTXhwSkhKNDU0VjFPSkFoS2FvNk5HOUhhS1AwS1NJaHRpOXVNZElkUFVSSEZiay1kbXhpeEVYaUFQZEZBQnk3dTc2YzhJeWhWNVpjQXk3a25wUl9CT2o0TWU0aG5fV1pzdkFzYzFmRm14TWZYcEdGMFM0UEFlUFNlOWtvOFd1THlacEh4MGVRbllnb0RlNVI2UXJLSW9RXy0zRTF0SzV6dWkzaG44VURLeGNoMEw1dC1samNyTFFaMEVFN29Ra0MxeGd1cXN3MW9YbEZURnVVTE81RmZsZlJxd9IB6AFBVV95cUxOeUI5WEEtU1FVRF9wRUVsdHBVd2JuWDZhRnZVaGREOEhoV2hGVVVYTTNteTBfLVRGQzhYNmthUU1BaHhSLWVubFJrYWRFTWFHM1BLUnVJUUhPZmsySlgtdVBUQmJEMHVZUWtSNXZJTHhueTBoTEpkeDNnNl9qRTc5LXI4aWw4RmQyQ2tMdEVVN0pqOTdQNTJTX1ROVVJsNzRJYlo5RW9mZjZnOUFyelkxd19SLU9zLTFMQ3djcXo5Q1FidGxQT3ZudjdYNGRjS09LOHpMX0lLR1RFbmlVb2VxdHlHUjU2Y1Vj?oc=5"
    }
   ]
  },
@@ -167,6 +373,16 @@
     "source": "Asia Insurance Post",
     "title": "Plutas.ai raises ₹12.5 crore in seed funding led by Next Bharat Ventures to build climate insurance infrastructure",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LTWdSQ3lqU1ZVVUR1bmZIZHlwbkNvMVUwV05qcGZxTFpIN1Mzam1YZjBnRHlhcVJZTTZ4bzBsRjdiTkllRzJvZUxhRUh2LTB0UDVSZVZCNA?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Plutas.ai Raises Rs 12.5 Crore in Seed Funding Led by Next Bharat Ventures",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWTFMX1FYdnRoSzBkcFZhNldhY1ZJeXE1eWl3QzV0eHJEYTFjeVlMbHBvcEZpRzdZSVNPRFZFQ1NEb0Exa3JJbW1wNmhhdzFpMGxxbno2OFVWWTg0SGFJMERjOE11SEN0bFZXWDhIMG1QaHMxQVFia2Zvc3VxNG96VlNHQmc2V01QdkFoT2FPQ3k4Z0xpVTh4TzhEdUtuSUxBTXdzR19ybHNtRlJrRFhUbkJpaDdZSEdfWEJOS0gtUnFnVUlLekgta1ZzTW1yb09hN1NPSEFGZTQ?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Plutas.ai Raises Rs 12.5 Crore in Seed Funding Round Led by Next Bharat Ventures",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdE5SS1IwenFmQXVSeW42UEtLWWhJcXFkS28wTTcwV2c1Q1BaMHh3M3JrMkdZb1JVdzZmdGZsM0xaaTgzdlRDNEJ5SUp2OUlIR0RTUUFVSDBWcGRPZDlYMHQtTGFuWGtnM1JNT1FERk41UkVqUEc1VF9DSW85aWdoQjRLaW4tbU1Zbk90ZVBGbmNUczdSOFNhWE94T2RwSEY5UVoxLXh4UjJ1M1pvaXJDOVJxckhtbUktaGNuc0Jn?oc=5"
    }
   ]
  },
@@ -307,6 +523,11 @@
     "source": "CXO Digitalpulse",
     "title": "InCore Semiconductors Raises Series A to Expand RISC-V and AI Chip Design Capabilities.",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVzlrdWpWTXU5YnRMYkRBbjVRR1k0NHBsUGMwRnBYMXpRc1pybUJYWFA5RzJGV0tNQ3dYV0dmOEtqRWF6Z0ItWGU5ekwwMW5ZTUxBSF9WVnh0QkNFQTJrdXFlcmlPS2VGYUVzYXptZVBIOEg1bk5oZlZhS1Q1RFZzOTl0MU1aR29YRDAwQ1VOT0ZxQmg2NWNtbWItMnZnQjlRay1kV2VjWElFWmFQaHlxZHZoWWdVTmRiQkVR?oc=5"
+   },
+   {
+    "source": "TechGig",
+    "title": "InCore Semiconductors raises Series A funding to expand RISC-V and AI chip IP portfolio",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUWlCRHZ2eVBSRnFiYnNkUkY1WUNDcVNEWmZuR25VN00wVmhPQTNkTmY3TWlVRHlXQWVGNHRBXzlSdVNZSlFxQjZWSEpVaHlaUnVVbkFBdWFzRlUzVVBLSG5MWXMxek5JVFViZTBQNV9TQ3p6Uy1KTWNDVjlwd21YYml3RkxKWE81c3VGZ080b0pZR1BPTjRPMVdzOWw3ZEtaamRmaUhVbjM3WTRoa21kdnBtWUd0SlVaUUxUc050UGNvdTdUQ08wNnE2em5maU4zVHJVY1kwRFZmYnlEVEgyS0NXdkdLUHdZaU1PUUdINjZYclJURFZ4ckttYzhSQ25fbTQ5bkpJT0NFOFZkVnfSAdcBQVVfeXFMT1ZNejBlM1Z1bWR5QXlHTUtCRUhHY2EtRElxTWpaM2pGQlN4OEk2TUdjcGJZTzVDMTQxNEdlekFBODlmWUphYzdvdGpLZC05dkpRLVJSZWlrSEh2X2drZF9Gdl9QRXJNb2dpeWZSZ2hqSWxRc0pKUkUteTdlOThMeWtTWEtHNnBBSFRDTjhZYjE5eHBncF9LbFpLZjQ0eGJWWjcyTmc5bF9xTm9hSEp0OUFPZmhtQzdYcHFIakQzOXVsZWRkdS0yZ1JzanItNDVOR2g2Znk4R1U?oc=5"
    }
   ]
  },
@@ -1008,6 +1229,11 @@
     "source": "Moneycontrol.com",
     "title": "Zee Entertainment acquires 51% stake in White Fox for Rs 27 crore to expand live events business",
     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONm8yMHN4LTR4a0hOS0tKaGtuNHpYTk9wSjdkR1MzOFRQOGtrWFVfOGlGY0ZQalFSTFdDaVF6VXdob1prZTVMQV9mbjBRWTgzcVZQMTNoSTBlbU15akdMOHFtZGNFMjlyQXJhYVNObDUtNjdsYTItVFpfbzdFQUR4TXFXRnNsMUU2Qm9VZTRjUHdlMFBDMEliYnpWdTBNQVctWFczelVUTHBDQlZHdE55cFNYamZDemRaWXFaajM2MjRERWhSdGlIa000UFdEdlJxY1kxSm96NzdlOWVtalBSU0FBd01NUEJuSFdoT2J0aGtEQQ?oc=5"
+   },
+   {
+    "source": "Moneycontrol.com",
+    "title": "Zee Entertainment acquires 51% stake in White Fox for Rs 27 crore to expand live events business",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONm8yMHN4LTR4a0hOS0tKaGtuNHpYTk9wSjdkR1MzOFRQOGtrWFVfOGlGY0ZQalFSTFdDaVF6VXdob1prZTVMQV9mbjBRWTgzcVZQMTNoSTBlbU15akdMOHFtZGNFMjlyQXJhYVNObDUtNjdsYTItVFpfbzdFQUR4TXFXRnNsMUU2Qm9VZTRjUHdlMFBDMEliYnpWdTBNQVctWFczelVUTHBDQlZHdE55cFNYamZDemRaWXFaajM2MjRERWhSdGlIa000UFdEdlJxY1kxSm96NzdlOWVtalBSU0FBd01NUEJuSFdoT2J0aGtEQdIB9wFBVV95cUxPVkVwOF9STC1aSHltaHJFYlIxdExTRlZOYVBMeUdxSjBSME1LRUM5bjBBWVNrczloeDQyZnlENW9rbVJ4dTVxWl9pZWgwcklVUFNuNWRuUWZsTW5UaElIRmVtNTJwTXAzVl9VQWphcWxTYVQxUDdfX0dldFJZZFgwUUllSDZadTVTY2VwVC01QmtxeUt3S3pDbEFJVUU1UkViWklrYVNxUEVia2hQR29qOVBneVg5bUE3dnJ1cEVQTVoyY2NsQzZEWGx0TXpOV3UydmlJTVcyc1h1MDYxSTNfVVV5Tjd4TkhQZlkydmJoZXhId0c0bU1v?oc=5"
    }
   ]
  },
