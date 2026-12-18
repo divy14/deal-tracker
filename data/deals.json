@@ -1,5 +1,65 @@
 [
  {
+  "id": "gozero|undisclosed|2026-12-18",
+  "date": "2026-12-18T22:49:16+05:30",
+  "company": "Go Zero",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 68.18,
+  "amount_text": "₹600 crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Who is Kiran Shah? Meet the IIM Lucknow grad whose Shark Tank brand Go Zero landed a ₹600 crore Kwality Wall’s deal",
+  "coverage": [
+   {
+    "source": "Livemint",
+    "title": "Who is Kiran Shah? Meet the IIM Lucknow grad whose Shark Tank brand Go Zero landed a ₹600 crore Kwality Wall’s deal",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxObTJBSDJZR1lyUUZmTkR2bVFTNExrdDZOUGlLb21NVW90OXJhbUp4Z1Vyd2w0N2xlX3BPaGhlYW01NmFDcnM1Q2VGc0ZRQ2M2aWc4MkZScUVsQmZNZVhjV3ZpRTBsZ1RaUmxkQjJkZlNSZGF3YWdsbmlXeFFWci1vcS1qRXJ0S1J3ZnlIaGhTbHlLTzU2bS1YU0Y1VU90MlNrRXAxbVIzV0lDdVBzU3RFTy1YS2p2M1Uzc29DYjdpQlRSWC1VcUdiWXRfQkFCbUdZN2xTTmk3RnZyN0V3MGFtMWVmZkJHN2tyaUtXbU02bnlDSHpDcWhvbzZDSVZTR1JyZUJUZURB0gGLAkFVX3lxTE1vUW1DdXBfMWR6VDZLbk9EZ3RudUlvSkw1VG1CdEV5V1NHMnRHRDAyWEhpQVdxVVJhSTEwRENheGZTOHRvcmJoYmRabFR1dHM5T3hNVjIxYWpRcmNNei13MjdxdVR0cjY1VlZPRlMyU08wVktfMzkzWGV4M1RSdEFZYk9DWlY5SGNscG14VVJyVkRHZjFHVTg2S2hlZm1jRmNZU2twSDNveVFvOVpvZnJjSnc4TnBidW02anlfRkZXZWt3eUNRckhMUUU0bWZSR1lGbVUyX3B6akt0aldqN1hiOVVNekVXOFBpUWUxWXVjem9CZ3BvWWdDVWx1dElHa1hTME9abV9sSGpuUQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "firstgames|undisclosed|2026-12-18",
+  "date": "2026-12-18T18:01:47+05:30",
+  "company": "First Games",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 80.0,
+  "amount_text": "₹704 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Paytm’s First Games Gets Interim Relief In ₹704 Cr GST Dispute",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Paytm’s First Games Gets Interim Relief In ₹704 Cr GST Dispute",
+    "link": "https://inc42.com/buzz/paytms-first-games-gets-interim-relief-in-%e2%82%b9704-cr-gst-dispute/"
+   }
+  ]
+ },
+ {
+  "id": "fundingflowing34deals|undisclosed|2026-12-18",
+  "date": "2026-12-18T16:32:24+05:30",
+  "company": "Funding Flowing? 34 Deals",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 398.6,
+  "amount_text": "$398.6 Million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Where Is India Startup Funding Flowing? 34 Deals Raised $398.6 Million This Week",
+  "coverage": [
+   {
+    "source": "Sahyadri Startups",
+    "title": "Where Is India Startup Funding Flowing? 34 Deals Raised $398.6 Million This Week",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdEwyY2dQWFNZVWwxV043WE5rV1oyTC1jYzAwUThFRlcwT1lrdVl2VmlreXR4NWZ1UENFRDVaMWtQVTFELXEyZ1VROGVSSm5RbWdpM1N2U2lpdDdFWmd0QTRfNGQ2ckxCLXk2Y0hkVlp3SFFEWjFOR2NtX3hiV2FHZ1NB?oc=5"
+   }
+  ]
+ },
+ {
   "id": "wealthq|seed|2026-12-18",
   "date": "2026-12-18T14:53:12+05:30",
   "company": "WealthQ",
@@ -16,6 +76,11 @@
     "source": "Entrackr",
     "title": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
     "link": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "WealthQ Raises Rs 22 Crore Seed Round Led By Chiratae Ventures",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3FIeGNYZkhScjVnbDRSLTRQZHYxZEluUnVXZUJ6U2xrSW1jZEtFQV9iR3prUjJjM1NMWmthNWl0TW9Vc2lHay1mZmhzbkRZVTNjdUg0UU5SVndBdFB4eWhucG5WM0VxM0sydnRxaXNGSzQ3R1JvV1Uzc1cxNVJJd3FycVQ3SlZIdDRac09IUXZhTFdUeHM0?oc=5"
    }
   ]
  },
@@ -172,6 +237,16 @@
     "source": "CXO Digitalpulse",
     "title": "Blume Ventures Closes $260 Million Fifth Fund, Strengthens Deeptech Investments and Eyes IPO-Led Exits.",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbXM1ajNDSkxzNGNoUVZkM2N5WW1ORTByT0kwRVlXMlJMeHNjZlpiMC1tcTlmcXVmZm9zdkxPZDgyRnhVVENsRkNsVTJPMDJHeW1ySldyMjVCVjR2Y25Zd01OeXRoWnRSNDNOaE9GRE1ROEJCd3drbk94RV9mcU9YUzdTR04xemRzcFJtQVg3U2pTLVVyRGQ1M3RNZUszdDRuVFJVcjFKQVJfUVBodUJhQnhqSE9VVjRfRUNwdWxJUE1kZjVRUS1rbi05bDhiQQ?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Blume Ventures Closes Fifth Flagship Fund at $260 Million, Takes AUM to $900 Million",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUkJiT2pVZGl5TmdvVWNNaURwYkgxX2VWQ2tydFlQS1lRQmh0cVV0eV91OVU4YVBQSVd1eGgwbjRUVFdRaDVGdVJGNFhSRGRDOUdwR1c1UW53NmNlYXFaMmZtVG1Gd1hIYXJrN2dWcGdja2xJZ1NkOWpKLURBTVNPam54b1ZIb0J4Tm9Mazh0RjBJdEpJakcyWXNidThxZTBZUlRMekd3MmF5RjBRanNLNW1SajlWdURwX2dLQVRwRQ?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Blume Ventures Closes Fund V At $260 Million",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWZwaFNHX1NuclNnVWt6NWtxODIxT2tNVy1xS1huLTQ4NVNuZzFpZGRrUWt3V2RHdzdSUkpTOUZsQlBWaF9fVUpCQ0pFVGFCZ1hxLWxiWGRzNEU4MlBkWFRsYjd6aFBlQjdCWklNVDhLSHZOelFYYm1VOEduMkN2Q0dMcFlWSUNoWnBIcEJ0YmtUZw?oc=5"
    }
   ]
  },
@@ -252,6 +327,11 @@
     "source": "ET Entrepreneur",
     "title": "Sugar.fit raises $17 mn series B funding led by Bertelsmann India Investments",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX3VrTXhwSkhKNDU0VjFPSkFoS2FvNk5HOUhhS1AwS1NJaHRpOXVNZElkUFVSSEZiay1kbXhpeEVYaUFQZEZBQnk3dTc2YzhJeWhWNVpjQXk3a25wUl9CT2o0TWU0aG5fV1pzdkFzYzFmRm14TWZYcEdGMFM0UEFlUFNlOWtvOFd1THlacEh4MGVRbllnb0RlNVI2UXJLSW9RXy0zRTF0SzV6dWkzaG44VURLeGNoMEw1dC1samNyTFFaMEVFN29Ra0MxeGd1cXN3MW9YbEZURnVVTE81RmZsZlJxd9IB6AFBVV95cUxOeUI5WEEtU1FVRF9wRUVsdHBVd2JuWDZhRnZVaGREOEhoV2hGVVVYTTNteTBfLVRGQzhYNmthUU1BaHhSLWVubFJrYWRFTWFHM1BLUnVJUUhPZmsySlgtdVBUQmJEMHVZUWtSNXZJTHhueTBoTEpkeDNnNl9qRTc5LXI4aWw4RmQyQ2tMdEVVN0pqOTdQNTJTX1ROVVJsNzRJYlo5RW9mZjZnOUFyelkxd19SLU9zLTFMQ3djcXo5Q1FidGxQT3ZudjdYNGRjS09LOHpMX0lLR1RFbmlVb2VxdHlHUjU2Y1Vj?oc=5"
+   },
+   {
+    "source": "Tech in Asia",
+    "title": "Indian healthtech startup Sugar.fit raises $17m in series B",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeGNHWllOS1htVWJnTy1xNkI3Y1lIa1dBOFRFOWRKN2FvNTYwVmg1Tm1fdFB4TVBHc1ItWGRpeUxxa24zdEYxeUJORTRwVUg1elBWQVZLX1gtZVpHczlRbnZaYWc2a0tLeXBjVnpQMzBSemYtZURnWXh1WnpVSjlMRnJiQVZNaHZiS2hjNkdvYWwwMjUzWTBERUdRUzE?oc=5"
    }
   ]
  },
@@ -383,6 +463,11 @@
     "source": "Indian Startup Times",
     "title": "Plutas.ai Raises Rs 12.5 Crore in Seed Funding Round Led by Next Bharat Ventures",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdE5SS1IwenFmQXVSeW42UEtLWWhJcXFkS28wTTcwV2c1Q1BaMHh3M3JrMkdZb1JVdzZmdGZsM0xaaTgzdlRDNEJ5SUp2OUlIR0RTUUFVSDBWcGRPZDlYMHQtTGFuWGtnM1JNT1FERk41UkVqUEc1VF9DSW85aWdoQjRLaW4tbU1Zbk90ZVBGbmNUczdSOFNhWE94T2RwSEY5UVoxLXh4UjJ1M1pvaXJDOVJxckhtbUktaGNuc0Jn?oc=5"
+   },
+   {
+    "source": "FinSMEs",
+    "title": "Plutas.ai Raises $1.36M in Seed Funding",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdThpb2JVWng5bGV2dW5RZnpGTTBuNmFWM1dybHpWMHlKNURtZFpVVEdfZ2l6NFZCVnZ3RWlZc2w3ZzZNeFJUMVAybktsQTRrUXZsOVQxRkQxcGNNNVJzcW14aFkwS25MVG9tSllVREp4QTVKQ2kyZlBnTlZtX05KcA?oc=5"
    }
   ]
  },
@@ -528,6 +613,11 @@
     "source": "TechGig",
     "title": "InCore Semiconductors raises Series A funding to expand RISC-V and AI chip IP portfolio",
     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUWlCRHZ2eVBSRnFiYnNkUkY1WUNDcVNEWmZuR25VN00wVmhPQTNkTmY3TWlVRHlXQWVGNHRBXzlSdVNZSlFxQjZWSEpVaHlaUnVVbkFBdWFzRlUzVVBLSG5MWXMxek5JVFViZTBQNV9TQ3p6Uy1KTWNDVjlwd21YYml3RkxKWE81c3VGZ080b0pZR1BPTjRPMVdzOWw3ZEtaamRmaUhVbjM3WTRoa21kdnBtWUd0SlVaUUxUc050UGNvdTdUQ08wNnE2em5maU4zVHJVY1kwRFZmYnlEVEgyS0NXdkdLUHdZaU1PUUdINjZYclJURFZ4ckttYzhSQ25fbTQ5bkpJT0NFOFZkVnfSAdcBQVVfeXFMT1ZNejBlM1Z1bWR5QXlHTUtCRUhHY2EtRElxTWpaM2pGQlN4OEk2TUdjcGJZTzVDMTQxNEdlekFBODlmWUphYzdvdGpLZC05dkpRLVJSZWlrSEh2X2drZF9Gdl9QRXJNb2dpeWZSZ2hqSWxRc0pKUkUteTdlOThMeWtTWEtHNnBBSFRDTjhZYjE5eHBncF9LbFpLZjQ0eGJWWjcyTmc5bF9xTm9hSEp0OUFPZmhtQzdYcHFIakQzOXVsZWRkdS0yZ1JzanItNDVOR2g2Znk4R1U?oc=5"
+   },
+   {
+    "source": "TechGig",
+    "title": "InCore Semiconductors raises Series A funding to expand RISC-V and AI chip IP portfolio",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQllBd0NGeU96UmttNFZQd0MxZ2NQYUtITzNqcDZva2pSUVotN3J2WE9UMTFjT2ZqMWRwT2xLQXkyY1hCSXd1akZ1ekFGSWtob3hCX0VrOFRFRF9UM29sNW5TVm1seThGWmRiVjFUX3pvT3hlRTUwMUo4RGNfZUJPRGV1bmVwVUtORXo5N3FySC1BRWc0Qm16TkdJNF9aVU1QWHZhbDRUMGN5WTVxTEtueVd5RXpWcHEtLVpXWXEydEs3Tk1QUDBaaGV5Qlpvd19Rc2fSAdcBQVVfeXFMT1ZNejBlM1Z1bWR5QXlHTUtCRUhHY2EtRElxTWpaM2pGQlN4OEk2TUdjcGJZTzVDMTQxNEdlekFBODlmWUphYzdvdGpLZC05dkpRLVJSZWlrSEh2X2drZF9Gdl9QRXJNb2dpeWZSZ2hqSWxRc0pKUkUteTdlOThMeWtTWEtHNnBBSFRDTjhZYjE5eHBncF9LbFpLZjQ0eGJWWjcyTmc5bF9xTm9hSEp0OUFPZmhtQzdYcHFIakQzOXVsZWRkdS0yZ1JzanItNDVOR2g2Znk4R1U?oc=5"
    }
   ]
  },
@@ -588,6 +678,11 @@
     "source": "Indian Retailer",
     "title": "{Funding Alert} Lab-Grown Diamond Brand Jewelbox Raises $3.9 Mn in Funding",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUUZJMmNlVDZ3RkhpWW0tblpMZTFQZTM5YUFvVXVCX1Q1Qi11bUs2bWx6eExTTTl4TDdXUzFKWUdzUDFIVkp6U3liRGt6YTdhSHpFekNmMDdpdkNNQnZELWF3cWtsNDZlY3pyX08tVG96VmttNUtkQW94NVpzTG5KMWVmdzEzVDhfQkpPSGd0NW9QU3pZdEJ5M0oxanVKSzhGajlHVTJR?oc=5"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Lab-Grown Diamond Brand Jewelbox Raises $3.9 Mn in Funding",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONW9KaVNuYWRvN2dBRl9ncEV1ZUtGMjBIYXlQUWxYeHVVbF9JVmJZOWF5em5MNlZLbW5haXJHZ1ZoUVRkZmphS2N5Vzdwd2NFUXdWNTUxT1Z1N2JzQjBMeDc0UWJ2a3Q3US1sYTBZV2ZZWUM4Z2loQUNPRFV5N3N1QVpFY29XWnA4TENyMzFtZzcwSGYzSVZiNGhjU3JmS3ZT?oc=5"
    }
   ]
  },
