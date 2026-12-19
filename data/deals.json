@@ -1,5 +1,36 @@
 [
  {
+  "id": "indusindbank|acquisition|2026-12-19",
+  "date": "2026-12-19T08:41:22+05:30",
+  "company": "IndusInd Bank",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Kotak Mahindra Bank gets RBI approval",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Kotak Mahindra Bank gets RBI approval",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Kotak Mahindra Bank gets RBI approval to acquire up to 9.99 pc stake in IndusInd Bank",
+  "coverage": [
+   {
+    "source": "cfo.economictimes.indiatimes.com",
+    "title": "Kotak Mahindra Bank gets RBI approval to acquire up to 9.99 pc stake in IndusInd Bank",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPay1IYVJFc21venpVbnFhTmUxN29hTVNtODlmendmTWZqT0VkMl9NV0NKa3FtNnViMUR6VzJNM0ZkYldDa01Mb0hSX2tQSTktb0xvSjlfSHVhY3NVS3BKUUZIZ2NvZVM2NGwtMzdQQWdxaFoxY3RES1VYU2k1WkdOSUVycHpMYi1BVzRpZEotVFN0Mkc2Z04wUnIxYUl4YnF2ejR1Yi10Nk80YTM2SmhHN0xuT1VQVzBhUDBtVjFibVE0NW9oR0FyTnVJMzgxb3JJM21JVDVqcjQwTUtvMEpfci1FOWNFbDRiMjB1SU5rczHSAfYBQVVfeXFMTkhIQktnN196OW92cVpxVzFlOHFBbzg0VDUyTVZkcEY3TnRRSTJXTW04Nndqbm9qLTJVOHRhYjk2REZBTmdDNnl6dEZta0c3WkdtVWkzVDk2bXpyang2T2tOYmg1ZjVvWlpqMVRqZS05LWIzaFN5VjltSm85Smp6SVFLSG9TTUhwWURYRlpSOGhmSHFrLWF2SU53YTlISWZQRUVaeUJDNkQ4MWhuT0tCRFduWGUxbjJkUFViSHdsOTRTaldXWkNzWHJDdC12Q0NCbVF5a012M1Njd0tUd0FXb044WlZqWjl6TllITGlyY0VoR19sSWFn?oc=5"
+   },
+   {
+    "source": "Livemint",
+    "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVHFrSWJoR2Z0dElRRVhWT3R5N1VyeFJhNklzbmhYMG52eG5xWHdnaUJVcDlFekxSWGxyZHFjMWotOU1Oc19JbFBVZWprWlktaElzMnoxOW5QZUs2NHRtYzQwU21ZdUtrZUlBS19ONUpkTV9NNkZvaWx6UUwtUmJlSnJ5QUxwejBsa2cxUFF3VjI3dkg2QURqMVhMWkJ4VEZJWDVCZUR2R2EyZkNsWGNYZ1dscHZNTGRtMUhhZEJPakJqQUNTTHVoa0hLMS1ZQW1NMzh1cWI5WWR0NWlZQnlSNdIB5gFBVV95cUxPRHVjMmJ1ZEFEUnBxWWRUOFBWb2FucHpPU2pENHlvbTVCSUFVZzdwb2RKN3MzR002anhZTUx1QzRUS1lrWnZJVXQydUFnUDJyNjJSSl94b1VxR3gxYUxmb3pXUHhmcDhIV2N2dzhaT1lEVE1sLW9CSmtzdV9BUVJBMEMtZmFHN21GRGJudkhvaEpwbFNmOFNhRmduVU1iQXFGR0pjUU52WWh2NUNvTFJuX1JWaFpzMDFoQzMtRUh4UU43ODhWUWdfdU03cm4xRW9nSER6X3RFbktVRFY0RzlwZ0FzUlVKZw?oc=5"
+   },
+   {
+    "source": "Moneycontrol.com",
+    "title": "Kotak Mahindra Bank gets RBI approval to acquire up to 9.99% stake in IndusInd Bank",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY0poU0xlYm1rV0VqWnNnQUQzcjk5RFpLS2JsdTRVZ2tWQjJiTlllTUs1b3BMNzFXdTNUbWlTQ2NCdGNoUjVGUl92c2JuVzc3ZmhTYTgwMEtGTnIzcEgxbl93bmJUUDUxUkNCa0Y2OTVva3E2TGFRUTBDdEFpS0xIQUJ3ZG90eXROZHpQVENiRTdMeGM1RjZmMUJKMUxzUzNERDFrZlh0azJGXzZPS3N0SkdiYTNzcTlESDNCTkV5aUlEa3c4M0JJaFN1SG41UmE1U2NZdkVWUDM4ZTN3cTlVU01ONNIB4wFBVV95cUxOY0poU0xlYm1rV0VqWnNnQUQzcjk5RFpLS2JsdTRVZ2tWQjJiTlllTUs1b3BMNzFXdTNUbWlTQ2NCdGNoUjVGUl92c2JuVzc3ZmhTYTgwMEtGTnIzcEgxbl93bmJUUDUxUkNCa0Y2OTVva3E2TGFRUTBDdEFpS0xIQUJ3ZG90eXROZHpQVENiRTdMeGM1RjZmMUJKMUxzUzNERDFrZlh0azJGXzZPS3N0SkdiYTNzcTlESDNCTkV5aUlEa3c4M0JJaFN1SG41UmE1U2NZdkVWUDM4ZTN3cTlVU01ONA?oc=5"
+   }
+  ]
+ },
+ {
   "id": "gozero|undisclosed|2026-12-18",
   "date": "2026-12-18T22:49:16+05:30",
   "company": "Go Zero",
@@ -16,6 +47,27 @@
     "source": "Livemint",
     "title": "Who is Kiran Shah? Meet the IIM Lucknow grad whose Shark Tank brand Go Zero landed a ₹600 crore Kwality Wall’s deal",
     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxObTJBSDJZR1lyUUZmTkR2bVFTNExrdDZOUGlLb21NVW90OXJhbUp4Z1Vyd2w0N2xlX3BPaGhlYW01NmFDcnM1Q2VGc0ZRQ2M2aWc4MkZScUVsQmZNZVhjV3ZpRTBsZ1RaUmxkQjJkZlNSZGF3YWdsbmlXeFFWci1vcS1qRXJ0S1J3ZnlIaGhTbHlLTzU2bS1YU0Y1VU90MlNrRXAxbVIzV0lDdVBzU3RFTy1YS2p2M1Uzc29DYjdpQlRSWC1VcUdiWXRfQkFCbUdZN2xTTmk3RnZyN0V3MGFtMWVmZkJHN2tyaUtXbU02bnlDSHpDcWhvbzZDSVZTR1JyZUJUZURB0gGLAkFVX3lxTE1vUW1DdXBfMWR6VDZLbk9EZ3RudUlvSkw1VG1CdEV5V1NHMnRHRDAyWEhpQVdxVVJhSTEwRENheGZTOHRvcmJoYmRabFR1dHM5T3hNVjIxYWpRcmNNei13MjdxdVR0cjY1VlZPRlMyU08wVktfMzkzWGV4M1RSdEFZYk9DWlY5SGNscG14VVJyVkRHZjFHVTg2S2hlZm1jRmNZU2twSDNveVFvOVpvZnJjSnc4TnBidW02anlfRkZXZWt3eUNRckhMUUU0bWZSR1lGbVUyX3B6akt0aldqN1hiOVVNekVXOFBpUWUxWXVjem9CZ3BvWWdDVWx1dElHa1hTME9abV9sSGpuUQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "paragmilkfoods|acquisition|2026-12-18",
+  "date": "2026-12-18T22:07:26+05:30",
+  "company": "Parag Milk Foods",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Fidelity Funds",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Fidelity Funds",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Bulk deals: Fidelity Funds buys Atomberg stake; Kotak MF picks up Rs 187-crore stake in Parag Milk Foods",
+  "coverage": [
+   {
+    "source": "Moneycontrol.com",
+    "title": "Bulk deals: Fidelity Funds buys Atomberg stake; Kotak MF picks up Rs 187-crore stake in Parag Milk Foods",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSV9HQWs1WEV2VzVKUGxlUVgyN2MzUTlQR2xsV3dCX0VEMlczQklFcVVkaklnT1l5NlI1eEVsLVVsWVN3VzJwYlJfVHJvUk90bERrbmZZT3V5Z2FlZjlCcV9lRTBvVFRlQnlrenktdnU1cERvX0FYS2FPN2o2VVNOLTRNZlNQR3B0V1NqQm1pVUZydm9zX3FSRWF3MDJOVHJwT1VlVVcxRjJ5S0E0ZzdGV3pXSWdHNm1LeVZ6WmdvSXhrSThOeEJHNkkwTWk0X0tjbEw1M0E1S3lTOElKTmNVUlFIdHhseS1RZWVvb3JUVzE3Y3VmN2RQOXA1c9IBgAJBVV95cUxNX1NTUlN6ZnA4STFjWFF1bG0wNUluSHhObUNfSEo5UXEwUE1XNG9nUHM2c1NfS0UyRGFUTW15X2p1aS1MeWlzUV9yMWZNQlVFUWpFRV8yRzBZY2xXaWdLd1lBX3l4RG9QWGQ4RFVic19kbE40Q21TNDlnZ1N1bmZSY29yWkNmUE1HRVVrWndHTHBTa2gwOEdrVEhMR0xWZTEzLXpUYTg3dWtfMzJDcTlHa2xBTGhYcXgzOHVNN3B2RWdGREJGblNrcEZHNGR6a1lVNS05MGhpRU5GeFhJVnU5aE16a1EwRF9SemdJVmxCQTMyeF9qX3I0NHN6TUt0WHhV?oc=5"
    }
   ]
  },
@@ -81,6 +133,11 @@
     "source": "Bharat Fast",
     "title": "WealthQ Raises Rs 22 Crore Seed Round Led By Chiratae Ventures",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3FIeGNYZkhScjVnbDRSLTRQZHYxZEluUnVXZUJ6U2xrSW1jZEtFQV9iR3prUjJjM1NMWmthNWl0TW9Vc2lHay1mZmhzbkRZVTNjdUg0UU5SVndBdFB4eWhucG5WM0VxM0sydnRxaXNGSzQ3R1JvV1Uzc1cxNVJJd3FycVQ3SlZIdDRac09IUXZhTFdUeHM0?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYzd2eFJhX3ZneEsxVWNjckkxaHlTWFhpZWFsVW9kLWhjSWlpRFdOeTV6VE9xekF2Z1BBZXFCM1F5N0d1dG54Rjg2ek9obEpGdmZEQXl1WGFRRC1ES19kbFBOc29rOWJKMGlkZERUOTd6MThzSXpzRkdfU0kxRl9VbFJOZmdULUdMRkFlODZRRVBXc0NZdzR2RW1MNkc3bEJobWNScnE2aWlINXF6OXhHUi1B0gGyAUFVX3lxTE1jN3Z4UmFfdmd4SzFVY2NySTFoeVNYWGllYWxVb2QtaGNJaWlEV055NXpUT3F6QXZnUEFlcUIzUXk3R3V0bnhGODZ6T2hsSkZ2ZkRBeXVYYVFELURLX2RsUE5zb2s5YkowaWRkRFQ5N3oxOHNJenNGR19TSTFGX1VsUk5mZ1QtR0xGQWU4NlFFUFdzQ1l3NHZFbUw2RzdsQmhtY1JycTZpaUg1cXo5eEdSLUE?oc=5"
    }
   ]
  },
@@ -91,8 +148,8 @@
   "type": "M&A",
   "round": "Acquisition",
   "acquirer": "Truecaller",
-  "amount_usd_m": null,
-  "amount_text": null,
+  "amount_usd_m": 272.73,
+  "amount_text": "Rs 2,400 Cr",
   "lead": "Truecaller",
   "advisor": null,
   "sector": "Fintech",
@@ -112,6 +169,11 @@
     "source": "YourStory",
     "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
     "link": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin"
+   },
+   {
+    "source": "YourStory",
+    "title": "Truecaller to acquire Bengaluru AI startup TaskGenie; Blume Ventures closes Fund V at Rs 2,400 Cr",
+    "link": "https://yourstory.com/2026/12/truecaller-to-acquire-taskgenie-blume-ventures-closes-fund-v-at-rs-2400-cr"
    }
   ]
  },
@@ -618,6 +680,11 @@
     "source": "TechGig",
     "title": "InCore Semiconductors raises Series A funding to expand RISC-V and AI chip IP portfolio",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQllBd0NGeU96UmttNFZQd0MxZ2NQYUtITzNqcDZva2pSUVotN3J2WE9UMTFjT2ZqMWRwT2xLQXkyY1hCSXd1akZ1ekFGSWtob3hCX0VrOFRFRF9UM29sNW5TVm1seThGWmRiVjFUX3pvT3hlRTUwMUo4RGNfZUJPRGV1bmVwVUtORXo5N3FySC1BRWc0Qm16TkdJNF9aVU1QWHZhbDRUMGN5WTVxTEtueVd5RXpWcHEtLVpXWXEydEs3Tk1QUDBaaGV5Qlpvd19Rc2fSAdcBQVVfeXFMT1ZNejBlM1Z1bWR5QXlHTUtCRUhHY2EtRElxTWpaM2pGQlN4OEk2TUdjcGJZTzVDMTQxNEdlekFBODlmWUphYzdvdGpLZC05dkpRLVJSZWlrSEh2X2drZF9Gdl9QRXJNb2dpeWZSZ2hqSWxRc0pKUkUteTdlOThMeWtTWEtHNnBBSFRDTjhZYjE5eHBncF9LbFpLZjQ0eGJWWjcyTmc5bF9xTm9hSEp0OUFPZmhtQzdYcHFIakQzOXVsZWRkdS0yZ1JzanItNDVOR2g2Znk4R1U?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "InCore Semiconductors Raises Series A Funding From ENRISSION INDIA CAPITAL and Peak XV",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM1k1a1dIaHJsMncySk43UjA0T2tsZHlxb0FLMlEtejN6blBONWxMc01nN182SHh3YVRHS0pHLXpia2dYSkNSSXBQNlgyUlN1azRobDV4RnpNY2JzZWVlOHdFQWlLM0k4ZFhqQWZkc3dGa0E4N05YU0h6V0YxdlFUTi1hU24zS1BTTXB3UnZ1SjJPVGVkNlotaUF0b0l2WW16WFR0Zkp4WVBNWnZxQTl0MzFMZnBqUmEzY0NmcW4weVRLak5lNVFhcXZXT3A1YUJkVVpoNDlXcmpWcWpSLVpsVnZvN3ppQjlDQWJz?oc=5"
    }
   ]
  },
@@ -750,6 +817,26 @@
     "source": "Business Upturn",
     "title": "Apar Industries acquires 50% stake in Belgian company Lessius NV for EUR 60 Mn",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU0Y4bV9ZYUZ4d2Jiem9mZkk5SGFlQjJiYTVDRTkzeDBGM2c1TUdLNnpwcnVuYUJad2ZZSWZoSGFjZFJwUEpmWjEwYzNhdFVXMUZLdDF4UnBrdzZ6dGRxcWJqZXBZd0lwUWFKMWdBRzhkaF9JbVpubTVNZTNBU3lTdjRUMmlET01CS2xvdWFpWUplQmtlcTdlUll4a0JUM3BYd1hlRDR4Qi15TFhzdDhYNmJMcWc?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "chargze|preseed|2026-12-16",
+  "date": "2026-12-16T18:49:12+05:30",
+  "company": "Chargze",
+  "type": "Funding",
+  "round": "Pre Seed",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": null,
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "Chargze Raises Pre-Seed Funding Round to Accelerate EV Charging Expansion Across India",
+  "coverage": [
+   {
+    "source": "Indian Startup Times",
+    "title": "Chargze Raises Pre-Seed Funding Round to Accelerate EV Charging Expansion Across India",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN3JVaE51TjhraXh0OVlycTN3QUpYSkw5OU93OGU4YzBkQkFsblNzanFZRmRUaUhQUGVMSFV0SmZrRmpGNDVWS0RheV9jUloyeUxYTFphejhDSWVhM2ZjN05SN2dpNGo0TWlkYWV4S0M0b1E3cFFyNGlyWkRBa29RQVVmQ2JlbTVmTmZrV0tPcUZ5YXdRNXlTeGdkcDlCZmQ5ajFQaHRkMGJPRmpycF9oSGs2NTRPVzZzTUhOR2EtSU9fdWhlOGNmWVlJUTdmdw?oc=5"
    }
   ]
  },
