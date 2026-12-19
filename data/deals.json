@@ -1,5 +1,25 @@
 [
  {
+  "id": "savitar|undisclosed|2026-12-19",
+  "date": "2026-12-19T11:42:06+05:30",
+  "company": "Savitar",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 45.0,
+  "amount_text": "$45M",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "SaaS firm Savitar raises $45M for energy and utilities AI platform",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "SaaS firm Savitar raises $45M for energy and utilities AI platform",
+    "link": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform"
+   }
+  ]
+ },
+ {
   "id": "indusindbank|acquisition|2026-12-19",
   "date": "2026-12-19T08:41:22+05:30",
   "company": "IndusInd Bank",
@@ -219,6 +239,11 @@
     "source": "Bharat Fast",
     "title": "Prozo Raises Rs 330 Cr Series C Led By L Catterton",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSVNNOTRPbkJvX3BWSldZT0VGcGx6bk9aLVN2a09RNUpWX1VxcGRRbWl6QVc1VGgxS0VXbjVSS05QSDFzVzJtcm5Bb2NSa3JfSXp6UlNoUjRxZ3dTYWRTQ0lBaFF6QnM4bGV3S3ZWT29VTzUxOG1YZVdvQVU4OW50S0MxNi1COXdsX1p5S1M3WQ?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Prozo raises ₹330 crore series C funding led by L Catterton",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVFpKVkduWDB0Y2UyT2FtTHVtZ1NEb09RYlc5MW9HNmdlTFh2cUZEa3ZiY1JaaXg1ZHE4VUE4bnpNUC0yTm5jeHVxT1JWQUdPNldmbkdSUlVvLXduV3V5Y2xhWWxIaFo0dFBQUlVVR0otTUk4S092ZTlvZEVUUC1oV3JFRVNfd0RJNHNKakJ3eFBlZHZvSGR0ZWlobzZETG1WQkM2R0VQSWxjdG5TT0N5WW1EeDlFRWhjZHpxRDJmZUYzcEVlTmlkdm1LY9IB0AFBVV95cUxQalFLendmTHdLMExTYV9jQ04tc1YwUjBiU2J6S0FOVDdHb3h6Y0NJbUphcnJYR181M0pTUjVwYWozM3RKalZMOHFvbjJlYkp5MmhqbFZIM1BibFpLZWxuR0NDVnN5d3I1dVlPNU5yWENSNmNTWEo4aldHazdGVzA2VTVtTU9XMTFhRkhreDg0ckFWWXFOZ29kUXZ4dUp5aTItTFYzMEZGeEJUc2Vibno0NGJfX3E0aHoxeFN1Rkl0NkhrMnYzQzY5WXJoUGRaWWt1?oc=5"
    }
   ]
  },
@@ -460,6 +485,11 @@
     "source": "SiliconIndia",
     "title": "Hylan Power One Raises Rs 10 Crore in Funding Led by YourNest Venture Capital",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQa1BzMVN3Mk9xT0VLTHpsdWlsbENqYXhrMl91LUE4VEtLR1BZV2Mxc0ZwdU9LWHpZWF9lRTNSZXJJUGVUYmVCWlQ5eW1QcDdFdzVGcE8wZGowYm1JbFA0NjZzZ2hMblU4Q0sxT1lsdG5BbzlfeFdvYVBJNDRZNGdYZU52Rk1fZnhCWTA5QkhmZGkzb1pLVEQtOHpqOXRJQzRvX2xFU2RVb3pUYVlGUmF0SUFiaEJtSHNvdk1nRGptTE9Bc0lPdWIzbWhhSTlPOGw1YmhmQlFyVktTbGRqWVIw?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Hylan Power One raises Rs 10 crore to build India's own reversible solid oxide cell technology",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb1puaDJhel9rSGdTX0tqV3IxZWVvU1lIZGZLdDY2NE85dEViWW9SSGlEak10Qk5RbHRMWkxwTDBQTHMyenlrTWlzdnVmRlpfWXdFS2d0Y2RWZU9tV2QyNGpfcU5VYU5WSWoyNldQTi1hWFZKSHNEaG5rcW1IOUZUYkJ6ZTdVcV9ZSGM2alF4Sm4tdzNUcUJ5Sk5OWi1zc3FXSWdYVnh4dE5IZzNJb1dCanZDS0hBQjlybUJmQ2Vua0VCODQzVXROd2hDYU41MWo0cjkwQmNPb9IB1wFBVV95cUxNb1puaDJhel9rSGdTX0tqV3IxZWVvU1lIZGZLdDY2NE85dEViWW9SSGlEak10Qk5RbHRMWkxwTDBQTHMyenlrTWlzdnVmRlpfWXdFS2d0Y2RWZU9tV2QyNGpfcU5VYU5WSWoyNldQTi1hWFZKSHNEaG5rcW1IOUZUYkJ6ZTdVcV9ZSGM2alF4Sm4tdzNUcUJ5Sk5OWi1zc3FXSWdYVnh4dE5IZzNJb1dCanZDS0hBQjlybUJmQ2Vua0VCODQzVXROd2hDYU41MWo0cjkwQmNPbw?oc=5"
    }
   ]
  },
@@ -480,6 +510,11 @@
     "source": "Inc42",
     "title": "Men’s Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
     "link": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/"
+   },
+   {
+    "source": "D2c Insider Pulse",
+    "title": "Drip Club Raises $9 Million Seed Round at $30 Million Valuation to Build Men’s Fashion Shopping Platform",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNUVrWVQwN2lBVFF3UVJMUUw1Z0dTeS10SlpZaF8wSkVlZ2xubWc1b0N6azIyTUJ2MFpKV1RFWjhQSWdJVjJkV2VhUkRncDFyYkJJenJqbXQ1cFozbFZsMVM1Y2dyM0F4OE9NMUpHQUFFU3dWc3JObEREb1gzZzZYRzhOWjRaOWhWTUZXYUtGUGdjeWo2VmpGbHFfbzY4Rm9feFgxcFVGcEhSblJacVRGckZZZFhrYWt1OERwaV9nY2pzR1YzWnNnTHV3WQ?oc=5"
    }
   ]
  },
@@ -1310,6 +1345,11 @@
     "source": "Indian Retailer",
     "title": "{Funding Alert} Premium EV Mobility Startup Plush Miles Secures Seed Funding",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1F0bFhBcW5aSk84eVJ2akVUU3JGV1FyUlIwTWluYzZYV0l1Uk5qNUhSTFVDNV9takJZN3cwak5pQ3RNanpKUzlGWXVWeHFHT1RZdzdFMUFWaDFyZEdHbk5jNmN5cVhETXNhajdxMzVHU0gzeThQcy1tUFVfSGNITlFNeXBjcGZELTZxNHJYQ2hEZEo0aW9peUdfUnNsX2hNb3UzMFdhLTdBRFROaExF?oc=5"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Premium EV Mobility Startup Plush Miles Secures Seed Funding",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ0dScTFRbVRFZTBOcGhwLW03QU5FTTRuNWRjV2N0ZXcybWNUSlBUSERDVTZwODVCZzdmSHhiWThZak9pdG1md0lld3ZuOWl0TVRuaGctdUNYWVNWbnFDTUR0bFUyY1ZJMnNyU01rYklGRW9ZWWdaU3VqcFVES3pic2RyYXViSlRSbUtGeF9wYXI2TldaN3daTEc1SDVXZjRiOXR0MElwVTk3QQ?oc=5"
    }
   ]
  },
