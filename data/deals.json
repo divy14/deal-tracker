@@ -1,5 +1,26 @@
 [
  {
+  "id": "lightningintermediatei|acquisition|2026-12-19",
+  "date": "2026-12-19T18:34:09+05:30",
+  "company": "Lightning Intermediate I",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Aurobindo Pharma",
+  "amount_usd_m": 115.5,
+  "amount_text": "$115.5 million",
+  "lead": "Aurobindo Pharma",
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Aurobindo Pharma acquires 70% stake in US supplements firm Lightning Intermediate I for $115.5 million",
+  "coverage": [
+   {
+    "source": "Moneycontrol.com",
+    "title": "Aurobindo Pharma acquires 70% stake in US supplements firm Lightning Intermediate I for $115.5 million",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWW1qbjFlTkJiX1NvcElmck5CRWZsQ3pZV3dFYS1IU1Itc1lwN3NDX0QxY2htcHFNX3RMbzIwdFVoN0ptZkJTalFXTXo2RG9BVXIxVXNCU2QzYVFNMXJHdzFHTXVUd0wyQmtqTzJjYTI5cHV5NzNTd2EtVDhidXR3SDF2SjZEYlBjVXFLYTNzbW5NSjZha0hFZHhfNzFSc2JZcHJvVWZqSzhfYjVnQm56bUlOXy1jeTI1ZmM4SlJiYnJzc3Fnem5tdmc2ZWxlN1YwQ1BvcVRlbEk0MXZQcWdsZEVDb0VwNXVOR09GcjZn0gHzAUFVX3lxTFBCUE1raUh0UXkxLUlRa19aUks0LUtHN25oQmhkMUE3Q1RKcEQwNGVxbW1LNGFvNDBpTHk1ems3YVNySWpYQVpoR05PNGNLQ2toZzBEVVI5R1M1QU5WMkNCbmZXa3dQZ2NlMEFvNUt1QnRGNjd3c3RhQlZKY2xSMC03Wm5BTWE5QUdGMEwxLWNYdzV5WS03b1c0b1ZudjI5cVdubS1jMEc2S1Vsb0NvMHZ3VGlTOG9xSmh2M2dEMnQzLTBHUWRyRGk3TWYxb0dqR0RWSkJGVWpMZWw5WHU3dnBYV0ZpQ3ViNnBxaFR6MnExV29QQQ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "savitar|undisclosed|2026-12-19",
   "date": "2026-12-19T11:42:06+05:30",
   "company": "Savitar",
@@ -244,6 +265,11 @@
     "source": "ET Entrepreneur",
     "title": "Prozo raises ₹330 crore series C funding led by L Catterton",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVFpKVkduWDB0Y2UyT2FtTHVtZ1NEb09RYlc5MW9HNmdlTFh2cUZEa3ZiY1JaaXg1ZHE4VUE4bnpNUC0yTm5jeHVxT1JWQUdPNldmbkdSUlVvLXduV3V5Y2xhWWxIaFo0dFBQUlVVR0otTUk4S092ZTlvZEVUUC1oV3JFRVNfd0RJNHNKakJ3eFBlZHZvSGR0ZWlobzZETG1WQkM2R0VQSWxjdG5TT0N5WW1EeDlFRWhjZHpxRDJmZUYzcEVlTmlkdm1LY9IB0AFBVV95cUxQalFLendmTHdLMExTYV9jQ04tc1YwUjBiU2J6S0FOVDdHb3h6Y0NJbUphcnJYR181M0pTUjVwYWozM3RKalZMOHFvbjJlYkp5MmhqbFZIM1BibFpLZWxuR0NDVnN5d3I1dVlPNU5yWENSNmNTWEo4aldHazdGVzA2VTVtTU9XMTFhRkhreDg0ckFWWXFOZ29kUXZ4dUp5aTItTFYzMEZGeEJUc2Vibno0NGJfX3E0aHoxeFN1Rkl0NkhrMnYzQzY5WXJoUGRaWWt1?oc=5"
+   },
+   {
+    "source": "NewsAffinity",
+    "title": "Prozo Raises ₹330 Crore Series C Led by L Catterton to Expand India’s Supply Chain Network",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbWYtbkVEbkl6N1dfVG9ST2NOcE9qOFRxLWRkckdpYWpCVUtwZFRfUUpNYW40cFRlbm5NN1BKZlRYY1lKUzQ3TEpWM3ZvNUJBWEhPRmtNMmdjNUR2NFZkTy0wUkNieUZ6VnVqT19yTFl0WjFURnFYSUJtRlo1MHNSWk51cnBlempQYkFkaUxSMkNYVTdscFBqanlNRUNwVFppSlZwVUlnbEJ5Q2xjYXpTSnR3ckx5SHQ0R2FNVXpYX1k?oc=5"
    }
   ]
  },
@@ -419,6 +445,16 @@
     "source": "Tech in Asia",
     "title": "Indian healthtech startup Sugar.fit raises $17m in series B",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeGNHWllOS1htVWJnTy1xNkI3Y1lIa1dBOFRFOWRKN2FvNTYwVmg1Tm1fdFB4TVBHc1ItWGRpeUxxa24zdEYxeUJORTRwVUg1elBWQVZLX1gtZVpHczlRbnZaYWc2a0tLeXBjVnpQMzBSemYtZURnWXh1WnpVSjlMRnJiQVZNaHZiS2hjNkdvYWwwMjUzWTBERUdRUzE?oc=5"
+   },
+   {
+    "source": "Siliconindia",
+    "title": "Sugar.fit Raises $17 Million in Series B Funding Led by Bertelsmann India Investments",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMU5mdXRQcXEwWUdnV1F2OURqU0dnWXc4TXZJVERzcXVfWXdPdkRzRnFjN1BQdjQwRnRyYlY5MG9CQVV5dGd4c2VMVHROZVZpN05ycHB5QzJJS1VZTFprdUVqbUluVDRldmZwT205YldaOHZYNUJBaXgxa1lvRXNNc1hOdjUySWFkSVRzNk5YZFJ5NTRVbmo2M2lJYjQxdDJIT3A1TEw4bnBHMXRHdXZMUlE3T2dJRFhYQXpTQWQzU0Q1LVlRSE9mUGhQSDBSMVM5amlOZ2J3Nm1hQlByNFlGY08xMDJVRE0?oc=5"
+   },
+   {
+    "source": "NewsAffinity",
+    "title": "Sugar.fit Raises $17 Million Series B Led by Bertelsmann to Expand Metabolic Healthcare Platform",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVUxnVDFlWm5ZYU1CQzJrUXYwc25YMjdicXlkWUJnSkFsd3k5SlFHaUJoZ1A4LUtXZ2JBaGdGVmt1c1JLOHRhTFBfT3dTbF9MZE9DYVpDYVpBQm9HQjcyT1JmbDFFSEc0M1J6UzYtLWF0di1LekxhbTI1MEZNUWZTYWdqUWtmWTFhamhSUE9ZRnE2UzVNVkhrYnBia2sxU2RtcnJLR0xwTnNCdFpzYS1UVXVPaHZRZjJLbThHUnRB?oc=5"
    }
   ]
  },
@@ -625,6 +661,27 @@
     "source": "Indian Retailer",
     "title": "{Funding Alert} CHK Secures Rs 30 Cr Deal to Build Indian Sneaker Brand",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTzNKamlPQVlBV1lycElGTGxMd0dVQWUxM0pLbmRMaGhCamRsQWZCaExhTk1fUkNKS1cyNnZySGtZZnVjdVAyczRQRVBMWnVlWFdzSnptQWVCU0h4YTdTbzRXYl8xVWt2MkpiOTlXUk8wakxuQmxNTDVwNDB0eHRPczVGVXdveDNqR0NvNmduOVFUNFYwb1hNOU9ZTUZYTVFvUGh5OQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "paypoint|acquisition|2026-12-17",
+  "date": "2026-12-17T13:30:00+05:30",
+  "company": "Pay Point India",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Sudhir Valia",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Sudhir Valia",
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Sun Pharma’s Sudhir Valia to acquire 51% stake in Pay Point India",
+  "coverage": [
+   {
+    "source": "Elets BFSI",
+    "title": "Sun Pharma’s Sudhir Valia to acquire 51% stake in Pay Point India",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcVVweUVROGZ3M0xOLWZvWk1tT0psaW5nOTAzVVJjWkVjdDhaNkZGdkhKdHBkMjUwX1BvM19YRmktZlRLZUQyOHBzck83T211VzhNbEJWTnV1XzRIOVVlQnB6ck9MOFgyT1ZEUG12ajBzR1VjcktfM0hxSWwzY3pUZVR4UDluMmNuT25sVzhmakhTeEJoY1JCeA?oc=5"
    }
   ]
  },
@@ -1057,6 +1114,11 @@
     "source": "SiliconIndia",
     "title": "SpaceRelays Raises Rs 8.58 Crore in Pre-Seed Funding Round Led by Campus Fund",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMlRKdmRaOHRjQjRqVEFCbHFaQTZjaGhYWUVsOFdvclZlNXZvTnZwelpfQ0h0clNDdjZQVVFQZFpWRy0yak9ZLTB5WXo0bktwMU1GZllMaGV1cDFZT0RrbzgxMksxbzhTdnhjWk84dFVsMWVDcUM0YTdiU2pqVDV1QkdyWTFGZE1lb1dfUXk1eHBTeWgxRkg3eEgzOExubXlLbXRnNTgta01jZzBVWjRBN0laLU1wRDR1Z0o4a2J3QjZ2bU5ST1lNSFNpMy1tQ2did3dKRHUzR2JXNVpm?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "SpaceRelays raises Rs 8.58 crore from Campus Fund, Skyroot founders to build laser links for satellites",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc3p3azJDTUtjNE5kMC1GSzlOeGlQRDNKLXRXNVIteFRNeFY1ZlEwM2YtVW0xX21BVVlGcFNXZGZOMEQwal9kVHplOXlFaWx0VTVXMzVYNWtaNDBZTWhmdE9BQmJRLXY4R09iUkYzamVadzJmSjVoRXhxZ21YSEhYcDVYMWYwbVVwdUo1Y1RVTU8zODdSUktGRm8wdml0dWlaNnhYVHFYLUE3OEx5VjRteHpKVFNkM0x5QWhNZWtDS0U2ZDljZXJnV0lPRFBiMi04VmtHTG5BRG40a2dTQ2d6WjVB0gHiAUFVX3lxTE5zendrMkNNS2M0TmQwLUZLOU54aVBEM0otdFc1Ui14VE14VjVmUTAzZi1VbTFfbUFVWUZwU1dkZk4wRDBqX2RUemU5eUVpbHRVNVczNVg1a1o0MFlNaGZ0T0FCYlEtdjhHT2JSRjNqZVp3MmZKNWhFeHFnbVhISFhwNVgxZjBtVXB1SjVjVFVNTzM4N1JSS0ZGbzB2aXR1aVo2eFhUcVgtQTc4THlWNG14ekpUU2QzTHlBaE1la0NLRTZkOWNlcmdXSU9EUGIyLThWa0dMbkFEbjRrZ1NDZ3paNUE?oc=5"
    }
   ]
  },
@@ -1143,6 +1205,11 @@
     "source": "NewsAffinity",
     "title": "Bengaluru-Based Dynolt Raises $5 Million to Expand EV Charger Manufacturing and Power Electronics R&D",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWVySmtfTDFjRWwxT3p5LVBOaGZkanM3emRWdllMMnNLVEg5SXF1M2M1SWs1TTNMNDJIRE5vRmc0ZXd4OXpVQm9oXzVlOGcxXzNwdVFHazdJeEl6ZXJmdE5NNkYtZl91YnM5cUtxMXA3YWdpcTZERWU3T0Y1Tmp5a3FCd0UxOUtwbUNkakJPdjBtUUJaMS05a1pmaXN1cnZMRDQ0YVlEZkdGRTdaSzgtMTk4OWltYlAyU2Q0enVRNldUbWM?oc=5"
+   },
+   {
+    "source": "shattered.io",
+    "title": "Dynolt Raises $5M After 1 Lakh EV Chargers in 18 Months",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMVJYdmtVWnB5YlU1LUZDTnJIdlFSSUVyWDhNcDROMDFnRVoxM1UtRXI1dlRCTGFYQnM5M2xoczF5Sjk0eUF1UV9IVi04SUxHd2tHUmR0X3NVdnV6aEw5WDZkVm5YN2doMnMzTk9JQk50dzI1TWhEVnM3T1MwQmNqOEhmeEIyNG94WUlFajVwVHdkTkdvNFFFZGlCMkRWaDlF?oc=5"
    }
   ]
  },
@@ -1193,6 +1260,11 @@
     "source": "NewsAffinity",
     "title": "AI Recruiting Startup Kello Raises $3.7 Million Seed Round Led by Peak XV",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdVA1TXl3WmhWMjZTVDdXVTg0SHE2UTNRTWpKWTRtWW1kaDNwWmVXdFc2Unh2ZzRFNWtOaEMxOFpscWZVdWN5VG1WdkJRRElLclV4YTJmcHFsVjhTbWgwYWRzRUd3dGVQZ1FjdnFfY0dBdVFELXdWMEIxMnBmdzhKcFVfNlI4YmgzTDd1QXB0bmZ1a1RmbmhvSW1MT1NnWFE?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Kello raises $3.71 million from Peak XV, Kunal Shah to expand its people search engine globally",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa2drNUFzaWdzbDVDdzlub0xDT3lONXRKRFhLZE96WHQwdXZ5VHAxYnVTSkw3VzB2VmVUNW11RlBnVG85VS1YR2dPODhLOUFrQ3N4N3d0RHJTaVJKdjh1My1jT3VaTms0dzdSM204RFpQUHFGWnc5aThDdHZKZUMxWjE2NmR5ajlxOXExQ25IZ0NnYl9waFJHVXlKN3FmaEZkRDdQWE5lYmY1V1dudGZPWVlMZVFoVnZQdWs1aFFsVGJLMTdsTElmLWNORnpKX043bDlkM3pB0gHWAUFVX3lxTE5rZ2s1QXNpZ3NsNUN3OW5vTENPeU41dEpEWEtkT3pYdDB1dnlUcDFidVNKTDdXMHZWZVQ1bXVGUGdUbzlVLVhHZ084OEs5QWtDc3g3d3REclNpUkp2OHUzLWNPdVpOazR3N1IzbThEWlBQcUZadzlpOEN0dkplQzFaMTY2ZHlqOXE5cTFDbkhnQ2diX3BoUkdVeUo3cWZoRmREN1BYTmViZjVXV250Zk9ZWUxlUWhWdlB1azVoUWxUYksxN2xMSWYtY05GekpfTjdsOWQzekE?oc=5"
    }
   ]
  },
@@ -2164,6 +2236,11 @@
     "source": "SiliconIndia",
     "title": "Skillmatics Raises Rs 600 Crore in Funding Round Led by Premji Invest",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWTJnaGpIUWdzbDVycHQ3QnR0MHRJcGduQmdhUm11bGhCMUpCOW1kRkFIeXRHUmF6QkVjSlNhaHNXZ0lzQlJsREJhaDVxN1N5YUw0RDhlY0NnM3FFZ1NYdXJsazBVNHU5dlBuNENncnF3UUU0QXItSWFHNW85eXBYNi1oU1oxRXdrVWFhdFF1cUN4czNadXI2b1JQLTdFVzI1NnRKekJDcnBVNWJVLV9qOWlEeXZmSHl0OGRTQkI2ckJOU3psZzBNNUhIU2s3MVduWTNJOA?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Indian toy brand Skillmatics raises Rs 600 crore to push deeper into the US, India and the UK",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWFItU3lTdHdaVWZaRXdYd2N6QmY4enBtOV9ua1RXWGNqaHU0X21PcHBhTFp1SjB5S3U5SW5qZjMzNGtfM0xvcjZ4aDI2eHlkYUVGcGFnR3kxN0VNVWRWYlRMbE9GbTBxNVhrckRjQkhZX1BVUy1xYV9ya2VxS29CNXlaWmlNWjZhR0ZkYVZUUFNjeFZfOFh2U2VzLXU5MUw4N21XU2R0M2w0T1JUR3NiN1pOV3pabndRcUVPSXpmSlNfRFhEaVdOc3JyamprM1B2VnMzbjFn0gHWAUFVX3lxTE9YUi1TeVN0d1pVZlpFd1h3Y3pCZjh6cG05X25rVFdYY2podTRfbU9wcGFMWnVKMHlLdTlJbmpmMzM0a18zTG9yNnhoMjZ4eWRhRUZwYWdHeTE3RU1VZFZiVExsT0ZtMHE1WGtyRGNCSFlfUFVTLXFhX3JrZXFLb0I1eVpaaU1aNmFHRmRhVlRQU2N4Vl84WHZTZXMtdTkxTDg3bVdTZHQzbDRPUlRHc2I3Wk5Xelpud1FxRU9JemZKU19EWERpV05zcnJqamszUHZWczNuMWc?oc=5"
    }
   ]
  },
@@ -5950,6 +6027,11 @@
     "source": "YourStory.com",
     "title": "Physicswallah to acquire 30% stake in College Vidya for Rs 60 Cr, 51% in TeamLease Edtech for 74.14 Cr",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSHZPQ1dmcVExSEM1bVo0QzdET19kX1Bia19tNy1zX0puZUR2QUJUTmlmTzZaRzV4bFdLVXZLR3gtYzVqX3BhQS1ZRXlvbTAxUi1Hbmtwc0pOSXJXd2VQaHMySU1JRVFienl0MFZWYW1vSEhVV3ZZd3B2LUYxODZnclFiWUU2SkFqaVR0UHVLRjJ3NUNFZ0tFMGxic3pvdzdwNXMtMTRrTTBmRHpNUk1jekNaNA?oc=5"
+   },
+   {
+    "source": "YourStory",
+    "title": "Physicswallah acquires 30% stake in College Vidya",
+    "link": "https://yourstory.com/2026/12/physicswallah-acquires-30-stake-in-college-vidya"
    }
   ]
  },
