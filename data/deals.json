@@ -1,5 +1,26 @@
 [
  {
+  "id": "us|acquisition|2026-12-19",
+  "date": "2026-12-19T23:31:15+05:30",
+  "company": "US",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Aurobindo Pharma",
+  "amount_usd_m": 115.5,
+  "amount_text": "$115.5 mn",
+  "lead": "Aurobindo Pharma",
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Aurobindo Pharma buys 70% stake in US firm for $115.5 mn",
+  "coverage": [
+   {
+    "source": "The Financial Express",
+    "title": "Aurobindo Pharma buys 70% stake in US firm for $115.5 mn",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1F6ZWx6MDFRWUJGdEw0aFgyZTNGRHRGckZDT2JjS1hNY0wzbEgtWGlRcnhHTUVrNWRsdEpTZFZZMFhQMnZIRHZZejVVOXZoVXBOanlpSVdhYTVkaHhGTG96YW1fZkp1Y2VfUVY1Vkp2elB5ck9MYXlKdUpZaE9Pa3pIVlQ3M0Q5d1hqTjRKUWN4c0MxOGNBTThnVWVsbDI3cC1BNldzLUFNbV9rbHhF0gG2AUFVX3lxTE92R0Y5NWxuTWo4TEk5RURDZzZURUlUSzFPaldXVl9EaUlkZ3FMa1dPZGMxMkdvZlpPLUdoTGUzcW12MGtHYlNSWHZXVjhUZFJwaTlUaEVnZ2JUOC11V2V5V1ZMQjg2RjlVMWFTQ0p4bkRoNEZpY3AydTAyLWdRVGhleC11dThxUkRUVHF2SkJCcjVIczItOHdMcEU3MFRLbU01VHRLUE52VFNMenRfaml1VV9Jdml3?oc=5"
+   }
+  ]
+ },
+ {
   "id": "lightningintermediatei|acquisition|2026-12-19",
   "date": "2026-12-19T18:34:09+05:30",
   "company": "Lightning Intermediate I",
@@ -888,6 +909,11 @@
     "source": "YourStory.com",
     "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero for Rs 430 Cr, eyes full buyout",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWnEya3U1ejJsaTNQNWZiZFpYcjA4UnBUZkF6cU1MOVpYdEFhQ0RIM0RDd0I0UlgwMEVQUF9admdNZ3NwdDJqQUZpRUVPTWtmQnpzNFpxT0J2YUpqTTlveUFFa21TRDZid1AyZmlnVUkyYkt6NUlUY2Q2alF0UFQ1Y21uRTFOSnFCc1l2bTV3SUw5Z3FhRG1LNnNfOTV2YzVqb3lMWnRFTHZsQQ?oc=5"
+   },
+   {
+    "source": "Storyboard18",
+    "title": "Kwality Wall’s to acquire 64% stake in Go Zero for Rs 430 crore",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkc4eHZxNUxieVViZGNCTkpNbHdEZHpTRy1NekNqbEtoS1dNTXJjVkZBODJndVkzcDJ0ZUtUTmlEdXdIUG5OZ1hsTXNmMWxRNEJhVm9oZVYtc1RuUTRIdXE0bjQ1TDA5V055MEZhczJhUjNUU0dvYm4yb0NhSjJndjJRa2ZiNWFpX1V5eFFtNmVURlpFLVBIYm9XZmozNlJfSTNKOFgxV1N1bndFbEQya1BiX3ZhSU5l0gG-AUFVX3lxTFA5TzRBOTRaaFRFdmQwRmtQckxPTlJvb2pCZklOdlhxN2ZPeGk0UUhqWk5xcFNsLUs5ZFF2NTJfdUJBUXZwemJPaXR5c1lBMWhJYmZleHFZZGc5TkU0aE5hek9TMmNRbWs1Uld0blZHQ1c5SDRMN3NlU2ZxQlR1LWhfNFZkZVdkekNTSjJzM0taRDZpbllUMk1QRm9GNWtCOHdrUVBDUklOcDcwd2ZyaWpOOW5WdUVIaEZqYTRnWWc?oc=5"
    }
   ]
  },
