@@ -1,5 +1,25 @@
 [
  {
+  "id": "physicswallah|undisclosed|2026-12-20",
+  "date": "2026-12-20T05:01:07+05:30",
+  "company": "PhysicsWallah",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 6.82,
+  "amount_text": "₹60 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "[Update] PhysicsWallah Picks Up 30% Stake In College Vidya For ₹60 Cr",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "[Update] PhysicsWallah Picks Up 30% Stake In College Vidya For ₹60 Cr",
+    "link": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/"
+   }
+  ]
+ },
+ {
   "id": "us|acquisition|2026-12-19",
   "date": "2026-12-19T23:31:15+05:30",
   "company": "US",
@@ -1100,6 +1120,11 @@
     "source": "Indian Retailer",
     "title": "{Funding Alert} GenWorks Health Raises Rs 65 Cr in Funding Round Led by Existing Investors",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTk5WcDkxOHJBU2NGMmNUNUtxRVdUQkNYQUgxdjZudFpvWWFiSEt4RmM4TjQ1TGVLMUlDdUdMUkJ1alZ2NkdLNGNscXRLeUFqRDZQelRXcHE4T2FFekx0dngwQWc5d09ZbFo0U3FZUFNzNE5kcEhpMndzdjlZSW1OTy1rNWI3eE9nRFpqWW9xeFdQczVGTmVsZlNWZWtWTjc1VXBEUHIxVEJlNEx5TUExR3oxdFM?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Bengaluru-based GenWorks Health raises Rs 65 crore in funding from Somerset Indus and Evolvence",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeTNGcU1RX2RUZURmeGtwU3dOVVhudk02TEF5eDI2S0N3MG1lUU1JQUtaNzY5UTFVYktPY2NSRWttQ1pBV3h3RThjb0ZPSlFEbVB3VlBZeVp3ZWJIamNBUlhCU2htLTRRWDJrU2xjbVp0S05jdEFCLVN0X21ZeE52dTZicDVYVGlKNS1SYzNQWG8tZnljdG5UQktkemd0bFZDYThEWVo4SFlfNEVMOWdPQm9tSEZkVWNXOUNVZk1rN05BMGNVN3NoNl9nRmhZdmxvQVczN1NscUJzUdIB2gFBVV95cUxPeTNGcU1RX2RUZURmeGtwU3dOVVhudk02TEF5eDI2S0N3MG1lUU1JQUtaNzY5UTFVYktPY2NSRWttQ1pBV3h3RThjb0ZPSlFEbVB3VlBZeVp3ZWJIamNBUlhCU2htLTRRWDJrU2xjbVp0S05jdEFCLVN0X21ZeE52dTZicDVYVGlKNS1SYzNQWG8tZnljdG5UQktkemd0bFZDYThEWVo4SFlfNEVMOWdPQm9tSEZkVWNXOUNVZk1rN05BMGNVN3NoNl9nRmhZdmxvQVczN1NscUJzUQ?oc=5"
    }
   ]
  },

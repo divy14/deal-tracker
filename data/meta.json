@@ -1,6 +1,6 @@
 {
  "parser_version": 2,
- "last_sync": "2026-12-20T02:52:01.042557+05:30",
+ "last_sync": "2026-12-20T10:36:09.975348+05:30",
  "new_deals": 1,
  "week": {
   "deals": 28,
@@ -38,7 +38,7 @@
    "name": "Google News · raises",
    "kind": "news",
    "ok": true,
-   "items": 55,
+   "items": 56,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
    "name": "Google News · led by",
    "kind": "news",
    "ok": true,
-   "items": 54,
+   "items": 56,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
    "name": "Google News · M&A",
    "kind": "news",
    "ok": true,
-   "items": 49,
+   "items": 39,
    "error": null
   },
   {
@@ -77,9 +77,9 @@
    "id": "tvsweekly",
    "name": "tvsweekly",
    "kind": "newsletter",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 20,
+   "error": null
   },
   {
    "id": "sebi",
