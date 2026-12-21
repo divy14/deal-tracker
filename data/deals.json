@@ -1,5 +1,237 @@
 [
  {
+  "id": "motai|seed|2026-12-21",
+  "date": "2026-12-21T19:55:47+05:30",
+  "company": "Motai",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 110.0,
+  "amount_text": "$110M",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Colombia's Motai raises $110M seed round for motorcycle finance",
+  "coverage": [
+   {
+    "source": "Dealroom",
+    "title": "Colombia's Motai raises $110M seed round for motorcycle finance",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeGFQWlg4N3NzMnhfa0lTR2lpX20tb0F0RVIwVmVuQUdGLVVKbTJGUXNqbVlGRXdJN2ZoNFBBa1AxX2RtWms2Z2stYmR2eWtOR1hiNFJrRnowNlVtUzVCamFta2p3QXdXZjFqX0FYS205SUtqdWVqTV9oM2swVUZNdTE5SVlqejZyWklxNjhGMGNwNTRiV0ltZ1dTWVM?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "epicurerobotics|preseed|2026-12-21",
+  "date": "2026-12-21T17:55:28+05:30",
+  "company": "Epicure Robotics",
+  "type": "Funding",
+  "round": "Pre Seed",
+  "amount_usd_m": 1.0,
+  "amount_text": "$1 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Epicure Robotics Raises $1 Mn In Pre-Seed Round, Targets 1,500 Kiosks By 2029",
+  "coverage": [
+   {
+    "source": "BW Disrupt",
+    "title": "Epicure Robotics Raises $1 Mn In Pre-Seed Round, Targets 1,500 Kiosks By 2029",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUZWdnN3aDlWdVdhdUdwbzBlUVBxYWxuaWdySEJzQ2xoRXdJUnB0VnYwVXhIaVJrZlp2N1pkMXNESl9BaDFlZjhTb3VuSy1EblFWOG5iYktXRjg4eTBNd2tFSnB5ODgtTVktLWNybkhPZVQ1ZVZIOWNOMGJyeUQyNXNQb1UwTmZLZDdtekt0Wl9ZZDRnZmlvcjVBSHRFVlNHek1yaTc5Z0lNclhRWjlfUjVuT2J6cnM?oc=5"
+   },
+   {
+    "source": "DT Next",
+    "title": "Epicure Robotics bags $1 mn from Anicut Capital, Capital-A",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZHlyVEgtVGZkZkdOQkNuUGdpWVNqM3VWTFVrUElXOFNkY19IQXNpYVFobHF5bG5qeG1kUU5hX0M0eEtKX3Q2VVBqTFAxWERIVzRMR20xT2tfbUtpSWdOR0tMY013M19TMnBlcUkwUFk4RzNFNjVLZ3pSemlOQWJxYzc1NkRnc3c3clNmci1hU3FTUHVUMF800gGkAUFVX3lxTE1fTTh4WWN1MDRyQVZHZVhsYlUzLTIwYXlHNWxDZWhqVDE0c0ttM0dxYjhJT3VXdTg5Zm1BNi15UXBYZ0tvaDlUdFhVaHllSUkzbU9HMS1FZlVqSmRyemYtS0l1QmRMOTNJMGRndjBHVzYzdzREZTY0UW5TMHJlNkxuaFV6TWNVb0k5UzVpRXIxQjFVX1FYeGtob3VqUGFzVzBZbWY2?oc=5"
+   },
+   {
+    "source": "bharatfast.com",
+    "title": "Epicure Robotics Raises $1M From Anicut | Bharat Fast",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnZrYTZmVXp1TXhweDBVRWNDMmtZS09kQzRrN3hCQmNNWUlFUGlCbjVFR3Q3dUdhUEdVeEQ3WjhxazNtbDNsczlIVWMzdzRmT1lDX2RGWFVfT2V2dEJTNFhVWEdlN0NYTkVKOUtTbXMxM0poWHZMWkxELUM3R2VLSUJOTHY2ZWJiRjAzTUd6QTh2TXJPT3RfdFBDZVY?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "kharesiya|undisclosed|2026-12-21",
+  "date": "2026-12-21T16:19:54+05:30",
+  "company": "Kharesiya",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 2.27,
+  "amount_text": "Rs 20 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Kharesiya Raises Rs 20 Cr In First Round | Bharat Fast",
+  "coverage": [
+   {
+    "source": "bharatfast.com",
+    "title": "Kharesiya Raises Rs 20 Cr In First Round | Bharat Fast",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnBKRWdtWldLWEV1WTgxQU1aeUJXdUNRNmFVTW1oS1ZxM3hYd1h4dEpQcGdDaVp3NVRySW0ya1lzOHNDTHE2V0czWmJmRHZmLVdUN2pMMHF4SFNnc0Q5cTdfaXpGSmpBX3VoWU83enJWMTJMclJnS0xtcTJLUjlRS1dPLVVFNWVrRElVMTBjZjRzMUdhSWlraElWRQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "houseofbrandskharesiya|undisclosed|2026-12-21",
+  "date": "2026-12-21T15:45:47+05:30",
+  "company": "House Of Brands Kharesiya",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 2.27,
+  "amount_text": "₹20 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "House Of Brands Kharesiya Raises ₹20 Cr From FAAD, Nandan Capital",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "House Of Brands Kharesiya Raises ₹20 Cr From FAAD, Nandan Capital",
+    "link": "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital/"
+   }
+  ]
+ },
+ {
+  "id": "1lakh|acquisition|2026-12-21",
+  "date": "2026-12-21T15:26:11+05:30",
+  "company": "1 lakh",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Mahendrakumar Shah",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Mahendrakumar Shah",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Arfin India promoter buying: Mahendrakumar Shah acquires 1 lakh shares, stake 15.249%, Regulation 29(2)",
+  "coverage": [
+   {
+    "source": "Business Upturn",
+    "title": "Arfin India promoter buying: Mahendrakumar Shah acquires 1 lakh shares, stake 15.249%, Regulation 29(2)",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRFNDZ1N4WGRWSHlVdWRjNW1JMGs5X0FCVy1hNkhjRWNNM0haVEZBejIxT0p1ZWsyVmw0dVVZSzBNZXNIc3locnBFanh2RTB5NHRvNVBYbk5SemZzMHpqbl9zNzZvU2ZxTDl1NEM3V2g3MklBeUlrWkZxRlhqZGpRT0drYjRNQ3VnRWpvTU5YQ0xrM0hHSUhfWXJQdC1UakZGNWppSjRJLTh2VHB6a3g2NHIxdHpCZTIwRjZySXdiLTljNzVJTlhMMURLY3JBZE16aVRGMWJRbWxxTUZMaEE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "yufoods|undisclosed|2026-12-21",
+  "date": "2026-12-21T15:05:43+05:30",
+  "company": "Yu Foods",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 7.0,
+  "amount_text": "$7 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Yu Foods Raises $7 Mn From Capitar Ventures",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Yu Foods Raises $7 Mn From Capitar Ventures",
+    "link": "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/"
+   }
+  ]
+ },
+ {
+  "id": "kharesiyabrands|undisclosed|2026-12-21",
+  "date": "2026-12-21T11:41:32+05:30",
+  "company": "Kharesiya Brands",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 2.27,
+  "amount_text": "Rs 20 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Kharesiya Brands raises Rs 20 Cr in maiden funding round",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Kharesiya Brands raises Rs 20 Cr in maiden funding round",
+    "link": "https://entrackr.com/snippets/kharesiya-brands-raises-rs-20-cr-in-maiden-funding-round-12932119"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Kharesiya Brands Raises ₹20 Crore in Maiden Institutional Funding Round",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0FWV3hpRkZ4N1Q5MTRTSTJKMzdHVmctcmV3OEEzdFhjOUV4Z3lrNWNITWNBRXdOYUlOOTdlc0pDaHJKdUgtVE1CTDlrdWtoMVZDMnJhYjBNc2ZGaHlYRzNlMEVuQXJmdlZZbHFqUWZsdGgzUkpaa3NueTBKdGVsbHlOYmdyTlc1b3Nwai1salM2R2NfNUJ3Y2thaGNCWThVWVRBZWNCdGFDLU0xcHViSTZ4am5BbzBLR2FiZw?oc=5"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Kharesiya Brands Raises Rs 20 Crore in Maiden Funding Round",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWDBNSVlFeVIydTNWZTlFUVI0OWF6d2NHMEZxdDVWOTNzU0V4Y2tlWGIzejFXWWwyOGR0ODJLTC1UdWRWbENqMUx5bEJqVlFndnFXX05UZktQQ0FxeEUxS1NFZzh3b2s1Zml5WGlPd1VwTU44RU1CWjFkQlQ1U2R4YnF5V2RTSVhaTktqbFdUYnNjRVl0cjVz?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Kharesiya Brands Secures Rs 20 Cr Funding, Targets IPO By 2030-31",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLU5qWVdRNkYwSXVsbkN2Yjh0X0MzQm9zQTJvWS1zV19zUHoyV2xibXh2a3p4clhPb0dtajZBMWwtV2ZjalpWOFlwR1BaVlhwUmQ2S1I1OHNvdFB1Q0dldEF5dkREUkl2TjkwTGs4bm5GVF9XYThNN2JpbUpfcTN1dGtyb2kxOXRtM25RUWFpaDQwcHJKbnY3WHEzdzZ3YUNpX01TaUlhUjg?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "lymph|undisclosed|2026-12-21",
+  "date": "2026-12-21T11:36:19+05:30",
+  "company": "Lymph Labs",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 4.32,
+  "amount_text": "₹38 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Edtech",
+  "headline": "Lymph Labs Raises ₹38 Cr From upGrad To Build AI Platform For Doctors",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Lymph Labs Raises ₹38 Cr From upGrad To Build AI Platform For Doctors",
+    "link": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/"
+   },
+   {
+    "source": "bharatfast.com",
+    "title": "Lymph Labs Raises Rs 38 Cr From upGrad | Bharat Fast",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObk1Za1BmOXlOSTd5UlFiWlQwcDc4YVo5aGhhVVI1SGQ5QmsyMFUwdjMySFdZeXczaktraUpPRGF4WElXZnBIR1hLS1ZsVWZ4c2dxQ3A3alZocTdFR2RrNU9rSDE4YjVDNkEtcWt5aWxtSko3cUpJcHRoZnFOVU5nOFhIN0dlS0lTN1lqMGgtMjdZdw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "diabetesfocused|seriesb|2026-12-21",
+  "date": "2026-12-21T11:21:41+05:30",
+  "company": "Diabetes-focused",
+  "type": "Funding",
+  "round": "Series B",
+  "amount_usd_m": 17.0,
+  "amount_text": "$17M",
+  "lead": null,
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Diabetes-focused startup bags $17M Series B funding and more briefs",
+  "coverage": [
+   {
+    "source": "MobiHealthNews",
+    "title": "Diabetes-focused startup bags $17M Series B funding and more briefs",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajNjUnByaGUtTVdPdnlJV3daOHZ6N055Z2RRQkVXdVc1clpybnFWQ1ByeVFGMUVyTVJyWFdQUkpMRlQyYURJZmFzNGlLVV8yakJGZFIzcVlycER0OXRCY3RIYXVtb2tuWTY5akN4N04zd0dRNzRQbUR1d1FzQTdiTC11ZUhrbXVaZjB2R1BFM3hzWVRQeEt6cVhRVVZ5T2J5Q1FlSVZxWGQ3Y3M?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "oncologyjv|acquisition|2026-12-21",
+  "date": "2026-12-21T11:11:05+05:30",
+  "company": "Oncology JV",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Zydus",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Zydus",
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Zydus to acquire Hospira's 50% stake in Oncology JV for US$ 1",
+  "coverage": [
+   {
+    "source": "Indian Pharma Post",
+    "title": "Zydus to acquire Hospira's 50% stake in Oncology JV for US$ 1",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRFNWSGFZLTFjd3cxbFJYVjlSZThEaFRHdWtSWDFEbzFuNlZ3ekRYX1hoVlpvd25iSXZEOFJWYU9LOHRaSjFvT0xjZGwtSjhGclYzQ0htcThYcXItR1BBbWcybXlOSUZDWl96VjBLaVJkekxKZU1LWEpRZ3VXWnc5bERwMzBZN0NoVVVnX25mN1JIOWYzVVpKY3N5R25iUGFyZUN6dNIBqwFBVV95cUxNS0x3MEhZWXV6ZF82QjBzMUtLWlNoRUprSkVna01HcTc3OWNBeG5FSWtIbERkRkhUdmZ1dEtNUW5oY29oTjhxd0RLNXVLeWtpanVkcFZtWEozUEkxMEtldnBzWXRJenNQVWd4NWIyeHZseFdmMU90d0JLMFdJRWg4Ym84NTJaLWQ3SGJYU0I2cGNVNG5DMThaaVp0T3FlVkVERXNzVVRTR1pTc3M?oc=5"
+   }
+  ]
+ },
+ {
   "id": "nootie|undisclosed|2026-12-21",
   "date": "2026-12-21T09:16:35+05:30",
   "company": "Nootie",
@@ -16,6 +248,51 @@
     "source": "Entrackr",
     "title": "Pet care brand Nootie raises Rs 11.3 Cr led by Kairon Capital",
     "link": "https://entrackr.com/snippets/pet-care-brand-nootie-raises-rs-113-cr-led-by-kairon-capital-12931691"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Nootie Raises Rs 11.3 Crore Led by Kairon Capital to Expand Pet Care Business",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2w0Sk9ROHRBQXE2cjdYbHo4TUhlMTVaSkdwY2hoV0d6SC1RREl3djU5U1J1UTRadm43VHFFSkUzcGRDcGpSbnlXdFQyMUJHNmZBSEFKaHhIVjR4WF9YRHpJV1ZjdEIxaWZ2aXluTjlhY0NfcnpHOVVpZjNHX0lhdjFHQ0gzckV3V2YwQmVCbEJZdTlrdEk1V3M0RVR1Rnh5NXpaSEtn?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Nootie Raises ₹11.3 Crore in Funding Round Led by Kairon Capital",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOWNXUWV0d2FrM3VMTzFEQnhQUS1CX0FLWk9weXpOY2xHc25BLXlBbGJnSzhjdlVQY1I0V3hoUm1GNk55aXJ5LXRLUWlmaG1vcUdSSFp0X1VET2huNjRkb1BpcW0wYVR1WGJ5ZEplZkZmSjdMVFNac0YyLWxOYWQ2cm1BN0U3QmFjU2kxUHM3Szg4RnMxT3JOT0pZOEctc204bEZhQS0yTk5JZTNoUVRxWWJDaw?oc=5"
+   },
+   {
+    "source": "siliconindia",
+    "title": "Nootie Raises Rs 11.3 Crore in Funding Round Led by Kairon Capital",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM2lBLUowbmxXOGEzZHlzUTkwUHVuRzc0MWZHclk0UXdMYV9nOHBIb2Zya01ZWkptaVk5VFlta1lNMG9BT2Q0aGZDWFdtZTZnQzFMODN3ZUI1dTBfSkRieUFZd1RoaUpfNlNEQWhxQWdMRVg0aUl1R2N4UHkxZ3dSVVNVclRBanVRWkJxYUhtRjMtYS15SXJLSmRzdnhlVFNhM3djODJRTF9RRHlOaVlDMjlIOVdaX01OTEczaXI3UEdWTldqdExQd0xONVdwYVU?oc=5"
+   },
+   {
+    "source": "bharatfast.com",
+    "title": "Nootie Raises Rs 11.3 Crore From Kairon Capital | Bharat Fast",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd0l1dk1ORGdzVE5OTnAzSHhEMHd0UnNQV0xoTVBwdm4yYkpRb3E2bm4xdUt2SElGYUZhaTRoYzNjQTc5eEVCLXcwYmNBMWIwcmx6YTBNcFdFYzRkZUhKMGE4TmJMd1FRUVE4WndwamJhclVpd3pCdWFjZ18zU0hIM0pSVXZtWkNtUDFlS1ZZVU02WFRhQ0NSandB?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Shark Tank-featured pet care brand Nootie raises Rs 11.3 crore led by Kairon Capital",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPa20wLWc5dGhMRU41X1hvSUhfbWNZNDN1REdYeDNlLUhqejJxOXNHS3JYWTY5LXZiVVV2VkZlVkpsa1JyZGxBVEotbndDN01OSkphSmxYRDh2aEZ6cEtmYzA5cEl3T0xCOVNHaVVUeDUyeDVVQlp1bW1wRjM5WTlTZDZxODE4TE4zZjMwelowZndqSTJPT2VWUWFzUWVKRXgzM0J0TmVMbFNFMUZxV1hiYjAzZ01VVFowY3M1M0xVRDVqVmFObkNZb0xB0gHKAUFVX3lxTE9rbTAtZzl0aExFTjVfWG9JSF9tY1k0M3VER1h4M2UtSGp6MnE5c0dLclhZNjktdmJVVXZWRmVWSmxrUnJkbEFUSi1ud0M3TU5KSmFKbFhEOHZoRnpwS2ZjMDlwSXdPTEI5U0dpVVR4NTJ4NVVCWnVtbXBGMzlZOVNkNnE4MThMTjNmMzB6WjBmd2pJMk9PZVZRYXNRZUpFeDMzQnROZUxsU0UxRnFXWGJiMDNnTVVUWjBjczUzTFVENWpWYU5uQ1lvTEE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "lionsbot|undisclosed|2026-12-21",
+  "date": "2026-12-21T09:00:40+05:30",
+  "company": "LionsBot",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 84.4,
+  "amount_text": "$84.4M",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Singapore’s LionsBot lands $84.4M for its AI cleaning robots",
+  "coverage": [
+   {
+    "source": "Asia Tech Review",
+    "title": "Singapore’s LionsBot lands $84.4M for its AI cleaning robots",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoRjFIS192VHEzemh4VXlpYkUwNkNQQ3JXMjFib2M2ZTJsdkUxc1h2c1NWeDVVVlRTUzRwY0NMQWhKMllwWGxjSERVazdsUUJPTktwaVFqdFZScEEyNkRqVkhrdlJTSTNyeTNDSDgyZ1RVNThQNlE?oc=5"
    }
   ]
  },
@@ -77,6 +354,46 @@
     "source": "The Financial Express",
     "title": "Aurobindo Pharma buys 70% stake in US firm for $115.5 mn",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1F6ZWx6MDFRWUJGdEw0aFgyZTNGRHRGckZDT2JjS1hNY0wzbEgtWGlRcnhHTUVrNWRsdEpTZFZZMFhQMnZIRHZZejVVOXZoVXBOanlpSVdhYTVkaHhGTG96YW1fZkp1Y2VfUVY1Vkp2elB5ck9MYXlKdUpZaE9Pa3pIVlQ3M0Q5d1hqTjRKUWN4c0MxOGNBTThnVWVsbDI3cC1BNldzLUFNbV9rbHhF0gG2AUFVX3lxTE92R0Y5NWxuTWo4TEk5RURDZzZURUlUSzFPaldXVl9EaUlkZ3FMa1dPZGMxMkdvZlpPLUdoTGUzcW12MGtHYlNSWHZXVjhUZFJwaTlUaEVnZ2JUOC11V2V5V1ZMQjg2RjlVMWFTQ0p4bkRoNEZpY3AydTAyLWdRVGhleC11dThxUkRUVHF2SkJCcjVIczItOHdMcEU3MFRLbU01VHRLUE52VFNMenRfaml1VV9Jdml3?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "instinct|undisclosed|2026-12-19",
+  "date": "2026-12-19T20:58:07+05:30",
+  "company": "Instinct",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 1000.0,
+  "amount_text": "$1 billion",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "AI startup Instinct raises $1 billion at a $10 billion valuation — Fortune",
+  "coverage": [
+   {
+    "source": "UA.NEWS",
+    "title": "AI startup Instinct raises $1 billion at a $10 billion valuation — Fortune",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnVTY1NGR1VtbmY2cTRpdFoxVklVR3BtOURWRGsydm9mUDJOTnRFalZ5UkRpUFhHVzdYUDRpRVRkQWQzMEZhclI3UkFQaUotLXZYTFBNX2ZhMThVd1lwcjRxdHNiTlRnOS1rdG5oZWFNaVlzRE5aRjN4ZHI0TDJVeEhvdkpCcTVpaG9uWHZpTktkVHlsS2E4Qy1IVGQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "aihealth|undisclosed|2026-12-19",
+  "date": "2026-12-19T19:35:20+05:30",
+  "company": "AI Health",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 70.0,
+  "amount_text": "$70 Million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Bangladesh-Born Founder’s AI Health Startup Raises $70 Million to Expand Patient Care Tools",
+  "coverage": [
+   {
+    "source": "International Business Times",
+    "title": "Bangladesh-Born Founder’s AI Health Startup Raises $70 Million to Expand Patient Care Tools",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTUxfSWJiclpfT3VLVi1zdHU5M252LWNFODlWWW5EQXdOQkxBOU82NGJEbzhFQTVVNXZtWVlBbDJyYUxSSzljLWpmNXhwNWtwb2s3elRoZElHVFp4MndkbW9ycEF5YlMyb2Exd3BB?oc=5"
    }
   ]
  },
@@ -316,6 +633,11 @@
     "source": "YourStory",
     "title": "Truecaller to acquire Bengaluru AI startup TaskGenie; Blume Ventures closes Fund V at Rs 2,400 Cr",
     "link": "https://yourstory.com/2026/12/truecaller-to-acquire-taskgenie-blume-ventures-closes-fund-v-at-rs-2400-cr"
+   },
+   {
+    "source": "CIOL",
+    "title": "Truecaller to Acquire TaskGenie, Expanding Into Personal AI Agents",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNDd1YmtjbmlXdlpYY2JrcHhOWXEyMVBRUTNRRWlPd2s3RHVrQTNOdHd5b1NoMGNUXzZOYnhVZ2U0WXRzaEJLSU5ndVcyaGUtTFktNjJjME1CU1otc0Q3clhPZUJVXy0zX0V2Q2pwNlpjZlhJc0R2dVRIT3lpLVNsNHpzaVlzempPR01TZllONnpoSGt5bjRIVU9sc1VMTVBpR0HSAaIBQVVfeXFMTTQ3dWJrY25pV3ZaWGNia3B4TllxMjFQUVEzUUVpT3drN0R1a0EzTnR3eW9TaDBjVF82TmJ4VWdlNFl0c2hCS0lOZ3VXMmhlLUxZLTYyYzBNQlNaLXNEN3JYT2VCVV8tM19FdkNqcDZaY2ZYSXNEdnVUSE95aS1TbDR6c2lZc3pqT0dNU2ZZTjZ6aEhreW40SFVPbHNVTE1QaUdB?oc=5"
    }
   ]
  },
@@ -376,6 +698,16 @@
     "source": "Inc42",
     "title": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakhja25NWUhfd0RYSzVmUTgtRTR2QllFVTkzVlpwdzVyWVcwLVJ0S0lnVkh3TEUta2pKQ21ScEU2TWY5WjZPM19RZmE0enZuNDdJX3lhOG00azFHWlhmVi02Q25sQndTX3BUX0NHa0tEeGpUNzBxNVNyTUdDLVlRTzZMcGVvQ3RaaWpPQ2o5bmtQUnFTX3Y4V1phMlpGUHc?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Prozo Raises Rs 330 Crore in Series C Funding Led by L Catterton",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaHAydTA2bzdycVpPdkxfdXJpblZNektjY3pxT3J0WW1pOWgwQjN0YmdZWW1LMXh6aEtjYU1GMFFCdFJ0VmQ2b2djSEprODlUU0w5V1JvT0VMSmloZ21jeWh3Q2VYNk5OUXZDUXZOeW53SFViNnFfeHdNMktrSUcwN29uTzNyS1pVSlZsNkpZekNENThEN1hneDVkRmstQnU4emxpdV9NeWQ3SzNxV3Z5UXRFbVJtZF9ESmRjd2RyMlhfeXZQcDJLRzdSRXhzdw?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Gurugram-based fulfilment startup Prozo raises Rs 330 crore from L Catterton",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRlpTSzgzT01KcU5JX2RXODRFeldQRlVMWVVPMFNzT0ZLUkxYbjViSnpMS0MxSkt0QXRRaFNRNE43SG4tR0pxaXhoRlZuUDdrNG5QbmNuZkdMdHpPMHJEeEx2VGJsZEpBSG4yT0VEbmFfZk5NclhFRVRoRWlzRXpGOVFtLWhudThVRWpBMTdkX3lib1VuY2Q5ZDhxQmpVWHhKSVEzaURjbkFUSnJnZldrZHBjMFc4R1RnRV8yWUszTTXSAcABQVVfeXFMUEZaU0s4M09NSnFOSV9kVzg0RXpXUEZVTFlVTzBTc09GS1JMWG41Ykp6TEtDMUpLdEF0UWhTUTRON0huLUdKcWl4aEZWblA3azRuUG5jbmZHTHR6TzByRHhMdlRibGRKQUhuMk9FRG5hX2ZOTXJYRUVUaEVpc0V6RjlRbS1obnU4VUVqQTE3ZF95Ym9VbmNkOWQ4cUJqVVh4SklRM2lEY25BVEpyZ2ZXa2RwYzBXOEdUZ0VfMllLM001?oc=5"
    }
   ]
  },
@@ -586,6 +918,11 @@
     "source": "Dailyhunt",
     "title": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaUQ4YXNVYWFHTVU5RUlBN0xMUnFneGVVaXVUdnNreWVnSnZ1TmJkYTRXeHVON3ZIOHR0OVhjVHR6ekxza3NQb0tjMmRFR0tJVk53c0V3TUVqRzJvZTYwOWZ5VVdWSGJTdFg4YWFROTZyeWFRUFUxcEtGY0dfaDJvb0Q1ek9IUWlMT3VLUWNoXy1Vb0N5Z05WRkFRTUVzLXhmQlJuMjBPSE16WlJfQmk5eXpyRW5jSmY2cXRWRkE4RngyXzgxcjB6ZzVvdmVYYkZGb3EweDk4d3lpS2N1eEZoWm9iTTFsUVl0RGR3ZEtn?oc=5"
+   },
+   {
+    "source": "News Mobile",
+    "title": "Sugar.fit Raises $17 Million In Series B Funding To Expand Operations",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZHdoZElSX2EwdW9McVQzQWMyd2VydHhEam5MeGtwVWtCNjMzMkx1VktCVFZJclFFc2phUnh2eXppY2k1RktLeWdBTWVybW9pVDhfVW5GY1J1SVVCVDJ1ZnV2MkZCTFFKRGNYdFNJR29nMVYwUlU2NnVFb05NUmZ6cDMwQ1B0dXY4RXFBZmtzMnh3R2FTMjdWTjJsdjVEQ040T2VoZQ?oc=5"
    }
   ]
  },
@@ -838,6 +1175,11 @@
     "source": "YourStory",
     "title": "FincFriends raises Rs 393 Cr in debt",
     "link": "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "FincFriends Raises Rs 393 Crore in Debt to Expand RupeeRedee's Lending Portfolio",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLW5RaEkycnlna0JQYjJkUlhsbVdLbkRfMmppZXBZUkxINWpaak1kTmJKNGhHaUgwWjVBOTlzQ01SZ0NzeEZLV2J4OGhkQUF4S2ZwdkFJSFkwbmtENmZaa0Uzb2FlVFdLVGNnQkNiYzRDUGl5YVcxVG54VmR5NndWNHktWV9fZlpRVUVJMFRjb0tFU0lrUkZRenpnVzJZQzdteEhrb1RuakJDMzBpZWY2R3ZqZ21kMjV4Ry0tWnNORW9PaXAxWU1Jb1pmTFljcWhGUnktTjVIcC1HTG50ZnlmeWhn?oc=5"
    }
   ]
  },
@@ -1316,6 +1658,11 @@
     "source": "Business Upturn",
     "title": "Samvardhana Motherson to acquire 74.8% stake in Philippines-based IMI for $200–220 million",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORGdrbF9VN1dydWFnMl9hUUpKWThISGZ0UVZCRV9JeVlUdmJKdm93bktNZ0h0MDlCYkV3eHRNdnhWQXRsNlF5LVNXVFVzaFA0MldsZV92QXFYcDhSdUR6NFRDeWlIV3dKeUc4WlJsOEE1UFhxZ2tZX29DZDZfc0VNQlBQQjZFS2l1Y0RLZkQxZnpBSHdOQTZ3ckdOZUtzamZ1Y1FGR2xMa1lwV3hqZVJicVdwZ2JIR1NUUEp4bGRaWVJDUWFNTkhGM2UtN1lPb1VoOG1XUk1nMDFmVDYwb2c?oc=5"
+   },
+   {
+    "source": "Electronics For You BUSINESS",
+    "title": "Motherson Acquires Phillipine Electronics Maker IMI",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNi1MOXVtM2VOanNzbDBXUHJnWGdWQzRBRnlnYU82YklkdVRuVXNZVzg1aDM0RDBsLXMxeDNYakh0LTZqeGd1X1R4Uk9QelJPd3kxci1fVVVMcGlya1JRa1ViZmNWRER2TG1wdGkzZlRyUTRnWEF2VVNaWUstRTcxMkdSN2k2b2EyeFZFcEFhMHppR0s4bmRGeFVKX3lQcDdMc1E?oc=5"
    }
   ]
  },
@@ -1391,6 +1738,11 @@
     "source": "TechnoSports Media Group",
     "title": "Dynolt Raises $5 Million After 1 Lakh EV Chargers",
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hWVdvMWpIaDNiTUg3bzJYS01KVVRlWEhiclVSQWphRGVOUWE1dWt4NC1pdmY1TU9XTDFiWWlac0xxaFdaV1F4UjBQNXJLX3pDQTNlaFdTRzdqQ1hYeHBaU1VPd1BLSmpZTXBUc2VUSVlBUQ?oc=5"
+   },
+   {
+    "source": "https://www.mvapulse.com/",
+    "title": "Dynolt Raises $5M for EV Charging and Storage R&D",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01blptN2REaGtINUxKOHRWeDdCVXJOWno0b3UzckgwZHhpNm4zZ1JKSy1WUmt6aE5nRjEtaExMeDJGMmt1VEN5My1jcHIxajBmRzFzYjNUb2FvbGl6ZTFnclRWYkMyczJweE01cU9vN3VCUDMzRlZhV3VndXoxUQ?oc=5"
    }
   ]
  },
@@ -2104,6 +2456,11 @@
     "source": "SiliconIndia",
     "title": "SOLARA Raises Rs 250 Crore in First Institutional Funding Round from Faering Capital",
     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRVVHT1BUTVJXSDNOM1pIZFBkelBqNThhTzBObXctZHpYVmQ0QzMxdW9HaVI4VVlBanNCUDdpVlNYNS1jR0VtcllLb19uMUNhakd5aUhPRUtuaFBjaTVValFQX0N5SkItRXZHSjU3S0JuUlJMNDdwR0JGMU1Qcy02bm04alA2MDllZkpYWVNjMWJZNTVTTmN6X09Ca0ZoVnIwd1BKVWhyRm90eWIzS2RvRFJkaGtXSXY0U1hCNFFCd2hQR0tVVl9hWDdNUXpwZ1NUVzEzQjF5WVgtVTVuYUVWSnNjLXQ1TEpR?oc=5"
+   },
+   {
+    "source": "TechnoSports Media Group",
+    "title": "SOLARA Raises ₹250 Crore From Faering Capital in First Round",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9na05WMlpUTGQzZ1BCZTREQzZjSFBWc3VSMFBFQ1JVbmJzN2RYMlI1QWI3Unpvd0NZTzdxQUNDNTE1bTJlcXd4YXpVdlZsUUlXTTBvZngxeFlhbHZUWVNST2VoNjVqdHB6SHZDY1hteVJESnBZSmc?oc=5"
    }
   ]
  },
@@ -2210,6 +2567,11 @@
     "source": "Inc42",
     "title": "Creme Castle Bags $5 Mn To Build A Multi-City Dessert Brand",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON3FUQjhySzg0b0paSkVlWVRDQVRMdHRPblQ5TUpaR21sdmpfYjA1dkVDS1M1ajYxWFI4djVQLXp4QTlmb3VweWJnOVhORHF3cTBrcG1nb3A1N1dRcXBRenU5QnRCUjVPcGFUUTBGWllNTDRaWFVmM28zbkhua0VSeEdlczY3U194N1E?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "From a Noida home bakery to 45 dark stores: Creme Castle raises $5 million to enter Bengaluru",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaFV3QmVfalpDakI3MVFBdlhJQnlCcG5kcHBqRzNpVHYxWHUtdWpUaUx1Z0tfQW0tTkk4Y3huT3FuY1BqNWljVTNIclhKYVhmQTI5NUlIRmVuVzdKMnZCYy04NnR1S3ZkSHY2R2p3WEVOUU5wZWdrSjNxWlVPU09FaS14Um53aml6NnNYRDhLUkd1QWNfSDBjVTRvdkhOM3g4N194RUVmOFhJXy1Rdk9HNHA5TlV6QXZ4cHo2WGpMN0IzazZLLUk3NnA0YnB0dWZjbjN6YdIB1AFBVV95cUxPaFV3QmVfalpDakI3MVFBdlhJQnlCcG5kcHBqRzNpVHYxWHUtdWpUaUx1Z0tfQW0tTkk4Y3huT3FuY1BqNWljVTNIclhKYVhmQTI5NUlIRmVuVzdKMnZCYy04NnR1S3ZkSHY2R2p3WEVOUU5wZWdrSjNxWlVPU09FaS14Um53aml6NnNYRDhLUkd1QWNfSDBjVTRvdkhOM3g4N194RUVmOFhJXy1Rdk9HNHA5TlV6QXZ4cHo2WGpMN0IzazZLLUk3NnA0YnB0dWZjbjN6YQ?oc=5"
    }
   ]
  },
@@ -2598,6 +2960,11 @@
     "source": "Bharat Fast",
     "title": "Fibre Startup Constl Raises $60 Million Led By 360 ONE Asset",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR1BEWWRNdkp4V3FNVHhRbFM5ZVpqdHh4YXNaREFHbjM4Nzg3LXJCWG9BWVlZY1pySWVITThFRGMxbmJZWDlmNW50N051SnhzYWE2a1BjRFhlZUVJTm95TlVfMWFrOEZJcnBKdkZOUXlvMWtmb3FZMDdyRWh5M3JmQm5neW8xang0TC1FXy1HM2hQUlFNb2hRQw?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Space World Group's Constl lands $60 million equity cheque from 360 ONE Asset",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUQxOTR2Vy1UcXRaQUQ5S3phbHBVOU5IeXZMMFA2Q2JfNXZWNHRPR2N0dkRpQUVvOXNxWWRCZUllSkVZd1pMM3hpZURjanJ6MkIwNlF0UUFXVmdMZF9SS2xVY3VlWVdSNEN2eEhMcVlDSm5qWlJReGNrd1NndkZ2bUkwVmN4OFFCa1FTZDNORUxSbkdrbG1rSVdjWmd3UnpNRV9ZZFBTMjE2YXBxam9xOGw3UmY1bEtOUEtCNmw5UdIBvwFBVV95cUxOVUQxOTR2Vy1UcXRaQUQ5S3phbHBVOU5IeXZMMFA2Q2JfNXZWNHRPR2N0dkRpQUVvOXNxWWRCZUllSkVZd1pMM3hpZURjanJ6MkIwNlF0UUFXVmdMZF9SS2xVY3VlWVdSNEN2eEhMcVlDSm5qWlJReGNrd1NndkZ2bUkwVmN4OFFCa1FTZDNORUxSbkdrbG1rSVdjWmd3UnpNRV9ZZFBTMjE2YXBxam9xOGw3UmY1bEtOUEtCNmw5UQ?oc=5"
    }
   ]
  },
