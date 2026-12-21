@@ -29,7 +29,7 @@
   "amount_text": "$1 Mn",
   "lead": null,
   "advisor": null,
-  "sector": "Other",
+  "sector": "Consumer",
   "headline": "Epicure Robotics Raises $1 Mn In Pre-Seed Round, Targets 1,500 Kiosks By 2029",
   "coverage": [
    {
@@ -131,6 +131,26 @@
   ]
  },
  {
+  "id": "karmanindustries|undisclosed|2026-12-21",
+  "date": "2026-12-21T13:21:08+05:30",
+  "company": "Karman Industries",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 320.0,
+  "amount_text": "$320M",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Karman Industries Raises $320M at a $1.6B Valuation to Cool AI Data Centers",
+  "coverage": [
+   {
+    "source": "AI Insider",
+    "title": "Karman Industries Raises $320M at a $1.6B Valuation to Cool AI Data Centers",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVW42aDM5by03V2hFMjlObDctOXA2TDM5UHJVSXZjRVpEczhZaXhpdjVDYnZjbzd5clQwcEhvRTRvMFNacUpvM09veHNWNnJHcW9oVU5YZG5CTmZObExhWS1mbk9qRmgtdmxFdlo3THF6VHhSMFVHdkVsdGtlWkdtREpiRDJkLWgzNzBBWTI4cjVxdlkzMktEMERuQ2lSY2tCcVdwZVVJd192Wlh0RktKMA?oc=5"
+   }
+  ]
+ },
+ {
   "id": "kharesiyabrands|undisclosed|2026-12-21",
   "date": "2026-12-21T11:41:32+05:30",
   "company": "Kharesiya Brands",
@@ -162,6 +182,11 @@
     "source": "BW Disrupt",
     "title": "Kharesiya Brands Secures Rs 20 Cr Funding, Targets IPO By 2030-31",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLU5qWVdRNkYwSXVsbkN2Yjh0X0MzQm9zQTJvWS1zV19zUHoyV2xibXh2a3p4clhPb0dtajZBMWwtV2ZjalpWOFlwR1BaVlhwUmQ2S1I1OHNvdFB1Q0dldEF5dkREUkl2TjkwTGs4bm5GVF9XYThNN2JpbUpfcTN1dGtyb2kxOXRtM25RUWFpaDQwcHJKbnY3WHEzdzZ3YUNpX01TaUlhUjg?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Kharesiya Brands Raises Rs 20 Crore In First Funding Round",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnBKRWdtWldLWEV1WTgxQU1aeUJXdUNRNmFVTW1oS1ZxM3hYd1h4dEpQcGdDaVp3NVRySW0ya1lzOHNDTHE2V0czWmJmRHZmLVdUN2pMMHF4SFNnc0Q5cTdfaXpGSmpBX3VoWU83enJWMTJMclJnS0xtcTJLUjlRS1dPLVVFNWVrRElVMTBjZjRzMUdhSWlraElWRQ?oc=5"
    }
   ]
  },
@@ -923,6 +948,21 @@
     "source": "News Mobile",
     "title": "Sugar.fit Raises $17 Million In Series B Funding To Expand Operations",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZHdoZElSX2EwdW9McVQzQWMyd2VydHhEam5MeGtwVWtCNjMzMkx1VktCVFZJclFFc2phUnh2eXppY2k1RktLeWdBTWVybW9pVDhfVW5GY1J1SVVCVDJ1ZnV2MkZCTFFKRGNYdFNJR29nMVYwUlU2NnVFb05NUmZ6cDMwQ1B0dXY4RXFBZmtzMnh3R2FTMjdWTjJsdjVEQ040T2VoZQ?oc=5"
+   },
+   {
+    "source": "CNBC TV18",
+    "title": "Sugar.Fit raises $16 million from Bertelsmann, eyes nationwide expansion",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQ3ZaazBmN2tEV09EdGd3dWxqOFJvQ0Q4OHItNlVkU3RxVTNnaThqX1dnQS1PZTlvVnk0NHo3TVVKN2p0X0t1dEptSzJiM3FiQ3c5d3lHODJ6Rnc5NmRGTmJ3bHpYZjZMM1dFalBrVFlZV0hxLVJiM1NNRG84alJtZlIxTXJfRjU2QjdqajFSbWJQamdvVEdaQWVHUFNhbGNHRjhmZWllRC1jQW1JM1dMcjlHODNtcXVUVXZ5NE9jV3p5c0p6dTBpUmdiSGw1WksyeXfSAdcBQVVfeXFMTTh0RFF6MXU4cTl3ZU1XMmRBX3FjUjA2SllyckltNUZZZzdpbU5oRVFtY3JoR3FkLUV2WGEwTWs5cF9GNzVHcDA5QkVQLVRDS2dZTm1adVFmWEdhMVVsYWNLUEItRVZ5YkUzRUNCQzRYRlJoSXBtMjdOTmV6Y0pkbmtndktXZDdaY3QwMXlveER0Yjh1d2laWG94c2FGMmNlYTBtaHotaGg1UUwydFNIQmx1bGR3ekZWN1NyVHBaQjg1ZDZMY1Q2OUo0Q2ZKa3lORG5kZ20wTVU?oc=5"
+   },
+   {
+    "source": "TNGlobal",
+    "title": "India's Sugar.fit raises $17 million Series B",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc2xiSG0zRnJ3dk8zbkFMcGtwQ3M3WkxKZGNEVGt1T244OHNSNGZGWFdIZlRDWWpXQWhRQzVKUUtqZ0pmTEJiWk5pTll1MG83empmVnotQTMxbGx3RnByWno1THdqeTF5dEU2Mnc5ZUV0SGEzay1mYXZLdzAxcEVsUEhVaw?oc=5"
+   },
+   {
+    "source": "NewsAffinity",
+    "title": "Sugar.fit Raises $17 Million Series B to Expand AI-Enabled Diabetes and Obesity Care in India",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ2ZBeEtLWEtIQXN2ajIyRmpXQ3BrNWxkN3VVT3ZRSmlvWGlJN3hvcDF1aFp5ZTREMlZValFnRC0zVl9WSlY2eXBlY1VyMG5CaTZyZzc1alluYnRxbEs0dUM4Nm4yUkpHQ2Q3MEctMVhZMzZpUER2Zlh6bUJWa0N0czlSUTRRUW5yZ2VjYXBlOHdHY2xJRVZxTTlQSHFONDRJNHZzclAtdFMxSEYtZ2dwcUR3dnJ3Qmc3YWc?oc=5"
    }
   ]
  },
@@ -1663,6 +1703,11 @@
     "source": "Electronics For You BUSINESS",
     "title": "Motherson Acquires Phillipine Electronics Maker IMI",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNi1MOXVtM2VOanNzbDBXUHJnWGdWQzRBRnlnYU82YklkdVRuVXNZVzg1aDM0RDBsLXMxeDNYakh0LTZqeGd1X1R4Uk9QelJPd3kxci1fVVVMcGlya1JRa1ViZmNWRER2TG1wdGkzZlRyUTRnWEF2VVNaWUstRTcxMkdSN2k2b2EyeFZFcEFhMHppR0s4bmRGeFVKX3lQcDdMc1E?oc=5"
+   },
+   {
+    "source": "TNGlobal",
+    "title": "Motherson to acquire Philippine electronics maker IMI",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44Z1ZZVnc5MEdOYVNhMUZQQmpncWVabGpfSElmN0xuMzRDcjgtNkF0MmtERWR5dUgweFl4Wm1zX3ptUE5UUkJmc0cybzg3bjB1bVVvbkhDTzdmU0hWbWx0YV9RSnhrUkk2VGZmdXNR?oc=5"
    }
   ]
  },
