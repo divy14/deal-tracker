@@ -1,5 +1,45 @@
 [
  {
+  "id": "nootie|undisclosed|2026-12-21",
+  "date": "2026-12-21T09:16:35+05:30",
+  "company": "Nootie",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 1.28,
+  "amount_text": "Rs 11.3 Cr",
+  "lead": "Kairon Capital",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Pet care brand Nootie raises Rs 11.3 Cr led by Kairon Capital",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Pet care brand Nootie raises Rs 11.3 Cr led by Kairon Capital",
+    "link": "https://entrackr.com/snippets/pet-care-brand-nootie-raises-rs-113-cr-led-by-kairon-capital-12931691"
+   }
+  ]
+ },
+ {
+  "id": "aistartups|undisclosed|2026-12-21",
+  "date": "2026-12-21T08:00:57+05:30",
+  "company": "AI Startups",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 1600.0,
+  "amount_text": "$1.6 Billion",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "India's AI Startups Raised $1.6 Billion In 2026. Here's What 2027 May Bring",
+  "coverage": [
+   {
+    "source": "NDTV",
+    "title": "India's AI Startups Raised $1.6 Billion In 2026. Here's What 2027 May Bring",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNekRYbElLZnhwNEdjRFJjeFY3ZWlUOWpDcEl4ZXRyVzY0WmRqX0FQS3paNjd3ZkpmSmd0YnhNV2Y2MTBpUmpjMlpyVkVBZGwxVGl6aXdXSktvYlpwYjNZaTR1TUtoNVp5bm9fT0lxcVdNaDZTYVl6Nmx1R1VMWGpIdEw4R1UwWTlWa05hLTllaGx0Zk9ZLTRZTmloYzljSTV0dVA4aTc5dGVfYzlJbzI4dHJ3MFpkdDVfWGs2a3pIa1hmOTJxYTJ3b9IB0AFBVV95cUxNdER4blZXMGx0c0E1dXJYc1JQZGV2ZDNxbTIyWG5TUWtPUVZna3FQQXRzWk8yVmFGRmx2bW1tNGZnYkJ4aG50V2lHWmZ5aE9LVUVKOHE0aE44bFRnOVZVb09XU3F2S2JDQnlheTRCNHNfU1oyNmZVdUVIV3dtMUJGRGxJNW5Ua1dpTHFhOThpeXFLNkZVZUk1RjBhRXhEUUtPNENBYnQxb1ZhV3hRcDBhbkhYaGV3QjNQTFVPMUt5YWFPSERTSkFQZHRyeEVmSEdP?oc=5"
+   }
+  ]
+ },
+ {
   "id": "physicswallah|undisclosed|2026-12-20",
   "date": "2026-12-20T05:01:07+05:30",
   "company": "PhysicsWallah",
@@ -541,6 +581,11 @@
     "source": "BW Disrupt",
     "title": "Sugar.fit Raises $17 Mn In Series B Led By BII",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXMwU0o0Qlg0cnlETXVkUDN1V0stZzR4UW5oZjI1UU9NRllxVlZsNDlzb1BBVUpvR0psa1dKazM4M0xDd0s1bG5rQVpJelRGWGdGd1p0d2tWVXJqRXRtNHh4QXk2d2hUZzQzc0dzbkgzSHRJeThMUE4ydmJ3aG8xU1JGVk12SExrc2w0OVE3dEVmLVN6WEdhMnhB?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaUQ4YXNVYWFHTVU5RUlBN0xMUnFneGVVaXVUdnNreWVnSnZ1TmJkYTRXeHVON3ZIOHR0OVhjVHR6ekxza3NQb0tjMmRFR0tJVk53c0V3TUVqRzJvZTYwOWZ5VVdWSGJTdFg4YWFROTZyeWFRUFUxcEtGY0dfaDJvb0Q1ek9IUWlMT3VLUWNoXy1Vb0N5Z05WRkFRTUVzLXhmQlJuMjBPSE16WlJfQmk5eXpyRW5jSmY2cXRWRkE4RngyXzgxcjB6ZzVvdmVYYkZGb3EweDk4d3lpS2N1eEZoWm9iTTFsUVl0RGR3ZEtn?oc=5"
    }
   ]
  },
@@ -6173,6 +6218,11 @@
     "source": "YourStory",
     "title": "Physicswallah acquires 30% stake in College Vidya",
     "link": "https://yourstory.com/2026/12/physicswallah-acquires-30-stake-in-college-vidya"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "Physicswallah acquires 30% stake in College Vidya",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNDF2NVNWa2dmX3JvTWdQMDZHNGp0QlhMTElsVE5YaXprQ0xpdW9mc2RPU2o1akRFU2I0V25yajBNMThWb3h3YWxTd2gyNkJ0WEhrc2NETFpIV0RiSWhYTDFmUUZqM0JPNFZQb3Q1Z1J6N0YwRDhwSUhpZzBNRE5vNzlyaG8?oc=5"
    }
   ]
  },
