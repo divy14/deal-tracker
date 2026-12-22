@@ -1,7 +1,7 @@
 {
  "parser_version": 2,
- "last_sync": "2026-12-22T12:16:16.599699+05:30",
- "new_deals": 3,
+ "last_sync": "2026-12-22T21:24:09.449594+05:30",
+ "new_deals": 5,
  "week": {
   "deals": 28,
   "raised_usd_m": 340.0,
@@ -38,7 +38,7 @@
    "name": "Google News · raises",
    "kind": "news",
    "ok": true,
-   "items": 58,
+   "items": 51,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
    "name": "Google News · M&A",
    "kind": "news",
    "ok": true,
-   "items": 25,
+   "items": 22,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "name": "SEBI draft offer documents",
    "kind": "filing",
    "ok": true,
-   "items": 11,
+   "items": 10,
    "error": null
   }
  ],
