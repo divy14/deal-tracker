@@ -1,5 +1,85 @@
 [
  {
+  "id": "acko|undisclosed|2026-12-22",
+  "date": "2026-12-22T12:00:51+05:30",
+  "company": "Acko",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 62.5,
+  "amount_text": "₹550 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRUd5ajZqT2g4MjFMVVZvcmF5dVZIMENWejdSLWpWWUs1akc5c0RLX0kzbklyaVllTF85eHNVRzVMYzluTGF1Q1BLVGZ2MVZRVk1TTEdsdHJmdFVyYmhSUEhxMWszX0FIT3c1aTlRcUd2dmpNeXhEal9Bekg2T3hMOGN6YUprVkNCY2d2RThUaVhFa1FUSkotbmxjTlFDbWtaY2ZpYy1ickZYOEc3ZXVSSEg2MXo?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "traya|seriesc|2026-12-22",
+  "date": "2026-12-22T11:39:27+05:30",
+  "company": "Traya",
+  "type": "Funding",
+  "round": "Series C",
+  "amount_usd_m": 56.82,
+  "amount_text": "₹500 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Traya raises ₹500 Cr series C funding from Verlinvest",
+  "coverage": [
+   {
+    "source": "ET Entrepreneur",
+    "title": "Traya raises ₹500 Cr series C funding from Verlinvest",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUV9FMnJjNExacDVNbVhmeDZaeHpHY3hlSFR6S3ctWXpBbl9rZklIQWFtMEdBVEM2U0tWdnpaLUJ2YzRxeG5pQ053RTQ4ZzJCOEdrclBjOWp0UUFtdjROSk9NbFlQYzdyNkE4cEJjeUF2SHBNVTI0a090YTRUSXlmdUpONXRUa1I0X1RYV2RFWHdyYy04NnhpbWFWYXZ3YmVSU3NLaVBRQzlqUGtLMVUtd3VmN3ZjangtZE1wUzJDOHpQalJtNW9lYjV5dk4yUTljMFp4OHNYakRSb1ZnM0ZhLTRjRUdmS25NZnV4eDJSazVTTjJaQkF0bGFlQUdrdTTSAcgBQVVfeXFMT25CX2V1bmMxMTVPemFJeXVOZDVibExiN3hIb1B2Q180Wm42a01CUmpiTnNUYnYzWklNLUhnNnAtbHZ4LTFkc2Q2bzl6YTlKUVc0RWRnOV8yNDc1OG9BTEdhQ29ETnltRVV6aTZtbUZHZFFtQkVuYnBYOVE4dXV6TG5PUmlKUkxPZGEzbFhmcFZTNS1TdFozTkY4Y2RqZHhrcUo1QXdnb21kQXEtZlM0UUdQaVpKYllkQmxoVk94bktCdEJiTEhtUko?oc=5"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Hair Health Startup Traya Raises Rs 500 Cr, Reports Rs 585 Cr Revenue",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGt4VHd2dDlQYVlRX3ZtdzgxWG1sVTZkNE5sa25neXgyQ2RGTjNZaTBqcVJkazl4TG1iSmtrZ29RSDVJVEtaaDFEaEloa3NUU2taOGd2bURid0lNX2VLd1NsOHNWSnpUQXBfT0tpZnBfUEpueGpaaU5LNDNkdXRhZ01nejh1Q19zNkVNMmtUSHBLMzZxaXBfWVdmR2sxNi1KVHdZMUpsTGFpZnZKZWZkTExKM0l0Ti1WVHc?oc=5"
+   },
+   {
+    "source": "Livemint",
+    "title": "Traya raises ₹500 crore from Verlinvest at ₹3,200 crore valuation",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQXYycVRMS2lQNDBpSjI4RHItS2d2TUVSdXFydU0xTWtYbXRJWDZLUEdEdzdxRmUwOW13cWxjMkExR1R6ZnJTcHdHX1NwSmp3LThXcVpxNWVTOGgwWWtyemhGclhtOUVReEloQzlRelZJUlZuRVFTOWtQRTFYWF92ODh0WDNzQmtKMndpSzRRQTQ5aFZ0VjlzOVlvQ2JhYmVUYjMySFZLN01rQ3B5aEhkZDZUMFlZTzNOdHVpenlxZFHSAcYBQVVfeXFMT2dnRXludHBrd3hQM192bVhkVHp4bTB1alJrSk9sMmFmYTBqenlPb1JONjFCNzMzcWVQaThEN3NGa0R1WEVya0llQklkb183RzVwalVMYTBnOF9ZWTRhRG1ic25iaS10b1M2UWN3SVE0YTlIMEV1Tklac1R6Q1hzUFNzd3pYZXBpcXkwVEdUUDZySjYtOGNjdnZmMXNCUVBrcTZUQzFmeE91dUFXOXFkamVzd3JuUkJYWWxtek1WbFdFTVJSTUln?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "zoomedo|preseed|2026-12-22",
+  "date": "2026-12-22T06:00:37+05:30",
+  "company": "Zoomedo",
+  "type": "Funding",
+  "round": "Pre Seed",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Utkarsh Classes founders",
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Healthcare startup Zoomedo raises pre-seed round led by Utkarsh Classes founders",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Healthcare startup Zoomedo raises pre-seed round led by Utkarsh Classes founders",
+    "link": "https://entrackr.com/snippets/healthcare-startup-zoomedo-raises-pre-seed-round-led-by-utkarsh-classes-founders-12934429"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Healthcare startup Zoomedo raises pre-seed round led by Utkarsh Classes founders",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmJ1aG1VVnZtSkZpUXRCb25FdGpJX0RwVVFMT1Bmc3A2UDdHWWpCbTktdG9oQUVCcDVyRVNJejQtbDBua29EYnZNT1JsYTNmcy1GVVVhdTlMYW9ON1VJeElIdFFBUUp3V1BRSi1aVlhIa2VGeEV2T3hKS2VYYms0andqU2hQVXZWTG9XR0FLMGU3N2pTSkljU3Q3ZjBTLUhHOTZNSFRxM1FuSVhEdXZIX0pPMzZwMk5KSzY00gG7AUFVX3lxTFBGYnVobVVWdm1KRmlRdEJvbkV0aklfRHBVUUxPUGZzcDZQN0dZakJtOS10b2hBRUJwNXJFU0l6NC1sMG5rb0Ridk1PUmxhM2ZzLUZVVWF1OUxhb043VUl4SUh0UUFRSndXUFFKLVpWWEhrZUZ4RXZPeEpLZVhiazRqd2pTaFBVdlZMb1dHQUswZTc3alNKSWNTdDdmMFMtSEc5Nk1IVHEzUW5JWER1dkhfSk8zNnAyTkpLNjQ?oc=5"
+   },
+   {
+    "source": "Dealroom",
+    "title": "Zoomedo raises $350K pre-seed to simplify elective surgery in Jaipur",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTU9yQ0lteXJacTdzNmNBMDZ4bnRIbFV5UTFKaFZ3Tk96bm9WUXNBcy02OHZzZGdPZ2xYZ3oyN3JZSnpPbjZKUndfV1hUcFo4R282Nkt0aVlLQWpBNWp2blVvM2d0T2p5WjRxSUdudmNwZWZFSWJyekdsMDN6ZEZXX29waHRjTVRpNTlVMGNEdm45MjdrN0R0dTJDUWtJUVJNaHFZ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "motai|seed|2026-12-21",
   "date": "2026-12-21T19:55:47+05:30",
   "company": "Motai",
@@ -6161,6 +6241,11 @@
     "source": "Dealroom",
     "title": "FarMart raises $35M Series C to build out AI, farmer network",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNamc3SzdQTHVnRi1FalJPY3RGcXcySGFQV3ptaFU2bXRzbjV4Z2hNa0ZiT2d1WkVHOW9aM1AyRnJmUXV0LXpoYk1JTGF3cmNrZkp6bFYwVHl3djBpVGMyaEFlUUpwRTRQMnVXdzNXR191VUsyY193VU5HdGc1RVBpV0tVdzl4X0RwbEhiZ1NOWEJLRXhZUEVJ?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "FarMart Raises $35 Mn In Series C Round Co-Led By Orios",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWlmLV9BMk1NQ1lkMGJIdXNpNnNGWVNzYzVXRVlfNWNkaGdhWWFoamw5OFZ4UVdWRm4xZFMwQUFLb2h3bnQ4NUptX0VBUm90Und5a00wYVBTcmw0N0Q0Q2tmZ2xDR1Awc3MzRDQ0bk9SMWNPRGRDc292Mk9iV2x3MTNpSlRub2F2TzJOQ3FERlhZNmpZQ0twNmJkcw?oc=5"
    }
   ]
  },
