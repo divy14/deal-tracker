@@ -1,5 +1,47 @@
 [
  {
+  "id": "ankurahospitals|acquisition|2026-12-22",
+  "date": "2026-12-22T21:55:17+05:30",
+  "company": "Ankura Hospitals",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Goldman Sachs emerges as front-runner",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Goldman Sachs emerges as front-runner",
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Goldman Sachs emerges as front-runner to acquire significant minority stake in Ankura Hospitals",
+  "coverage": [
+   {
+    "source": "Moneycontrol.com",
+    "title": "Goldman Sachs emerges as front-runner to acquire significant minority stake in Ankura Hospitals",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcGd5b2RPSl9URUdGMTNpU0hGR3c5WkVOYjh0MWhhd0lqM0NQb04wLTBSVlhqaVNJTGJwaWxnTmxRTFZxaWMzcVZrT1BlVmpfS1EwVGY3emlyempDUmZTZ3pLaVpyTXBrVWF6OTVFVmVZUGtjZnJKT0NOZllQc3VfYW55cVdiZUFUNERDUzRrSW0zbWxfYzlqM1JabFNnallkSFk5OE9wNmpZWnBkRlFnbGlTazBwQzZIeEV2aDdZdHd6MWtzMExtcEo5Q3dhLWVIRW9sT1pSZlpySF95bkdmOTNrVWJVRDNsS1pFWDRBdTFYV1JT0gH6AUFVX3lxTE5Hdl9BZXk2MnNMSnFFclpYb3pCdTNUN2UxTVVlRDVmYXBmS2JCN3pqajdEWGs3YldaaWpCbERlTi1LR2ppZXBCTnRrNjRtNktJYXBRbWJrS0xpV2Zmd3dkLXlsbHgySkhVZzhlUkg1WkhzcjQzUE0yY1AzbE56OTJiNGdYdTBBSkg3ZVR4cXkySXFFT2h5MktUX2tHUU9CMnl0YTEtZURzVzRmWmwzZ2pDdXhGcEZETTVYTnVtWi1tcldUN3U0SGw4TVpQVXhZTlZJbFRDU0JwRHZfQWJudnVobWxpalFNcUZoZjNicFNCcE1IYlBDczN0Umc?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "pigment|acquisition|2026-12-22",
+  "date": "2026-12-22T20:09:00+05:30",
+  "company": "Pigment",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "SAP in talks",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "SAP in talks",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "SAP in talks to acquire AI planning startup Pigment",
+  "coverage": [
+   {
+    "source": "The Economic Times",
+    "title": "SAP in talks to acquire AI planning startup Pigment",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb0QyWTJNdjJuSVQzUTFDWEh2cVJYOGtHOWdsNUNzSHJfSWVZVk43VlE0dzctNEI1M2h3Vk0tbWgwMTJWb1F1Z0tDdFZXM2lyUHE5Z0h1Rm4tU2NZSnBqNG5zc0tMaXZ0aWw5VWwzNUpzRFVfdUFQV1FVMnhyS3lBb1duZHpHM2JuS1dMQ3BsWVJ4ZnpyUGRnbFF4OEZ6MEg0Wm1fLTZIMHc4SUFsNHhXay0yN3VwcmYwNUZ5VkoxYlrSAcABQVVfeXFMTm9EMlkyTXYybklUM1ExQ1hIdnFSWDhrRzlnbDVDc0hyX0llWVZON1ZRNHc3LTRCNTNod1ZNLW1oMDEyVm9RdWdLQ3RWVzNpclBxOWdIdUZuLVNjWUpwajRuc3NLTGl2dGlsOVVsMzVKc0RVX3VBUFdRVTJ4ckt5QW9XbmR6RzNibktXTENwbFlSeGZ6clBkZ2xReDhGejBINFptXy02SDB3OElBbDR4V2stMjd1cHJmMDVGeVZKMWJa?oc=5"
+   }
+  ]
+ },
+ {
   "id": "mainrose|seed|2026-12-22",
   "date": "2026-12-22T19:50:07+05:30",
   "company": "Mainrose",
@@ -81,6 +123,21 @@
     "source": "Bharat Fast",
     "title": "Solar Finance Startup Metafin Raises Rs 150 Crore From Lightrock",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOWp4UmtMMkM4NnVrV3g2dXJITGYxbVcxU2dMSEVoMklWZ2Z0c1VCbEE3MXd1RXJfWXlILUR1c2otNl9Yb3owSzNSZnV2bENBQW1YbXlWZDZ5Qi1vb3JmVjNySDJaOHV5N0xWcXVuWkhDZlRpN3IzX2pobWJzMHRST1ZHbUE0SzJ1YTJiVzF2WlFoUzQ?oc=5"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Metafin Raises Rs 150 Crore in Series B Funding Led by Lightrock",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNWM0QnVqbHpLQ1ZxMmd6dTM1b1BHeGZqeUptMEd1WFRsN200TFZDQV9kUFlnQl84QW9HQ1FKdWk5SThvazAzbTY4ZWZDMDJBU2U4bjctRVVNd2I1SGFwdGw1UDBRWmlIVjJhcTBraVdLQmtUQlA2bHFBWEcxYkdnLXlkTjBQQTJYcnNWYTNsVmFMRTRM?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Metafin Raises Rs 150 Crore in Series B Round Led by Lightrock",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNjk2UldycVZiVDk3ODByVnlKY1lZVEZpRHMtU21sUFFmWjJmemRzZVZzYW5CcGQ2S1B0NWZzcjlYR3ZIa3F1dzlEMmg5VTFEd0laRUhNd0tkdWpmX3QxMWR4ZVhhTkRnbmtaOXZ1eE5seUJfZFN5SG85aTZDWFQtWnFpbF9sT2gzWnU2cnFKbVFrRkIzcWFQeU1GVEt6czZiV3pQXzY2ZTVMRDl1YTNwelVQeFM4TUJ4R19zTEdZZW5GczRxQW1PYThTNA?oc=5"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "Solar financing platform Metafin raises Rs 150 Cr in funding round led by Lightrock",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWV9UMmc0Yk9hVUZWUnp4bmZQMWc3ZmVzNTZMOEJnbGZQMEFhYk1xMkJ6WUoyYnA2RDV2ZjAwT3ZLMU41UXV2VFFpZmtJVTRXajllUndTcDlCTFpaLU4weTc5SFFUNjZxSHlOTl9YSk9yWWZDZkZtek1MY2dnODVZekxQNGl3VDZ3bGV0b3BEUS1PN0JYVGhoX1JZSWw1Y1I4S1lDUWJfR2E0UkE?oc=5"
    }
   ]
  },
@@ -166,6 +223,11 @@
     "source": "BW Disrupt",
     "title": "Acko Raises Rs 550 Cr Through Rights Issue Ahead Of Proposed IPO",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMGJsTlcwdzVIbVJrVTBOWjVGRWRaM0JnOWljZFVzQ3IwSUl6NkdYR1JuMFRMM1pzUGRmejhheVhjVTZfQWMycHprUGlxOHhrUXhGOE5OMGpPakItalhGLTZuMmNQSmZTNUlRdDMwZ2NLcFctOTFVU1duUXZDSGlDLUVpMTM0TFh5b2dXU1RFRVBBbjh4cHdkUlJzUjJCX3BnTXRvUGJsUFo?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa0p3cjhnSE1xMjV6Rzg4R2E0VWhhMEFvSkFqQnlZa3ljQnZ1cEozak82TWhZdmFwd3VJUjBSSl8xbUx0RG1vbkIyTFg4N09SSVFNeTVVUHdaRnh0bEtfcnJvaG5VYVFJOE1IWGZWMHFWNjktNllhMUFpYjljdmdIQU9FVTVqUVNMY2s2M2lUNmZBRWV0WGNkNlpaRUZxemo2ZndfajFmbl9BaEllN0ZOVUJhVWpnTWhlNVNHNTZkM2NBTkNFMXBEYU0wdVk3SXhhdzlPeUc5Ry0tQUNUY1BKdEljRGQ?oc=5"
    }
   ]
  },
@@ -261,6 +323,11 @@
     "source": "Dailyhunt",
     "title": "Hair health startup Traya raises Rs 500 Cr from Verlinvest",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMTVXU00zMXZ4Qk1qY2VLV0xzdmdiMmhwRmNNWWpvcERpVjl5REtQTkV6NXpKZlRIdE1iNzlGZkpRbVVqNTVpRDRMV2plX3RWY1hsamw4MTZWZWE4akp6VnFMN2xJamhQTFREU0FrcVdBUWhoN1pLYzhObmQ0bmNoaG9Na3l6ZFp0bGtsWU1EMjBIRm85S2NtMXJybHpKUWRKemd5LWJQcXpyTzljLWJaRk1hSnJma3FhRW0wVXpZMmJLMG9sTl91NlF3TGZ6THdPWmRzM0NYRzdwaXlBYlFB?oc=5"
+   },
+   {
+    "source": "The Times of India",
+    "title": "Haircare startup Traya raises Rs 500 cr at Rs 3,200 cr valuation",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUDNEU3ROWm15NHdSb0stZnhhNnRhZVZPVkJQUmk2dWxPTzcyVHU0WEZzNXlMSzhHZjIxQ0M4aXpLRGVhQ25XaDI3azNxRHE4SG43VXhxUUduNTlmZFVyaHV5eGZYM1dIODRsU2ZEd2lkSTU5RjBUelhEZU9uM3l4Q0JWb1RIN0hmNmltdkkyYm1mRmEzN1lCck9mcEVod2ZnMHppRjFqWjE5d09ycDNZVGd4Tm01WmVnTy1yV0dCUmVjdDJjMWRyWGo1RGh1QVRUT1F2ZzlLSGtJNXBjcDJTYUh3NNIB6AFBVV95cUxNTU00d01HRTNjRUo0OGNmbG9GZmZCRUVDQU90X0YtVHgwRm04QXg4WHhkSjZhWFRPckJVcmwzLWdacXJlV3dudTJQamNQOUVZSlpwYVJjYzB3Y3BWUWh2cEZON1RLMVAwb3Y5Q1VJUjJYcG1aM0ZnWnZRbG5mTTh0MUJnNHJ5QnJnaEJ3SGdJd1FYeEdneHdwMVNNRFF3MDlPejJBV1dfQ2R2UnJHMEkzMDBidktYcGJfR1h0b0JKcjltZ0lhOURtZG96ZlhRQ2NJNGQtWWRDM2Z5cW9nYzJER3JYZXRzd1BV?oc=5"
    }
   ]
  },
@@ -306,6 +373,11 @@
     "source": "Indian Startup Times",
     "title": "Healthcare Startup Zoomedo Raises $350,000 in Pre-Seed Funding Led by Utkarsh Classes Founders",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLWxvM1RBVDRITUl6cXhJa2dBcmZyLXh2M2RuN1RMOWFmamhPbWtGeDduaTlhREprV3dXV3Q1SndNTFlRZnRmQ0dWVGJFRmlRekFKTmM5Z2hqQk8xaUpJdU45dXZtUzJJb09EcE5tSUtfTXF3UjlGdmQ1dmp1VTRmSkt0Uno5RDFuSGZkc2V2eDIzX3NSSW9SVFRxNUl5cTV4TnZHLUVQdTllUFY2ZlY4MGI0ekRPTFdHZGxZMnJ3OU5acnNrWnZQQmVvRndFVnFodU1OVDJR?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Zoomedo raises $350,000 pre-seed funding led by Utkarsh Classes founders",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOGZIblVUOTMxVEhZY25sWVdERW56OU1tZVQ4ZXZBb0d4UVlrMXRyWTNXNXdVaWF3aHRpbzNsSHEyaXRMUU43bjhxX1ExTXpWYVlIQU81QXRMR0lfU1lfeDQzOG9MRGE4bF83SFJ0SVFoVC1sZmw2THB1VXBhMWNBa0dyVVRUc3paZld2WDllUGR6WEhtOVpsQlFiSHI1dVU5ZVFDVjJNbkpJejg2WGJmYVJHQ0ZacEVXa3VuamdGYjJZU0JjY2o1WWxfRU9xemd5cUNjMEs3R3hEa2ZNaWZPMNIB4AFBVV95cUxOOGZIblVUOTMxVEhZY25sWVdERW56OU1tZVQ4ZXZBb0d4UVlrMXRyWTNXNXdVaWF3aHRpbzNsSHEyaXRMUU43bjhxX1ExTXpWYVlIQU81QXRMR0lfU1lfeDQzOG9MRGE4bF83SFJ0SVFoVC1sZmw2THB1VXBhMWNBa0dyVVRUc3paZld2WDllUGR6WEhtOVpsQlFiSHI1dVU5ZVFDVjJNbkpJejg2WGJmYVJHQ0ZacEVXa3VuamdGYjJZU0JjY2o1WWxfRU9xemd5cUNjMEs3R3hEa2ZNaWZPMA?oc=5"
    }
   ]
  },
@@ -428,7 +500,7 @@
   "round": "Undisclosed",
   "amount_usd_m": 7.0,
   "amount_text": "$7 Mn",
-  "lead": null,
+  "lead": "Capitar Ventures",
   "advisor": null,
   "sector": "Consumer",
   "headline": "Yu Foods Raises $7 Mn From Capitar Ventures",
@@ -437,6 +509,11 @@
     "source": "Inc42",
     "title": "Yu Foods Raises $7 Mn From Capitar Ventures",
     "link": "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Yu Foods Raises Nearly $7 Mn In Funding Round Led By Capitar Ventures",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcjN3WVNscUlXNGNGQXlyWGJ5d2lqQ01DaFJUZFZwMTRsYjR0UTF1V0Q4cVp6N1B1N25EbU9pemZsdVkxT3N4ZWtWcmozN21nSUxJcEVzVVRxal8zR1l3QVdxZTFwVnNXQloyNlBhbVlRN1pSWldjWmNTQlYzNmotZXdFVms1djJaVWV5cXVlenJvMGhkSWFxVkdzMjJ2RmwzRlQ5cUVwa0NjemZ2clE?oc=5"
    }
   ]
  },
@@ -608,6 +685,11 @@
     "source": "Indian Startup News",
     "title": "Shark Tank-featured pet care brand Nootie raises Rs 11.3 crore led by Kairon Capital",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPa20wLWc5dGhMRU41X1hvSUhfbWNZNDN1REdYeDNlLUhqejJxOXNHS3JYWTY5LXZiVVV2VkZlVkpsa1JyZGxBVEotbndDN01OSkphSmxYRDh2aEZ6cEtmYzA5cEl3T0xCOVNHaVVUeDUyeDVVQlp1bW1wRjM5WTlTZDZxODE4TE4zZjMwelowZndqSTJPT2VWUWFzUWVKRXgzM0J0TmVMbFNFMUZxV1hiYjAzZ01VVFowY3M1M0xVRDVqVmFObkNZb0xB0gHKAUFVX3lxTE9rbTAtZzl0aExFTjVfWG9JSF9tY1k0M3VER1h4M2UtSGp6MnE5c0dLclhZNjktdmJVVXZWRmVWSmxrUnJkbEFUSi1ud0M3TU5KSmFKbFhEOHZoRnpwS2ZjMDlwSXdPTEI5U0dpVVR4NTJ4NVVCWnVtbXBGMzlZOVNkNnE4MThMTjNmMzB6WjBmd2pJMk9PZVZRYXNRZUpFeDMzQnROZUxsU0UxRnFXWGJiMDNnTVVUWjBjczUzTFVENWpWYU5uQ1lvTEE?oc=5"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Nootie Raises Rs 11.3 Cr Led by Kairon Capital to Expand Pet Care Business",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeWRpaGs3eFhaNDVVc090ZWZFVlEtWWpZOC02TW02b2w5ZW5YZG9KWnlpc2lVb1NMWFRBZDNJVDJIaWg4M2tvNkpvVXh0X2tRRENGby1RRTNSN1lHTU5vM1BVNkZsQXFjb19hdjVINTdid253MVFnNlRNMEdpdjljczRESkVNVUo5d0ZwZW1EZnZCbEk0X1ZhOVE5VFo1VjdoQnFNMHFrWm9SYkwyZV9pX0UwRGhLcEpB?oc=5"
    }
   ]
  },

@@ -1,7 +1,7 @@
 {
  "parser_version": 2,
- "last_sync": "2026-12-22T21:24:09.449594+05:30",
- "new_deals": 5,
+ "last_sync": "2026-12-23T02:59:32.164585+05:30",
+ "new_deals": 2,
  "week": {
   "deals": 28,
   "raised_usd_m": 340.0,
@@ -38,23 +38,23 @@
    "name": "Google News · raises",
    "kind": "news",
    "ok": true,
-   "items": 51,
+   "items": 52,
    "error": null
   },
   {
    "id": "gn-ledby",
    "name": "Google News · led by",
    "kind": "news",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 49,
+   "error": null
   },
   {
    "id": "gn-acq",
    "name": "Google News · M&A",
    "kind": "news",
    "ok": true,
-   "items": 22,
+   "items": 20,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "name": "Google News · IPO",
    "kind": "news",
    "ok": true,
-   "items": 57,
+   "items": 59,
    "error": null
   },
   {
@@ -77,9 +77,9 @@
    "id": "tvsweekly",
    "name": "tvsweekly",
    "kind": "newsletter",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 20,
+   "error": null
   },
   {
    "id": "sebi",
