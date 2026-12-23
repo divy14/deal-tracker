@@ -1,5 +1,136 @@
 [
  {
+  "id": "hiranandani|acquisition|2026-12-23",
+  "date": "2026-12-23T19:20:26+05:30",
+  "company": "Hiranandani",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Horizon Industrial Parks",
+  "amount_usd_m": 40.11,
+  "amount_text": "₹353 Crore",
+  "lead": "Horizon Industrial Parks",
+  "advisor": null,
+  "sector": "B2B & Commerce",
+  "headline": "Horizon Industrial Parks Acquires Hiranandani's 20% Stake for ₹353 Crore",
+  "coverage": [
+   {
+    "source": "Sahi",
+    "title": "Horizon Industrial Parks Acquires Hiranandani's 20% Stake for ₹353 Crore",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTFJIM2tkRWNKdV8xLVpPc1d0Ym9TSTlnR29qaEY1ODNmYlMzNnlOb25ndHdWRzVpbjlTS2dLdnVscUIzcVVhVU1hWTBFYlFBMUFrMVNsWWMxTDFHTUtOVWhPaThmcXQyMUcxOF9mTUVPemE1aHl5NFJFa0xvN3Z2aWpGNVFyWFhudWF3RmdyZHRnVVFRX1hkbDlTcXg?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "bounce|undisclosed|2026-12-23",
+  "date": "2026-12-23T18:03:24+05:30",
+  "company": "Bounce",
+  "type": "Funding",
+  "round": "Strategic",
+  "amount_usd_m": 27.0,
+  "amount_text": "$27 Mn",
+  "lead": "Sofina",
+  "advisor": null,
+  "sector": "EV & Climate",
+  "headline": "Bounce raises $27 Mn led by Sofina, Eicher Motors joins the round",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Bounce raises $27 Mn led by Sofina, Eicher Motors joins the round",
+    "link": "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405"
+   },
+   {
+    "source": "Inc42",
+    "title": "Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor",
+    "link": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Bounce bags $27M from Sofina, Eicher Motors and others",
+    "link": "https://yourstory.com/2026/12/funding-bounce-bags-27m-from-sofina-eicher-motors-others"
+   }
+  ]
+ },
+ {
+  "id": "zouk|seriesc|2026-12-23",
+  "date": "2026-12-23T13:24:50+05:30",
+  "company": "Zouk",
+  "type": "Funding",
+  "round": "Series C",
+  "amount_usd_m": 8.52,
+  "amount_text": "Rs 75 Cr",
+  "lead": "Tata Capital",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Exclusive: Zouk raises Rs 75 Cr from Tata Capital at Rs 805 Cr valuation",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Exclusive: Zouk raises Rs 75 Cr from Tata Capital at Rs 805 Cr valuation",
+    "link": "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353"
+   }
+  ]
+ },
+ {
+  "id": "b2binvestortriton|undisclosed|2026-12-23",
+  "date": "2026-12-23T13:05:19+05:30",
+  "company": "B2B tech investor Triton",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 31.25,
+  "amount_text": "Rs 275 crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "B2B & Commerce",
+  "headline": "B2B tech investor Triton raises Rs 275 crore for Fund II, over five times the size of its first fund",
+  "coverage": [
+   {
+    "source": "Indian Startup News",
+    "title": "B2B tech investor Triton raises Rs 275 crore for Fund II, over five times the size of its first fund",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYm00TE5SdVI3ZGFvOTM1Wjd2clZtMWgxd09VRHBQVGFGQ3FZVG5rWXpLMzNzQkdLenNETi1vRHFQa3dnUnFSTVBFTWxOSHlCeW5yeGhyejQ0SXRLYnFweG1FY19lanhvQl9sQldjZmNwVERTN0Jabzc1cGRMQmFqSnpIRnZJdlNlSXVObFQxSGM3bmVTX1daeEJRTExiY2NhR0RwdlBMQ19XWTI5WWIwTkFINlBvaTlFcXJ4Q21la01kOWtlQnNCekNGM2FNYTBzYTRJM0dzMTEyYXPSAdsBQVVfeXFMT2JtNExOUnVSN2RhbzkzNVo3dnJWbTFoMXdPVURwUFRhRkNxWVRua1l6SzMzc0JHS3pzRE4tb0RxUGt3Z1JxUk1QRU1sTkh5Qnlucnhocno0NEl0S2JxcHhtRWNfZWp4b0JfbEJXY2ZjcFREUzdCWm83NXBkTEJhakp6SEZ2SXZTZUl1TmxUMUhjN25lU19XWnhCUUxMYmNjYUdEcHZQTENfV1kyOVliME5BSDZQb2k5RXFyeENtZWtNZDlrZUJzQnpDRjNhTWEwc2E0STNHczExMmFz?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "jaipurhealthtechzoomedo|preseed|2026-12-23",
+  "date": "2026-12-23T12:55:14+05:30",
+  "company": "Jaipur healthtech Zoomedo",
+  "type": "Funding",
+  "round": "Pre Seed",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": null,
+  "advisor": null,
+  "sector": "Health",
+  "headline": "Jaipur healthtech Zoomedo raises $350,000 pre-seed round, plans AI care assistant and surgery EMIs",
+  "coverage": [
+   {
+    "source": "Indian Startup News",
+    "title": "Jaipur healthtech Zoomedo raises $350,000 pre-seed round, plans AI care assistant and surgery EMIs",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWDlTT0lUcGREVXEtMmgyYkwtWThwWTFyUl9CTU9zRWJ1QjFzVExYc3FXUVd4VFVFRmhjbS1PMWh2YUV3WkZwS2NRS0VSNTA5Z3JXLUJxTmItNS1ERzJDUHplZG9OZlBPTDJzRmdFUE93aWRzZUZFNjNXek5CbmxEVEozaWl1cWduWlZfZkFZNEEweUJqU3Z3c0Y4c0FLQWZycU1TdU5HaWZ2YUZYR1pBclhna01mTHliRmt4YWtZZnVIUG1WdkRzbkhjVFFid3Jya2lOLURxTDJ2d9IB2gFBVV95cUxOWDlTT0lUcGREVXEtMmgyYkwtWThwWTFyUl9CTU9zRWJ1QjFzVExYc3FXUVd4VFVFRmhjbS1PMWh2YUV3WkZwS2NRS0VSNTA5Z3JXLUJxTmItNS1ERzJDUHplZG9OZlBPTDJzRmdFUE93aWRzZUZFNjNXek5CbmxEVEozaWl1cWduWlZfZkFZNEEweUJqU3Z3c0Y4c0FLQWZycU1TdU5HaWZ2YUZYR1pBclhna01mTHliRmt4YWtZZnVIUG1WdkRzbkhjVFFid3Jya2lOLURxTDJ2dw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "mainrse|undisclosed|2026-12-23",
+  "date": "2026-12-23T12:16:16+05:30",
+  "company": "Mainrōse",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 1.7,
+  "amount_text": "Rs 15 Crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Body Care Brand Mainrōse Raises Rs 15 Crore From Unilever Ventures",
+  "coverage": [
+   {
+    "source": "Bharat Fast",
+    "title": "Body Care Brand Mainrōse Raises Rs 15 Crore From Unilever Ventures",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbm9xZkFxM3JSSzAtYjB5WHdZc1l6cmk5TXBNdXp2Z3Mxb01BcXZXRXoxcmhFU3VTNHJKMkdnc1RXNVZBUl9fcFhmUUNwTzZzX0lBMXNTd0dXN2QzSml4eWd2RHhYUlB2OTlmd2FlVWt0R3NibTVzem5sUHAwTFRHNTNpUl9lT2lLbXBXajQteGtSc2NCNzlZSnc2RTZsQQ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "hocco|undisclosed|2026-12-23",
   "date": "2026-12-23T10:25:08+05:30",
   "company": "Hocco",
@@ -36,6 +167,26 @@
     "source": "Dailyhunt",
     "title": "Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMzMxSUtWZFk0UnY4U1NCbzVtdkxTaHFmWlg5S09sWVdMZkZWdjVVMHVRX2dqN242MVAwdng5bG16YXV1VXBNd21jWk5oVnpscGlSNVBIRk02TGhHNFpsRVVKYmtwZGlHdHN5M3paVGtQY1FDQS00aTFwallWaE9yLVdYSEV5OHJwa0JXajFkc1hUVlBMTHRoWHNfblNKLWJyVmwtcjhJRWhpR3o4Q01lXzJJR1MyR3VhT1ZpaVRaS3ctajZKYkdvS3Vn?oc=5"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Hocco Raises Rs 460 Cr From Sofina to Expand Manufacturing and Cold Chain Network",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMkZrVDZ2WTBqUWowQnI4dUtJTXF1cEFyb184b1ZkRWNvQ3ZDRjFzVlkyT21TZnpPRlFNenFPczIzX3BHYVJaczBSTXhwelppSlNqeG9TZ05Ld1Z1bS0wbmFpc1lIUXppbGJkSEFOZGpNZl96a2otT3NKd05pLXozLWVoakRCaC1oR1R4V0hXX2kxTy0zcHVpTkRvN0VtZW5KMzd5T3A4dlY?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Hocco raises Rs 460 crore from Sofina to expand manufacturing and distribution network",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFOWjlKMjYwZWd4OUFGQ3FWblhiNHgtbVd6WGRlTlN6c1FuTmdaTkJGSWRsdGo1a3FLbHVRSlg5QzJoVDJOQlZLUlJHRjJpd0NlamIyTnI2Zlp1QnJiZ2xnajFXQk9ndHROX2NHV3dIbXB4ZUM5QmFwOUhVTFg2NTZTZjMxQTg1U1FObUlaaG9ZUzVTSi1udjNZaEQyM0tpa1kyRVJRTG5zVDJGUG1vWWowV2JpaTFGSU5pa1RQTVh0Z3B6MXc?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Hocco Raises Rs 460 Crore from Belgian Investor Sofina",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObWNCLUNYOTVNbjBVRU9BdzVZaHJNVWZrOF9BQXk0M3J5UW5RSUFzWlpndHk1eXlKRWlDVHFYdFpSaDRGS3RDWWpEUnc2MXEyTVlvX1lzenFTcWRFUlBBUVBBT0lGTGZUbG42V3NiSzdVbWZ2bWV1Q3lYblZGakpsUGgyUE95UUh3Z2RUUEpTNURUUVVhS1RuVUl2Tmg3STJ2R05yRzFTdDBvNnhxWUVES1UzOFo1TTNMaGg2eEgxb3k?oc=5"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Ice Cream Brand Hocco Raises Rs 460 Cr, Targets Pan-India Expansion by 2028",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRDQ1QVctdlNJZmNqZGtKOGs5MWp0dlFjVVJuRmQyZFFvX2h1a2Jod1hXX0hmTWdNVjY4c3kzaWN6al9oUk9TOGhnRnEwQVJhMWdNS21QendBSFlTanNieFVjcUFjXzFqTWR4T25IUTc5UDhHaHktSV8tcXE1LWRBejllemJMcG1LdC1LN0pRSkdBd0lyVGZGTXpSY0tXY3JKT2pkeTJnV3Q4OU4tOXc0VHdDTlRvVVdTS01mMzhB?oc=5"
    }
   ]
  },
@@ -203,6 +354,16 @@
     "source": "YourStory.com",
     "title": "Solar financing platform Metafin raises Rs 150 Cr in funding round led by Lightrock",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWV9UMmc0Yk9hVUZWUnp4bmZQMWc3ZmVzNTZMOEJnbGZQMEFhYk1xMkJ6WUoyYnA2RDV2ZjAwT3ZLMU41UXV2VFFpZmtJVTRXajllUndTcDlCTFpaLU4weTc5SFFUNjZxSHlOTl9YSk9yWWZDZkZtek1MY2dnODVZekxQNGl3VDZ3bGV0b3BEUS1PN0JYVGhoX1JZSWw1Y1I4S1lDUWJfR2E0UkE?oc=5"
+   },
+   {
+    "source": "CIOL",
+    "title": "Metafin Raises ₹150 Crore to Bridge Rural India's Solar Financing Gap",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTnJQbXM1R21mbHNzcHdGSU1aZWp6OWpZTUwybGE0VXJXUV8yTHlPNTdkb2tzUFU0dXRjeEJqeE5KOVVGTlU1SWFxUDRHSjNCZ21vQWg5Qmw4bTBWRmtFNkhNZDRHREFRZE5aem5MRGdmZEpJc3hKWmVTQ1AwVjBVa2lwZ21ERTRwREFrMEM4NUhROEpfZDNuWUpIR3pUY2JFaFp2QWh5cmhPZ9IBqgFBVV95cUxPTnJQbXM1R21mbHNzcHdGSU1aZWp6OWpZTUwybGE0VXJXUV8yTHlPNTdkb2tzUFU0dXRjeEJqeE5KOVVGTlU1SWFxUDRHSjNCZ21vQWg5Qmw4bTBWRmtFNkhNZDRHREFRZE5aem5MRGdmZEpJc3hKWmVTQ1AwVjBVa2lwZ21ERTRwREFrMEM4NUhROEpfZDNuWUpIR3pUY2JFaFp2QWh5cmhPZw?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Metafin secures Rs 150 crore in Series B funding to expand rural solar financing",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS0ZKai1QTlJlalVIclNJT0pXMkNyaUlPdkkzOEtNYUswMnhvdVNsNURsZWFXN2FjMkhoZlVuV2ZvXzJycnpsSlVrQXpRVFRKRE5idWNRMTZnMWNRT0s4UDVNcVJYeGdVa3laYy1YdnFDNEhUODgwUFNXY3dCZkZ5eGJMYjBHVGtXSUFEcGF6Rm51NUJKYzd1NF9wTDFZQTlyWmFXSDcyOVRmQnM5c2tteExHdEJOeElFTGpNY3R3?oc=5"
    }
   ]
  },
@@ -398,6 +559,11 @@
     "source": "ET Entrepreneur",
     "title": "Traya raises ₹500 Cr series C funding from Verlinvest",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2R6N2dIRjZMYWFwQUctdl9hcHh1Q0RYUDJBbEdJTS1YX0VNb2UzWU9ZcnFDc0t1czNWTzlicVN1N3hkbUJabGJaT0JXSHg1V0tjSERSMllKTmRuVTdaOHllX0EwdmtOMGNVd3VvSl9LajB2R2Q2YzUyS1hXU3NKRWp6SVBpLUt3V29jWVNxVDgxUmRSY0YtRHFrMl82alo1eE9JeUNWcW9vckJTd1ZORk54WExzVG5NM2NydW9mRHlJWWvSAcgBQVVfeXFMT25CX2V1bmMxMTVPemFJeXVOZDVibExiN3hIb1B2Q180Wm42a01CUmpiTnNUYnYzWklNLUhnNnAtbHZ4LTFkc2Q2bzl6YTlKUVc0RWRnOV8yNDc1OG9BTEdhQ29ETnltRVV6aTZtbUZHZFFtQkVuYnBYOVE4dXV6TG5PUmlKUkxPZGEzbFhmcFZTNS1TdFozTkY4Y2RqZHhrcUo1QXdnb21kQXEtZlM0UUdQaVpKYllkQmxoVk94bktCdEJiTEhtUko?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Traya Raises Rs 500 Crore in Series C Round at Rs 3,200 Crore Valuation",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN2RaVzMyTWM4MEc2bmp1eGQwYXBvcFItMUJ1WThDdm1wYzFUbjd2dm84NlhpMkUzR2wtcmd5MVdRRnV3VWpBdmIzVnJmZl85cHI4RDh5QzVkQXdqR0s0M1NzNjBNMWxKMnV1bGlWSHJpZ2JsdG5wTW9MOTJMcUJQeDdUTEZMZXpaZlM3Yk9naWJfeFBTTEYtNmppUG5UWlVHNkRYREdmX0prVEkwaVdEYjNTNHB0N1NKaVJCSlA4VndHYVNIRGc5NlN3S09sRnAxNFJ4dUlR?oc=5"
    }
   ]
  },
@@ -453,6 +619,16 @@
     "source": "Voice of Healthcare",
     "title": "Zoomedo Raises $350,000 in Pre-Seed Healthcare Funding",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaURCQmVxNVM4SU9RQkpzZWFycHYwQk1yZzBheXZVTjExTmFEUmhHd3lhRU5wbHVyMFFFN1hPS2lmQjNORnN5ekdtOHE5QmJCc3A4U1RfWEpjeTU4SW83Wk5uM0txVDQwWFNpNi1yaWdxTnhnSFM2YUNRNmhYOUlENjBwVlFKdmlscHBBZnN1ZkdnVXpqSEs2WW13?oc=5"
+   },
+   {
+    "source": "BioSpectrum India",
+    "title": "Jaipur's healthcare startup Zoomedo raises $350,000 in Pre-Seed funding round",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ0FRejBRU2NSVGYzcHpIaktDV01zMTJqb1ZDUUMxN2RTOW9aV0FtS2RQQ0YtTldybjFvTVk3Q2xDaUFxT1RSNUN2UktEZTUzaUhEZ3FZT3EzSkhPeEw0NDQ4RHdGdnlxRm5NWi1GTVZIeW1RcEpXcHNiRnYzckM2X1hDVU1Pbk5Hc2pMSGJmZElyRk42eDRsN0Qya2FPN1RhNW5wZU5STEZDOU82QmwzT0FCMFkwMVdDUWhZNC1tdkNvQkhY?oc=5"
+   },
+   {
+    "source": "Digital Health News",
+    "title": "Zoomedo Raises $350,000 in Pre-Seed Round Led by Utkarsh Classes Founders",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS0Z5UUcyZEhuV09kQWxJOU9MNkdWaXpSalB5TTZWWVB4VFoxWXY1R2ZTeV80enFSaDV3OXdWMFVaOEZmbUQzRFptYlRnVVNPM3VQOWdPWk5MaEF0TzdZZ2ljRjFjMFNvX0RZZEFYT3hEZDNHMEtFVWtsbDZLdWp2a2lXUlhodnMzN0NqdTlya3BxN1hoNWxnQmVDQVM0eUdoeW53QzQ0SGZRQQ?oc=5"
    }
   ]
  },
@@ -503,6 +679,11 @@
     "source": "bharatfast.com",
     "title": "Epicure Robotics Raises $1M From Anicut | Bharat Fast",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnZrYTZmVXp1TXhweDBVRWNDMmtZS09kQzRrN3hCQmNNWUlFUGlCbjVFR3Q3dUdhUEdVeEQ3WjhxazNtbDNsczlIVWMzdzRmT1lDX2RGWFVfT2V2dEJTNFhVWEdlN0NYTkVKOUtTbXMxM0poWHZMWkxELUM3R2VLSUJOTHY2ZWJiRjAzTUd6QTh2TXJPT3RfdFBDZVY?oc=5"
+   },
+   {
+    "source": "varindia",
+    "title": "Epicure Robotics Raises $1 Million to Advance Made-in-India Food Robotics Platform",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdU1VT2liaks1RXdZRXJJeC1WR0lFUnhmT2dxQlBjTjFNNHVpX0I1OUR3OHBybVczbkFrVUs5OU1XaXd1Z0t3V25GUV9GT1NFYmpCbHNMSjhOcHNGaWdZR2F2S2FKeHM2X282a0VzUVExTFpLYWNCaV9hbzZZdFNQQnJtemZCa3c0cWxETXpBeWlEYXZqM05aY3l5M2RpTmttOUZjRk1aYWYtSU94T0txSA?oc=5"
    }
   ]
  },
@@ -594,6 +775,11 @@
     "source": "Indian Retailer",
     "title": "{Funding Alert} D2C Food Brand Yu Foods Raises Nearly $7 Mn in Fresh Funding",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdkxXcERnWjR3R0ZQc0hBMEY3NWNnQkdSM283NG5Sam9LQTdTbkg1Q2RJZWtVNGdkcUFVLVdnd2pqQVVpSThIRzJoM2U3anhXWEltUzhaOS1Cd091SXdScmRubkx5cUNMeVpwOF85OUhQV1lVbTc0MGZQbFNnMkptVEEyMjE2T3FqQkpnR1RtdzNQVGpMNV9TcUVLUUMybFZhN0ZNWnhiVlh1QQ?oc=5"
+   },
+   {
+    "source": "food.economictimes.indiatimes.com",
+    "title": "Yu Foods raises nearly $7 million in fresh funding led by Capitar Ventures",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLUQySWxtR2RxUUJ0Nm1mV3lzaEVoSVJENHhSMDUta2I5N1ZHOUhZb2xKejNNRDRTbWk0Q2ZhbW1hdy0xRDEtNlFLZFpRaGpqY3dsd1ZuRjhJbkVMUlhabEc3QU5rQ1JfZFYyU0UyODBNRWFjSEJIQ0p2RnBUMDc5cWFKdlkwRHdiV2h0Sy00a3I3SGNnaDh0NE41SHJHVUJnbGVuRlhZY3pueVNaYUs2QVQzODRCZmlIa1JXeVBMeDktT001MzhmSlBoQVA2RTdlU0RpY1UwYmZrdkdHRHfSAeMBQVVfeXFMT0h0YTNlMl9BNmJrS1NzbUdsRGZmZ0RUenExdFdMb0ZrMDZPT2FLRGVzUnNJSTA4Z2lzQTVjbUd6Z2Q2ODhrdE40bUxIVDNHMlp4LThUcWt5ZmFMYmRIaFZlVWpqUEtDQWx6WU5yS1hnVEtHX0pVSU5DdDZBMnFxTmxtV1pkamtzdkpuTnlURFNvZ1B6S3N2NEQyRElLOGNDS21mTnVQWDN4cjRHSXh6b092dFRhem5yR0tiOFlEdE1sWFlEZDFLT2JmZUEySVpBNlJuLTNDNDJUX2g3anVJYVN6M0k?oc=5"
    }
   ]
  },
@@ -7005,6 +7191,11 @@
     "source": "TICE News",
     "title": "Startup News: VyomIC Raises $11.5M, SpaceRelays Gets ₹8.58 Cr",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEJ6UEdBNEo2S3F6OWlrTWdZY3dOVVdDdjRNVzl5dm9IU0tHRk9JYjNHWEFmSWtuR1NNZVN1WDhiWmkxNzVLOW1kQWF6bi14ZEFDOXNUejRQUjYxWTJNSXlVX0E0N3pRc1lselE0TlFsQjVpOE5meDFULUM1WXBfM2xaWTNLN1pXZGpVNGM5NExKYnQ0dldSWVJQdDBDcy00Y0dLcnRoRG5OcG43M2lz0gGvAUFVX3lxTE9UQnpQR0E0SjZLcXo5aWtNZ1ljd05VV0N2NE1XOXl2b0hTS0dGT0liM0dYQWZJa25HU01lU3VYOGJaaTE3NUs5bWRBYXpuLXhkQUM5c1R6NFBSNjFZMk1JeVVfQTQ3elFzWWx6UTROUWxCNWk4TmZ4MVQtQzVZcF8zbFpZM0s3WldkalU0Yzk0TEpidDR2V1JZUlB0MENzLTRjR0tydGhEbk5wbjczaXM?oc=5"
+   },
+   {
+    "source": "inkl",
+    "title": "Startup Raises $60 Million: Tessera Labs secures $60 million; Forbes names founder to 2027 list",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczd3bWx0SGltZ09RbGJ3S2hHZlhjdmdfQ1NJUS1LV2kxSERlcXp3R3NZLTN1MkQ3T0d6eUJWVGg2OXNBcmpBaUZtZHdiaTRuYzhKbjVwMS1xSGx0Q2tMUnkwNHc2ODEyZjYyd3hoM1RwbFpJX21PMUVlbDdsd05LS2xKeDB2cFZZLVJRMnpUWDVVVWZJeEtmNFJ0Q2ZTY2wzQ1g3VGRfbmthWl93WDRVM3VkT1RKNjdL?oc=5"
    }
   ]
  },
