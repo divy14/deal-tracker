@@ -1,5 +1,25 @@
 [
  {
+  "id": "atomberginnovation|undisclosed|2026-12-23",
+  "date": "2026-12-23T21:15:59+05:30",
+  "company": "Atomberg Innovation",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 9.32,
+  "amount_text": "Rs 82 Crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Atomberg Innovation Raises Rs 82 Crore From Mirae Asset, Jungle Ventures",
+  "coverage": [
+   {
+    "source": "Bharat Fast",
+    "title": "Atomberg Innovation Raises Rs 82 Crore From Mirae Asset, Jungle Ventures",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR1VqRW9ZNkJubGpxcnFPLUdjRHRhUlVnRzZJejVqRVg0Y3l4MEIzTUlvbVNGMXByUWZzbUJrQ2xVOWJ0WkNRdGwyRXZRYWxnNDZyS2JsNHNId0F0dGNGTy1qSW9fUXpueDk2T1Fxa3N1V0lnZ3Npay1lb3NrRkpzQXdSYi1vUy1Ua19mNkpmTzk4dFZnMGZoTnBHc3dvTWl0aVExWHN3?oc=5"
+   }
+  ]
+ },
+ {
   "id": "hiranandani|acquisition|2026-12-23",
   "date": "2026-12-23T19:20:26+05:30",
   "company": "Hiranandani",
@@ -47,6 +67,21 @@
     "source": "YourStory",
     "title": "Bounce bags $27M from Sofina, Eicher Motors and others",
     "link": "https://yourstory.com/2026/12/funding-bounce-bags-27m-from-sofina-eicher-motors-others"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Bounce Raises $27 Mn From Sofina, Eicher Joins",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNmFYejh5eVNnLXhVc19IYVBISkl5cThpZUNIMS1MQWZ1LTJqNEJVQ3UtbWwwM3ZzVEZkSEtEOWU1MXM1SWdBdkJvSXVvQ01xRC10VWZaTVY0dlE3OFRuanJaTzRsbng0YzdydVBUak03Q2RGUVF4QXh0SUVUamhQeTJNbWlMVVBoYlRwaDZBRExoejdiSm1UdQ?oc=5"
+   },
+   {
+    "source": "Deccan Herald",
+    "title": "Bounce raises Rs 250 crore; Eicher Motors to acquire 4.8% stake",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORFZsRzhtbDd6eXRXbkpYTHdOOUhNZzdvLWZwZWdJSHk3a3N0dnFncGl2NVI0R25OaFU5TUN1ZU1sVE1oXzBsSXVaUjJ2MXlnNzNUTjdfa09QMFdyVmtMV1RHbHZKcDM4d0o3elFHaXF5MVQyRkljM1hLYk9PSExfWEVTQURvR3BSVlZtY0pWRmtMdXlvVjh5azUtRzM3bUlDWm1JTHRuQnhNcWlBM0kyb3VuaHB4UQ?oc=5"
+   },
+   {
+    "source": "TechnoSports Media Group",
+    "title": "Bounce Raises $27 Million; Eicher Motors Buys 4.8% Stake",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZWxwVXVIZ1pGcElEdXNMRGpJUThxRFE4Mjd0cVJnUUtJR24xd2VNeFpOV0tENVlxcHNObTA3bG8tUTY3T1lvYW1CcVY2R0RvWXRUa3A5eW1rRmY2eG5rVE1aRWV4eDBtYy12WWZCdmczaGtpb3pmMGVVT01WTmxjdVRSdmxoVU9tWENycEtpUV9mZw?oc=5"
    }
   ]
  },
@@ -298,6 +333,27 @@
   ]
  },
  {
+  "id": "marelli|acquisition|2026-12-22",
+  "date": "2026-12-22T15:02:32+05:30",
+  "company": "Marelli",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Talbros Automotive",
+  "amount_usd_m": 17.05,
+  "amount_text": "Rs 150 crore",
+  "lead": "Talbros Automotive",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Talbros Automotive to acquire Marelli’s 50% stake in chassis systems joint venture for Rs 150 crore",
+  "coverage": [
+   {
+    "source": "Business Upturn",
+    "title": "Talbros Automotive to acquire Marelli’s 50% stake in chassis systems joint venture for Rs 150 crore",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSE1ZZXVVc3QyMjB0cWFtMUItMFRXa0N5QzB4OWtxa2lIbjZvLXBodXJUVE1qbXE3UVVVcUV2WWVvd0lydlJQeUdWaXJoNjFLQzdmTXk3Um9TcTFrcDlrTEVmVFZGSDdnUndJNF9jcmNYeml4VnpURU45UGw2dXVublZqSjNzV2xJNm5vRGdBdlhqUVVvZjVoaU42WGVyb2RoMVZMenN5S0ptWHlTNzFPdFZIcHhONTRZclowNlFMeDh5M3Frb3Fsb2xzekVUVGxodEJkRGpHVFptNVh0VUE?oc=5"
+   }
+  ]
+ },
+ {
   "id": "metafin|seriesb|2026-12-22",
   "date": "2026-12-22T14:38:18+05:30",
   "company": "Metafin",
@@ -419,6 +475,11 @@
     "source": "YourStory",
     "title": "Bergner India raises Rs 250 Cr from A91 Partners",
     "link": "https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Bergner India Raises Rs 250 Cr from A91 Partners to Fuel Expansion",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeWJFQjF1RkliVDFQTXN4N2xRc2xCZXJyNnhsLUNkR2hnRTJqSmNXQkdQQlVzbmc2ZkNrRWcwNDQzbUhrSHdCWFAyVGVRY2JYa25BaHpsaUkzcGlqOFlNTEFyV2xQNkw0T2JhUXYyZXVmbkZNSzJJdFctcDFRVTlWZ2dGbldHSzFRcW1RNTdHaTdUdV9tUXAxZEVYRHBFSDRidjBoMDdfQlhoWXBt?oc=5"
    }
   ]
  },
@@ -564,6 +625,11 @@
     "source": "SiliconIndia",
     "title": "Traya Raises Rs 500 Crore in Series C Round at Rs 3,200 Crore Valuation",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN2RaVzMyTWM4MEc2bmp1eGQwYXBvcFItMUJ1WThDdm1wYzFUbjd2dm84NlhpMkUzR2wtcmd5MVdRRnV3VWpBdmIzVnJmZl85cHI4RDh5QzVkQXdqR0s0M1NzNjBNMWxKMnV1bGlWSHJpZ2JsdG5wTW9MOTJMcUJQeDdUTEZMZXpaZlM3Yk9naWJfeFBTTEYtNmppUG5UWlVHNkRYREdmX0prVEkwaVdEYjNTNHB0N1NKaVJCSlA4VndHYVNIRGc5NlN3S09sRnAxNFJ4dUlR?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Traya closes Rs 500 crore deal with Verlinvest at Rs 3,200 crore valuation",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeUhqa0ZDSGt2OUhERk92X0Nlb0xUdjY2Slh6d1diSVRlV0lnaklOX3F2c1YzQmFaaDJYaFp5RjBOSEtub3dQdER0RmtXVEo5ZGgwUkVJWFFZZlVLeVlMU2p5UkEweWhXUDFLVHF0TnE0cDZ0OEs3aVdPY2ljMmlLMHotVC10NkNRcEsxdUJHeExJSncwM0IteDRndThjMDY4VDh6UkZfd2VBLUhrUGpHMEFiYlJ1dTVwR1poYzR0QklVNVlqc0l4WDhkSlhkVGhpbS1RLVc1TdIB3AFBVV95cUxPU3VRYjhjU0lkTTlhYTdrVVFBNDU1OGs2M1ZIZ1d5bmx4OHU3Rm5pcW5zblpoeDM4TU1WQnQ1Ulhra3pYOXNEaUFra2JGQUd6bTdIU3RYb2I1Q05iemZCc0F0Vy1jLXktR0stby1hand6QlZjbmlwQ1pMZGktdnhLX2pXVHVFME1VOUgtekZaTFhMci1yRDZzamY3b09CdDVCbUJOYWRUZmpaLVpfdjFyQTJQVFdQMVdLOW12eGRlNGhmTHFOeHBON0tIS1BHbHZKV0gydVNsc1RiOVJs?oc=5"
    }
   ]
  },
@@ -840,6 +906,11 @@
     "source": "Bharat Fast",
     "title": "Kharesiya Brands Raises Rs 20 Crore In First Funding Round",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnBKRWdtWldLWEV1WTgxQU1aeUJXdUNRNmFVTW1oS1ZxM3hYd1h4dEpQcGdDaVp3NVRySW0ya1lzOHNDTHE2V0czWmJmRHZmLVdUN2pMMHF4SFNnc0Q5cTdfaXpGSmpBX3VoWU83enJWMTJMclJnS0xtcTJLUjlRS1dPLVVFNWVrRElVMTBjZjRzMUdhSWlraElWRQ?oc=5"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Kharesiya Brands Secures Rs 20 Cr to Expand Consumer Brand Portfolio",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZVpzcnBDU2dpZzB6V1BKbWxiWmZBZHB0N1JFRzQ4VVZqUGRRQk95WHZfT3gyOFdkbXpkdG5aZjFkbWN2SGpPQTdzWHRnOW52NUNJdUU0ZmpfSnljbnhkTlEwMWJBOVRGanpHY3VnTkR2bXk1SUpoMnVUdUhvd0dqdVJ1NEdUSmtIeFZOT2ZvZnF5RGJTTlVsVEpJVzdMcFJUc3p3TnNZOHpMX282VVp1OA?oc=5"
    }
   ]
  },
