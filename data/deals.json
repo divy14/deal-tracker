@@ -1,5 +1,70 @@
 [
  {
+  "id": "hocco|undisclosed|2026-12-23",
+  "date": "2026-12-23T10:25:08+05:30",
+  "company": "Hocco",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 52.27,
+  "amount_text": "Rs 460 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Ice cream brand Hocco raises Rs 460 Cr from Sofina",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Ice cream brand Hocco raises Rs 460 Cr from Sofina",
+    "link": "https://entrackr.com/news/ice-cream-brand-hocco-raises-rs-460-cr-from-sofina-12938683"
+   },
+   {
+    "source": "Inc42",
+    "title": "Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India",
+    "link": "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina",
+    "link": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Hocco Raises Rs 460 Cr From Sofina To Expand India Operations",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVWVPZTM5ZFotS3I1cFE1TnVINW1NcHlZTnplcUFwSzhaN1Uwd3hpWFoyN0N3N1ZCWXYxaDd0a2thdTV3c0owSkg1YlAydnV1Vm1vSTlHQW54b0JkSllqWVJCMXZ2Ul9tcWE0YkR3RG9pM0hYZlJMSGJLUWFtaDgwSy1oZmEzdy1waHZCcVBUa05hRlh3enp6NkJkSHQ1NENBbWVQRg?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMzMxSUtWZFk0UnY4U1NCbzVtdkxTaHFmWlg5S09sWVdMZkZWdjVVMHVRX2dqN242MVAwdng5bG16YXV1VXBNd21jWk5oVnpscGlSNVBIRk02TGhHNFpsRVVKYmtwZGlHdHN5M3paVGtQY1FDQS00aTFwallWaE9yLVdYSEV5OHJwa0JXajFkc1hUVlBMTHRoWHNfblNKLWJyVmwtcjhJRWhpR3o4Q01lXzJJR1MyR3VhT1ZpaVRaS3ctajZKYkdvS3Vn?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "gravitychecktraya|undisclosed|2026-12-23",
+  "date": "2026-12-23T08:00:45+05:30",
+  "company": "Gravity Check, Traya",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 56.82,
+  "amount_text": "₹500 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Deeptech’s Gravity Check, Traya Nets ₹500 Cr & More",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Deeptech’s Gravity Check, Traya Nets ₹500 Cr & More",
+    "link": "https://inc42.com/buzz/deeptechs-gravity-check-traya-nets-%e2%82%b9500-cr-more/"
+   },
+   {
+    "source": "Inc42",
+    "title": "Deeptech’s Gravity Check, Traya Nets ₹500 Cr & More",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVmNHNzVHS0gtT3hPYWlKR2dvUnNldnlvMlJDQWVUb0R5QkpIZlJLWGMyZDd2enRJTk9FWmVFZ1VMWkZJb1RBSk96OGNEcGl4UVVXU3dOakIyZnRkV3g1NkhpMmtXbk1pSWZOekdjTEJpc185RjBWT3hmTVdINXVsLWVzbzNYdw?oc=5"
+   }
+  ]
+ },
+ {
   "id": "ankurahospitals|acquisition|2026-12-22",
   "date": "2026-12-22T21:55:17+05:30",
   "company": "Ankura Hospitals",
@@ -328,6 +393,11 @@
     "source": "The Times of India",
     "title": "Haircare startup Traya raises Rs 500 cr at Rs 3,200 cr valuation",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUDNEU3ROWm15NHdSb0stZnhhNnRhZVZPVkJQUmk2dWxPTzcyVHU0WEZzNXlMSzhHZjIxQ0M4aXpLRGVhQ25XaDI3azNxRHE4SG43VXhxUUduNTlmZFVyaHV5eGZYM1dIODRsU2ZEd2lkSTU5RjBUelhEZU9uM3l4Q0JWb1RIN0hmNmltdkkyYm1mRmEzN1lCck9mcEVod2ZnMHppRjFqWjE5d09ycDNZVGd4Tm01WmVnTy1yV0dCUmVjdDJjMWRyWGo1RGh1QVRUT1F2ZzlLSGtJNXBjcDJTYUh3NNIB6AFBVV95cUxNTU00d01HRTNjRUo0OGNmbG9GZmZCRUVDQU90X0YtVHgwRm04QXg4WHhkSjZhWFRPckJVcmwzLWdacXJlV3dudTJQamNQOUVZSlpwYVJjYzB3Y3BWUWh2cEZON1RLMVAwb3Y5Q1VJUjJYcG1aM0ZnWnZRbG5mTTh0MUJnNHJ5QnJnaEJ3SGdJd1FYeEdneHdwMVNNRFF3MDlPejJBV1dfQ2R2UnJHMEkzMDBidktYcGJfR1h0b0JKcjltZ0lhOURtZG96ZlhRQ2NJNGQtWWRDM2Z5cW9nYzJER3JYZXRzd1BV?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Traya raises ₹500 Cr series C funding from Verlinvest",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2R6N2dIRjZMYWFwQUctdl9hcHh1Q0RYUDJBbEdJTS1YX0VNb2UzWU9ZcnFDc0t1czNWTzlicVN1N3hkbUJabGJaT0JXSHg1V0tjSERSMllKTmRuVTdaOHllX0EwdmtOMGNVd3VvSl9LajB2R2Q2YzUyS1hXU3NKRWp6SVBpLUt3V29jWVNxVDgxUmRSY0YtRHFrMl82alo1eE9JeUNWcW9vckJTd1ZORk54WExzVG5NM2NydW9mRHlJWWvSAcgBQVVfeXFMT25CX2V1bmMxMTVPemFJeXVOZDVibExiN3hIb1B2Q180Wm42a01CUmpiTnNUYnYzWklNLUhnNnAtbHZ4LTFkc2Q2bzl6YTlKUVc0RWRnOV8yNDc1OG9BTEdhQ29ETnltRVV6aTZtbUZHZFFtQkVuYnBYOVE4dXV6TG5PUmlKUkxPZGEzbFhmcFZTNS1TdFozTkY4Y2RqZHhrcUo1QXdnb21kQXEtZlM0UUdQaVpKYllkQmxoVk94bktCdEJiTEhtUko?oc=5"
    }
   ]
  },
@@ -378,6 +448,11 @@
     "source": "ET Entrepreneur",
     "title": "Zoomedo raises $350,000 pre-seed funding led by Utkarsh Classes founders",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOGZIblVUOTMxVEhZY25sWVdERW56OU1tZVQ4ZXZBb0d4UVlrMXRyWTNXNXdVaWF3aHRpbzNsSHEyaXRMUU43bjhxX1ExTXpWYVlIQU81QXRMR0lfU1lfeDQzOG9MRGE4bF83SFJ0SVFoVC1sZmw2THB1VXBhMWNBa0dyVVRUc3paZld2WDllUGR6WEhtOVpsQlFiSHI1dVU5ZVFDVjJNbkpJejg2WGJmYVJHQ0ZacEVXa3VuamdGYjJZU0JjY2o1WWxfRU9xemd5cUNjMEs3R3hEa2ZNaWZPMNIB4AFBVV95cUxOOGZIblVUOTMxVEhZY25sWVdERW56OU1tZVQ4ZXZBb0d4UVlrMXRyWTNXNXdVaWF3aHRpbzNsSHEyaXRMUU43bjhxX1ExTXpWYVlIQU81QXRMR0lfU1lfeDQzOG9MRGE4bF83SFJ0SVFoVC1sZmw2THB1VXBhMWNBa0dyVVRUc3paZld2WDllUGR6WEhtOVpsQlFiSHI1dVU5ZVFDVjJNbkpJejg2WGJmYVJHQ0ZacEVXa3VuamdGYjJZU0JjY2o1WWxfRU9xemd5cUNjMEs3R3hEa2ZNaWZPMA?oc=5"
+   },
+   {
+    "source": "Voice of Healthcare",
+    "title": "Zoomedo Raises $350,000 in Pre-Seed Healthcare Funding",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaURCQmVxNVM4SU9RQkpzZWFycHYwQk1yZzBheXZVTjExTmFEUmhHd3lhRU5wbHVyMFFFN1hPS2lmQjNORnN5ekdtOHE5QmJCc3A4U1RfWEpjeTU4SW83Wk5uM0txVDQwWFNpNi1yaWdxTnhnSFM2YUNRNmhYOUlENjBwVlFKdmlscHBBZnN1ZkdnVXpqSEs2WW13?oc=5"
    }
   ]
  },
@@ -514,6 +589,11 @@
     "source": "BW Disrupt",
     "title": "Yu Foods Raises Nearly $7 Mn In Funding Round Led By Capitar Ventures",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcjN3WVNscUlXNGNGQXlyWGJ5d2lqQ01DaFJUZFZwMTRsYjR0UTF1V0Q4cVp6N1B1N25EbU9pemZsdVkxT3N4ZWtWcmozN21nSUxJcEVzVVRxal8zR1l3QVdxZTFwVnNXQloyNlBhbVlRN1pSWldjWmNTQlYzNmotZXdFVms1djJaVWV5cXVlenJvMGhkSWFxVkdzMjJ2RmwzRlQ5cUVwa0NjemZ2clE?oc=5"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} D2C Food Brand Yu Foods Raises Nearly $7 Mn in Fresh Funding",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdkxXcERnWjR3R0ZQc0hBMEY3NWNnQkdSM283NG5Sam9LQTdTbkg1Q2RJZWtVNGdkcUFVLVdnd2pqQVVpSThIRzJoM2U3anhXWEltUzhaOS1Cd091SXdScmRubkx5cUNMeVpwOF85OUhQV1lVbTc0MGZQbFNnMkptVEEyMjE2T3FqQkpnR1RtdzNQVGpMNV9TcUVLUUMybFZhN0ZNWnhiVlh1QQ?oc=5"
    }
   ]
  },
@@ -690,6 +770,11 @@
     "source": "Indian Retailer",
     "title": "{Funding Alert} Nootie Raises Rs 11.3 Cr Led by Kairon Capital to Expand Pet Care Business",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeWRpaGs3eFhaNDVVc090ZWZFVlEtWWpZOC02TW02b2w5ZW5YZG9KWnlpc2lVb1NMWFRBZDNJVDJIaWg4M2tvNkpvVXh0X2tRRENGby1RRTNSN1lHTU5vM1BVNkZsQXFjb19hdjVINTdid253MVFnNlRNMEdpdjljczRESkVNVUo5d0ZwZW1EZnZCbEk0X1ZhOVE5VFo1VjdoQnFNMHFrWm9SYkwyZV9pX0UwRGhLcEpB?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Petcare brand Nootie raises Rs 11.3 crore funding led by Kairon Capital",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY3lXbnlaQlB2bHFTQUR5Zng0SFlOa0tTTjhicUxzMk5xNU8tMjVXLUpudHE0ZTktVVNtMHJFMUFaUEVmT2lMYW1OTGt0eEY5RlZJalMyRDh3TGZIS1pfcEhUc2NrS2xfWGFHT3dYRnNzd05iYjhkNnlEZkRWbVNNVTE3T3hyY0ZscEdORzc0S05UN1R1bkhmN0FJU05HVURCaXdCZVlENHNOQkJqRGkxWGxVMUpVTFpqamJhNVRhZ3FVTEpnUVdlT2ZydVN3dU9CZWZneNIB2gFBVV95cUxQNi1wQU5DVGZtVVNyUENMMjJyZlA3UXlzcjZ6ZVBMRVRBR0l0UVlSUEk3QVhsVkdRdW0ybGtNUUFLeGFCX1g4S2Z2d0lIQ24yYmhsSnpGTVFJYWpGWDdxQTd1eWpYWHY5QmVMRWNGR3poTlIwalRVeHczZnhsYnJHQmtlZDR0UDdGTEJ5Qi1LQjdscWY1eEdOOHBpRDZZdXBjS3Q5bDZhUFFKa3RoZzlyS0VDVGQydDZuR2JhaTRKeWg5ck8tWXB5YlpzRWYtcVZWM2l5aDRud0NTQQ?oc=5"
    }
   ]
  },
