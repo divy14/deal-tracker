@@ -1,5 +1,81 @@
 [
  {
+  "id": "atomgrid|undisclosed|2026-12-24",
+  "date": "2026-12-24T17:23:18+05:30",
+  "company": "Atomgrid",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 2.27,
+  "amount_text": "Rs 20 crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Specialty chemicals startup Atomgrid raises Rs 20 crore from Aavishkaar Capital",
+  "coverage": [
+   {
+    "source": "Indian Startup News",
+    "title": "Specialty chemicals startup Atomgrid raises Rs 20 crore from Aavishkaar Capital",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQmFRWG5xWXJRSGFUWXBQa1NsVmtFeXVzSmQzbk16dG02ZDl0YzI1Z0RWYlNLdG1oS01iYUJ4SHNZUkhjdTRTb0RjS0drMVp4dXJvZ0ZNejdCdFpoX2RpTkdnY0xuYUl1WkdHbXU4TzM4aGpIbTkwNWlMT3FzZ3ZrRXk3ZUVZRk1idDBYU1VZd191T0dEeEtwUWtmQi1pU3BqVnZZcXNMY1o3R1BjUk1WYS13eVdEbm1aYmk0RkZuUG5zbVV00gHEAUFVX3lxTE5CYVFYbnFZclFIYVRZcFBrU2xWa0V5dXNKZDNuTXp0bTZkOXRjMjVnRFZiU0t0bWhLTWJhQnhIc1lSSGN1NFNvRGNLR2sxWnh1cm9nRk16N0J0WmhfZGlOR2djTG5hSXVaR0dtdThPMzhoakhtOTA1aUxPcXNndmtFeTdlRVlGTWJ0MFhTVVl3X3VPR0R4S3BRa2ZCLWlTcGpWdllxc0xjWjdHUGNSTVZhLXd5V0RubVpiaTRGRm5QbnNtVXQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "newlookvisiongroup|acquisition|2026-12-24",
+  "date": "2026-12-24T12:57:33+05:30",
+  "company": "New Look Vision Group",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "EssilorLuxottica",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "EssilorLuxottica",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
+  "coverage": [
+   {
+    "source": "Yahoo Finance Singapore",
+    "title": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFNaVGhuN0RYRnJpME1zTHF2cHF0REJndS1UYzhWN3hOYWJ3SlREbDV3ZlVDVjdZTlh5UHlmcHN2aTlseG5uZlJsYnN2WGR2TkNrQUVZR0x3bktRenpsYXRjeU9DRWM4bldTZmd1cnNudkNHdElEaFY0akhlQzRQYkRiUFNEZlZGclMya2dCSTRrd2Nx?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "fivelasercut|undisclosed|2026-12-24",
+  "date": "2026-12-24T11:45:30+05:30",
+  "company": "Five Lasercut",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 2.27,
+  "amount_text": "Rs 20 Cr",
+  "lead": "Negen Capital",
+  "advisor": null,
+  "sector": "Logistics",
+  "headline": "Five Lasercut raises Rs 20 Cr led by Negen Capital",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Five Lasercut raises Rs 20 Cr led by Negen Capital",
+    "link": "https://entrackr.com/snippets/five-lasercut-raises-rs-20-cr-led-by-negen-capital-12943070"
+   },
+   {
+    "source": "Inc42",
+    "title": "Precision Engineering Startup Five Lasercut Bags ₹20 Cr To Bolster Manufacturing",
+    "link": "https://inc42.com/buzz/precision-engineering-startup-five-lasercut-bags-%e2%82%b920-cr-to-bolster-manufacturing/"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Five Lasercut Raises Rs 20 Crore in Funding Round Led by Negen Capital",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVpQdE1FNndtNVdRMmN0TDhlRUpHQnFPa3ZfSEdiS1gyczZseEZOQTE5S19pTmh1S19uV2xMbWRaME9oUFFlU3RwU3VYUGZiSVlNa3NVcjd6ejYtbzkzaVY3alVnRUlwNjYxYXB2aEc5NlFzRnc3aW5uUDZzSzdtTlYxWjRMVG1XVS1Mc1IxZDJpSm5ZVlpmMzJOTWwwVUlwREE5XzhpZnJURnVYc2lqcA?oc=5"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Five Lasercut Raises Rs 20 Crore to Expand Precision Manufacturing Operations",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMzUtYlVBTlhJNm1OR093T1luaXBrMmxXX2NWYjZkS1lBVlVrWTQ0c1hqTllNRVpwem5PakswdFMyRHMtY0ZkUlVpZXlscWdOQzQ4U09BbEJUMFB2U25wTGZ6cTFkby1TQ3BCbFVwU2tBSzlHNWx0Qm9KRHZNVTA0RmlUYmVPRjBWLVdoYTZtUnpNRTcz?oc=5"
+   }
+  ]
+ },
+ {
   "id": "hiranandanigroup|acquisition|2026-12-24",
   "date": "2026-12-24T11:00:37+05:30",
   "company": "Hiranandani Group",
@@ -17,6 +93,11 @@
     "source": "ET Realty",
     "title": "Horizon Industrial Parks to acquire Hiranandani Group's 20% stake in logistics JV for ₹352.54 crore",
     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSUpmdXhrNVE4RVhLQ2pXSGpfOHNUVVRLM3V1d0tfdnBuLXNZaTdzdm1SaXhIYU96OFRRMU5TVkJrZFZ2WHM0Q2JwT2IyeVczMjBTV3pLTk52NVo2cWlLdUFpYzNzeUh0SUpnOHhxMWNxWDU3TC12TlpoWTl0TWc3U3JxTlVYakJQanZtcG4zRlIxdXd3UFZRd2Jydk1kR2c3OUs5ZXJFTmQyMGdaUnNYdHpBbjZ4X3RxbTNDUXFRdVFQQ1U4c2FpSXFROVJmVGotYzhtcHVGbnBMZVl0c05zNi1tdW1xTThuZzE1dDlVYmlWZ01lMXBXdEgxZ2NJUlV2Wkxj0gGIAkFVX3lxTE50LUpGR1NsWHBXTHRSRUZzalFtU1MzVDY2bTRsTUV2bHlFZ0szNzhlTGhTVHpQTkNrX0F0QXBjdVZmdHRxWjV2cDFpaFpUQ1hCLTZ3bkFlOGlpaC1sdU90VVo3MEpDME9QbDVIUFk4NDBrNEtYVzhhVTVORWVKODgzSi1YOFNSZ1pRakZmYkRpNVlNSHVXb3JuV3dBSGhHTTc3ZEtxbk9RMG1FVWxSOVhUNjd5aFdfLXJ5UVpxUTZHMF9PS3ZjYXMtLU9wWW9aU1BUdmEtY1E1TFcwV0dMM051LXFJdWttc1ZsendoUmdXOFhXMm5mZEc3WFg0b2JuVThVUFcxV1dIbg?oc=5"
+   },
+   {
+    "source": "ET Realty",
+    "title": "Horizon Industrial Parks to acquire Hiranandani Group's 20% stake in logistics JV for ₹352.54 crore",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdC1KRkdTbFhwV0x0UkVGc2pRbVNTM1Q2Nm00bE1Fdmx5RWdLMzc4ZUxoU1R6UE5Da19BdEFwY3VWZnR0cVo1dnAxaWhaVENYQi02d25BZThpaWgtbHVPdFVaNzBKQzBPUGw1SFBZODQwazRLWFc4YVU1TkVlSjg4M0otWDhTUmdaUWpGZmJEaTVZTUh1V29ybld3QUhoR003N2RLcW5PUTBtRVVsUjlYVDY3eWhXXy1yeVFacVE2RzBfT0t2Y2FzLS1PcFlvWlNQVHZhLWNRNUxXMFdHTDNOdS1xSXVrbXNWbHp3aFJnVzhYVzJuZmRHN1hYNG9iblU4VVBXMVdXSG7SAYgCQVVfeXFMTnQtSkZHU2xYcFdMdFJFRnNqUW1TUzNUNjZtNGxNRXZseUVnSzM3OGVMaFNUelBOQ2tfQXRBcGN1VmZ0dHFaNXZwMWloWlRDWEItNnduQWU4aWloLWx1T3RVWjcwSkMwT1BsNUhQWTg0MGs0S1hXOGFVNU5FZUo4ODNKLVg4U1JnWlFqRmZiRGk1WU1IdVdvcm5Xd0FIaEdNNzdkS3FuT1EwbUVVbFI5WFQ2N3loV18tcnlRWnFRNkcwX09LdmNhcy0tT3BZb1pTUFR2YS1jUTVMVzBXR0wzTnUtcUl1a21zVmx6d2hSZ1c4WFcybmZkRzdYWDRvYm5VOFVQVzFXV0hu?oc=5"
    }
   ]
  },
@@ -123,6 +204,21 @@
     "source": "Dailyhunt",
     "title": "Bounce raises $27 Mn led by Sofina, Eicher Motors joins the round",
     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOEJ5eXpFbWN1R3NidkZaZjA4ODd6WW9ocmxyRTVXdzdpbnhCdkw4ZDMydXo4RDlLWjRpbEdvbW5UNG1BaE1jRndTWDRUcUpPWGJISEdHTUlJaGdETFNZbFFQVldMSFpuenE1YTg5UXFRdVIyOGpydEZRVUxIdEZWaXd6V3FHbVd0S0RYU2V6eXhtWDFXYjB5NjFXUzFhQkpHREFic3huWUFJRXJDVmxmY05ScVBpR2NmQ29NM3dKRVItdEsyY0JkY0tTZlR2OHFVNl9MNHZqb1ZEU21BZkpjVTE1T0VPU21JLU9KSA?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Bounce Raises $27 Million in Funding Round Led by Sofina",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXlWUjdRNzRXeU1GZC1rNWwxZzVjNlJpTTVyTWZwclhkUzZGdlROV1FIblY3M0tVTnFzWmFydDJCZ1VKUkVURGNMaEdEOElnVVYyTGlvSFVWcjVzb0RPMUY2eTBEOTZfYXBBcnJEcnJQcDNHNllYVVVpX3MzWTZkY3dSc1FpalB5N3BwUjZpSTk1bjBTbnl4Q1JTNDhHY3ZlSU00bmZvMGdTbWxvVEJDeERySXE4cGRZTDZUTTBYbXQzZw?oc=5"
+   },
+   {
+    "source": "rajasthan.economictimes.indiatimes.com",
+    "title": "Bounce raises $27 Mn led by Sofina as Eicher Motors enters as strategic investor",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORWMtRkdpdzdhZUc0ZEZ1SXgxbWpiVUNFU1ZDd3ZmWm8zZ0tUNlNWekdmYWRiQ09nYnRlWnp6OU9ydkRMZmdkN2hsS1dEbXFJTTQzZk9EbWhlTTVRYTBhWUs1a2lWT3psNm5MMXNKZFB2RGRCbVBlVmdYVXNIV25NeWNpRU96N0VqdGVNSS1ZeWR5TExRZy13REJTa05oMkxncVBZMWxvRERGUk5sZnpBQ3VhQ0JjRS1FdDNLOUM5c1R2eENNbkpRd3BsM3Z2SUZRM0c2TlRNTFIzUVBVQzhGNnNybTNpTzVaX2dyV0Noc9IB9AFBVV95cUxNQVB3SFROajZUU0NTakJrdm1FNzJtTDd6MXNoZXp3Vmxic1RmdWRRUU9Tcm5UaVlXVGFxbHF4UjJ1V2FabWM5blZRTmxKZmF3RmJBVXc3eFhRZFY1VUdxMFlER2JDVDl3UjhudExpRUxmS3FjUTFQTVNRYUFGM1hPUjJJV2M3aVVSOHJFdzV2bHI4Z2xzeTBuaFg3bGxpVThnYUhla1VSVHhWckhiVE9uM3k5WDNwU0tRYXhCQWNEZjRfS0ljWjRRWGU5NmVFaklYNWNIRjlJeEdaNVJrQXQ0dl9tTTI0S1g5Mzhhd3dBdGZYa21K?oc=5"
+   },
+   {
+    "source": "EVreporter",
+    "title": "Bounce Raises $27 Million in Funding Round Led by Sofina",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUkZpLVVHZ0s5UV9rTVBpanlnaGs5N0JGR0Q2RmRka3JvZFlHSGpnNG5lUS1FUm91ajJNR2FrS2ZmSWNvaVdqc0w3TjVuZXFoM19KOUk1eHFmV0RHNFlfMmZOeWpaNm5NQ1RFQ3MyaGFuLWo5XzZGaXFBVk85dUtZS1EzZllwQQ?oc=5"
    }
   ]
  },
@@ -222,10 +318,10 @@
   "date": "2026-12-23T12:16:16+05:30",
   "company": "Mainrōse",
   "type": "Funding",
-  "round": "Undisclosed",
+  "round": "Seed",
   "amount_usd_m": 1.7,
   "amount_text": "Rs 15 Crore",
-  "lead": null,
+  "lead": "Unilever Ventures",
   "advisor": null,
   "sector": "Consumer",
   "headline": "Body Care Brand Mainrōse Raises Rs 15 Crore From Unilever Ventures",
@@ -234,13 +330,28 @@
     "source": "Bharat Fast",
     "title": "Body Care Brand Mainrōse Raises Rs 15 Crore From Unilever Ventures",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbm9xZkFxM3JSSzAtYjB5WHdZc1l6cmk5TXBNdXp2Z3Mxb01BcXZXRXoxcmhFU3VTNHJKMkdnc1RXNVZBUl9fcFhmUUNwTzZzX0lBMXNTd0dXN2QzSml4eWd2RHhYUlB2OTlmd2FlVWt0R3NibTVzem5sUHAwTFRHNTNpUl9lT2lLbXBXajQteGtSc2NCNzlZSnc2RTZsQQ?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Mainrōse Raises Rs 15 Crore in Seed Funding Led by Unilever Ventures",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWjdIcHJVRl9wcWpqay1yU21mS1dNOVh1N3NBZUZpOFJTTUROLXVyRVpKMUprb3VoNXhEQnlNbndsOWJ3Qkw0RnFTY0NyY0lpZFpUNzU5bEJxSTNzMTRaTWdBU2ZiMF9EOXBFTUVpMTlZbTJBaW5tbENpWEowdDdGTzViNFo3Y0Z0cUFkcl90UzhweHN6dTd0Si13bmJYN216RFRUelZQWUlNUGYxVFE?oc=5"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Mainrōse Raises Rs 15 Cr In Seed Funding Led By Unilever Ventures",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUpVTE9Ga2t1U0hFRGRRT2VOQ0lMY2xJTTZKeVNUOWJ5QVRobEVZY0ZqWXVhRGhuTU5uV3NnSmMtb1U2VjZ0YWxnd3UwaHFja0RJdVltTV8yMjhrLXIwb2N0M084ODVuMldzSjV4NXRyY1Q0ME9WblpHbkU1QWxOeTdLVUpkNHM4aTd2ZXV1WGVaR2hJUjRxZFo0SHlkeFl1d1lJT1B4NlpaaW5vcmtJdmR3bjM?oc=5"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Mainrōse Raises Rs 15 Cr In Seed Funding Led By Unilever Ventures",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGJtdy1wWlRaRXhzQ1hMdE9BbkUzdVBjYkNaLUxlcHBxYU9wcVg4blhKNEFGNS1KU004cVJoV19fSE1YUlp1ZnNSLWtXOXBTX3Y5cW9IUUVLR1lvV0lWRXBPOHl1OXM4VHB5SmtwTG5feU5UQ3NUYjN4UjNZZE9XVHNfeVhQbkx2MW5ibi1NczJQbzVseEtwWWdn?oc=5"
    }
   ]
  },
  {
   "id": "hocco|undisclosed|2026-12-23",
   "date": "2026-12-23T10:25:08+05:30",
-  "company": "HOCCO",
+  "company": "Hocco",
   "type": "Funding",
   "round": "Undisclosed",
   "amount_usd_m": 52.27,
@@ -832,6 +943,11 @@
     "source": "varindia",
     "title": "Epicure Robotics Raises $1 Million to Advance Made-in-India Food Robotics Platform",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdU1VT2liaks1RXdZRXJJeC1WR0lFUnhmT2dxQlBjTjFNNHVpX0I1OUR3OHBybVczbkFrVUs5OU1XaXd1Z0t3V25GUV9GT1NFYmpCbHNMSjhOcHNGaWdZR2F2S2FKeHM2X282a0VzUVExTFpLYWNCaV9hbzZZdFNQQnJtemZCa3c0cWxETXpBeWlEYXZqM05aY3l5M2RpTmttOUZjRk1aYWYtSU94T0txSA?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Epicure Robotics Raises $1 Million from Anicut Capital",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSEtkemwzbDR1WFdpdzN0THJmN3UwVGMxZFFnNFdTSlpaQ0s5aDZHdUNWeXlVQ0I2V2FlR3BENFhvbU0zTG9nT2ZSRTlYTWF3bE9GNWtlbXRtTVVJYWVoNkhHd20zYnc5dHFWdlk2ejEtTFFwelRpM3FhMEtfcG5adFJjSi1qekd6TXlRTUM2a2l1bk5FZ3l3R3E1cUU5YkRtVEM0Tm5jSWFURU1NTE1Sa2E2dHp1MlB3N1V2MGlaMA?oc=5"
    }
   ]
  },
