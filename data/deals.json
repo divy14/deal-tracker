@@ -1,5 +1,26 @@
 [
  {
+  "id": "kazeai|acquisition|2026-12-24",
+  "date": "2026-12-24T22:20:00+05:30",
+  "company": "Kaze.AI",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Sarvam",
+  "amount_usd_m": 1.0,
+  "amount_text": "$1 mn",
+  "lead": "Sarvam",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Sarvam to acquire 16.6% stake in Kaze.AI for $1 mn",
+  "coverage": [
+   {
+    "source": "The Times of India",
+    "title": "Sarvam to acquire 16.6% stake in Kaze.AI for $1 mn",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR0YzZXNLV0t3Ri1Gd2JfcFhndi1uU3JnVEllNld1R2Q3RnJzUDFYYVlFaUNqRE9Ma2N0TXVpQnduQ3FzNUwycktKVHBkTFJ5SklIS1lESFFjYzNiNzBxMEJrSTFXR2xfQUY0YndiWXE0dVhrZlhRM0Y5VTZfRHVBMDNiRjl2Tno5XzRaUkpYdWJqUlBsajhFNXl6bHczUUdBUktWVTQtRVlyNWJ1WTJzc2FLYnNBNEN3dU1RVmhhTjVUUEJFcWpsZzlnRTBmNzQ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "atomgrid|undisclosed|2026-12-24",
   "date": "2026-12-24T17:23:18+05:30",
   "company": "Atomgrid",
@@ -72,6 +93,11 @@
     "source": "https://ascendants.in/",
     "title": "Five Lasercut Raises Rs 20 Crore to Expand Precision Manufacturing Operations",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMzUtYlVBTlhJNm1OR093T1luaXBrMmxXX2NWYjZkS1lBVlVrWTQ0c1hqTllNRVpwem5PakswdFMyRHMtY0ZkUlVpZXlscWdOQzQ4U09BbEJUMFB2U25wTGZ6cTFkby1TQ3BCbFVwU2tBSzlHNWx0Qm9KRHZNVTA0RmlUYmVPRjBWLVdoYTZtUnpNRTcz?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Five Lasercut Raises Rs 20 Crore Led by Negen Capital",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNek40cHRiSnZ3akl6X0ZZbW1nZ0pHeWQwQ2xHWlc4azlweFV1a3loQURuYkd4QTZBQnhZSDFLeUtrUHdzNVhTc3FwRE5hUlpweUJfZmtFVmNRTk82aF96MmJpbFNraVE4NEFMRHB1RmhMclNTcUdWY3lYYkxmWnpNdVVLNXlkUHJnYVB1VWlJbk1PMHprdi1Fa1pXbllyd3FqY3pBYU1RX013R3lPb2k5dUZ1NjhKNW9EUDFuUm5Cbw?oc=5"
    }
   ]
  },
@@ -270,6 +296,11 @@
     "source": "Bharat Fast",
     "title": "Zouk Raises Rs 75 Crore From Tata Capital At Rs 805 Crore Valuation",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSUM2c283MFhYSXVpRld4YnpKNUpsTjMyQTZvQWNlaTRCZHo5LUVjRll6LTllYVZ3d2QxQnE3OHhPbmFuTWVLVDc0aE5ZMWNQNXhKOW9NaVFEbGluYVZONUhmakV1c2g5SHRBRG13clQ5OFM4NHBqS3J1M3g5aUJDbXFsOUt5VHpkZno3N0RZaW82QQ?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "Zouk Raises ₹135 Cr To Expand Offline Presence",
+    "link": "https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/"
    }
   ]
  },
