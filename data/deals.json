@@ -1,13 +1,34 @@
 [
  {
+  "id": "hiranandanigroup|acquisition|2026-12-24",
+  "date": "2026-12-24T11:00:37+05:30",
+  "company": "Hiranandani Group",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Horizon Industrial Parks",
+  "amount_usd_m": 40.06,
+  "amount_text": "₹352.54 crore",
+  "lead": "Horizon Industrial Parks",
+  "advisor": null,
+  "sector": "Logistics",
+  "headline": "Horizon Industrial Parks to acquire Hiranandani Group's 20% stake in logistics JV for ₹352.54 crore",
+  "coverage": [
+   {
+    "source": "ET Realty",
+    "title": "Horizon Industrial Parks to acquire Hiranandani Group's 20% stake in logistics JV for ₹352.54 crore",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSUpmdXhrNVE4RVhLQ2pXSGpfOHNUVVRLM3V1d0tfdnBuLXNZaTdzdm1SaXhIYU96OFRRMU5TVkJrZFZ2WHM0Q2JwT2IyeVczMjBTV3pLTk52NVo2cWlLdUFpYzNzeUh0SUpnOHhxMWNxWDU3TC12TlpoWTl0TWc3U3JxTlVYakJQanZtcG4zRlIxdXd3UFZRd2Jydk1kR2c3OUs5ZXJFTmQyMGdaUnNYdHpBbjZ4X3RxbTNDUXFRdVFQQ1U4c2FpSXFROVJmVGotYzhtcHVGbnBMZVl0c05zNi1tdW1xTThuZzE1dDlVYmlWZ01lMXBXdEgxZ2NJUlV2Wkxj0gGIAkFVX3lxTE50LUpGR1NsWHBXTHRSRUZzalFtU1MzVDY2bTRsTUV2bHlFZ0szNzhlTGhTVHpQTkNrX0F0QXBjdVZmdHRxWjV2cDFpaFpUQ1hCLTZ3bkFlOGlpaC1sdU90VVo3MEpDME9QbDVIUFk4NDBrNEtYVzhhVTVORWVKODgzSi1YOFNSZ1pRakZmYkRpNVlNSHVXb3JuV3dBSGhHTTc3ZEtxbk9RMG1FVWxSOVhUNjd5aFdfLXJ5UVpxUTZHMF9PS3ZjYXMtLU9wWW9aU1BUdmEtY1E1TFcwV0dMM051LXFJdWttc1ZsendoUmdXOFhXMm5mZEc3WFg0b2JuVThVUFcxV1dIbg?oc=5"
+   }
+  ]
+ },
+ {
   "id": "atomberginnovation|undisclosed|2026-12-23",
   "date": "2026-12-23T21:15:59+05:30",
   "company": "Atomberg Innovation",
   "type": "Funding",
-  "round": "Undisclosed",
+  "round": "Series A",
   "amount_usd_m": 9.32,
   "amount_text": "Rs 82 Crore",
-  "lead": null,
+  "lead": "Mirae Asset Venture Investments",
   "advisor": null,
   "sector": "Other",
   "headline": "Atomberg Innovation Raises Rs 82 Crore From Mirae Asset, Jungle Ventures",
@@ -16,6 +37,11 @@
     "source": "Bharat Fast",
     "title": "Atomberg Innovation Raises Rs 82 Crore From Mirae Asset, Jungle Ventures",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR1VqRW9ZNkJubGpxcnFPLUdjRHRhUlVnRzZJejVqRVg0Y3l4MEIzTUlvbVNGMXByUWZzbUJrQ2xVOWJ0WkNRdGwyRXZRYWxnNDZyS2JsNHNId0F0dGNGTy1qSW9fUXpueDk2T1Fxa3N1V0lnZ3Npay1lb3NrRkpzQXdSYi1vUy1Ua19mNkpmTzk4dFZnMGZoTnBHc3dvTWl0aVExWHN3?oc=5"
+   },
+   {
+    "source": "YourStory",
+    "title": "Atomberg Innovation raises Rs 81.99 Cr in Series A funding round",
+    "link": "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round"
    }
   ]
  },
@@ -82,6 +108,42 @@
     "source": "TechnoSports Media Group",
     "title": "Bounce Raises $27 Million; Eicher Motors Buys 4.8% Stake",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZWxwVXVIZ1pGcElEdXNMRGpJUThxRFE4Mjd0cVJnUUtJR24xd2VNeFpOV0tENVlxcHNObTA3bG8tUTY3T1lvYW1CcVY2R0RvWXRUa3A5eW1rRmY2eG5rVE1aRWV4eDBtYy12WWZCdmczaGtpb3pmMGVVT01WTmxjdVRSdmxoVU9tWENycEtpUV9mZw?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Bounce Raises $27 Mn In Funding Round Led By Sofina",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTXF4dDV5a2lXQnRvMHhjZjFjaUFZOFU1UEVqUEtOemM2ZDVYZG5KTFZfN2tlTjhVUm9qM2RLYlVreFJ6V3RYQVRNZmRFeHNqNjQ5SlhKNHBfSWFrekJWY1hnekxaOU1RRkNrdzlkVC0xajhleDZOR1hkekN6VUZRUS1XN19FdzdfQ1ptajNhcmQ1VWhscXc?oc=5"
+   },
+   {
+    "source": "Moneycontrol.com",
+    "title": "Bounce raises Rs 245 crore from Eicher Motors, Sofina in latest boost to EV funding",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaXdMa2pVYndRTTFxNnlFZDJBQ1FVLXdzSmhoS0R3R0hNd3pyNWN4X290TEMzeXhodlg0V1dpYXVNRkctUXo3bjFjRjVqdjgxbHREQ3d3empsdzNVQ1hyb1JzeU13QkFodmlqTHZhelBJTTZCQnBHUk5ZWU9XdS12REl2UzhXdFdIQVBka0FSaUE2U25tN25aRXBNWWxLUDg2Y1dNTHkwbFdpaWwxZWlhMlRqVXZXcnlPUmtzdXhRUHNjdEQzWXhFNkhQMXlSSko1Q21SMmZyR2tsZTQxS2hYT9IB5gFBVV95cUxQRVUxOG1OQWJMR1M4TXd0U2VNeHMtQjNHNlluN2pCSTRHNzUybmUzaHlVdnNFbGdtSVl3NGpFSG9YWDZ6bFJIdEI4SUQ5cS1iRVNfR3kwVV95MXNBc29zaDhhYVMtY0h2ZnFPUkVFbDJfTVhnMFNwa3QxQThpSTNhbm9zcHl4eXV6Sk1Ic1FMOVdBRk0wRXZ5TzJJQUxrcGF0aXhpeEQ5aDI3OEFFYXhucmdMMEJwQ1k5c2Q1Mk03RUZjUjNMWUJMV29POE5INnAyOGxBMUxiS0V4UllWTkljcHhLYVlIdw?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "Bounce raises $27 Mn led by Sofina, Eicher Motors joins the round",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOEJ5eXpFbWN1R3NidkZaZjA4ODd6WW9ocmxyRTVXdzdpbnhCdkw4ZDMydXo4RDlLWjRpbEdvbW5UNG1BaE1jRndTWDRUcUpPWGJISEdHTUlJaGdETFNZbFFQVldMSFpuenE1YTg5UXFRdVIyOGpydEZRVUxIdEZWaXd6V3FHbVd0S0RYU2V6eXhtWDFXYjB5NjFXUzFhQkpHREFic3huWUFJRXJDVmxmY05ScVBpR2NmQ29NM3dKRVItdEsyY0JkY0tTZlR2OHFVNl9MNHZqb1ZEU21BZkpjVTE1T0VPU21JLU9KSA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "jio|acquisition|2026-12-23",
+  "date": "2026-12-23T14:37:31+05:30",
+  "company": "Jio",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "After Facebook, Vista",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "After Facebook, Vista",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "After Facebook, Vista acquires Jio shares",
+  "coverage": [
+   {
+    "source": "TechPana",
+    "title": "After Facebook, Vista acquires Jio shares",
+    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxObmx6UFZyN2s2QjUtMUV4WEdNeUVVZFZsd3duRlFoR3liTUg4UWtFUDBhdk1xUVZ1LTFydTNoNGxoOFdzZWljOGkyTno3RHJKZmgxS3NfOHgzUl85M0ptcEpDNl92VWtrbDRvaGlfejRWb0MyMUtCVV96UEZmRVRJU3A2S3dPbTN0LWhPSmc5a2U5ZGM5N1J4TmZROUVTVVppeDBiLTF4dUVxYlJFcEE1TTZwaHJENVpNdUZKYmhnaXZqSWQ5VllhRU53NEZXS2I3bDUtcnVJVHdPbmk4V201YTBPM3Rtek93T1p4VEV3enVhSnZQVnRQaGx4ZVhwaFBJRTZtTDlRWVNRZnZlUS1aS3ZHYVo4V3BwY0JYQmtLdkJfUlhvMFJoeVZSbmlmb1p1UVdKX3VFdVBQeFEw?oc=5"
    }
   ]
  },
@@ -102,6 +164,16 @@
     "source": "Entrackr",
     "title": "Exclusive: Zouk raises Rs 75 Cr from Tata Capital at Rs 805 Cr valuation",
     "link": "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Zouk Raises Rs 75 Crore in Series C Round Led by Tata Capital",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbS1ISHNHLWljRlRkRktadkpmanBoWF85aG1kT0R4OUFHYmdfNHo2MjFiVjBKTUFIRVF5RXh4RUp3RnVNYS1hcmc1TXJEenAxbzlLelZOQU02aWNJX1pfRUFXcWplV2pLMllmYjdaR2p3MVZSVkt4ODh6X1BtbUh1R1UwUmdPbmk5NFBLcjJmOEhBUHlGWXFNX214RFhTOTh2SW85UVBMSlFkQklFWU5NYXZVQ3BFQ0RKdVdTakNaMExlblBYMnZNd0l3?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Zouk Raises Rs 75 Crore From Tata Capital At Rs 805 Crore Valuation",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSUM2c283MFhYSXVpRld4YnpKNUpsTjMyQTZvQWNlaTRCZHo5LUVjRll6LTllYVZ3d2QxQnE3OHhPbmFuTWVLVDc0aE5ZMWNQNXhKOW9NaVFEbGluYVZONUhmakV1c2g5SHRBRG13clQ5OFM4NHBqS3J1M3g5aUJDbXFsOUt5VHpkZno3N0RZaW82QQ?oc=5"
    }
   ]
  },
@@ -168,7 +240,7 @@
  {
   "id": "hocco|undisclosed|2026-12-23",
   "date": "2026-12-23T10:25:08+05:30",
-  "company": "Hocco",
+  "company": "HOCCO",
   "type": "Funding",
   "round": "Undisclosed",
   "amount_usd_m": 52.27,
@@ -222,6 +294,11 @@
     "source": "Indian Retailer",
     "title": "{Funding Alert} Ice Cream Brand Hocco Raises Rs 460 Cr, Targets Pan-India Expansion by 2028",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRDQ1QVctdlNJZmNqZGtKOGs5MWp0dlFjVVJuRmQyZFFvX2h1a2Jod1hXX0hmTWdNVjY4c3kzaWN6al9oUk9TOGhnRnEwQVJhMWdNS21QendBSFlTanNieFVjcUFjXzFqTWR4T25IUTc5UDhHaHktSV8tcXE1LWRBejllemJMcG1LdC1LN0pRSkdBd0lyVGZGTXpSY0tXY3JKT2pkeTJnV3Q4OU4tOXc0VHdDTlRvVVdTS01mMzhB?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Ice cream maker Hocco raises Rs 460 crore from Sofina to build plants, distribution and cold chain",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORVEwX25BUk9ERm55ckJmU2ZZSmNrSDlpVFNSWHEyV1JHMGt2TndTZUlwSEEzR3JjTTZPOVV6b0ZPdXB5VlMzbTBUUUZyOVdJeXg5MVdxUzRYY2EyLXA2NWk1YWRaTk0zZnRKR1VXS2ZIYV9qclpfTzJGbDdmdFRFSGtsVWdXbWdyUjN2cloxb0YxT2lnY01jSEp0NWpRNzhxdVlXSm9CcGxiY1k0cU9BZDJFVm9NZTliUWk0dHFWLVNHb3JxamVqajRPVFVTc203MHdyb2lnQW5JS0ZL0gHcAUFVX3lxTE5FUTBfbkFST0RGbnlyQmZTZllKY2tIOWlUU1JYcTJXUkcwa3ZOd1NlSXBIQTNHcmNNNk85VXpvRk91cHlWUzNtMFRRRnI5V0l5eDkxV3FTNFhjYTItcDY1aTVhZFpOTTNmdEpHVVdLZkhhX2pyWl9PMkZsN2Z0VEVIa2xVZ1dtZ3JSM3ZyWjFvRjFPaWdjTWNISnQ1alE3OHF1WVdKb0JwbGJjWTRxT0FkMkVWb01lOWJRaTR0cVYtU0dvcnFqZWpqNE9UVVNzbTcwd3JvaWdBbklLRks?oc=5"
    }
   ]
  },
@@ -695,6 +772,11 @@
     "source": "Digital Health News",
     "title": "Zoomedo Raises $350,000 in Pre-Seed Round Led by Utkarsh Classes Founders",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS0Z5UUcyZEhuV09kQWxJOU9MNkdWaXpSalB5TTZWWVB4VFoxWXY1R2ZTeV80enFSaDV3OXdWMFVaOEZmbUQzRFptYlRnVVNPM3VQOWdPWk5MaEF0TzdZZ2ljRjFjMFNvX0RZZEFYT3hEZDNHMEtFVWtsbDZLdWp2a2lXUlhodnMzN0NqdTlya3BxN1hoNWxnQmVDQVM0eUdoeW53QzQ0SGZRQQ?oc=5"
+   },
+   {
+    "source": "BioSpectrum India",
+    "title": "Jaipur's healthcare startup Zoomedo raises $350,000 in Pre-Seed funding round",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkZLSDRfUzhTZEx6aGZYVUZjNU9FY01RaHpkVlg2ejhqQWNDeHFJcWpsWWpWWnFNcnlhUHZUaUhPRWRXNXNHUVJHMVBmeG9ZMnVVU1hZNnJQcTd2a2htR0g1TUpEZ0l4Uy1lVVlFQXRqb3UyNGJUZlFrZ3hMR0N4TE5hV2ROeVVtTmJKYnlPdmtYYzBQOU9KTFBUanA5MENhdGlqOXY4MEYzMlYyZjgyV3VBTGh2dzFrMnNVeWtBclpnak53?oc=5"
    }
   ]
  },
