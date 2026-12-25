@@ -1,5 +1,50 @@
 [
  {
+  "id": "eternal|undisclosed|2026-12-25",
+  "date": "2026-12-25T12:12:34+05:30",
+  "company": "Eternal",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 11.25,
+  "amount_text": "₹99 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
+    "link": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Eternal Gets Rs 98.51 Crore GST Demand Order For FY23, To File Appeal",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVElfV0ttUEVCYmRfVDR6ck1xRmN3NnpUOUdNa3c3REY0YV9URDYxZFdPc3VDaXJkNUlOWWlfdzk3RzZ5aTVHRzBITFNFVEY3WEhuT01rQTNEdmZueWFOZ2R4dzQ2d2pjaDNXdFNKcGt6MG5qeDNsRGZORjdsM2ZteWV6SW5aRUk?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "newtypeindustries|preseriesa|2026-12-25",
+  "date": "2026-12-25T04:30:13+05:30",
+  "company": "Newtype Industries",
+  "type": "Funding",
+  "round": "Pre Series A",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Defense AI Startup Newtype Industries Raises Pre-Series A Funding",
+  "coverage": [
+   {
+    "source": "Seoul Economic Daily",
+    "title": "Defense AI Startup Newtype Industries Raises Pre-Series A Funding",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUZFRTdhMDczazZDWWphZGhsLVVFYnE5WlhVdXdLN2Y5d1lnUU90QXhMU1RjM0JONEszQjF2MmRTQmRoZ2pJVTJRX29oVmxkeXEtVHlPd1E3V0tycVplbjFKcmpoWEItMXZ5ZEtqY0gtNURlLXdjbEU3UFVjM2RFckdnM1dnaFlwbl9uY2RObWZaSG9NWktULTB4aVhsakk4Y3c?oc=5"
+   }
+  ]
+ },
+ {
   "id": "kazeai|acquisition|2026-12-24",
   "date": "2026-12-24T22:20:00+05:30",
   "company": "Kaze.AI",
@@ -123,6 +168,11 @@
     "source": "SiliconIndia",
     "title": "Five Lasercut Raises Rs 20 Crore Led by Negen Capital",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNek40cHRiSnZ3akl6X0ZZbW1nZ0pHeWQwQ2xHWlc4azlweFV1a3loQURuYkd4QTZBQnhZSDFLeUtrUHdzNVhTc3FwRE5hUlpweUJfZmtFVmNRTk82aF96MmJpbFNraVE4NEFMRHB1RmhMclNTcUdWY3lYYkxmWnpNdVVLNXlkUHJnYVB1VWlJbk1PMHprdi1Fa1pXbllyd3FqY3pBYU1RX013R3lPb2k5dUZ1NjhKNW9EUDFuUm5Cbw?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Five Lasercut Raises Rs 20 Cr In Funding Round Led By Negen Capital",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSjFFWlFxcW9kWXFGQXdkOUVZZ3VoUkgzSkFqT3VWenctNlZjeHhoeVFMUW9nZXZGLTJuTDdwRjZMcXpCQTZ4QjBSc2lxb0lQVy00azhXX3RWdjdtd2ItQTJDNDJDeVFwM3RBcnRaYTFKaFRuM3Yycy02YmFkWDdKZHNpTC1pVDhncnJsek9SUUJGcnUtMmZKVUhWbVNhd0ZVOXBjTHVFMjBJSC1f?oc=5"
    }
   ]
  },
@@ -270,6 +320,31 @@
     "source": "EVreporter",
     "title": "Bounce Raises $27 Million in Funding Round Led by Sofina",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUkZpLVVHZ0s5UV9rTVBpanlnaGs5N0JGR0Q2RmRka3JvZFlHSGpnNG5lUS1FUm91ajJNR2FrS2ZmSWNvaVdqc0w3TjVuZXFoM19KOUk1eHFmV0RHNFlfMmZOeWpaNm5NQ1RFQ3MyaGFuLWo5XzZGaXFBVk85dUtZS1EzZllwQQ?oc=5"
+   },
+   {
+    "source": "The Times of India",
+    "title": "Bounce raises $27 mn from Sofina, Eicher",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcTVKbHNjZm50aDdWSTJsREVwVUh2Ukx6UXRVVF83ZjAtd2lESzdlQTBzVmtxTEQyYnBhazBxa2VySXRPMi1XYUl0dm9rRTB2dW9sNllwb2h5MlhGc2F1NVdDUHUzbHJ1MU45aXVXR1lyenpGNUJKdnRjZnhaZnZGNXZOa3JhMWpjUjQ3QzhKVHFrcTdRZUp4VlhUQl9BY1hIb0NNSU1RQVNON2lwU0wzdkRkcl80Z0lUQUJzOXFXVzRYdw?oc=5"
+   },
+   {
+    "source": "Entrepreneur India",
+    "title": "Bounce Raises $27 Million in Funding Round Led by Sofina, with Eicher Motors and Others Participating",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORmZKQWlxU203Z3plQ3RZTFZxQVJnaWxORTktcm9KczkycDVxNEZWam9tRjQta1Z1a3VBVHNxZkpwNTByQTd5U1hJbEJQQmhyZ0VfUHR3eGxCTjBYQVB3dklqSE9heTBwWlFFdklLSUFUX1RicGhaWTdHdW5JSGM5MHR1MExOdmc4YnhLS01LTU9kZ0JRREpNMlVzUmFITmRZYkR3WGJjMGZJVWk2anRpZHhBaXZ0SEFRSHo5QzcwbnZ6NGFFTlF1R3d4Qk0tSXJGOWtkOHF4eWtGd0dqaEtuY1RNdEl3Mzg?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaEI3aDFrVHZZbzBQTzJCSDBZclNvbGk2aU95UjZ5dWhnYTdwYkJ0MHpwTjRfWE5lWmRUQ21QOWl5RVU4UU1kT1E0c1lZTFhzVk1CMGdNTlBvQ0xmVXhwR2JyM0h5QUxZX2tMcW1zc0tZYjZCZG5mR3locS1vRU1EN001U2x5UWRRVVVqWmNxLXFfdTM2dHdpZDNxcndLSThz?oc=5"
+   },
+   {
+    "source": "Electronics For You BUSINESS",
+    "title": "Bounce Raises $27M In Equity Funding From Eicher And Sofina",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbUwyUHBqeExUUDF1YW1qRm1sUEhCcGJHVnU3ZUFyRHNVWDdIRC03cUtua0FEc2JlU1dRRWVOdS1reU9zRFZnRmp4clRPcmU3emJzdFNrYnN6R2dMQUFRenN1NDdvLThUMDI3enJYeTNiYmFBVmdpZ3F6SGotZlpON0F4WWtiSkgzLVlRVEFZRlgyaWNIMEJsWjd5MVB1Y3RPODNVNmlfcUlfdEk?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Bounce raises $27 Mn led by Sofina, Eicher Motors joins the round",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcGJlNWlobXg3cUVBLUcwb2M4TG43amdNWjNYcGxoTzdsTlI1cE1ZSTFwNl9YbXp0S0ZseXdFYlVOcVRycmUxdTRiOTNyV1VOcjB0c2NnSzgycFg1WTdXdm9rajl0bHF4WWxNYXp3RnV5WWhFamRrcUI5eFM3bDkxTTIwQmJQLXBFS0tLeU5BdXBkTDhnek44d2lCN0xCSTjSAZ8BQVVfeXFMT3BiZTVpaG14N3FFQS1HMG9jOExuN2pnTVozWHBsaE83bE5SNXBNWUkxcDZfWG16dEtGbHl3RWJVTnFUcnJlMXU0YjkzcldVTnIwdHNjZ0s4MnBYNVk3V3Zva2o5dGxxeFlsTWF6d0Z1eVloRWpka3FCOXhTN2w5MU0yMEJiUC1wRUtLS3lOQXVwZEw4Z3pOOHdpQjdMQkk4?oc=5"
    }
   ]
  },
@@ -331,6 +406,21 @@
     "source": "BW Disrupt",
     "title": "Zouk Raises Rs 135 Cr In Series C Round Led By Tata Capital",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGwxZFhhdXJWb3JHTlh2Rmg3NG43RE5BRk56SzBIeW50UjMxaE1uY1BMemlwR3l5LW1SZ29MeXZLVVgzaFJySFNwUzE5OF9vYk90R3dGMU1hWlQ1dWVqUTlLaVZBZDd2eEZjU0JLeGxwZjVBSHVlVGZUWVAzaWlrYkI2b2pvd2Ffb21pZTYtS0dTR0pVLWp4TGx4LUxYeks5UUE?oc=5"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "Zouk Raises Rs 135 Cr in Series C Funding Led by Tata Capital",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUpGYkdteUxUWDExdnVtVjVVV1VoWmxTd3FFa01WVHVPQjlhUzZhMklJMTR3cFNPc1lBWmZOTE5iVjNnaHdCYVNOSzdYNVY3TVBabVZmODdLMEkzWnBrSDlnNXBBcFBJMHVIMDVoeXFEZGJaS2FlR1pzQ05jcGptdlpodUtxdk9qLThPVTk1ckxLM1VBNlE?oc=5"
+   },
+   {
+    "source": "CNBC TV18",
+    "title": "Mumbai-based Zouk raises ₹135 crore from Tata Capital to expand stores, enter overseas markets",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM0czNmdvdzkyZEU4UmRfdWdhT1dXNTdfLXZCLXVzQzRUX3h5bldjekZndEpVRjlKa2Jsamcxd0NnanpfWDRKMThQZURRUmtBX18wQlpuQ1g2VUdGb3liRi1vcDRjUFAyWXRNWXdhRXZSVC1LQTNHQVVfY2pHRlFGWWxDczRlT2RmQXQ5bjc0UjdOUWNESjJhdTZSdVZQRFE4M1JvZEE4ZW15MnJkb0x0alRubUhLa2MzWjgxTVBwUlgyMTJhVEtxdWdqR2xwcU02UURmZlIyVmMwb2Vod2JXNS1zdU1oVF9w0gHoAUFVX3lxTE0zRzM2Z293OTJkRThSZF91Z2FPV1c1N18tdkItdXNDNFRfeHluV2N6Rmd0SlVGOUprYmxqZzF3Q2dqel9YNEoxOFBlRFFSa0FfXzBCWm5DWDZVR0ZveWJGLW9wNGNQUDJZdE1Zd2FFdlJULUtBM0dBVV9jakdGUUZZbENzNGVPZGZBdDluNzRSN05RY0RKMmF1NlJ1VlBEUTgzUm9kQThlbXkycmRvTHRqVG5tSEtrYzNaODFNUHBSWDIxMmFUS3F1Z2pHbHBxTTZRRGZmUjJWYzBvZWh3Ylc1LXN1TWhUX3A?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "Zouk Raises ₹135 Cr To Expand Offline Presence",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZFhUUkIyZVdCaFJfSWdmbTNoZDJyRElpcmxFUTJMYUxpMlV2SkYtcmUyNXNoTnZVOUV3UWZONlAxZjdCaEdONkVfMnktSDUxdVVDU0owdmRmRzhzSFM5OEJYMUhmczA3dFVkZFBpZG43OU1PQndaM3djU0N3YXdrcGVYdmQ?oc=5"
    }
   ]
  },
@@ -558,6 +648,11 @@
     "source": "SiliconIndia",
     "title": "Mainrose Raises Rs 15 Crore in Seed Round Led by Unilever Ventures",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZjlObU5PWndoRHlFVjM5bFNoN3RYSkUwcnZVbnVZb2o1ekFoSWFaeUFoaXZnUVJaSWpfQ3NGaXdUWERrYXhEY3ZocnlyZWJrMFNxVHBUb2taSVJxX2xjbTFHZUk3ZTZzcXBBT3B1R2hLQWxHWFlDNkhpMTg0ZVFqY3NtV3hsLVhnZ1RWbmJ6TWVGcDRub1JvVzJpc19GeFZXeHNnd0FybnVGMUV3dVRqekJMZ2lhbTZ1d01jV2N6aGszWS16dC1sQ042SGRtY3pk?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Mainrose raises ₹15 Cr seed funding led by Unilever Ventures",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZVBpSE1qUm9QbFh6R0N6TmdkY0RrMkZfVk10eFB4emdPUUhNRVBfOEdmMmprVFA5S0lQeGVib0FvTW92YVhiUEp6bVRzbDRiWFNBdW9ULVI3bjRCdUVja1hueEJTX0tDSW0zUzZoVFRMdWhub2kybUpHcWZqZzVva1lLbjVQYy1salM1QXdnc29vd2dmazJPQUtpbXNsX2RpQUoxMzBLTTZBOVBkQ2wxdXJ4UXNtaHphZTVMRVoyQVF5ZWhtOWRKcGpIbnnSAdIBQVVfeXFMUE9Zbjd5eUNZME8wRnh2ZXd4UGI1R1dveEFtSHhwQmE0TGR4dUlxQjN4VWdhdFRXT01tV2JEMjc5RnhSbHlvZHlVaUMxVTJ3azY3ZlRROThhdzZuWGt1cGhnWVJrYmFCRzJJVWNOaTh1MG1qQmFUelRxRW5oWG1UY2pJRVFwQ2RUUUt3VnYyUTVpczAyMUdEQko4S1NCTW9wZ3dOQ2YwRlo5LVVleGp3OUJPdDlTRWN3d0FESzRlUjJPSlR6VmduR0h2dTFFeVJ5Wk1R?oc=5"
    }
   ]
  },
