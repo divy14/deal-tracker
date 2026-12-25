@@ -1,6 +1,6 @@
 {
  "parser_version": 2,
- "last_sync": "2026-12-25T19:21:51.957208+05:30",
+ "last_sync": "2026-12-26T01:21:55.393442+05:30",
  "new_deals": 2,
  "week": {
   "deals": 28,
@@ -46,7 +46,7 @@
    "name": "Google News · led by",
    "kind": "news",
    "ok": true,
-   "items": 54,
+   "items": 56,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
    "name": "Google News · M&A",
    "kind": "news",
    "ok": true,
-   "items": 22,
+   "items": 21,
    "error": null
   },
   {

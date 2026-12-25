@@ -45,6 +45,26 @@
   ]
  },
  {
+  "id": "vegan|undisclosed|2026-12-24",
+  "date": "2026-12-24T22:20:54+05:30",
+  "company": "Vegan",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 15.34,
+  "amount_text": "₹135 crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Vegan bags brand Zouk raises ₹135 crore in Tata Capital-led round to expand stores, enter overseas markets",
+  "coverage": [
+   {
+    "source": "CNBC TV18",
+    "title": "Vegan bags brand Zouk raises ₹135 crore in Tata Capital-led round to expand stores, enter overseas markets",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSDJBUnhTYnVCRW5KTXo2M242WUJub0ZNNk5mQ096STVQcmwxSXhVbU9lUGRFekFURUxuVlQtYnVFR29XWU82ejNMM201eGYyWjVmZU5EeDRmTG5MN2ZPTUNwOFJLd0xUTFlYbGVSMVB2M2dOcVFCQ0wtT2lmY05EeXhlaG8tWjZQV0pmQ1JEQjJGLXRQZmt0b2puUmd0S1lNZlNtLTh1SmM5bDFpeTc5UWZSUVpxR2ZXc2VqNk84WnluNFRKdzdlNElNRi1OcUhZSjRUYTNfN05EVEJmNVpIMWJrSdIB6AFBVV95cUxNM0czNmdvdzkyZEU4UmRfdWdhT1dXNTdfLXZCLXVzQzRUX3h5bldjekZndEpVRjlKa2Jsamcxd0NnanpfWDRKMThQZURRUmtBX18wQlpuQ1g2VUdGb3liRi1vcDRjUFAyWXRNWXdhRXZSVC1LQTNHQVVfY2pHRlFGWWxDczRlT2RmQXQ5bjc0UjdOUWNESjJhdTZSdVZQRFE4M1JvZEE4ZW15MnJkb0x0alRubUhLa2MzWjgxTVBwUlgyMTJhVEtxdWdqR2xwcU02UURmZlIyVmMwb2Vod2JXNS1zdU1oVF9w?oc=5"
+   }
+  ]
+ },
+ {
   "id": "kazeai|acquisition|2026-12-24",
   "date": "2026-12-24T22:20:00+05:30",
   "company": "Kaze.AI",
@@ -107,6 +127,26 @@
     "source": "Indian Startup News",
     "title": "Specialty chemicals startup Atomgrid raises Rs 20 crore from Aavishkaar Capital",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQmFRWG5xWXJRSGFUWXBQa1NsVmtFeXVzSmQzbk16dG02ZDl0YzI1Z0RWYlNLdG1oS01iYUJ4SHNZUkhjdTRTb0RjS0drMVp4dXJvZ0ZNejdCdFpoX2RpTkdnY0xuYUl1WkdHbXU4TzM4aGpIbTkwNWlMT3FzZ3ZrRXk3ZUVZRk1idDBYU1VZd191T0dEeEtwUWtmQi1pU3BqVnZZcXNMY1o3R1BjUk1WYS13eVdEbm1aYmk0RkZuUG5zbVV00gHEAUFVX3lxTE5CYVFYbnFZclFIYVRZcFBrU2xWa0V5dXNKZDNuTXp0bTZkOXRjMjVnRFZiU0t0bWhLTWJhQnhIc1lSSGN1NFNvRGNLR2sxWnh1cm9nRk16N0J0WmhfZGlOR2djTG5hSXVaR0dtdThPMzhoakhtOTA1aUxPcXNndmtFeTdlRVlGTWJ0MFhTVVl3X3VPR0R4S3BRa2ZCLWlTcGpWdllxc0xjWjdHUGNSTVZhLXd5V0RubVpiaTRGRm5QbnNtVXQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "c2isemiconductors|undisclosed|2026-12-24",
+  "date": "2026-12-24T16:09:09+05:30",
+  "company": "C2i Semiconductors",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 15.0,
+  "amount_text": "$15 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "DLI-backed C2i Semiconductors raises $15 million from Peak XV, marking largest funding round for Indian chip startup",
+  "coverage": [
+   {
+    "source": "DD News",
+    "title": "DLI-backed C2i Semiconductors raises $15 million from Peak XV, marking largest funding round for Indian chip startup",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFVfSTY2U3hXSXZQLWhPejhWakJWSmw4elV1T01yRWdWR3lGZ0hTVGVxRjVBb09JVFlMQm5taHROaFhWRFViR0dWak1CM2JnQ2tEenl6dzlWSThJSVNoOXZVcWNMMkJCX0xmLXNjZHFJTE5sTGJoU1lBSXdBeTg1UjJLRGdienpvVDhzMDZZZUhSS0xaSENiNm40V1FXdUR6UHc5d2VJYlFGMDVCZEg1Ty1NZm1BMEhZSVQydTQ2eVJfUFRJNTJBVC1XanNZb1owdlFYNEpkVQ?oc=5"
    }
   ]
  },
@@ -1044,6 +1084,11 @@
     "source": "BioSpectrum India",
     "title": "Jaipur's healthcare startup Zoomedo raises $350,000 in Pre-Seed funding round",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkZLSDRfUzhTZEx6aGZYVUZjNU9FY01RaHpkVlg2ejhqQWNDeHFJcWpsWWpWWnFNcnlhUHZUaUhPRWRXNXNHUVJHMVBmeG9ZMnVVU1hZNnJQcTd2a2htR0g1TUpEZ0l4Uy1lVVlFQXRqb3UyNGJUZlFrZ3hMR0N4TE5hV2ROeVVtTmJKYnlPdmtYYzBQOU9KTFBUanA5MENhdGlqOXY4MEYzMlYyZjgyV3VBTGh2dzFrMnNVeWtBclpnak53?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Zoomedo raises $350,000 pre-seed funding led by Utkarsh Classes founders",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQem5EZjBKY3NnMUQzNTNKc1h6b1YzRkc3UGxPNllSX2NmenkyWnE2RjZ5cmNqS0ExSEdBOHBhWWtfLXdCblVRcDNaTER5Qkw4QTVfLXAtS0pBTncyZnhqcS13WUJJcmRHMkFBaGFVLWxtWUZFSXhKenNJdTJqMExicFQxZkdQN2dBSTdlaTYyR0VVbFliVzBqa3RyWVZMYjZFX3U5SHVETm9VanAwNW5SYjRFYnoxcmI5ZVRiUnlCeVd4YnNoV1lNek8weWpFa21lMGpxWjVyNldZamfSAeABQVVfeXFMTjhmSG5VVDkzMVRIWWNubFlXREVuejlNbWVUOGV2QW9HeFFZazF0clkzVzV3VWlhd2h0aW8zbEhxMml0TFFON244cV9RMU16VmFZSEFPNUF0TEdJX1NZX3g0MzhvTERhOGxfN0hSdElRaFQtbGZsNkxwdVVwYTFjQWtHclVUVHN6WmZXdlg5ZVBkelhIbTlabEJRYkhyNXVVOWVRQ1YyTW5KSXo4NlhiZmFSR0NGWnBFV2t1bmpnRmIyWVNCY2NqNVlsX0VPcXpneXFDYzBLN0d4RGtmTWlmTzA?oc=5"
    }
   ]
  },
