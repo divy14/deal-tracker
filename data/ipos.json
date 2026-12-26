@@ -2025,6 +2025,20 @@
   ]
  },
  {
+  "id": "finnomena",
+  "company": "Finnomena",
+  "stage": "Listed",
+  "size_text": null,
+  "updated": "2026-12-23T19:38:26+05:30",
+  "coverage": [
+   {
+    "source": "shattered.io",
+    "title": "Finnomena IPO: FINNO Slips 5.45% on SET Debut",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGhJUDYzcVQ3eVhZaEotTGFYZnRwRTFvRm9LYld3dUEyZWVxVS1JbjNXYlQtWVFPM2E5R0VkdEtsaFphZHhMcWhBNk9iblpCSS1xd3V2dUppMmhRZlBfcUx6aXA2eVZLQW5EQmFrSTBTV3hKdENfRmlub1UyYVZIUXJScEhKcTExTHNJazFGMy1QZkNwSjUxQkRn?oc=5"
+   }
+  ]
+ },
+ {
   "id": "carlsbergset",
   "company": "Carlsberg India Set",
   "stage": "Listed",

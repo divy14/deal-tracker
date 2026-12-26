@@ -1,5 +1,25 @@
 [
  {
+  "id": "urbanharvest|undisclosed|2026-12-26",
+  "date": "2026-12-26T10:14:41+05:30",
+  "company": "Urban Harvest",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 23.86,
+  "amount_text": "Rs 210 Crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Urban Harvest Raises Rs 210 Crore At Rs 2,410 Cr",
+  "coverage": [
+   {
+    "source": "Bharat Fast",
+    "title": "Urban Harvest Raises Rs 210 Crore At Rs 2,410 Cr",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZUpJajc2ZHd1dmdRNTNmRVRzUG9nZW1hSThxQmFlZ3BySVJqMnREZU9lUnh5d1dmZS1DOERrZ0p2X2RxN3k3RHpuQzYzV1FfclZNRE1sLUYwMGlFb3RmRkJlVU9uSHI4X1paenFCeU92bEpqSlhjR0F4Y3o0d0pWRDlHTS1TN1NhQUtxZGg2Y0h1aS1xSXc?oc=5"
+   }
+  ]
+ },
+ {
   "id": "eternal|undisclosed|2026-12-25",
   "date": "2026-12-25T12:12:34+05:30",
   "company": "Eternal",

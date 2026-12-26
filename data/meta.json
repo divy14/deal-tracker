@@ -1,12 +1,12 @@
 {
  "parser_version": 2,
- "last_sync": "2026-12-26T01:21:55.393442+05:30",
- "new_deals": 2,
+ "last_sync": "2026-12-26T11:26:55.202255+05:30",
+ "new_deals": 1,
  "week": {
-  "deals": 28,
-  "raised_usd_m": 340.0,
-  "title": "Funding and acquisitions in Indian startups this week [Dec 14- Dec 19]",
-  "link": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+  "deals": 19,
+  "raised_usd_m": 197.6,
+  "title": "Funding and acquisitions in Indian startups this week [Dec 21- Dec 26]",
+  "link": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767"
  },
  "sources": [
   {
@@ -38,7 +38,7 @@
    "name": "Google News · raises",
    "kind": "news",
    "ok": true,
-   "items": 57,
+   "items": 58,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
    "name": "Google News · M&A",
    "kind": "news",
    "ok": true,
-   "items": 21,
+   "items": 22,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "name": "Google News · IPO",
    "kind": "news",
    "ok": true,
-   "items": 59,
+   "items": 61,
    "error": null
   },
   {
