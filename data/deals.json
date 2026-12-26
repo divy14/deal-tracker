@@ -46,6 +46,26 @@
   ]
  },
  {
+  "id": "panipuri|seed|2026-12-26",
+  "date": "2026-12-26T10:33:13+05:30",
+  "company": "Pani Puri",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 0.21,
+  "amount_text": "Rs 1.85 Crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Pani Puri Startup Raises Rs 1.85 Crore Seed Funding For Expansion",
+  "coverage": [
+   {
+    "source": "Trak.in",
+    "title": "Pani Puri Startup Raises Rs 1.85 Crore Seed Funding For Expansion",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWjNyQWc5bi10Y0EyS3I3bTQ1a0NHYkRJWUVDMGRJeTNwNktqYUc2OGNneDdXRHhrVk9Nb1Y4Z3dpOXFfaTdWRkUwblExQ3c2OWpxb1VwUVcwOGFPcVhsX2RudUltN0NVWWNpWE1lTlVwQ1M2ZWVJNnJGbnBRWldYZDBsT2ViYzJtWmZXbA?oc=5"
+   }
+  ]
+ },
+ {
   "id": "urbanharvest|undisclosed|2026-12-26",
   "date": "2026-12-26T10:14:41+05:30",
   "company": "Urban Harvest",
@@ -334,6 +354,26 @@
   ]
  },
  {
+  "id": "puchkaman|undisclosed|2026-12-24",
+  "date": "2026-12-24T10:33:00+05:30",
+  "company": "Puchkaman",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 0.21,
+  "amount_text": "₹1.85 Crore",
+  "lead": "BeyondSeed To Take Street Food National",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Puchkaman Bags ₹1.85 Crore in Funding Led By BeyondSeed To Take Street Food National",
+  "coverage": [
+   {
+    "source": "Indianweb2.com",
+    "title": "Puchkaman Bags ₹1.85 Crore in Funding Led By BeyondSeed To Take Street Food National",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOVpWb003RFlJaTFSekxOem9OcFlZbHhCcUdmSm85eW9SdEZySkZBbUZ2dHY4bFlQZFhRNDVBSmhOX3RjVEREXzc0Q1FtNXBaNTRVdGRZNTdnSkQxdmRxX1BvcVNFX3NMVmhwa3FxWXdYbDJtMjllOEs0eXlVS1I1czFUTVFoQQ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "atomberginnovation|undisclosed|2026-12-23",
   "date": "2026-12-23T21:15:59+05:30",
   "company": "Atomberg Innovation",
@@ -562,6 +602,11 @@
     "source": "Inc42",
     "title": "Zouk Raises ₹135 Cr To Expand Offline Presence",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZFhUUkIyZVdCaFJfSWdmbTNoZDJyRElpcmxFUTJMYUxpMlV2SkYtcmUyNXNoTnZVOUV3UWZONlAxZjdCaEdONkVfMnktSDUxdVVDU0owdmRmRzhzSFM5OEJYMUhmczA3dFVkZFBpZG43OU1PQndaM3djU0N3YXdrcGVYdmQ?oc=5"
+   },
+   {
+    "source": "TechnoSports Media Group",
+    "title": "Zouk Raises ₹135 Crore Series C to Reach 100 Stores",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWdkTENDNmV1ZnpSR08za1BlWF9aTWJkcExTQmdDekRpbzlIY1Rib1hrRUhJUG43Q3ktNHJuVklMNjdEb1psdjBDSmtCNi1jdmI3VnlIaEpYSXNkTFpyckp2dEZOdDZrZFFQMHFwNVl1SGE5OE9YOXVrTjNVd0NGTEd6bjBLRU1pVkVBZmFUMkVCUjA?oc=5"
    }
   ]
  },
