@@ -1,5 +1,51 @@
 [
  {
+  "id": "tradomate|undisclosed|2026-12-26",
+  "date": "2026-12-26T17:55:06+05:30",
+  "company": "Tradomate",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 2.5,
+  "amount_text": "$2.5 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Bengaluru's fintech startup Tradomate raises $2.5 million after winning SEBI broker licence",
+  "coverage": [
+   {
+    "source": "Indian Startup News",
+    "title": "Bengaluru's fintech startup Tradomate raises $2.5 million after winning SEBI broker licence",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWllYZjhwSVB2TEdnd29YNzJiV25aVjhXUjZWYVI2RWpReXpLTzMzNHI0elhLck1LZEhlVUNmbzNyQ21McVdOaWhhdm1WZHBkY1RtaFAwQmxGSHJBR3ljOTRmWERTRUVxcmRJcnNsT2FIZFNHaThQQXRKRFM5V1EtdEowTkhkb0U4N0h3NHVnVUJNeENtYTBSX3FEVFIzaXU2MGlPam82SWltWThxcTl1YXFpQXIyMWJLQ3BhTXk3YjRfWmExVFEyVkg0ZnBvc1px0gHQAUFVX3lxTE9aWVhmOHBJUHZMR2d3b1g3MmJXblpWOFdSNlZhUjZFalF5ektPMzM0cjR6WEtyTUtkSGVVQ2ZvM3JDbUxxV05paGF2bVZkcGRjVG1oUDBCbEZIckFHeWM5NGZYRFNFRXFyZElyc2xPYUhkU0dpOFBBdEpEUzlXUS10SjBOSGRvRTg3SHc0dWdVQk14Q21hMFJfcURUUjNpdTYwaU9qbzZJaW1ZOHFxOXVhcWlBcjIxYktDcGFNeTdiNF9aYTFUUTJWSDRmcG9zWnE?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Tradomate Raises $2.5 Million For Broking Arm",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZEdjSnlrY0c4UXFkX3dHZExZVWdQVTJvSjhOR0xuWFN6Tzl5QXBUQ0dfZEY1VU55YnV5cWVUZUdBekZZMnQ1a0VsRDY0a2tjMXBZT2NCeXdTLW9HSE41ellPMHNvNXhBM09ZeVB0YkFGLUZLdDVPMnJXeXpwWTZleUVnU0tKNS13WThRR0JfUGVPRXhLUWRZdHZmWXY?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "newtapfinance|acquisition|2026-12-26",
+  "date": "2026-12-26T12:29:21+05:30",
+  "company": "Newtap Finance",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "CRED gets RBI nod",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "CRED gets RBI nod",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+    "link": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083"
+   }
+  ]
+ },
+ {
   "id": "urbanharvest|undisclosed|2026-12-26",
   "date": "2026-12-26T10:14:41+05:30",
   "company": "Urban Harvest",
@@ -81,6 +127,11 @@
     "source": "CNBC TV18",
     "title": "Vegan bags brand Zouk raises ₹135 crore in Tata Capital-led round to expand stores, enter overseas markets",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSDJBUnhTYnVCRW5KTXo2M242WUJub0ZNNk5mQ096STVQcmwxSXhVbU9lUGRFekFURUxuVlQtYnVFR29XWU82ejNMM201eGYyWjVmZU5EeDRmTG5MN2ZPTUNwOFJLd0xUTFlYbGVSMVB2M2dOcVFCQ0wtT2lmY05EeXhlaG8tWjZQV0pmQ1JEQjJGLXRQZmt0b2puUmd0S1lNZlNtLTh1SmM5bDFpeTc5UWZSUVpxR2ZXc2VqNk84WnluNFRKdzdlNElNRi1OcUhZSjRUYTNfN05EVEJmNVpIMWJrSdIB6AFBVV95cUxNM0czNmdvdzkyZEU4UmRfdWdhT1dXNTdfLXZCLXVzQzRUX3h5bldjekZndEpVRjlKa2Jsamcxd0NnanpfWDRKMThQZURRUmtBX18wQlpuQ1g2VUdGb3liRi1vcDRjUFAyWXRNWXdhRXZSVC1LQTNHQVVfY2pHRlFGWWxDczRlT2RmQXQ5bjc0UjdOUWNESjJhdTZSdVZQRFE4M1JvZEE4ZW15MnJkb0x0alRubUhLa2MzWjgxTVBwUlgyMTJhVEtxdWdqR2xwcU02UURmZlIyVmMwb2Vod2JXNS1zdU1oVF9w?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Vegan bags maker Zouk raises Rs 135 crore in funding from Tata Capital, other investors",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX3VRZU12WXRPY19iYmNaVWxvVXI5TktRdlRLelowakZqNDI1TTJfZnNTSmx3UkU5NGN1NmwxWWw3X0FyN09ZX1R0X2djZU50Mzg4NzBkSkFZVmQycVZJY3h2eEpwSnJiUjRQZGFQNk1EN3o1Nnh2Y1luSFEzdURfcEM1TXVxT0ZWWFNZSzJaQ0JzTVpFXzNGMnM4UHg0RzhjZlJaUWJybDdralJjUENybTJ0T2FoREFueWJSdzAtVnkxZ0FNdzhzYVkwc0RzUdIBzgFBVV95cUxNX3VRZU12WXRPY19iYmNaVWxvVXI5TktRdlRLelowakZqNDI1TTJfZnNTSmx3UkU5NGN1NmwxWWw3X0FyN09ZX1R0X2djZU50Mzg4NzBkSkFZVmQycVZJY3h2eEpwSnJiUjRQZGFQNk1EN3o1Nnh2Y1luSFEzdURfcEM1TXVxT0ZWWFNZSzJaQ0JzTVpFXzNGMnM4UHg0RzhjZlJaUWJybDdralJjUENybTJ0T2FoREFueWJSdzAtVnkxZ0FNdzhzYVkwc0RzUQ?oc=5"
    }
   ]
  },
@@ -127,6 +178,11 @@
     "source": "Indianweb2.com",
     "title": "Chennai DeepTech Startup Meine Electric Secures ₹25 Crore Under RDI Scheme to Advance Iron-Air Battery Technology",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUnNIMnR1TDc3N1Y2VFU3bEhHV0VKdjVyZkZHaDNhXzFZMUxqTTJhLThLV0pyWU5yWTFTWUdsV3Bra3dHYTFKRXpMSk1iNEFkTEpiT2JkRDZrLW4zczNMZktyY0ZYQWE0T3EyUVJrZFpnbkQtZWhuZ3ZpbzQ1YnhRUDVFVHhadw?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Chennai deeptech startup Meine Electric secures Rs 25 crore under Rs 1 lakh crore RDI scheme",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd1dBRjVKamxiSjVJYmg4YlF2WGFkcGtXa1U2OHNRTlBMMVdMekMzVi1iYkVqU19OLTNGSHhYZTRTYzNNQzlTV3paNDVtTFZaVDllb24wdFRCQlBCX1Q0b3N0WGUtMjNzZ1g5cHotU0U5U21LTnhjTndyVzZBeG1aYTRJdkJzMmNaRWFESDBUWjMyN0d0YjJsLU1BMlZxYWZOR2t3ZmdOY0JfN2EwV0NMMXU3XzlqUkd4UGVTVTAybENRaXMybER2MnJYcXUzSlNIUW9uZzNB0gHWAUFVX3lxTE53V0FGNUpqbGJKNUliaDhiUXZYYWRwa1drVTY4c1FOUEwxV0x6QzNWLWJiRWpTX04tM0ZIeFhlNFNjM01DOVNXelo0NW1MVlpUOWVvbjB0VEJCUEJfVDRvc3RYZS0yM3NnWDlwei1TRTlTbUtOeGNOd3JXNkF4bVphNEl2QnMyY1pFYURIMFRaMzI3R3RiMmwtTUEyVnFhZk5Ha3dmZ05jQl83YTBXQ0wxdTdfOWpSR3hQZVNVMDJsQ1FpczJsRHYyclhxdTNKU0hRb25nM0E?oc=5"
    }
   ]
  },
@@ -138,7 +194,7 @@
   "round": "Undisclosed",
   "amount_usd_m": 2.27,
   "amount_text": "Rs 20 crore",
-  "lead": null,
+  "lead": "Aavishkaar Capital",
   "advisor": null,
   "sector": "Other",
   "headline": "Specialty chemicals startup Atomgrid raises Rs 20 crore from Aavishkaar Capital",
@@ -147,6 +203,11 @@
     "source": "Indian Startup News",
     "title": "Specialty chemicals startup Atomgrid raises Rs 20 crore from Aavishkaar Capital",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQmFRWG5xWXJRSGFUWXBQa1NsVmtFeXVzSmQzbk16dG02ZDl0YzI1Z0RWYlNLdG1oS01iYUJ4SHNZUkhjdTRTb0RjS0drMVp4dXJvZ0ZNejdCdFpoX2RpTkdnY0xuYUl1WkdHbXU4TzM4aGpIbTkwNWlMT3FzZ3ZrRXk3ZUVZRk1idDBYU1VZd191T0dEeEtwUWtmQi1pU3BqVnZZcXNMY1o3R1BjUk1WYS13eVdEbm1aYmk0RkZuUG5zbVV00gHEAUFVX3lxTE5CYVFYbnFZclFIYVRZcFBrU2xWa0V5dXNKZDNuTXp0bTZkOXRjMjVnRFZiU0t0bWhLTWJhQnhIc1lSSGN1NFNvRGNLR2sxWnh1cm9nRk16N0J0WmhfZGlOR2djTG5hSXVaR0dtdThPMzhoakhtOTA1aUxPcXNndmtFeTdlRVlGTWJ0MFhTVVl3X3VPR0R4S3BRa2ZCLWlTcGpWdllxc0xjWjdHUGNSTVZhLXd5V0RubVpiaTRGRm5QbnNtVXQ?oc=5"
+   },
+   {
+    "source": "ET Chemicals",
+    "title": "India's specialty chemicals startup Atomgrid raises ₹20 crore in funding led by Aavishkaar Capital",
+    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSEM5V2dvMEd5eTFUR3JSdjR3Tzdhc1RtdjIzbWdQZmJ4WWVQSjBsRTA4VThkLTNVSHZOcXlFemhGZF9QMWdfZzNHblNJNkRiLWl5TVl4cVY0bWJYT1g3YUg1SFNvX0RwTnpyWmtWZzgwVWo5VmhhclZfTVF3ZzY1RnVBMGo1UlUxRUV6UTU0OEFLbUVXdFY4R3BIQ3pjWW9OVUNQUHBfZHU2OVM0R1E5QnBITTFhbXFGOXhobTJUeWZTOWg4blVLTGRwckNwLVM1R0pLZnI4LWp0dGg4YnVtNEZzNUdYVWxOM09xTlJIOTJRaFUycXltd0txOENfRHY3STRoOG44OFIzUdIBjwJBVV95cUxPc2ZGN0pPbUYtRzg5MFBhcTNxdGRoZW5FMmI0bEtLS1I3Z2VqbklKRnJteGd4S1REWjVtbHFmRkFSd0c4Vzd4ZDZ0el9iWWJLRGR0SzhiWWNjTVhqX3ptd2hXeUlCTExDMDNael9MNU9ubnNPMHg0RWlRS19jSHFPcUtNejBvMGYxdUlKQ3hwWHYxdTdZZzFPUU9FSVBlUlM1YU1ocHYzZmtyYkxucGhkaFpRV0ZCODBVaTNHUTVVXzZranduRURLN1hvWlpwWGNjTlFPWlN4c2dPdzQ1ZXVpSkJ4YVdQVlRaQl9IZi1ZaUQ1YnkzWXFrSUtnMXc5SnVyUFlvZFBOQzlyYmJXalh3?oc=5"
    }
   ]
  },
@@ -233,6 +294,16 @@
     "source": "BW Disrupt",
     "title": "Five Lasercut Raises Rs 20 Cr In Funding Round Led By Negen Capital",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSjFFWlFxcW9kWXFGQXdkOUVZZ3VoUkgzSkFqT3VWenctNlZjeHhoeVFMUW9nZXZGLTJuTDdwRjZMcXpCQTZ4QjBSc2lxb0lQVy00azhXX3RWdjdtd2ItQTJDNDJDeVFwM3RBcnRaYTFKaFRuM3Yycy02YmFkWDdKZHNpTC1pVDhncnJsek9SUUJGcnUtMmZKVUhWbVNhd0ZVOXBjTHVFMjBJSC1f?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "Precision Engineering Startup Five Lasercut Bags ₹20 Cr To Bolster Manufacturing",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVM3bThjWHc3d2U5RmpmN3o2VlJYeHFhZHo2VUduLUgtWU1KeGdEbURKazdKdXNDZ09wanN6X2tuQTZZZlJqVkxKWDFKNFlTMlFySXJxcTJGazJ3UUxuQkJnTURIZW0xcG1OVE9lM1JVdWVnZ0sxc3F4MUZMcmdsdENWRjNxRHFfQUEtN0VzYU5UYjREaVdtSHhZUndPRGItTzljaWxNUkZQNjRaQWpqVjhn?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Five Lasercut Raises Rs 20 Crore From Negen Capital To Make Lighter Trailers",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdUQyWkd3X0g4bnJ2MGpIbXRFb3hRQ0hZRE1tLTRnMTliMXVxc3BlNVN4cGlUSjFXUmJ0UEcwaktvQ25EUDcySzFWVC1lcDNWSDFsS2N6WmlSTzF5T1U3S2RLM3VydEtLeXc1YlJQcGJYMXpEdHNPM1dWMGdOeU4wQndTRDlkaDhMU1p1OHJ0ekluSGI3OHp6YjdGd0NBSzg?oc=5"
    }
   ]
  },
@@ -284,6 +355,16 @@
     "source": "YourStory",
     "title": "Atomberg Innovation raises Rs 81.99 Cr in Series A funding round",
     "link": "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "Atomberg Innovation raises Rs 81.99 Cr in Series A funding round",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUlVkSTJCSS1vcHpwMWt6SElMVlg4ajN5QnZDMGJmTHQ2dzNrVmlwUHh4ekFSWmV1YmZQTnR2VXpFWTZmSS1zeUVzVkoyV2ZTb2RRQ1NkdU5XUllSZTZiVE1DS3lvc21WTzhKUWJ3UkVpZ3k3LXcyUFFneHpCaEwzQmdiWjFnYUtGeDJCN09ITUQzM1lsaF9SOA?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Atomberg Innovation raises Rs 82 crore ahead of its AC compressor JV with Voltas",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGg0YUtIOEVaTWVvZGJGV0lRY3FKWmJONDhHc2YzLTBqQ0tPeGZOaUhTcUtRdUpxS1hzakJlQ2I0ZXBDc2VjY2Vya2dlM05NX0sxNnZYTVlyUHFyTElzb1lvbU5YYktscllnOENLSlh0Wm9JcFNRRkZNQ0FfZU5hdnJBX0pjSE1paDllLTI0eExSZnNhMkY1RzdLVjh1M1k1RlNYSVZTZmVBeVkweWtxWDdRMlF2cDdnSllIdjJsdFFOTVpPT3fSAcYBQVVfeXFMT3hoNGFLSDhFWk1lb2RiRldJUWNxSlpiTjQ4R3NmMy0wakNLT3hmTmlIU3FLUXVKcUtYc2pCZUNiNGVwQ3NlY2NlcmtnZTNOTV9LMTZ2WE1ZclBxckxJc29Zb21OWGJLbHJZZzhDS0pYdFpvSXBTUUZGTUNBX2VOYXZyQV9KY0hNaWg5ZS0yNHhMUmZzYTJGNUc3S1Y4dTNZNUZTWElWU2ZlQXlZMHlrcVg3UTJRdnA3Z0pZSHYybHRRTk1aT093?oc=5"
    }
   ]
  },
@@ -2267,6 +2348,11 @@
     "source": "Indian Startup News",
     "title": "Plutas.ai raises Rs 12.5 crore in funding to expand parametric climate insurance for farmers and workers",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdWc0STI4YmJWVXJyNWE0RFNtSkJPLWVIam1hVmY2d0NHeW9JSmtyQ2otMEFNdC1OOGlHd0pzeFlHeng0R1NLWW5Qcm1LYVd1SXJHckF6SDcwZjJLem5JYlNRR05XTVFTZ3VSRlJPN0oxaHkzQnlCV1ZwMndYRjg2NzZfVGtyUGFfV1pKZkJnbUpFeEZ4blA3ZzgtWGZBS2pMY1lxRjR3aUZ1YkJZQ2Y3YVhQWjBQSFozUnI2Q1YxRmplVk5id1JCT0g3NHRkTzA5RWNoaFZYUWZDX3lBaDdGQzNXONIB4wFBVV95cUxOdWc0STI4YmJWVXJyNWE0RFNtSkJPLWVIam1hVmY2d0NHeW9JSmtyQ2otMEFNdC1OOGlHd0pzeFlHeng0R1NLWW5Qcm1LYVd1SXJHckF6SDcwZjJLem5JYlNRR05XTVFTZ3VSRlJPN0oxaHkzQnlCV1ZwMndYRjg2NzZfVGtyUGFfV1pKZkJnbUpFeEZ4blA3ZzgtWGZBS2pMY1lxRjR3aUZ1YkJZQ2Y3YVhQWjBQSFozUnI2Q1YxRmplVk5id1JCT0g3NHRkTzA5RWNoaFZYUWZDX3lBaDdGQzNXOA?oc=5"
+   },
+   {
+    "source": "The Times of India",
+    "title": "Plutas.ai raises Rs 12.5 crore to expand weather-linked insurance",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPandETnJZQ1RVNzFCSlQwUDlpeDREWS1ZdU5fMmJXZy05TndCdmVJbVpxWTNmMUg4T3RJcmU4SWs2MGZKNWZPSU5oRnFFVFJBbi03WlRNZXQzb0dmV0MzdkxRX21NZFFic1Q5T2twcUFBcUctNUJBLTdYQ2U3M2RKbEFQbnVZTE5GVmlJQ2k2MVQ0TG9lZHpJSHRTTFhfZUVaODVXaGpnb0hGcENUTzZDWVVyc195V0xvci11SUhkeHppUFlVTVRLY1g1Y1Z3NEtvOUJzTXlqYUlucmo0WGkzMlBpZ2E1UdIB6wFBVV95cUxQTHhqR1ItbjNnckJoMXdMNzl3N3FUR0NWclRCX1RCRzcxSkFKajRTaXNfS19EVjB2eUhTR1ZfZXYyd2lJcFRNaWlIYThvSHFvcVktcU1NLXlZYWdFQXRHcnVaYVFIT0h1cDhsQUl6MUF5dThpY2habDZpZTQzdHl6UXhUNFAyTXRuc09nV25xZVhzeGQ2SlBmYTh2NXgzNjc2NWwyYkhZejd0cXZoajkyNG13aExHR203NjAxekExT01WY0NaRWRnN0ROS2tKNUVLZ3VxTnhVTFZTb1IwOEpCWWMteDladnVNanJj?oc=5"
    }
   ]
  },
