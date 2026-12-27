@@ -1,5 +1,45 @@
 [
  {
+  "id": "elephantech|seriesf|2026-12-27",
+  "date": "2026-12-27T13:43:14+05:30",
+  "company": "Elephantech",
+  "type": "Funding",
+  "round": "Series F",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Elephantech Raises ¥11.1B Series F for AI Server Circuit Board Tech",
+  "coverage": [
+   {
+    "source": "Wowtale",
+    "title": "Elephantech Raises ¥11.1B Series F for AI Server Circuit Board Tech",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93WE55Y2hYUHlkZVVjSjFSWGFkdlRqcF95NlhFM1NXUzdZelpfQWlYcDB6cXVCWHJjdTc2VkpNZ2dTUUNsNUhPekJTS3ZoZjlZNjYw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "greenaerohas|undisclosed|2026-12-27",
+  "date": "2026-12-27T11:54:00+05:30",
+  "company": "Green Aero has",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 14.0,
+  "amount_text": "$14 million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Edtech",
+  "headline": "Prithwish Kundu worked on NASA projects, now his startup Green Aero has raised $14 million to build jet engines and high-speed drones in India",
+  "coverage": [
+   {
+    "source": "Education Times",
+    "title": "Prithwish Kundu worked on NASA projects, now his startup Green Aero has raised $14 million to build jet engines and high-speed drones in India",
+    "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQTnF3dUdSNkRpNlBzdVZSSEVUNnV1LVJid3VETHd1dGtETFJtSjdxb3ljUGZzQlgtaDdxUHFGTWRUbXo5UE1hemRnckRiX2hxaTZSTjJfZFVsMGg3RVVnbnR0NFRDZ1B4OUVYSFNtRTFWNFZXRkJscFYxeU11SmhCSl9zYXVHOVN1alZwZEo0VW11SlNueElTbkQ3TWU3TDBCY3pYajVSbjhYUENaZ3pJajdya3ljQWhNSjFKWnBZWExiRy05dHp1RWdCVHFtYXViMGFNNE5wUV9HaDBqYVZmb3gxZGFZdzkxQzU5T3ZXU1VQbTFtTXk3M0h2dVd4eDRLNWctdWY3cDdBaTN5a2VrSVNIR3RiN0lOQW0wZnNDVzZVVVdtTnBreFMyM2ZmTEHSAbQCQVVfeXFMTXpBSi1ld0MxcHEyNkdpNWVpamlRclZEY3Y4RDY2bzR5THZiWW1QZjZmbm9BdzhYZ1NrX2VCWnB1VkF5SG5nUzF5bEU4YzdTLTFVTmZReGMxSlQ0ZVpvMTg3dElIcXBWVXc4LTVPNnJRSVYyUmcyLUU3RWxVcG1kZkNHVExueEowakZ2S2YtSGxvdjdRbEM3X1VQM3NxMDVKc1N1aDhpM012VzdFb19KSWlLSUtRbDEyMERwaEVfOUNLaFJyQVdfWVhOYnhJajJ3ZTNIM2xyZEZUbF8xNWc0a29JQlBFbElEZkd1R3hhVzlheVE4OUtaektwY1VGS280R29kWG9zbm1CQ0tyUGlTQkk1QjJLTDlYTjRFRHJvSEpyeDVuMGdEOFZYcGtsSEcwRDBUVTU?oc=5"
+   }
+  ]
+ },
+ {
   "id": "tradomate|undisclosed|2026-12-26",
   "date": "2026-12-26T17:55:06+05:30",
   "company": "Tradomate",
@@ -21,6 +61,26 @@
     "source": "Bharat Fast",
     "title": "Tradomate Raises $2.5 Million For Broking Arm",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZEdjSnlrY0c4UXFkX3dHZExZVWdQVTJvSjhOR0xuWFN6Tzl5QXBUQ0dfZEY1VU55YnV5cWVUZUdBekZZMnQ1a0VsRDY0a2tjMXBZT2NCeXdTLW9HSE41ellPMHNvNXhBM09ZeVB0YkFGLUZLdDVPMnJXeXpwWTZleUVnU0tKNS13WThRR0JfUGVPRXhLUWRZdHZmWXY?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "innovaccer|seriesf|2026-12-26",
+  "date": "2026-12-26T16:05:55+05:30",
+  "company": "Innovaccer",
+  "type": "Funding",
+  "round": "Series F",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Innovaccer raises USD 150M in Series F round",
+  "coverage": [
+   {
+    "source": "Medical Buyer",
+    "title": "Innovaccer raises USD 150M in Series F round",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YcGNMMFFoa3dwRTZNYVNydGs0SElQMURUMkFLYU9KUk1SNzRrbTM3Q3lZWnh0WHlkSy1qRGkzM181UWRpTEpBR1pTR3VHZ3ktU2Jud1B6VFMzOEwxeWg0LXVXSWJFOVBPSFVxLUVwOU5wR25EZVl6VTZlMGk?oc=5"
    }
   ]
  },
@@ -203,6 +263,11 @@
     "source": "Indian Startup News",
     "title": "Chennai deeptech startup Meine Electric secures Rs 25 crore under Rs 1 lakh crore RDI scheme",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd1dBRjVKamxiSjVJYmg4YlF2WGFkcGtXa1U2OHNRTlBMMVdMekMzVi1iYkVqU19OLTNGSHhYZTRTYzNNQzlTV3paNDVtTFZaVDllb24wdFRCQlBCX1Q0b3N0WGUtMjNzZ1g5cHotU0U5U21LTnhjTndyVzZBeG1aYTRJdkJzMmNaRWFESDBUWjMyN0d0YjJsLU1BMlZxYWZOR2t3ZmdOY0JfN2EwV0NMMXU3XzlqUkd4UGVTVTAybENRaXMybER2MnJYcXUzSlNIUW9uZzNB0gHWAUFVX3lxTE53V0FGNUpqbGJKNUliaDhiUXZYYWRwa1drVTY4c1FOUEwxV0x6QzNWLWJiRWpTX04tM0ZIeFhlNFNjM01DOVNXelo0NW1MVlpUOWVvbjB0VEJCUEJfVDRvc3RYZS0yM3NnWDlwei1TRTlTbUtOeGNOd3JXNkF4bVphNEl2QnMyY1pFYURIMFRaMzI3R3RiMmwtTUEyVnFhZk5Ha3dmZ05jQl83YTBXQ0wxdTdfOWpSR3hQZVNVMDJsQ1FpczJsRHYyclhxdTNKU0hRb25nM0E?oc=5"
+   },
+   {
+    "source": "Entrepreneur India",
+    "title": "Meine Electric Secures INR 25 Cr Under Government’s RDI Scheme",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWlQ3Vy1ERUhCaE1JM041QjI4WHpiNWxiNXNoUW1fdllSQ3oyNndCNlVTNFc5X3VqZTdvaFJjS1RIWFJzU19RTU5iRkJyVlNkRlpIclRkSVlwMW04dlBxbldUeENRelRhNGxPTUZkWk1wVFJpSW5HaEZvTnJPaXNUYWc3aHNqUEpPaWFYdVVCcjJzY3ZCNXlJbU41bVRqWmRLZ2x3Tmg2aXo3bFQ5RHNaZW83dWs?oc=5"
    }
   ]
  },
@@ -375,6 +440,16 @@
     "source": "ETHospitalityWorld",
     "title": "Puchkaman Raises Rs 1.85 Crore in seed funding led by BeyondSeed",
     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVUFvNlk0eS0wT1lXU1Fhd0twQl9qMGk4VkZtZEl2WklaVnVmeDIyUEsxakE3T2pJWk1aUFJyUEd5OG9aWkJNTHh2b1pCd1Q0MFJXX1FhYzNYRVRPS25PaU9US0thTUx2YUFBSVV6ZHhNRmJacU1QSndlVG5rdnV4dDQ2aHpIN1RBYjBPenl6OWphS1hfX0pxYWhFVXpVN2JRQ2Jzek8ybl9neGgwRkxOVEN0RmVWQ1pnSDZGWVNSY0RJeThHbzRYSGVZbGpyMTdMMm05ZW5iendmdlo0cHNJa21RdkdtU1BEOWk3REN5ZVAwVmtQ0gH0AUFVX3lxTE5VQW82WTR5LTBPWVdTUWF3S3BCX2owaThWRm1kSXZaSVpWdWZ4MjJQSzFqQTdPaklaTVpQUnJQR3k4b1paQk1MeHZvWkJ3VDQwUldfUWFjM1hFVE9Lbk9pT1RLS2FNTHZhQUFJVXpkeE1GYlpxTVBKd2VUbmt2dXh0NDZoekg3VEFiME96eXo5amFLWF9fSnFhaEVVelU3YlFDYnN6TzJuX2d4aDBGTE5UQ3RGZVZDWmdINkZZU1JjREl5OEdvNFhIZVlsanIxN0wybTllbmJ6d2Z2WjRwc0lrbVF2R21TUEQ5aTdEQ3llUDBWa1A?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Puchkaman Raises Rs 1.85 Crore Seed Round",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2N5ZG9EVllwU2VKWjJBY2xqRlhnanJoR3NBakx0R0NtZnNqc0kxVW1wUmlob3U1X0EyQmdkUGlJNTJUWnZMY3JaeV9aaXN4NS1OUDJTMmppUE1JeTBmdTFoWUxPalM1V2xkajY0bVpNazBfbnl3TzZkTUcyNXpOQ3VFTm4zZzlCYmQ4Nk9xZng?oc=5"
+   },
+   {
+    "source": "PUNE PULSE",
+    "title": "Pani Puri Startup Puchkaman Raises ₹1.85 Crore Seed Funding to Expand Across Eight States",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLV9BTmxUZHFtc0J4RWFCU2lDQVptRm9CMTFlQVVIajhvOTdmTmltbk5vYzgwWUJySGtTS0xGX0lQTEEyQjJ0QTFabVRaQnp2YUZxdlV4X0hiQTRxV3R1WTNTZHhPWXVLS0ZZYzQ1R0V5V2FueG1Zb1VZczBwaEJiWkRtTnBIc2Y1TE03VWpmOGtBMW1TU2R4OGc1Z3U2cHlCamRCRUMzMGtVOWdDTXJkWDFHR29qYmROUTNYRmJLQQ?oc=5"
    }
   ]
  },
@@ -531,6 +606,11 @@
     "source": "Entrackr",
     "title": "Bounce raises $27 Mn led by Sofina, Eicher Motors joins the round",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcGJlNWlobXg3cUVBLUcwb2M4TG43amdNWjNYcGxoTzdsTlI1cE1ZSTFwNl9YbXp0S0ZseXdFYlVOcVRycmUxdTRiOTNyV1VOcjB0c2NnSzgycFg1WTdXdm9rajl0bHF4WWxNYXp3RnV5WWhFamRrcUI5eFM3bDkxTTIwQmJQLXBFS0tLeU5BdXBkTDhnek44d2lCN0xCSTjSAZ8BQVVfeXFMT3BiZTVpaG14N3FFQS1HMG9jOExuN2pnTVozWHBsaE83bE5SNXBNWUkxcDZfWG16dEtGbHl3RWJVTnFUcnJlMXU0YjkzcldVTnIwdHNjZ0s4MnBYNVk3V3Zva2o5dGxxeFlsTWF6d0Z1eVloRWpka3FCOXhTN2w5MU0yMEJiUC1wRUtLS3lOQXVwZEw4Z3pOOHdpQjdMQkk4?oc=5"
+   },
+   {
+    "source": "EMobility+",
+    "title": "Bounce Raises $27 Million in Funding Round Led by Sofina with Strategic Investment from Eicher Motors",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRmg2Y2ZjZm1XOUIxeE43MEMxUFl5Q3MyNnVpR29aTE53dzdPU1F2VkI5SzY5bnpOSVd1T2JpQXAzcElyM18xSU5YSDB1OWZOQWJxNmtraUM1dktuUlNXOTVVd1dsSEFKLV9BWHRwZGQycnU3WmV3aGdEcXRNMzRMZ1ltUWIzX0VkbGw4OGYxeEhwekNLUG9UcWZXajVpLXU3YkQ2bDM1OEljRzk2cFVhUW9DekJkbU1VZlpEZEdxSzVJNG9aVy1HZ2dKRlV0TnNCNFJMVtIB2gFBVV95cUxNeE90NUVLZllOTjlpYnJ4bkg4ZHBwWV82NjA0bWZ2V2R0dW4yM21VVW5YQWFyS0t2V3pkbWoyYU1mTjNDSkthTnBxRy1IWFpXeXI4U0lTd1Zsb1pYV3BNRHNwVWljOEo4dXJHN0dFcl9ObWxiZFdzMk80TDd6Uk1WaU5FSHhUS0RnX2NkSUlaQVdaZ1VPVEM2UFgzS3RUaUtGLWVTQzlNZEtKVnFSLWZoUHIxY1pKaV90WmdxRnEwT21KRnZYV2ZUOWVHelZBYml1SktQX18xMVhsdw?oc=5"
    }
   ]
  },
@@ -698,7 +778,7 @@
   "round": "Undisclosed",
   "amount_usd_m": 52.27,
   "amount_text": "Rs 460 Cr",
-  "lead": null,
+  "lead": "Sofina",
   "advisor": null,
   "sector": "Consumer",
   "headline": "Ice cream brand Hocco raises Rs 460 Cr from Sofina",
@@ -752,6 +832,16 @@
     "source": "Indian Startup News",
     "title": "Ice cream maker Hocco raises Rs 460 crore from Sofina to build plants, distribution and cold chain",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORVEwX25BUk9ERm55ckJmU2ZZSmNrSDlpVFNSWHEyV1JHMGt2TndTZUlwSEEzR3JjTTZPOVV6b0ZPdXB5VlMzbTBUUUZyOVdJeXg5MVdxUzRYY2EyLXA2NWk1YWRaTk0zZnRKR1VXS2ZIYV9qclpfTzJGbDdmdFRFSGtsVWdXbWdyUjN2cloxb0YxT2lnY01jSEp0NWpRNzhxdVlXSm9CcGxiY1k0cU9BZDJFVm9NZTliUWk0dHFWLVNHb3JxamVqajRPVFVTc203MHdyb2lnQW5JS0ZL0gHcAUFVX3lxTE5FUTBfbkFST0RGbnlyQmZTZllKY2tIOWlUU1JYcTJXUkcwa3ZOd1NlSXBIQTNHcmNNNk85VXpvRk91cHlWUzNtMFRRRnI5V0l5eDkxV3FTNFhjYTItcDY1aTVhZFpOTTNmdEpHVVdLZkhhX2pyWl9PMkZsN2Z0VEVIa2xVZ1dtZ3JSM3ZyWjFvRjFPaWdjTWNISnQ1alE3OHF1WVdKb0JwbGJjWTRxT0FkMkVWb01lOWJRaTR0cVYtU0dvcnFqZWpqNE9UVVNzbTcwd3JvaWdBbklLRks?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "HOCCO raises ₹460 crore funding led by Sofina",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaEZ2dFFNUVJPTGl5Z1lnYm1tZlduUXB4V2hXdmQzVWstcUF1RUpZMmpMdGpfWGR6clZ3bDF3YnZ4bzdyWG1UYUoxTm02TklOUm54c1FnODhDVnBrU2VEZmsyRGFWNkJNX2d3dnhMcHdFVDNad2xsVnZhZWJZLTVEZ2RBWDZLRVJ3QVJSVXRHUTZYb2NFZ2JDY0NHNGw4NHE3UWxVX29qMm5qNl96bVZERTVOY0VFOFVu0gG-AUFVX3lxTE9STUwtN05KR1BkVXROa0hhN3VvdDMzaVd2RjVhS2w3QUw1NVJHOG9iTUI3LVRtQU55a0tra2hPcXk2Z0hNSjdjckZocWkxbGdjWmRzdzVRMTk4cERHV0N1akVIblliOENYMmZxNUc4bFVRaWJ4bEdFVXRTQ0E0Ykp4X1R1bFBVTE44LXp4cWM5QW5IM0pBbFdyUDBMUjVCeVpQZVdNbzhZclBxX1RfbGpJT21faW00NFlkZGd0c3c?oc=5"
+   },
+   {
+    "source": "TechStory",
+    "title": "HOCCO raises Rs 460 Cr from Sofina to expand ice cream business across India",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTXFncEdoWUpkU1FuYWl2eDRmbS0ydndhTXA1SllsaGNnOW9oamNpS1k4N3ByR3lSOE5tbWFEOFJnMFo1RnZaN05aQlZYa1M4cm9OOXpHQVVuZDZ2OF83T2QtRFZ1OE5IbU1GNWFHTHM0UmFZOVZlWm5PYjlRMjNUYkhpQ3RMOFJYelNGcHBuY1MtTlNiQUtuVVZpa19Uc0U?oc=5"
    }
   ]
  },
