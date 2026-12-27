@@ -1,5 +1,26 @@
 [
  {
+  "id": "yesbank|acquisition|2026-12-27",
+  "date": "2026-12-27T16:44:00+05:30",
+  "company": "Yes Bank",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "SMFG set",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "SMFG set",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Japan's SMFG set to acquire India's Yes Bank",
+  "coverage": [
+   {
+    "source": "Nikkei Asia",
+    "title": "Japan's SMFG set to acquire India's Yes Bank",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2JuUjVRbHRWZ0xhSE9yNUV2Z2FITUFYUUVCMFMwVGJFTXM5X0xIYk9FamhjN0pmSTZDb2VTcDlWenpWQTZUeFBZOXVFX0Q1WUlTTkpiVUhOM1p4SUd6dHpMb21DSVlxWndZZ0pxa3UwdTZ2YUZQandQZXNiZEVMWGhZb2R4Ui1QZ2Ntc0RGWklIclpYSHlN?oc=5"
+   }
+  ]
+ },
+ {
   "id": "elephantech|seriesf|2026-12-27",
   "date": "2026-12-27T13:43:14+05:30",
   "company": "Elephantech",
@@ -36,6 +57,27 @@
     "source": "Education Times",
     "title": "Prithwish Kundu worked on NASA projects, now his startup Green Aero has raised $14 million to build jet engines and high-speed drones in India",
     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQTnF3dUdSNkRpNlBzdVZSSEVUNnV1LVJid3VETHd1dGtETFJtSjdxb3ljUGZzQlgtaDdxUHFGTWRUbXo5UE1hemRnckRiX2hxaTZSTjJfZFVsMGg3RVVnbnR0NFRDZ1B4OUVYSFNtRTFWNFZXRkJscFYxeU11SmhCSl9zYXVHOVN1alZwZEo0VW11SlNueElTbkQ3TWU3TDBCY3pYajVSbjhYUENaZ3pJajdya3ljQWhNSjFKWnBZWExiRy05dHp1RWdCVHFtYXViMGFNNE5wUV9HaDBqYVZmb3gxZGFZdzkxQzU5T3ZXU1VQbTFtTXk3M0h2dVd4eDRLNWctdWY3cDdBaTN5a2VrSVNIR3RiN0lOQW0wZnNDVzZVVVdtTnBreFMyM2ZmTEHSAbQCQVVfeXFMTXpBSi1ld0MxcHEyNkdpNWVpamlRclZEY3Y4RDY2bzR5THZiWW1QZjZmbm9BdzhYZ1NrX2VCWnB1VkF5SG5nUzF5bEU4YzdTLTFVTmZReGMxSlQ0ZVpvMTg3dElIcXBWVXc4LTVPNnJRSVYyUmcyLUU3RWxVcG1kZkNHVExueEowakZ2S2YtSGxvdjdRbEM3X1VQM3NxMDVKc1N1aDhpM012VzdFb19KSWlLSUtRbDEyMERwaEVfOUNLaFJyQVdfWVhOYnhJajJ3ZTNIM2xyZEZUbF8xNWc0a29JQlBFbElEZkd1R3hhVzlheVE4OUtaektwY1VGS280R29kWG9zbm1CQ0tyUGlTQkk1QjJLTDlYTjRFRHJvSEpyeDVuMGdEOFZYcGtsSEcwRDBUVTU?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "rs353croredeal|acquisition|2026-12-26",
+  "date": "2026-12-26T18:48:04+05:30",
+  "company": "Rs. 353 crore deal",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Horizon Industrial Parks",
+  "amount_usd_m": 40.11,
+  "amount_text": "Rs. 353 crore",
+  "lead": "Horizon Industrial Parks",
+  "advisor": null,
+  "sector": "B2B & Commerce",
+  "headline": "Horizon Industrial Parks to acquire Hiranandani Group’s remaining 20% stake in Rs. 353 crore deal",
+  "coverage": [
+   {
+    "source": "Indian Chemical News",
+    "title": "Horizon Industrial Parks to acquire Hiranandani Group’s remaining 20% stake in Rs. 353 crore deal",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcTRhbUw1ZzlWdUUtREtYN004elRRQUdvNWJJVXd3aUs1WGMzNW12c2dobk9fb01hTlFVckFIOW43WDdUMU4xeGtvTXU2OURYVjMwUjVjajk0bFdqdjVodGxvWl9DY3FTWHBrMjdoMDVhYWJVaWVzMHJSaEhhZHA5Nk5EZWNQVWhXYWoxcFgtWHBZTGlnZE9NMmhsaFZCX1lBQ1owSDVPS0hZODVIWkVCaTNEb3lfdUtZYVBSTGtLbzJfLWtZa2ctOEdHamJTYzZvLXZwbGdGQ2xwZnfSAeIBQVVfeXFMTXJ6VnNjdDUydG1hdlB6alR5OEx3X1JQdFFScHZqYkNGRjU5cXBRZS1IOU1RVEM5aGlUWFRmOUxkV2dZbmVPQ0dPeFlGMzI4ZXV5TFlSUXZSdHhuZk11N3ppNy1ZTDFQeld0THN3VU1DelcyR2thNVlYQTdXXzlnbFNmUGxwVWVLT1FjMTN6X0FMZXo3QXBoTDQzUGdJWi10T3BROUtkNlN4SThoMWItZjRtNjFFUWhGNm9iTkhDQlA1dnBpMV8zT1B2V0xUdzJHeUZKNVllbEpmeDZnaTZ3WnRUQQ?oc=5"
    }
   ]
  },
@@ -102,6 +144,26 @@
     "source": "Entrackr",
     "title": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
     "link": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083"
+   }
+  ]
+ },
+ {
+  "id": "puchkamanfoods|undisclosed|2026-12-26",
+  "date": "2026-12-26T10:56:50+05:30",
+  "company": "Puchkaman Foods",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 0.21,
+  "amount_text": "Rs 1.85 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Puchkaman Foods Raises Rs 1.85 Cr Funding to Expand QSR Network",
+  "coverage": [
+   {
+    "source": "Indian Retailer",
+    "title": "Puchkaman Foods Raises Rs 1.85 Cr Funding to Expand QSR Network",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZXdRZG44RU43dlhvX1lNZ1F4eF9NMnBRSEZZcWtRLU5DNDVMSUd2a0FGR3pteERHVWNwVWhhd29EU2x6QTNDamlyS09GMDJ5V0J2OWhlamh0OGVWOTFmTW5vZ3hqanRYbkJ5UmZGLWcyUGMyMDlxOERTMDN1a19BUlhfRG1MVUNHUmlCNFdDWEJyQ3hhaEpiQTFqMA?oc=5"
    }
   ]
  },
@@ -611,6 +673,11 @@
     "source": "EMobility+",
     "title": "Bounce Raises $27 Million in Funding Round Led by Sofina with Strategic Investment from Eicher Motors",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRmg2Y2ZjZm1XOUIxeE43MEMxUFl5Q3MyNnVpR29aTE53dzdPU1F2VkI5SzY5bnpOSVd1T2JpQXAzcElyM18xSU5YSDB1OWZOQWJxNmtraUM1dktuUlNXOTVVd1dsSEFKLV9BWHRwZGQycnU3WmV3aGdEcXRNMzRMZ1ltUWIzX0VkbGw4OGYxeEhwekNLUG9UcWZXajVpLXU3YkQ2bDM1OEljRzk2cFVhUW9DekJkbU1VZlpEZEdxSzVJNG9aVy1HZ2dKRlV0TnNCNFJMVtIB2gFBVV95cUxNeE90NUVLZllOTjlpYnJ4bkg4ZHBwWV82NjA0bWZ2V2R0dW4yM21VVW5YQWFyS0t2V3pkbWoyYU1mTjNDSkthTnBxRy1IWFpXeXI4U0lTd1Zsb1pYV3BNRHNwVWljOEo4dXJHN0dFcl9ObWxiZFdzMk80TDd6Uk1WaU5FSHhUS0RnX2NkSUlaQVdaZ1VPVEM2UFgzS3RUaUtGLWVTQzlNZEtKVnFSLWZoUHIxY1pKaV90WmdxRnEwT21KRnZYV2ZUOWVHelZBYml1SktQX18xMVhsdw?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "EV Startup Bounce Raises ₹245 Crore in Fresh Funding",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcF9nT3pNeVZHQW53UHNwdmlGRjZqQVNNeERwdW5ZcVRBZnhBRUpCSU1IUEI3M29IVW5XM3JGVzIzdzMxRHRZY3pHdTBWQklhUjNPR1Bzd3BpSGdLVEtOS1Rnb2RhdW93OHpFaGR2TnVVWTR4ZkI5ODdWZlVqaUlpc3pidExyNGdCU19OSVg2bWRrNzhvQmJsSXdjWm9PeXdDdmxvV0FGeXRLbG5mUFRsRC12TTFmNzJIajZwQ05pVHh4a2JHc05WV1lvczJyVXRHY292NXlpWGJWYjNSOHE0?oc=5"
    }
   ]
  },
@@ -1390,6 +1457,11 @@
     "source": "SiliconIndia",
     "title": "Epicure Robotics Raises $1 Million from Anicut Capital",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSEtkemwzbDR1WFdpdzN0THJmN3UwVGMxZFFnNFdTSlpaQ0s5aDZHdUNWeXlVQ0I2V2FlR3BENFhvbU0zTG9nT2ZSRTlYTWF3bE9GNWtlbXRtTVVJYWVoNkhHd20zYnc5dHFWdlk2ejEtTFFwelRpM3FhMEtfcG5adFJjSi1qekd6TXlRTUM2a2l1bk5FZ3l3R3E1cUU5YkRtVEM0Tm5jSWFURU1NTE1Sa2E2dHp1MlB3N1V2MGlaMA?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Bengaluru-based Epicure Robotics raises $1 million for robotic micro-cafés",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQzdkTFF4UEp1TDBIV3huN0JzSXBGTmJNSmJHaWo4a1FDczRKSDVmc0ZoNm5uVGtjTUpPQ0xBdThoaUE4STdNUzZLRUZ1VEZqM3lHT3R1SGtaWmpNUHM2N1Y3T0pCUDl5dGZOZm9oYTZxVURXWm1JOHJDNERkYUJ6X0xJdk5RS2VBY3pteHpuaEhQWGNpY1VKM0R6MVVjRzNUUExsZUdrOUdmenE1ZWtoR2luTUlObG9nV1NjN3FncHM3N2vSAcMBQVVfeXFMT0M3ZExReFBKdUwwSFd4bjdCc0lwRk5iTUpiR2lqOGtRQ3M0Skg1ZnNGaDZublRrY01KT0NMQXU4aGlBOEk3TVM2S0VGdVRGajN5R090dUhrWlpqTVBzNjdWN09KQlA5eXRmTmZvaGE2cVVEV1ptSThyQzREZGFCel9MSXZOUUtlQWN6bXh6bmhIUFhjaWNVSjNEejFVY0czVFBMbGVHazlHZnpxNWVraEdpbk1JTmxvZ1dTYzdxZ3BzNzdr?oc=5"
    }
   ]
  },
@@ -1486,6 +1558,11 @@
     "source": "food.economictimes.indiatimes.com",
     "title": "Yu Foods raises nearly $7 million in fresh funding led by Capitar Ventures",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLUQySWxtR2RxUUJ0Nm1mV3lzaEVoSVJENHhSMDUta2I5N1ZHOUhZb2xKejNNRDRTbWk0Q2ZhbW1hdy0xRDEtNlFLZFpRaGpqY3dsd1ZuRjhJbkVMUlhabEc3QU5rQ1JfZFYyU0UyODBNRWFjSEJIQ0p2RnBUMDc5cWFKdlkwRHdiV2h0Sy00a3I3SGNnaDh0NE41SHJHVUJnbGVuRlhZY3pueVNaYUs2QVQzODRCZmlIa1JXeVBMeDktT001MzhmSlBoQVA2RTdlU0RpY1UwYmZrdkdHRHfSAeMBQVVfeXFMT0h0YTNlMl9BNmJrS1NzbUdsRGZmZ0RUenExdFdMb0ZrMDZPT2FLRGVzUnNJSTA4Z2lzQTVjbUd6Z2Q2ODhrdE40bUxIVDNHMlp4LThUcWt5ZmFMYmRIaFZlVWpqUEtDQWx6WU5yS1hnVEtHX0pVSU5DdDZBMnFxTmxtV1pkamtzdkpuTnlURFNvZ1B6S3N2NEQyRElLOGNDS21mTnVQWDN4cjRHSXh6b092dFRhem5yR0tiOFlEdE1sWFlEZDFLT2JmZUEySVpBNlJuLTNDNDJUX2g3anVJYVN6M0k?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "Instant meals maker Yu Foods raises $7 million as it targets Rs 180 crore revenue this fiscal",
+    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOX2FrM0lZakVkUk5JWlhXUUNMRHEwM0VkWWt2WlZVbEYyUkZ0cWhwQ2ZYc2VlUnBaY1dqVGw3NGNLX1owVTA2b1NPRENfanV3Ylp2allhTzRrdVJiSlpldWhJXzlmUndxb3I0bTR3TGFOeXQ0VldkdWlpN3B6OWc4QThUNDdLMHhPcnRlTnNPQ0dMbV9QUDA4ZGQxTVZabmZYZm4zZmo4M0doYzVxWl9ET1VrXzE0VFFxcm5wQnRpNjhyVkt5LXpVaWEybzc1NUpfSU9hMThsbE9ud00yMTF3S01oTHE3MHlyTlpGRUN0aUFTMktLWlRqWWdaalkxaVZGVVZsS1VNRGdrTkQybUtaaHBFbkZuQU0?oc=5"
    }
   ]
  },
