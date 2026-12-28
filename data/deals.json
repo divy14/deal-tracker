@@ -1,12 +1,83 @@
 [
  {
+  "id": "kleenest|undisclosed|2026-12-28",
+  "date": "2026-12-28T15:42:05+05:30",
+  "company": "KleeNest",
+  "type": "Funding",
+  "round": "Seed",
+  "amount_usd_m": 2.4,
+  "amount_text": "$2.4 Mn",
+  "lead": "Sharrp Ventures",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Homecare startup KleeNest raises $2.4 Mn led by Sharrp Ventures",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Homecare startup KleeNest raises $2.4 Mn led by Sharrp Ventures",
+    "link": "https://entrackr.com/snippets/homecare-startup-kleenest-raises-24-mn-led-by-sharrp-ventures-12956941"
+   },
+   {
+    "source": "Inc42",
+    "title": "KleeNest Raises $2.4 Mn To Expand Homecare Portfolio",
+    "link": "https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "KleeNest Raises $2.4 Mn In Seed Round Led By Sharrp Ventures",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1p5QVd5dVE4d1E4MXdfajZSczZjRndIZ0gtNVdYQzNwc2hiNnJBSkVueHVRM256V0ZuSV9BdkxWUEhmUWVDYW16ZDk1MlZEOG9LS193SG9ycXRBRmw5UHBBZlVJTUVIMy1zR3U4c0pOQXI3UF9ldXFSZUpqWllPMXNUbUhmNnEzaUVJUXp0eWVqZUZING1vc1lGSV93TXRuM3c?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "KleeNest Raises $2.4 Million Led by Sharrp Ventures",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGpVTWNOU3J1eE5SNi1RUWNnd0tpb0FRamkzbmM3MHJVbXpGeWNpaVZlZUwzQVk5X0lJTWxVQkRzcFY0QkwyamlUMkt2NENSeHRzT1BMVDRuNURjZXdRbUg2VDhiUjQ1d2FVOXNnTlQ2WWNiU0xyelR1MmJkVFlwMVUtQmExVkt0RWxScTUtRk00WTVoRlo3SDY0Q1N2V2xSNnZTWEJsYmZHSzgyU3FfTlZ6UFh2cHdpY0E?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "KleeNest Raises $2.4 Million From Sharrp Ventures To Expand Plant-Based Homecare",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVGdPWVd5TjNyOWYwQU1Zc2xPckRnUk1VbXR1UGJUbHNtT3dmZXpEeExjYUZUYUFuNTVyZUFwRjFTLU1vQ2FlSUctVjZENEs2VGtsdVhacTUteHRSLVNiQTdUUGJWR1FWNHlqLTRJWDVDS3pJS3hkdVBqNkI4QUxyWlhrS3l0MVVhbl9nTnlUcWt6NkhDQlE?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "KleeNest raises $2.4 mn seed funding led by Sharrp Ventures",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSjdXZzBNRk9tOU1NcWFqTzNzemVYeWJ0NU01UnVEcE1BQ2FqY2pQMEwzdFhWMHpkQ3BzQXpYdVRwSDlncTM5SUF4UXdIMVdEc0NIcnQxYjI0VXdpVnBmZ3NoME1YOGtZQVNTQ2FYVnlpNTFNOEZxYi1Gazkwc2E4MGZzUThaTW1URmxPRlR4QmE1blU1SGlZa3dYOGUxUWVFMUhDeFZzOF9fLWxFeWl5aUpJY3N1MUJYSVJ4MHhUWDZzYUtKYnhnaEFhVS3SAdIBQVVfeXFMTURJUi1sN2FOb2FuSkExZ1FkTkZSOHBJSVU5bllmVzdDN3VJdHpuTnVRVldTOS1naUtsSGRYZ1RkQkdCVVRCaXlpM3poNS1sVjJJN3BUNzlBMFp1OHEzdDdISy11MmFla1pLbkI4ZDhKbHZyX052REcxQV9YNTNJZ0NjaDV0MFA3eGI0N3FhZ3U0djZfTTdNSU16WWI0R0l6ZDVFMEZhbXFTUDRSS080VmdlRWxSWFJLM3VzQnlyWnRRY0RtSHpiWDlxcmdMZ1l6UERn?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Homecare startup KleeNest raises $2.4 Mn led by Sharrp Ventures",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeW95REM0blp1U2xOSmV0a1R6aUpNcVg5NjB2bl9QNG9vcVh2VlRaMjBxbFBIMkxHcG5wc1l5b2FnYlBYOVV5YVlVVWNFZkRobjhQdmRpU29rOTN5eDZSRkQ4dXQyUHNpdDR3NF9qTk5aYW5LRkR1dzRoak9MVFpBRzQ4dmhfWVdoTWRJSkVhNWUteUt5MFFnWHdzNWtOVHdzcEHSAaIBQVVfeXFMUHlveURDNG5adVNsTkpldGtUemlKTXFYOTYwdm5fUDRvb3FYdlZUWjIwcWxQSDJMR3BucHNZeW9hZ2JQWDlVeWFZVVVjRWZEaG44UHZkaVNvazkzeXg2UkZEOHV0MlBzaXQ0dzRfak5OWmFuS0ZEdXc0aGpPTFRaQUc0OHZoX1lXaE1kSUpFYTVlLXlLeTBRZ1h3czVrTlR3c3BB?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "sfcfrommutares|acquisition|2026-12-28",
+  "date": "2026-12-28T14:28:36+05:30",
+  "company": "SFC India from Mutares",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "GNG Group, Capri Global, Catalyst fund",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "GNG Group, Capri Global, Catalyst fund",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "GNG Group, Capri Global, Catalyst fund to acquire auto components maker SFC India from Mutares",
+  "coverage": [
+   {
+    "source": "Moneycontrol.com",
+    "title": "GNG Group, Capri Global, Catalyst fund to acquire auto components maker SFC India from Mutares",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdG5OaDdPaVJiaDNKbS1mUTl5TnBYWTFVdS1ZSl9jek56UVgwWEJJM0tNdHoyQ3FjME0zMFRHMzRiUE1wTHN4cU5GblFkODZBWXZ0ZFFMZHlveUs4NVdIWnRFcTVwVEwzZlhkbVRrd25DSnlqcmtuQWJ4dW9OZ0s0a1JBNnpIeWI4SkE3TkZNY1VBeC1LS25lU3ZwLUp0Qlp0OHlwZXU2RkstMW1BYjAtSGdtS283Z1NRTU02REo3cEN3Z0V4TDZBQmwtU1VmSmYyTW5jS09iTVpYNGZiYnVubjBOaHNHeDV20gHoAUFVX3lxTE10bk5oN09pUmJoM0ptLWZROXlOcFhZMVV1LVlKX2N6TnpRWDBYQkkzS010ejJDcWMwTTMwVEczNGJQTXBMc3hxTkZuUWQ4NkFZdnRkUUxkeW95Szg1V0hadEVxNXBUTDNmWGRtVGt3bkNKeWpya25BYnh1b05nSzRrUkE2ekh5YjhKQTdORk1jVUF4LUtLbmVTdnAtSnRCWnQ4eXBldTZGSy0xbUFiMC1IZ21LbzdnU1FNTTZESjdwQ3dnRXhMNkFCbC1TVWZKZjJNbmNLT2JNWlg0ZmJidW5uME5oc0d4NXY?oc=5"
+   }
+  ]
+ },
+ {
   "id": "uppercase|seriesb|2026-12-28",
   "date": "2026-12-28T11:08:50+05:30",
   "company": "Uppercase",
   "type": "Funding",
   "round": "Series B",
-  "amount_usd_m": null,
-  "amount_text": null,
+  "amount_usd_m": 3.3,
+  "amount_text": "Rs 29.06 Crore",
   "lead": null,
   "advisor": null,
   "sector": "Consumer",
@@ -16,6 +87,11 @@
     "source": "Entrackr",
     "title": "Exclusive: Uppercase raises fresh funds from Equentis, India Accelerator, Accel, co-founders, others",
     "link": "https://entrackr.com/exclusive/exclusive-uppercase-raises-fresh-funds-from-equentis-india-accelerator-accel-co-founders-others-12955820"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Uppercase Raises Rs 29.06 Crore in Series B Round from Equentis, India Accelerator, Accel",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLTdyRzQzZkJ3UkpucThPNXVvWDM4UThzMDNrZ01QWVdCTmZLUWVYVUt1a1BTQjFxMkZySVluWTB5UkJWNlgxTm0zajRQUTlucTlmbWhscTBDeDBnNWc5bGh2VW16V01XdnVLVk95TlAzMDlTdEVNdkpPTER5MXd3dU9vanJGMFVIMm42SHd2LUtreGYwX2ZOcUlBdjdkTFRUVGpPVXVia1RwUmhRX25MZjRPeDJIVndwZ09rZkNJUndDV18waDdObHVQUTZWZlQwbFVPb2dkYUo2T2YxUkloWE9RRGlDOWdoeGRn?oc=5"
    }
   ]
  },
@@ -133,6 +209,16 @@
     "source": "BW Disrupt",
     "title": "Tradomate Raises $2.5 Mn In Seed Round Led By Roots Ventures",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORmJYSlR3TU9nNU02SGNZdGQzVEtMczZRUnBVMHhULUNiSHdjUy0wX19KV01jdHlRX2JKVEpuTDF5WkN5ZW1wUFh3SW1JUExjdngxZlZ5Z3RFLXRLUVVjOUcyNVFtcWQ0bTVBOGlEem82UmkyWGpTelFTZ2NuTllweWxIczFsaVVGUTRxR0EwU0ZwMDEyMjRGNDczRE9zSVI4aFE?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Tradomate Raises $2.5 Million in Seed Round Led by Roots Ventures",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVVE0eWp0bmNvcnhRcWo2T3BrUEZHWkVWMEVEUG1Ub1k1bDRseExKUmRHWFFwVExKbVAwbnhNSmwxV1I0ajdNTHJ1NHE5aEhGLUtKSnRyckRwYkJVa3dWUllwRjk0b05FY0FoU3c0eWdtd0FjRGR5dGF4WnpKeTZ5Q05keU1mMjFENGxETlN3djNUSy1UT3owUHF4TDJEWE01M3lXWW9wVDdEY1IxX09HSmU5SmtSQ2dQUEs2dzRfN1RJanZ4V2NySGRoM3Y?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Tradomate Raises $2.5 Million Seed Funding Led by Roots Ventures to Expand Stockbroking Platform",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRnU3dDVucmVJUHg0VmpTWmxGM1FJQWxLWkVmMnE2LWdOaklZUWZOVDd5eVpuaV9UQms1TDhhclNRR3pTQnQtdkxLVkxTdmp5Nl92QnhMbVVoMTEwY3dTa2hyUHRvTUJzcXYyWFZCal9UR2pJUHk3TXlkTG04ZUhZRnJmRmhBNGd3Rm5BeFdrakNKY0ZNaHhRZ1FhdVpwMzhoN0xWUGQ0RTRnZ3pkRWR6czJJcXVMU181N2MxVVNKYUtyZTl5SF9hX0FNWTJ2NXVEeWc?oc=5"
    }
   ]
  },
@@ -562,6 +648,11 @@
     "source": "PUNE PULSE",
     "title": "Pani Puri Startup Puchkaman Raises ₹1.85 Crore Seed Funding to Expand Across Eight States",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLV9BTmxUZHFtc0J4RWFCU2lDQVptRm9CMTFlQVVIajhvOTdmTmltbk5vYzgwWUJySGtTS0xGX0lQTEEyQjJ0QTFabVRaQnp2YUZxdlV4X0hiQTRxV3R1WTNTZHhPWXVLS0ZZYzQ1R0V5V2FueG1Zb1VZczBwaEJiWkRtTnBIc2Y1TE03VWpmOGtBMW1TU2R4OGc1Z3U2cHlCamRCRUMzMGtVOWdDTXJkWDFHR29qYmROUTNYRmJLQQ?oc=5"
+   },
+   {
+    "source": "ET HospitalityWorld",
+    "title": "Puchkaman raises Rs 1.85 crore in seed funding led by BeyondSeed",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWkR5TE9aeWZVZmkyYWVKY3VVMDlTbnE3ZV9aeDl1ZGJmZEQ2YlhGd3V1bXRySW9Gd0xjY2pCemlYMVREUGthRy0tYU9oa1JXYlJKc3prdUJSZnJYSWhXMi1jUFJ0UHc5cEFlM3BXRHJZXzlRNUh2OHI3WHNzZ3dtVXFkbHpSR2tPdlBldUpVVTlacVFhamlFSU5mbWlLNzB3UmVDRFVKekhIdFhJNlB1X3NfWFI0cFY0X25tX0lmZ3hJOFY2eW85cGx0bDZBc1BzdVpCSTJPcV9LOExTTWN2QW1PcHU2QjVRc19rdDZTRdIB9AFBVV95cUxOVUFvNlk0eS0wT1lXU1Fhd0twQl9qMGk4VkZtZEl2WklaVnVmeDIyUEsxakE3T2pJWk1aUFJyUEd5OG9aWkJNTHh2b1pCd1Q0MFJXX1FhYzNYRVRPS25PaU9US0thTUx2YUFBSVV6ZHhNRmJacU1QSndlVG5rdnV4dDQ2aHpIN1RBYjBPenl6OWphS1hfX0pxYWhFVXpVN2JRQ2Jzek8ybl9neGgwRkxOVEN0RmVWQ1pnSDZGWVNSY0RJeThHbzRYSGVZbGpyMTdMMm05ZW5iendmdlo0cHNJa21RdkdtU1BEOWk3REN5ZVAwVmtQ?oc=5"
    }
   ]
  },
@@ -809,6 +900,11 @@
     "source": "TechnoSports Media Group",
     "title": "Zouk Raises ₹135 Crore Series C to Reach 100 Stores",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWdkTENDNmV1ZnpSR08za1BlWF9aTWJkcExTQmdDekRpbzlIY1Rib1hrRUhJUG43Q3ktNHJuVklMNjdEb1psdjBDSmtCNi1jdmI3VnlIaEpYSXNkTFpyckp2dEZOdDZrZFFQMHFwNVl1SGE5OE9YOXVrTjNVd0NGTEd6bjBLRU1pVkVBZmFUMkVCUjA?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Zouk Raises ₹135 Crore in Series C Funding Led by Tata Capital Growth Fund",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ0g5SEdSQWkwLXlKaU5ZX3BmNVh3Q21EUVZwYkFmT1gtZTJ1UEZOOVBNbEs3VGZvS0IwVWY5RENTVlVCZ1d5dFNacXF2UVZraG55OExzcFJDdDVzeEVqTTIweHUtVnRSeW8wa3planpiZ3MtVmZ5SEc1ME45RUVJZ3pjbnBVczliejA0d0JVeERXSGNBWS1TMUloRG5JbDFkUGFwSDZ1WFk0UWU5VVM0X0liMDlzSWVqdGczMlhqeGtZMVdZWU5LeA?oc=5"
    }
   ]
  },
@@ -3708,7 +3804,7 @@
  {
   "id": "unmannd|seed|2026-12-15",
   "date": "2026-12-15T14:54:19+05:30",
-  "company": "Unmannd",
+  "company": "UNMANND",
   "type": "Funding",
   "round": "Seed",
   "amount_usd_m": 5.45,
@@ -3757,6 +3853,86 @@
     "source": "SMEStreet",
     "title": "UNMANND Raises $5 Million to Advance Counter-Drone Technology",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTFNN0tORG9aN1FjYU44SmM2VHh5VXU4MlZXbzdwczBFSXdsb1BpcjJ6N3R2OUZnb1J2VlJha3E3T3c1ZEZNdGFfa1VzeXBYWHFpSmhoRTIzTnpYbXBSX1YtcTZwb1Z2MEpIYjFxeENQUTNWaXE0ekp2X0ZKU05sTDdWUmpnSXVoOG5WadIBjAFBVV95cUxPbTFNN0tORG9aN1FjYU44SmM2VHh5VXU4MlZXbzdwczBFSXdsb1BpcjJ6N3R2OUZnb1J2VlJha3E3T3c1ZEZNdGFfa1VzeXBYWHFpSmhoRTIzTnpYbXBSX1YtcTZwb1Z2MEpIYjFxeENQUTNWaXE0ekp2X0ZKU05sTDdWUmpnSXVoOG5WaQ?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Defence-tech startup UNMANND raises $5 Mn led by Accel, Speciale Invest",
+    "link": "https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252"
+   },
+   {
+    "source": "Inc42",
+    "title": "UNMANND Nets $5 Mn To Expand Defence Tech Ecosystem",
+    "link": "https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Defence-tech startup UNMANND bags $5M in seed funding led by Accel, Speciale Invest",
+    "link": "https://yourstory.com/2026/12/defence-tech-startup-unmannd-bags-5m-in-seed-funding-led-by-accel-speciale-invest"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "UNMANND Raises $5 Mn In seed Round Led By Accel, Speciale Invest",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUFwbzRENzBQa3c5Z2tmRXZZOG5zOGlvRlFPNlhmYVpOT1JkMFVnMmFRUHR5ZUtCQVFJUHJLdlc2NndSQlAwNU1zQjdIZmhFTVFvMFJnVlpSanZIRDM4WHRPYWJYY1ZZQ2Nxdmkwb1hCT3pWUHhmZGI2ZVVSUUlVMWxCZ0ZfUFhwTnlQQmdKMUptXzd2Ykwzc3lRZUt6MTVlTXJtY1JB?oc=5"
+   },
+   {
+    "source": "Deccan Herald",
+    "title": "Bengaluru-based defence tech startup UNMANND raises $5 million",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSG11S1RDUHF3TzJaQTV0REJVdHRrbU5DMUJpeW9RQ2s0N3RfZTA0cXpOSzJZQWl5SzFhTlkwSmJVd1RTV2NnWGd4MTZEdi01NEdxZ1FWLUw1elhLUzVzektVbjRrMGxiRHp5ZlhmazJ5RkdnMHRMWVBCSXlySGo3R3JDN1R4cXN2TVozTXYtQ0NmZGFVdXpuNTVqX1NXdmxyeVNzTXpPZ2VJUDNpa3BKVVQxVnpVOG00ZnlSOW9zLUpFQQ?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Defence tech startup Unmannd raises $5 million in seed round led by Accel",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbzQxZWp0anBwR3FCOXh1ZFhhZDR2UVBnNDRHMUZYVURLOW1RVzRaQnYxSUl5U2ZJYjJlbFZZTlpnbmJUdlBJLUJYVmpzaFB5eFNLdnJvRkpPa1lpU1VhX1YtNk96dVpucVBYbGh5M1NSWHkyeU5Bb0p0MkptdzN2cm9POHFsMjlISlB3em1FeTY0X09qcmMtZVJPVFVnN21RZ3cwSWhDQ3BEdjFycHVsMmZ6X05TYXFzNVBQMW80dXI3eURhTmxVWG1DWk5md2FsbnZtclhnTdIB3AFBVV95cUxQWk9jdFpxS3FSSFFBUk55Q3RpZTRRaXhVRWM2Sm90LUNsQmdZOE03RE51SDVTbGR2enZ1TjNTVldLRmdpV19FVFFLdko0blJONXVYOTQxNFVhQk1tWDNZWWN6ZWNwZlRXNV95c3U1Z09KVFdXRjNoamlQZVFMYTBhRFdyUXNNV0ljeUszM0dQa182cnM0Ym1xaU9keE5BcjF1YXpGVjMwNE1adExnS1llU1NoRXctUnNvLW9ERlYyb0tUME5MNmowS2VrN21hVjY3bEhvd2tuc0dPQ2ZN?oc=5"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Defence tech startup UNMANND raises $5 million to put its FURY drone interceptor into service",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbEhpT2d0RDVQeWRSWEtFMWNBQ09BMS1uRGxLbUVwZEZJZHV5dUt2VkZfZVRvTWE4eWtxbWVLQTVDYVNtdl9kM2lfOGxlekVRTHdZVWszOXh3anBTeG1iSkx4MlVFLXVBaUNRZUhiLURGT3lIM0R5d3pJX1pwTF9ZVUktdHpJdWIxUThyVF9JNTFON3I4TEdXOS1XVll5Ty05MlFyT2dqSVNKUkl2eU96MEdSZXp0QVczY1R0bDFQbGVSX01CSUp0Ul9IZVZwRUpsTnBJM0dB0gHWAUFVX3lxTE1sSGlPZ3RENVB5ZFJYS0UxY0FDT0ExLW5EbEttRXBkRklkdXl1S3ZWRl9lVG9NYTh5a3FtZUtBNUNhU212X2QzaV84bGV6RVFMd1lVazM5eHdqcFN4bWJKTHgyVUUtdUFpQ1FlSGItREZPeUgzRHl3eklfWnBMX1lVSS10ekl1YjFROHJUX0k1MU43cjhMR1c5LVdWWXlPLTkyUXJPZ2pJU0pSSXZ5T3owR1JlenRBVzNjVHRsMVBsZVJfTUJJSnRSX0hlVnBFSmxOcEkzR0E?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Defence-tech startup UNMANND raises $5 Mn led by Accel, Speciale Invest",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSmNNZzFQV1h3TEVLTUpWTmxzUHBrcEJ5MzE5Ynp5dFM3azBOcDVOd181Mm9Fd0trVHZUdTZ4Q0JMdTRwM29DWkJXZEZONzRKTlRRaG93STM1XzJ5LWFha3BlTWlHdDRKQkFGSUpuVDUweHRtNUZNdnZfVWIyQzdQbHRVbG9CRmxoMWIwLVR0LWRmbjNvNHIyV3JTUkY2TTNHaFZVN2V4SEctc0Fo0gGsAUFVX3lxTE5KY01nMVBXWHdMRUtNSlZObHNQcGtwQnkzMTlienl0UzdrME5wNU53XzUyb0V3S2tUdlR1NnhDQkx1NHAzb0NaQldkRk43NEpOVFFob3dJMzVfMnktYWFrcGVNaUd0NEpCQUZJSm5UNTB4dG01Rk12dl9VYjJDN1BsdFVsb0JGbGgxYjAtVHQtZGZuM280cjJXclNSRjZNM0doVlU3ZXhIRy1zQWg?oc=5"
+   },
+   {
+    "source": "https://ascendants.in/",
+    "title": "Defence-Tech Startup UNMANND Raises $5 Million in Seed Round Led by Accel, Speciale Invest",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGxkSEtnMzlNN2U1ZlI3Mnk4dTZHQmFRU3F3ck1tYnlzUEFBLTJkNkNtQkhXN2RrQ2VGZjNhLVE5TE1DNW1MT3hSVXp4ejZhbkhGa2JGNWxWNld6Q1phWXFjVUZjSGFoOFZ6a2dzNURCYlpSZXZBWVBXZ3k1WVBMejNTT1R1UjdlbnFsMU9KR0R3aVYtN1UwZjZLTQ?oc=5"
+   },
+   {
+    "source": "BusinessLine",
+    "title": "DefenceTech Startup UNMANND raises $5 million in seed funding led by Accel and Speciale Invest",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPS29nazA1eEs5NTdTUzlpTmt4czlQN1JjQ2dWdF9XSUlBQnJnbVAtMHhCbmc5ZmJYN3VpQlRVSUF0dTloZXdZOEtjSHNhNW1BaVVSWV9qQ3Q1bW5qS2IwQ3RhaXFUZWhPenZTNkFxTUk5NzI1Umhvb1RRTUR3ZVNOZEpqejNzNkthZXJfTExlOTRualpKRDdhMFVkZGFFZ2lWYm00VU9sN2VhMFNZYWZyaEVkRW00T2JIVlhMei1NenJ5V3JvRHp1Rk5wNzR2X21yN3NvbkYzTFM4OXF1ejVqbXk2amJoTEU3RnotWmpCMNIB9gFBVV95cUxNZ1BUXzY3TEhYMmlPWkdXOTlJT2hLS2pvRW9FeHM1LVpSNnFKT0JMMV8zMFlIU2JidHhaWWZWamJYcnNveF96clBaelRXdl81aXdTMHZsYzZYZ3A3dTJ4ODdtbkotZElHQjlILUdrcTNvbzZhSmNRZUNFSFR6MHlKdzlqcEhrVEdFYnYxYm45dGRFUGM4cFI1bnc0VUpxYl8wS3l1R2ZGODkxb2xpNjJZVkctTU9BOXZvT1lxUzgxbGhPd09DSkxZYWZOMHRNTXpyRVlLUDhxSUFHNE1ZZ0Nkem92ZnZ1OVpEcTZpcjNCaVlLejRsamc?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Defence-Tech Startup UNMANND Raises $5 Million Seed Funding Led by Accel and Speciale Invest",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZkRVNnhHenNNTXB4eEgyMlhMZE9KZzJqQU1lV1JHa1ctQ0FlMW1IaGtrU2FyMlVvMzZMOGg3RkJHOWV4UVc3Umx5QmI4aU12bEZsVlNIRXh2Qm1BZ1Z1ZThOSGdlTk4yakkwWkVlWklKZVBMUUtjb0tJblFKWmRiOG9hU19nQ0VNMWZfU0pZTEpzRGR5VGJrZXF6cHd5TzJtLTFRN0NsQTUwaFRGbDVoeTJzQTVkV0h6ZVVzT0ZrM3ZRZjB4c253R2luX0k?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "UNMANND raises $5 million seed round funding by Accel",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT3RTZ3dmOFdNdGlXMFJHN2Ywb2VBOHk0STQ1b1pka0ZSLU5sVGFpZlJQYmR6ZF8ydUItc1NCZ2cybTNzOUNRVVhubkhmNnI5LUR1RXYzM1R1NXAxSzQzRlMzYTI2WURTY0IwYXpWU01LQnBlZ1daemhjdHA5b3kwWWZ0VGN6V3RTYy1reUJLcEc1NXhZSnZHMy0tVl9UcGRwMFdST2NBNXV5cFdTSi1keHp0S1pGMkZzMGRfU0JnLURrWXPSAcgBQVVfeXFMT1UxdHcxSV91WnVUMUVIZHk3MHYtb2x0TVBkWnlSLWhreXFENzdkcVdwVXpmSjZsQWUxMEZzdGlaaFFtMWVpUkdsdTdncUdGeTlsOHdsSkhwUmQ1TDRyeVBRb051N0JLM2Y3SFdlT3hENUt3VHc5VHhBSkI1cnhNaE01UXFzUjBZSmFEYXljSXpNQWdoRnhya3JleUxkajI5dFNVRnphUGprbDRuSlJzU1lXLW1TZHlHOElJUVhqSjJkaWJJdEhmMXQ?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "UNMANND Raises $5 Million in Seed Round Led by Accel, Speciale Invest",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQak9vM2plVklBSzJJWjN1d3RQSi1fdmNTRjczcDdSWnJkYS1KWkVmOVFZS2cza1NZY0VmT2FOTDVyMkt5cE9xdHZpZzJJSHExbUxNcUNKenU2TWx3UEkyLTR1akVuaHpTX1Rvd1BpaUs3Vm4zMTc0MHdLcHB0VXgzODYyX0xsWlc3eE1uSE9Fdmc4RzdBXzJfVERVM1UxLUN4WHlnbkhsY2lqZmg1T3lGM2tPSFpCejhFYzltUDh4Ylk5V1dNUUcyQUx6NHkzU3hTU3c?oc=5"
+   },
+   {
+    "source": "Inshorts",
+    "title": "Defence-tech startup UNMANND raises ₹46.79 cr in seed funding | Tap to know more | Inshorts",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUDR2dDlWOEkwbDhMZUwtOHhZdTJrdFV5M3p2Yk9IWVQ2LS11SVYyalBtSWEzWjQ3TTh4UEpjdE1tbHBQRU9wNDl4Zm9TRUNIT0F4bHJRNkpIUk1MVGlvZDZILTB5TVB0dnR2TUc2NWtuYjdtQ1ZIQXBnOFU3emxfdzFSbFZtVXFNeXpxbjVOSlNYM0E3Q3RZUU12dnplWVhGczczOXRld9IBrAFBVV95cUxPUDRoaDZRemRwZXlTLXZRVmNUVkpBUVR2TVYxZzdYN2wxT0dmd0djWlp2MmIyOF9maDhtX3pjSGdwdWc0UHdCZnFNUWFTam1RRE1aMktKMzBBV3dNdmNBNzM5WVRKeHJocG1oM0k1SUZZbnZvRzJZcTN6Y3hZd2RkRmtsSmFmc0pwV1ExTW0tUUxVM0pSR2NhUTJkUkVWYWhhcl8tM1NMX3ZRbHF2?oc=5"
+   },
+   {
+    "source": "TechnoSports Media Group",
+    "title": "UNMANND Raises $5 Million Seed Led by Accel",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMXVPS0JycmtTMTNMX1d5bzBoZ3V5UF9hV1lpWDUtcXNJNGdmOXNZblpuNVJUSW5oOFZMS25vN1NnRlFtTThRX09DMnhLLUJ2UV84SWRqTHR4R2FvY296UExHcE9vUVBHcTgxc3FnenJ6QXRVcHlFT1VWaGloWUdVbG5TODRZZGRWbGJRU0REQQ?oc=5"
+   },
+   {
+    "source": "YourStory.com",
+    "title": "Defence-tech startup UNMANND bags $5M in seed funding led by Accel, Speciale Invest",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZkVpeGltU3l3UTFkX2ZiNUlYaWc2STM1cFE1NWdmbUx4TFU2TFRSSmdLNkdZeUZzUGJMZHZlbmxrWmFLUlVsNzJKN3dwMURIbWlmcEVxT2NxcnFCVnZ2TXhxY2VHczZETjFWQ3o1aWJ3LVlhTVVlaDg0RWJkUkl1Y0plcEVNamFvOE9kVEI4TnRJM01fTHV4VnpGaXN6QVFhbV8wTmpmQVVFX1dDRHRRSg?oc=5"
    }
   ]
  },
