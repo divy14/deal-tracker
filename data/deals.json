@@ -1,5 +1,25 @@
 [
  {
+  "id": "uppercase|seriesb|2026-12-28",
+  "date": "2026-12-28T11:08:50+05:30",
+  "company": "Uppercase",
+  "type": "Funding",
+  "round": "Series B",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Exclusive: Uppercase raises fresh funds from Equentis, India Accelerator, Accel, co-founders, others",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Exclusive: Uppercase raises fresh funds from Equentis, India Accelerator, Accel, co-founders, others",
+    "link": "https://entrackr.com/exclusive/exclusive-uppercase-raises-fresh-funds-from-equentis-india-accelerator-accel-co-founders-others-12955820"
+   }
+  ]
+ },
+ {
   "id": "yesbank|acquisition|2026-12-27",
   "date": "2026-12-27T16:44:00+05:30",
   "company": "Yes Bank",
@@ -57,6 +77,11 @@
     "source": "Education Times",
     "title": "Prithwish Kundu worked on NASA projects, now his startup Green Aero has raised $14 million to build jet engines and high-speed drones in India",
     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQTnF3dUdSNkRpNlBzdVZSSEVUNnV1LVJid3VETHd1dGtETFJtSjdxb3ljUGZzQlgtaDdxUHFGTWRUbXo5UE1hemRnckRiX2hxaTZSTjJfZFVsMGg3RVVnbnR0NFRDZ1B4OUVYSFNtRTFWNFZXRkJscFYxeU11SmhCSl9zYXVHOVN1alZwZEo0VW11SlNueElTbkQ3TWU3TDBCY3pYajVSbjhYUENaZ3pJajdya3ljQWhNSjFKWnBZWExiRy05dHp1RWdCVHFtYXViMGFNNE5wUV9HaDBqYVZmb3gxZGFZdzkxQzU5T3ZXU1VQbTFtTXk3M0h2dVd4eDRLNWctdWY3cDdBaTN5a2VrSVNIR3RiN0lOQW0wZnNDVzZVVVdtTnBreFMyM2ZmTEHSAbQCQVVfeXFMTXpBSi1ld0MxcHEyNkdpNWVpamlRclZEY3Y4RDY2bzR5THZiWW1QZjZmbm9BdzhYZ1NrX2VCWnB1VkF5SG5nUzF5bEU4YzdTLTFVTmZReGMxSlQ0ZVpvMTg3dElIcXBWVXc4LTVPNnJRSVYyUmcyLUU3RWxVcG1kZkNHVExueEowakZ2S2YtSGxvdjdRbEM3X1VQM3NxMDVKc1N1aDhpM012VzdFb19KSWlLSUtRbDEyMERwaEVfOUNLaFJyQVdfWVhOYnhJajJ3ZTNIM2xyZEZUbF8xNWc0a29JQlBFbElEZkd1R3hhVzlheVE4OUtaektwY1VGS280R29kWG9zbm1CQ0tyUGlTQkk1QjJLTDlYTjRFRHJvSEpyeDVuMGdEOFZYcGtsSEcwRDBUVTU?oc=5"
+   },
+   {
+    "source": "Education Times",
+    "title": "Prithwish Kundu worked on NASA projects, now his startup Green Aero has raised $14 million to build jet engines and high-speed drones in India",
+    "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOT2xnLVV1aTdKbTJub1p1OU5LT1RVdEdSTnFhWVZYMFZBMFlDdlhSdWhEb2MtUE9sNllXR2x4TWZNZjlsY1dlLVNDd3h4RndQVl9iSlYyWEZlM25oS2o3QWhnWUJ3OVVUOWRzLW1RdzUwcW1GZml0VW5BNFFrVGY3ZEIyTWoyWXIwelh0SUplcUpSUWRrVVBaWG1ZUjdXU25MMVNCR05WdGJqVjVKOWJnRjBfOHNOZHJQVnRlQk1rbzNEMXB3M3hWa1BVaGx4eEpoWGJzZzNaRndSSDJ3bDYtUXFITmU0WWdtVEYyOGZQQ001d3ZORTA4SUZNWEs4M0FjMUQyRDMtZFU0eEhDaDM0YkRVZFB6Y3VlWEdXZWNmRFlZc0JmRE1LX2xtNllIX0nSAbQCQVVfeXFMTXpBSi1ld0MxcHEyNkdpNWVpamlRclZEY3Y4RDY2bzR5THZiWW1QZjZmbm9BdzhYZ1NrX2VCWnB1VkF5SG5nUzF5bEU4YzdTLTFVTmZReGMxSlQ0ZVpvMTg3dElIcXBWVXc4LTVPNnJRSVYyUmcyLUU3RWxVcG1kZkNHVExueEowakZ2S2YtSGxvdjdRbEM3X1VQM3NxMDVKc1N1aDhpM012VzdFb19KSWlLSUtRbDEyMERwaEVfOUNLaFJyQVdfWVhOYnhJajJ3ZTNIM2xyZEZUbF8xNWc0a29JQlBFbElEZkd1R3hhVzlheVE4OUtaektwY1VGS280R29kWG9zbm1CQ0tyUGlTQkk1QjJLTDlYTjRFRHJvSEpyeDVuMGdEOFZYcGtsSEcwRDBUVTU?oc=5"
    }
   ]
  },
@@ -86,10 +111,10 @@
   "date": "2026-12-26T17:55:06+05:30",
   "company": "Tradomate",
   "type": "Funding",
-  "round": "Undisclosed",
+  "round": "Seed",
   "amount_usd_m": 2.5,
   "amount_text": "$2.5 million",
-  "lead": null,
+  "lead": "Roots Ventures",
   "advisor": null,
   "sector": "Fintech",
   "headline": "Bengaluru's fintech startup Tradomate raises $2.5 million after winning SEBI broker licence",
@@ -103,6 +128,11 @@
     "source": "Bharat Fast",
     "title": "Tradomate Raises $2.5 Million For Broking Arm",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZEdjSnlrY0c4UXFkX3dHZExZVWdQVTJvSjhOR0xuWFN6Tzl5QXBUQ0dfZEY1VU55YnV5cWVUZUdBekZZMnQ1a0VsRDY0a2tjMXBZT2NCeXdTLW9HSE41ellPMHNvNXhBM09ZeVB0YkFGLUZLdDVPMnJXeXpwWTZleUVnU0tKNS13WThRR0JfUGVPRXhLUWRZdHZmWXY?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Tradomate Raises $2.5 Mn In Seed Round Led By Roots Ventures",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORmJYSlR3TU9nNU02SGNZdGQzVEtMczZRUnBVMHhULUNiSHdjUy0wX19KV01jdHlRX2JKVEpuTDF5WkN5ZW1wUFh3SW1JUExjdngxZlZ5Z3RFLXRLUVVjOUcyNVFtcWQ0bTVBOGlEem82UmkyWGpTelFTZ2NuTllweWxIczFsaVVGUTRxR0EwU0ZwMDEyMjRGNDczRE9zSVI4aFE?oc=5"
    }
   ]
  },
@@ -204,6 +234,26 @@
     "source": "Bharat Fast",
     "title": "Urban Harvest Raises Rs 210 Crore At Rs 2,410 Cr",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZUpJajc2ZHd1dmdRNTNmRVRzUG9nZW1hSThxQmFlZ3BySVJqMnREZU9lUnh5d1dmZS1DOERrZ0p2X2RxN3k3RHpuQzYzV1FfclZNRE1sLUYwMGlFb3RmRkJlVU9uSHI4X1paenFCeU92bEpqSlhjR0F4Y3o0d0pWRDlHTS1TN1NhQUtxZGg2Y0h1aS1xSXc?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "mattersai|preseriesa|2026-12-25",
+  "date": "2026-12-25T13:30:00+05:30",
+  "company": "Matters.AI",
+  "type": "Funding",
+  "round": "Pre Series A",
+  "amount_usd_m": 13.07,
+  "amount_text": "₹115 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Matters.AI Raises ₹115 Cr in Pre-Series A Round",
+  "coverage": [
+   {
+    "source": "shattered.io",
+    "title": "Matters.AI Raises ₹115 Cr in Pre-Series A Round",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYVc2MWctMm1xWURESnhpcEp0aEJ4VF8yamZicHhFREw0TkR0OWhwRHVLRHZlTGFaMzh4WS1OZUxJbEJ4U2p2MXNKX3B0TFZzX2thcjROVVBrOVZERGMwdmN4djhtdFM4TTdMcjJwaFNVVzd4a2xzOUVESW1yRXlJRk51emphWm5tVXRsOVFSM1YzLXVnTy1NSlF5MEZhYVdPMVlz?oc=5"
    }
   ]
  },
@@ -834,6 +884,11 @@
     "source": "https://ascendants.in/",
     "title": "Mainrōse Raises Rs 15 Cr In Seed Funding Led By Unilever Ventures",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGJtdy1wWlRaRXhzQ1hMdE9BbkUzdVBjYkNaLUxlcHBxYU9wcVg4blhKNEFGNS1KU004cVJoV19fSE1YUlp1ZnNSLWtXOXBTX3Y5cW9IUUVLR1lvV0lWRXBPOHl1OXM4VHB5SmtwTG5feU5UQ3NUYjN4UjNZZE9XVHNfeVhQbkx2MW5ibi1NczJQbzVseEtwWWdn?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Mainrōse Raises Rs 15 Cr From Unilever Ventures To Expand Beyond Fragrances",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT3dIWWJOZmFSOU4tRG5UT2FvZ2xoQ1RQQXRxbWlObDE2WFVfc3V2ellsZkltd3A3SXpyZnZzYXdVMG5WVlk1am85TlZCTy1oUl9GTjB4Zzg2NFozd1hwZkQ1SVgyR3RPN0xPbGRycnVlMFNpNURnQTZtRG50dWRnNlRZWDV6bjlUNl91MEI5UVQ3ZlgtWVdhVkpyWVB1ZU43eWpidUx6Zk4xLW5KS2ZwdWhGQXhhUFU?oc=5"
    }
   ]
  },
@@ -3697,6 +3752,11 @@
     "source": "Dealroom",
     "title": "India's Unmannd raises $5.17M seed at 6X valuation jump",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWjFGUEVyNUpvdWlLU2RKd0pfdVM1c0gyNjJFUVdPVGtfOWg4Um9ES1JPcVlXdDhTTllteU4xTnBRajZEeVp3VWNWb3p3bUxuWW9wWk4yYzJTMjVsblZacXFQLTJ3c1pkOHM0VWMwUUpucTFGaXRnMTZ1dzNPQWNFa3MtQVVXOVJ5aTlaOU9Ea0JPdw?oc=5"
+   },
+   {
+    "source": "SMEStreet",
+    "title": "UNMANND Raises $5 Million to Advance Counter-Drone Technology",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTFNN0tORG9aN1FjYU44SmM2VHh5VXU4MlZXbzdwczBFSXdsb1BpcjJ6N3R2OUZnb1J2VlJha3E3T3c1ZEZNdGFfa1VzeXBYWHFpSmhoRTIzTnpYbXBSX1YtcTZwb1Z2MEpIYjFxeENQUTNWaXE0ekp2X0ZKU05sTDdWUmpnSXVoOG5WadIBjAFBVV95cUxPbTFNN0tORG9aN1FjYU44SmM2VHh5VXU4MlZXbzdwczBFSXdsb1BpcjJ6N3R2OUZnb1J2VlJha3E3T3c1ZEZNdGFfa1VzeXBYWHFpSmhoRTIzTnpYbXBSX1YtcTZwb1Z2MEpIYjFxeENQUTNWaXE0ekp2X0ZKU05sTDdWUmpnSXVoOG5WaQ?oc=5"
    }
   ]
  },
