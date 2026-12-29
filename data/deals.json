@@ -1,5 +1,117 @@
 [
  {
+  "id": "mtap|acquisition|2026-12-29",
+  "date": "2026-12-29T11:28:53+05:30",
+  "company": "MTAP Technologies",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "MoveInSync",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "MoveInSync",
+  "advisor": null,
+  "sector": "Edtech",
+  "headline": "Exclusive: MoveInSync to acquire MTAP Technologies, plans public company conversion",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Exclusive: MoveInSync to acquire MTAP Technologies, plans public company conversion",
+    "link": "https://entrackr.com/exclusive/exclusive-moveinsync-to-acquire-mtap-technologies-plans-public-company-conversion-12959276"
+   }
+  ]
+ },
+ {
+  "id": "robbyant|seriesa|2026-12-29",
+  "date": "2026-12-29T11:04:45+05:30",
+  "company": "Robbyant",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 840.0,
+  "amount_text": "$840 mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Ant Group-backed Robbyant raises $840 mn series A funding",
+  "coverage": [
+   {
+    "source": "ET Entrepreneur",
+    "title": "Ant Group-backed Robbyant raises $840 mn series A funding",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGNLZTQxWlJwbDZQQkRRQmYyQ3pWcnd4enRjY2tCYnZIaTJJUUQtRkU1anBtM0UyeWZnSUVBbnBrZXA5djhUWXNEdTJjMlhoN3dwdjlKbFJjdUd3R3oxRnlEQS1Rd1BwblhIY2dsXzV1QkUxVG93ZXlNNkk2blhGeWlxSURXcXVrdjRhTVpzWGNnMzBxVlZYUHVxX0p0Q19VdkZRQlAzMDBHRi16NmFPTzdwZHBrT0dlN3JxYmZaVVBkVGVNeDhrZW9HdlFEZ9IBzgFBVV95cUxQOGNLZTQxWlJwbDZQQkRRQmYyQ3pWcnd4enRjY2tCYnZIaTJJUUQtRkU1anBtM0UyeWZnSUVBbnBrZXA5djhUWXNEdTJjMlhoN3dwdjlKbFJjdUd3R3oxRnlEQS1Rd1BwblhIY2dsXzV1QkUxVG93ZXlNNkk2blhGeWlxSURXcXVrdjRhTVpzWGNnMzBxVlZYUHVxX0p0Q19VdkZRQlAzMDBHRi16NmFPTzdwZHBrT0dlN3JxYmZaVVBkVGVNeDhrZW9HdlFEZw?oc=5"
+   },
+   {
+    "source": "Asia Business Outlook",
+    "title": "China's Robbyant Raises $840 Million in Series A to Develop Robot AI",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcEJONGdhel9SUzYxdU5EMURHcXB4OE8wdG9uSmhmem5hbUdCTkw4cWJZdk1WM0lOd1JjYnUyenEtZjJ4NzZNNmZwTXpNR1djalhvWWU1aFZoUjhnMUhDeEFndjkwTm5UVTZTcnJOMmZITDZMWnVkSFZCNklqWnNuMnowOHdyRWk1WHowdUVwSWhZMXAyYTNrQzE5Vjc1dm5BXzRiZTcxN3BwQmVIRnlmcjlwSUc1aWU3ZjZjb1gwY1Y?oc=5"
+   },
+   {
+    "source": "ET Entrepreneur",
+    "title": "Ant Group-backed Robbyant raises $840 mn series A funding",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeThfamlCR0ZLN3VYVF9ScVM0czc2c0RnaTFuMmQ1Qlp5LVhBWEQ0UFpnbVBNdjQ1V0RGc0lYQ2FEalJxakFKZE5zbENjWXM5OW1uN19tamlKZWFYUzNyaXlHT0t4c0c2b3hxX1lkZWt0VDRBRFBkTGZCWml6RTIxa1E2RHBNcGZINTktQ1B0RzFtN09MY0FEcThSc3EySjY0QkdIMUl5QkJUcXROLUFQRDRVVXZLby1ZSzBxT19tZTBqWUU2WU5GcNIBzgFBVV95cUxQOGNLZTQxWlJwbDZQQkRRQmYyQ3pWcnd4enRjY2tCYnZIaTJJUUQtRkU1anBtM0UyeWZnSUVBbnBrZXA5djhUWXNEdTJjMlhoN3dwdjlKbFJjdUd3R3oxRnlEQS1Rd1BwblhIY2dsXzV1QkUxVG93ZXlNNkk2blhGeWlxSURXcXVrdjRhTVpzWGNnMzBxVlZYUHVxX0p0Q19VdkZRQlAzMDBHRi16NmFPTzdwZHBrT0dlN3JxYmZaVVBkVGVNeDhrZW9HdlFEZw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "22ipos|undisclosed|2026-12-29",
+  "date": "2026-12-29T10:49:13+05:30",
+  "company": "22 IPOs",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 3734.09,
+  "amount_text": "₹32,860 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "PRISM, Atomberg, Shiprocket: 22 IPOs Raised ₹32,860 Cr",
+  "coverage": [
+   {
+    "source": "shattered.io",
+    "title": "PRISM, Atomberg, Shiprocket: 22 IPOs Raised ₹32,860 Cr",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNXJCdEM5NWpNZlhsZ29FUU1fU0gyNVl4M0FNS08tbU03OXlCaEpMc3N1U0ViUUJhVDkxNE9lc2VVSl9qZl9YNVM0SFp3MjhhSXhkNlE4M0U3cVJkSVZXeEV1dzVIeHFEMThKSDVXNXZIWFJYQVZKUDlMa2lMVlp0VXdpd21rY2VSMDZVSnVxQ1Aza2YzR29ZOXF2ckRUR2xlSVE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "yearofhiringresetunmannd|undisclosed|2026-12-29",
+  "date": "2026-12-29T08:04:10+05:30",
+  "company": "Year Of Hiring Reset, UNMANND",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 5.0,
+  "amount_text": "$5 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
+    "link": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/"
+   }
+  ]
+ },
+ {
+  "id": "janasmallfinancebank|acquisition|2026-12-28",
+  "date": "2026-12-28T16:07:19+05:30",
+  "company": "Jana Small Finance Bank",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "TVS Motor",
+  "amount_usd_m": 21.97,
+  "amount_text": "₹193.31 crore",
+  "lead": "TVS Motor",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "TVS Motor Company to acquire 4.90% stake in Jana Small Finance Bank for ₹193.31 crore",
+  "coverage": [
+   {
+    "source": "Business Upturn",
+    "title": "TVS Motor Company to acquire 4.90% stake in Jana Small Finance Bank for ₹193.31 crore",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa3h1c3QxUTdTSE1xQk9XY2wyOUVyc2lkTUw3YUFtYjNfd3EtQVdLdklsazdRQlhBVW9nd1JILU4tcE8yRjBMZGJybVZ5U2h6UFVZMTBfalhGamJEVWk1ZE1VQjRGWnBFUi1Uc0RFN3hUOFVfaGFCUTRSRUpQTXpUVXVzaGk0cmU5dzViNGFuN0tLc1I1V1BJaExBNGxfZ1R1cVRPSldXS2NGc2VXblczS2F3NUhHNGRwM0JFbWdOcEh6SEtNV2wtNw?oc=5"
+   }
+  ]
+ },
+ {
   "id": "kleenest|undisclosed|2026-12-28",
   "date": "2026-12-28T15:42:05+05:30",
   "company": "KleeNest",
@@ -67,6 +179,11 @@
     "source": "Moneycontrol.com",
     "title": "GNG Group, Capri Global, Catalyst fund to acquire auto components maker SFC India from Mutares",
     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdG5OaDdPaVJiaDNKbS1mUTl5TnBYWTFVdS1ZSl9jek56UVgwWEJJM0tNdHoyQ3FjME0zMFRHMzRiUE1wTHN4cU5GblFkODZBWXZ0ZFFMZHlveUs4NVdIWnRFcTVwVEwzZlhkbVRrd25DSnlqcmtuQWJ4dW9OZ0s0a1JBNnpIeWI4SkE3TkZNY1VBeC1LS25lU3ZwLUp0Qlp0OHlwZXU2RkstMW1BYjAtSGdtS283Z1NRTU02REo3cEN3Z0V4TDZBQmwtU1VmSmYyTW5jS09iTVpYNGZiYnVubjBOaHNHeDV20gHoAUFVX3lxTE10bk5oN09pUmJoM0ptLWZROXlOcFhZMVV1LVlKX2N6TnpRWDBYQkkzS010ejJDcWMwTTMwVEczNGJQTXBMc3hxTkZuUWQ4NkFZdnRkUUxkeW95Szg1V0hadEVxNXBUTDNmWGRtVGt3bkNKeWpya25BYnh1b05nSzRrUkE2ekh5YjhKQTdORk1jVUF4LUtLbmVTdnAtSnRCWnQ4eXBldTZGSy0xbUFiMC1IZ21LbzdnU1FNTTZESjdwQ3dnRXhMNkFCbC1TVWZKZjJNbmNLT2JNWlg0ZmJidW5uME5oc0d4NXY?oc=5"
+   },
+   {
+    "source": "Moneycontrol.com",
+    "title": "GNG Group, Capri Global, Catalyst fund to acquire auto components maker SFC India from Mutares",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcW1UbFNQV3JLSWhUQVhzajJ1cUktZ2lYSWthSklBMnJ5TW1Za0NkMXFIYWpOLWVpYUQ1R1ZNVHJKelFyYnFYZWZhUkFUYmZRZktXbFhobnowV2s5cmFTY0lOUWRVb0poTWhvakdjSDRReW1qcGVQRWQ3cTFQemNzRDY4ZlRfNnpWNmhmR2lLWEpTa0hXT294WUFTZGlWcVZwd2d4Z3lDOHZIend5dDZFMkNHYmhlZXFyajJ0TjhPOVRWYklwWWlsb1E3OGZoTUJaUTYtTEd0TDJ3Z1A5UXhVYzc0Z9IB6AFBVV95cUxNdG5OaDdPaVJiaDNKbS1mUTl5TnBYWTFVdS1ZSl9jek56UVgwWEJJM0tNdHoyQ3FjME0zMFRHMzRiUE1wTHN4cU5GblFkODZBWXZ0ZFFMZHlveUs4NVdIWnRFcTVwVEwzZlhkbVRrd25DSnlqcmtuQWJ4dW9OZ0s0a1JBNnpIeWI4SkE3TkZNY1VBeC1LS25lU3ZwLUp0Qlp0OHlwZXU2RkstMW1BYjAtSGdtS283Z1NRTU02REo3cEN3Z0V4TDZBQmwtU1VmSmYyTW5jS09iTVpYNGZiYnVubjBOaHNHeDV2?oc=5"
    }
   ]
  },
@@ -219,6 +336,11 @@
     "source": "Indian Startup Times",
     "title": "Tradomate Raises $2.5 Million Seed Funding Led by Roots Ventures to Expand Stockbroking Platform",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRnU3dDVucmVJUHg0VmpTWmxGM1FJQWxLWkVmMnE2LWdOaklZUWZOVDd5eVpuaV9UQms1TDhhclNRR3pTQnQtdkxLVkxTdmp5Nl92QnhMbVVoMTEwY3dTa2hyUHRvTUJzcXYyWFZCal9UR2pJUHk3TXlkTG04ZUhZRnJmRmhBNGd3Rm5BeFdrakNKY0ZNaHhRZ1FhdVpwMzhoN0xWUGQ0RTRnZ3pkRWR6czJJcXVMU181N2MxVVNKYUtyZTl5SF9hX0FNWTJ2NXVEeWc?oc=5"
+   },
+   {
+    "source": "CXO Digitalpulse",
+    "title": "Tradomate Secures $2.5 Million Seed Funding Led by Roots Ventures to Expand Stockbroking and AI-Powered Trading Capabilities.",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNnc4M3J2TTh6Ynk5bHhNQmowd19IMXhPR2NFaUpKazJFYWpFRU1zZW9GWXgyQjYzYlk2ZzdZT3gtdTRSb3RDTGdIYWY2VHF5bmJwSHhVZGtVdTRWRl9CV014dWxQTVZuZlZ2OVl1UVhFelFxYXQyYy1FU00yTmpyMUZWc3lUenhETzlFbWNhcmhPNDVhOUI2TDJsd2V1V1ZWUXozTmVwYVQtVURWX1hqMDNfLTNReXJjQ3cxS3JQeTQ2bGthNWE5UUo3SDdwT0E2OXB5czgwQWJTVmxXZFVYcVV0SXk1bm5BbjQ5Qw?oc=5"
    }
   ]
  },
@@ -688,6 +810,11 @@
     "source": "Indian Startup News",
     "title": "Atomberg Innovation raises Rs 82 crore ahead of its AC compressor JV with Voltas",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGg0YUtIOEVaTWVvZGJGV0lRY3FKWmJONDhHc2YzLTBqQ0tPeGZOaUhTcUtRdUpxS1hzakJlQ2I0ZXBDc2VjY2Vya2dlM05NX0sxNnZYTVlyUHFyTElzb1lvbU5YYktscllnOENLSlh0Wm9JcFNRRkZNQ0FfZU5hdnJBX0pjSE1paDllLTI0eExSZnNhMkY1RzdLVjh1M1k1RlNYSVZTZmVBeVkweWtxWDdRMlF2cDdnSllIdjJsdFFOTVpPT3fSAcYBQVVfeXFMT3hoNGFLSDhFWk1lb2RiRldJUWNxSlpiTjQ4R3NmMy0wakNLT3hmTmlIU3FLUXVKcUtYc2pCZUNiNGVwQ3NlY2NlcmtnZTNOTV9LMTZ2WE1ZclBxckxJc29Zb21OWGJLbHJZZzhDS0pYdFpvSXBTUUZGTUNBX2VOYXZyQV9KY0hNaWg5ZS0yNHhMUmZzYTJGNUc3S1Y4dTNZNUZTWElWU2ZlQXlZMHlrcVg3UTJRdnA3Z0pZSHYybHRRTk1aT093?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "Atomberg Innovation raises Rs 82 crore ahead of its AC compressor JV with Voltas",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONE9YTjhaU1NNS041bmN5eXhpaVZSRUFiMms4YUhwVG1DLTgzdVBJZGJuaXNyOXB4a1ZURWZDdTkyZlNTcnhLU0xCdmZ3d09LdEVReUdtOWF2TE10cHBUSHVCbmJsWDdaeGpNREZHR2xQVjhjUUY5dEtCMmtmbENUQTFEZGM5ZjUtUmJfb0ZfQWJraUE4TmYtWVF5OXhUSzBKZ1NJUFpsOGdpbU5BbXZuSENFV3B5SzdSWHlScUdpV3JZcXFiNk5ZVUNCZkNGS2VRd2FqczFOdlNBWjA0eC0wWFVuLXU4cFZvYWVzcjlZVVA4a0hJYVoxTE9IRjhGTU5NanpZVlRlbw?oc=5"
    }
   ]
  },
@@ -3159,6 +3286,11 @@
     "source": "TechnoSports Media Group",
     "title": "VyomIC Raises $11.5 Million Led by Rainmatter for LEO PNT",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OQUVXa1cxaU9RRWsyaHFQQUhIUEhDYzNrUm9BSW9TRnpKVzFvYWNaWC1fUXZybkFuUHBHMTU4X1d4UVdGWFMxTmJyWnpYelZ5X2hERGZRMUFSZEpsN2pDX1NVWDdmMF9ndzA2WGdJMTNycTYzMG9tWVgwRThvQQ?oc=5"
+   },
+   {
+    "source": "Dealroom",
+    "title": "VyomIC raises $11.5M to build India's GPS-independent navigation network",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN080VzctN3ZiYnZNamRDaDVTYnlrc3M1d0lEUTNmem5pb0I4c0JmY0F3TVRNR1Z3RXpuUTJhS0JBRWJOZHFaMWo1TkEta3dnOHdJR2VBSlc3Q1FjekQwbk5naWRlb090N01FY29tdjRuNmlNU01xMnNNcC1TdjRBaGZ0Y2hodDVuLTNsejh5dlhPMk1uTFU1TnM2V2drbWloNWU1c1JJUnI?oc=5"
    }
   ]
  },
@@ -3933,6 +4065,11 @@
     "source": "YourStory.com",
     "title": "Defence-tech startup UNMANND bags $5M in seed funding led by Accel, Speciale Invest",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZkVpeGltU3l3UTFkX2ZiNUlYaWc2STM1cFE1NWdmbUx4TFU2TFRSSmdLNkdZeUZzUGJMZHZlbmxrWmFLUlVsNzJKN3dwMURIbWlmcEVxT2NxcnFCVnZ2TXhxY2VHczZETjFWQ3o1aWJ3LVlhTVVlaDg0RWJkUkl1Y0plcEVNamFvOE9kVEI4TnRJM01fTHV4VnpGaXN6QVFhbV8wTmpmQVVFX1dDRHRRSg?oc=5"
+   },
+   {
+    "source": "Analytics India Magazine",
+    "title": "UNMANND Secures $5 Mn to Scale its Drone Defence Systems",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzl1ekpsa3ZJVG95X29PMEQ5V09UX3pscnl5YVVZaXlNa3Bkb2dlYkw3aldySUdWS0RUZUdmUHlPNEpqSU9SWFZjS3loYjhTeXpHRUk5dW83eTExNWZVRkpDeUpLelJva21vNFZMaFpoSURKNmE5MUFFVW1RSE9Bd3R0a0JfM3hWRkxpcTV6SmJ1VjVFSXB4QQ?oc=5"
    }
   ]
  },
