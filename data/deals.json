@@ -1,5 +1,88 @@
 [
  {
+  "id": "smartschool|acquisition|2026-12-29",
+  "date": "2026-12-29T20:18:30+05:30",
+  "company": "SmartSchool",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "PhysicsWallah",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "PhysicsWallah",
+  "advisor": null,
+  "sector": "Edtech",
+  "headline": "PhysicsWallah to acquire up to 65.85% stake in SmartSchool",
+  "coverage": [
+   {
+    "source": "The Economic Times",
+    "title": "PhysicsWallah to acquire up to 65.85% stake in SmartSchool",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSEgxa0Uwc290OG4xeW5iTHJRTDJfSHgwOENrTm0tSnBGZWpZZE90S1JaT25zcnU0TEwySlh1NnJYWjBsSnZTdEVPck1nb0E4bjVQOXRIUXNqSlFRYmM5amZrNjByd21IbFN2MjdFRVhpSkozRURjOXRlU0d5R1kwaENQQnZiQm5waDFIUVpQSkoycm8wU3JFYUw2M0FfTDl3dmFDU0J3eDVoVWV3cHJzVzc1Y3RZMVZOVTM2dXFTdUdVYWvSAcgBQVVfeXFMUE5hdGxvZWxYMHBUcTFqUVc2TzQ3YjB2QXZ5UEpUYTBVWmlBbWhrTDQ3bkN3VEhqazZsZmxMcVpqTEk3Q1VhVGlXc0k0UjF5OGk0aWNJaDMyamRDNi1IMXRpMV9nNE1meHNnS09NYUhrRnV6ZnVFMjJxeWh4V3MxdkNBZzRXZWVVRXJoaUhzSWRFNWJ4bTBQUExlWmVxUUV0Q2RZVzNuN1lfR3BkdURJZGZNNERTUnhYR01ieTVjRFVYNjl3YV9zUm0?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "smartschooleducation|acquisition|2026-12-29",
+  "date": "2026-12-29T19:57:01+05:30",
+  "company": "SmartSchool Education",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "PhysicsWallah",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "PhysicsWallah",
+  "advisor": null,
+  "sector": "Edtech",
+  "headline": "PhysicsWallah to acquire 65.85% stake in SmartSchool Education",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "PhysicsWallah to acquire 65.85% stake in SmartSchool Education",
+    "link": "https://entrackr.com/news/physicswallah-to-acquire-6585-stake-in-smartschool-education-12961296"
+   }
+  ]
+ },
+ {
+  "id": "telangana|undisclosed|2026-12-29",
+  "date": "2026-12-29T19:43:50+05:30",
+  "company": "Telangana",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 181.82,
+  "amount_text": "Rs 1,600 Crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Telangana Secures Rs 1,600 Crore Central Incentive Under SASCI Scheme for AgriStack Implementation",
+  "coverage": [
+   {
+    "source": "Indian Startup Times",
+    "title": "Telangana Secures Rs 1,600 Crore Central Incentive Under SASCI Scheme for AgriStack Implementation",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMnNzakJfVGxFSnlQbVhWSnptR3k2ejBYSmtWNUpSbW16YnJOU2tLeUdVZjRveVcwaFcxd0d6ZVh2MkxmUHRWclRHTVFuaVdsdTZzS2ZWV2NLd1llVTVOVjl3YUxpaGU2MUZGX3lPQWt0aDA2OTlqUGV3YVYtb0JwcVVtRE1zRXYxek54c3c0bEpvZFUtRTRWQWZIWWhCdHZTTU44aTJRVFl3SFlrdWJPcWpIVUY3UWxvazVKYldqTTI1N1V0U0duSDJOeTI5SFUyNFd6Vw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "mellowcare|acquisition|2026-12-29",
+  "date": "2026-12-29T14:13:48+05:30",
+  "company": "Mellow Care",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Bharatsure",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Bharatsure",
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Insurance infrastructure firm Bharatsure acquires pet insurance brand Mellow Care",
+  "coverage": [
+   {
+    "source": "YourStory",
+    "title": "Insurance infrastructure firm Bharatsure acquires pet insurance brand Mellow Care",
+    "link": "https://yourstory.com/2026/12/insurance-infrastructure-firm-bharatsure-acquires-pet-insurance-brand-mellow-care"
+   }
+  ]
+ },
+ {
   "id": "mtap|acquisition|2026-12-29",
   "date": "2026-12-29T11:28:53+05:30",
   "company": "MTAP Technologies",
@@ -47,6 +130,11 @@
     "source": "ET Entrepreneur",
     "title": "Ant Group-backed Robbyant raises $840 mn series A funding",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeThfamlCR0ZLN3VYVF9ScVM0czc2c0RnaTFuMmQ1Qlp5LVhBWEQ0UFpnbVBNdjQ1V0RGc0lYQ2FEalJxakFKZE5zbENjWXM5OW1uN19tamlKZWFYUzNyaXlHT0t4c0c2b3hxX1lkZWt0VDRBRFBkTGZCWml6RTIxa1E2RHBNcGZINTktQ1B0RzFtN09MY0FEcThSc3EySjY0QkdIMUl5QkJUcXROLUFQRDRVVXZLby1ZSzBxT19tZTBqWUU2WU5GcNIBzgFBVV95cUxQOGNLZTQxWlJwbDZQQkRRQmYyQ3pWcnd4enRjY2tCYnZIaTJJUUQtRkU1anBtM0UyeWZnSUVBbnBrZXA5djhUWXNEdTJjMlhoN3dwdjlKbFJjdUd3R3oxRnlEQS1Rd1BwblhIY2dsXzV1QkUxVG93ZXlNNkk2blhGeWlxSURXcXVrdjRhTVpzWGNnMzBxVlZYUHVxX0p0Q19VdkZRQlAzMDBHRi16NmFPTzdwZHBrT0dlN3JxYmZaVVBkVGVNeDhrZW9HdlFEZw?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Ant Group-Backed Robbyant Raises $840 Million in Series A Funding to Advance Embodied AI Technology",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXI3QkY1ZXpBUjhWU3kyZ19Ga2NiTWNObnIzS2QyWGo3ZU52WnQ4T05NajhIbGtyYTE0NmZ0N0puaGlIbmowYWVHYnZsNG0zSUtrNkU4ZnhWSVdfWkRnSWhmdlRIRWVfX1JKdzhValVjZmZTbjZMQkZNdnVWYUZIcGxzQkNtZTBOQTFzbVZXSTE1S0xpN3p6dFByN1RFdmRhblZvYkFUY1M3SW1Ka1dHeDFuM1hpYXYxaW1fYl9BQjAzUU55TEpSZ2R5QjBsTlowQXVOOVln?oc=5"
    }
   ]
  },
@@ -67,6 +155,26 @@
     "source": "shattered.io",
     "title": "PRISM, Atomberg, Shiprocket: 22 IPOs Raised ₹32,860 Cr",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNXJCdEM5NWpNZlhsZ29FUU1fU0gyNVl4M0FNS08tbU03OXlCaEpMc3N1U0ViUUJhVDkxNE9lc2VVSl9qZl9YNVM0SFp3MjhhSXhkNlE4M0U3cVJkSVZXeEV1dzVIeHFEMThKSDVXNXZIWFJYQVZKUDlMa2lMVlp0VXdpd21rY2VSMDZVSnVxQ1Aza2YzR29ZOXF2ckRUR2xlSVE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "beautyblitzparentgbiholdings|undisclosed|2026-12-29",
+  "date": "2026-12-29T10:31:00+05:30",
+  "company": "Beauty Blitz Parent, GBI Holdings",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 15.0,
+  "amount_text": "$15 Million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Beauty Blitz Parent, GBI Holdings, Raises $15 Million as Live-Selling Business Soars on WhatNot",
+  "coverage": [
+   {
+    "source": "Yahoo Finance Singapore",
+    "title": "Beauty Blitz Parent, GBI Holdings, Raises $15 Million as Live-Selling Business Soars on WhatNot",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOWFGb1VaRDlNSnNyZnZQRDh2d3lTY0VBOHhUaVJ3amQxc3BCNFhXN2RSSXZkRTRNRXNnUUFGRENVZ0sxeTRvSks0bHNHTm1aRXF6Mnk2eTNtaWhYVUxTMFZqMlhUbEh4aERxcWR0X05qYnZ2emszMUFMc3Z5MS13eERmd2FUb0lx?oc=5"
    }
   ]
  },
@@ -158,6 +266,21 @@
     "source": "Entrackr",
     "title": "Homecare startup KleeNest raises $2.4 Mn led by Sharrp Ventures",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeW95REM0blp1U2xOSmV0a1R6aUpNcVg5NjB2bl9QNG9vcVh2VlRaMjBxbFBIMkxHcG5wc1l5b2FnYlBYOVV5YVlVVWNFZkRobjhQdmRpU29rOTN5eDZSRkQ4dXQyUHNpdDR3NF9qTk5aYW5LRkR1dzRoak9MVFpBRzQ4dmhfWVdoTWRJSkVhNWUteUt5MFFnWHdzNWtOVHdzcEHSAaIBQVVfeXFMUHlveURDNG5adVNsTkpldGtUemlKTXFYOTYwdm5fUDRvb3FYdlZUWjIwcWxQSDJMR3BucHNZeW9hZ2JQWDlVeWFZVVVjRWZEaG44UHZkaVNvazkzeXg2UkZEOHV0MlBzaXQ0dzRfak5OWmFuS0ZEdXc0aGpPTFRaQUc0OHZoX1lXaE1kSUpFYTVlLXlLeTBRZ1h3czVrTlR3c3BB?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "KleeNest Raises $2.4 Million Led by Sharrp Ventures to Expand Plant-Based Homecare Business",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPem9yU2VrSnBzT1VFMFRLQWFFNGxqNWJEd2dJMUNsS1J4QmlCWGFYQmFPMzltRnhjLXNvMERJdGgzVWdRM3NKbmlXME5mVXl4ejNtZERfaGVUVXNtc3NsY0JQZmYybVZvX2x1Q0pqTHdYckh1cU9NTzhvOGRTcEdGMkc5b2Z1ZHMxbnBXRjJqcExuWWpUdmgxbzdjZXhNbnA1MVFlN2ZQVGlPQWlaTTBCczA5bmlyLTNfSWlrV2JqNDBtWGxSczZPQzNHaw?oc=5"
+   },
+   {
+    "source": "Entrepreneur India",
+    "title": "KleeNest Raises $2.4 Mn to Accelerate Homecare Business Growth",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVW9FeUgzT1lrUGdka19QM3VlSm5iV0FFMHZjSUpjeGdqR3RpYksyTU5zVUF5bTB3X0JWTFR1cENBZERqRm1sSUJsNmxMMzF0VXl1cW1CTmhVOUIyVzBVQjR1eUV0eHJ4T2hZTXktUU51RXF4WmJOb3BEckxFdzc3RldoMXlQeFFmS2VyLTF0VFVIaU1naThvNVJyZ0M4R0pPZkdiTEZkeE5idWJZSGx3Y3FLaw?oc=5"
+   },
+   {
+    "source": "Business Connect Magazine",
+    "title": "KleeNest Raises $2.4 Million To Expand Plant-Based Homecare Products In India",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jcWZMM2VXQmJPWFlWc0hucGY3akF3bWptRVpVZm5HT1Q1eTl6X1Z3Y3AwMEdoNWRsdUc4dWpIMEJFSzVtbGg3TjhjUHBNdUc2M0hPYVY5bWdESFFPRGNPSUNYYlJ0cUM2NWZXYjZNNG1PVmpCQnBRUkZVZ1dBZw?oc=5"
    }
   ]
  },
@@ -209,6 +332,11 @@
     "source": "SiliconIndia",
     "title": "Uppercase Raises Rs 29.06 Crore in Series B Round from Equentis, India Accelerator, Accel",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLTdyRzQzZkJ3UkpucThPNXVvWDM4UThzMDNrZ01QWVdCTmZLUWVYVUt1a1BTQjFxMkZySVluWTB5UkJWNlgxTm0zajRQUTlucTlmbWhscTBDeDBnNWc5bGh2VW16V01XdnVLVk95TlAzMDlTdEVNdkpPTER5MXd3dU9vanJGMFVIMm42SHd2LUtreGYwX2ZOcUlBdjdkTFRUVGpPVXVia1RwUmhRX25MZjRPeDJIVndwZ09rZkNJUndDV18waDdObHVQUTZWZlQwbFVPb2dkYUo2T2YxUkloWE9RRGlDOWdoeGRn?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Uppercase Raises Rs 29.06 Cr in Ongoing Series B Funding Round",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNblVvcWlkeDdFR2htR1Rwbm5WbllQNnoySFZvTlozS2U1OGI4WnA1LVRwcU0wblVuTjVMNnpLLVRqQXZzR1BPZHFFOHBadTFoVzVPY3ZaRUdiWndSVk1rWjEtTnhoZ295TVNZeFlHVVBkMUhkZmhQcVhVUmRHLTg0SXR2SERGUjVoWHVsZG4wWlFna3RYVmM2ZDc0Tmt0RE9pNkFrcHBR?oc=5"
    }
   ]
  },
@@ -442,6 +570,11 @@
     "source": "Bharat Fast",
     "title": "Urban Harvest Raises Rs 210 Crore At Rs 2,410 Cr",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZUpJajc2ZHd1dmdRNTNmRVRzUG9nZW1hSThxQmFlZ3BySVJqMnREZU9lUnh5d1dmZS1DOERrZ0p2X2RxN3k3RHpuQzYzV1FfclZNRE1sLUYwMGlFb3RmRkJlVU9uSHI4X1paenFCeU92bEpqSlhjR0F4Y3o0d0pWRDlHTS1TN1NhQUtxZGg2Y0h1aS1xSXc?oc=5"
+   },
+   {
+    "source": "Pulse 2.0",
+    "title": "Urban Harvest Raises ₹210 Crore ($23 Million) At ₹2,410 Crore ($268 Million) Valuation",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbTNZYU5BVkhaYjMtOFJ2UFRIenpCcXJ1bWpPU1J2YW5lR0U5TV9FRnBGWlFRcll1OHNKS0pLbnNvcDA0WlVrbWx6QlJRdk0xaUI4YWNnVlpTX1lZeVB4UlpUU05FTXBIZEJsRlVfTEV2c1ZUblotRTNKQ0Z0WURyRXljeXMxd1FQeGdCZERTQms5bE5GVUdvc1lTYnRGRExYYzZxcEpHeHkxQjFYMWtmMmJEdnJZdw?oc=5"
    }
   ]
  },
@@ -532,6 +665,11 @@
     "source": "Indian Startup News",
     "title": "Vegan bags maker Zouk raises Rs 135 crore in funding from Tata Capital, other investors",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX3VRZU12WXRPY19iYmNaVWxvVXI5TktRdlRLelowakZqNDI1TTJfZnNTSmx3UkU5NGN1NmwxWWw3X0FyN09ZX1R0X2djZU50Mzg4NzBkSkFZVmQycVZJY3h2eEpwSnJiUjRQZGFQNk1EN3o1Nnh2Y1luSFEzdURfcEM1TXVxT0ZWWFNZSzJaQ0JzTVpFXzNGMnM4UHg0RzhjZlJaUWJybDdralJjUENybTJ0T2FoREFueWJSdzAtVnkxZ0FNdzhzYVkwc0RzUdIBzgFBVV95cUxNX3VRZU12WXRPY19iYmNaVWxvVXI5TktRdlRLelowakZqNDI1TTJfZnNTSmx3UkU5NGN1NmwxWWw3X0FyN09ZX1R0X2djZU50Mzg4NzBkSkFZVmQycVZJY3h2eEpwSnJiUjRQZGFQNk1EN3o1Nnh2Y1luSFEzdURfcEM1TXVxT0ZWWFNZSzJaQ0JzTVpFXzNGMnM4UHg0RzhjZlJaUWJybDdralJjUENybTJ0T2FoREFueWJSdzAtVnkxZ0FNdzhzYVkwc0RzUQ?oc=5"
+   },
+   {
+    "source": "Dailyhunt",
+    "title": "Vegan bags maker Zouk raises Rs 135 crore in funding from Tata Capital, other investors",
+    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPb1M0cHFxQ21jRE9ISzdZT2w4YWYxZ1YwU2I2NFhaQmx2RzdFbTBfOEVJVHNkcC0tR3J5aDNTQTNlT3MxMHN3ZGFtaGVZV3huZ2dyNnNFdDhMdk85Ri1xeUxZOWxSQmRkQVJ5cWVmR2NldEphRlNpSTZxT0RuTDBucTh0NkFXVW9OYldrMlZZbGg5WUhkZGhRd2xXeFJsWWs0T05qankwVnFxVHRHUllUcEVoemZLV25IVUsyQUxFT0NMamVXeTJQbU9nbUl5bDd2cXF2ZWQ5TEhQMno1UVdRNmlTS09kNFdDZVpvR1dpdkVDNFNVNEQtd0U5SjMwSHRLUUNUQ2FWRVJCLWFLMEtZ?oc=5"
    }
   ]
  },
@@ -1600,6 +1738,11 @@
     "source": "The Economic Times",
     "title": "Traya closes Rs 500 crore deal with Verlinvest at Rs 3,200 crore valuation",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeUhqa0ZDSGt2OUhERk92X0Nlb0xUdjY2Slh6d1diSVRlV0lnaklOX3F2c1YzQmFaaDJYaFp5RjBOSEtub3dQdER0RmtXVEo5ZGgwUkVJWFFZZlVLeVlMU2p5UkEweWhXUDFLVHF0TnE0cDZ0OEs3aVdPY2ljMmlLMHotVC10NkNRcEsxdUJHeExJSncwM0IteDRndThjMDY4VDh6UkZfd2VBLUhrUGpHMEFiYlJ1dTVwR1poYzR0QklVNVlqc0l4WDhkSlhkVGhpbS1RLVc1TdIB3AFBVV95cUxPU3VRYjhjU0lkTTlhYTdrVVFBNDU1OGs2M1ZIZ1d5bmx4OHU3Rm5pcW5zblpoeDM4TU1WQnQ1Ulhra3pYOXNEaUFra2JGQUd6bTdIU3RYb2I1Q05iemZCc0F0Vy1jLXktR0stby1hand6QlZjbmlwQ1pMZGktdnhLX2pXVHVFME1VOUgtekZaTFhMci1yRDZzamY3b09CdDVCbUJOYWRUZmpaLVpfdjFyQTJQVFdQMVdLOW12eGRlNGhmTHFOeHBON0tIS1BHbHZKV0gydVNsc1RiOVJs?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Traya Raises $53.4 Million in Series C Funding from Verlinvest to Expand Treatment Network",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSjV5akhYVTNXZVNSSG15czB1Z3FBbFJMZFpBSmFjb3pyc1JyNGp3RG1VVnRGQzYzdFRXWWNKeE5ZdUNGTUtFLXgtZm1CQlRuU1pSWnI2b29zNDJHX0t5bGxfQU1MaVFNR0hOZ3NOTGJ0a3RNZ1d5Nmp5TXZ2UDhrX0l3a2JDM3MtcUk4NWh5emtnbzk1Tjd5SHF3cExkZEgyRGNGdkFHdEZBSWY0Y2JuMW9GcDE5bm9TNU5qWFlwLUc5LS1NdENjRlNR?oc=5"
    }
   ]
  },
@@ -1740,6 +1883,11 @@
     "source": "Indian Startup News",
     "title": "Bengaluru-based Epicure Robotics raises $1 million for robotic micro-cafés",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQzdkTFF4UEp1TDBIV3huN0JzSXBGTmJNSmJHaWo4a1FDczRKSDVmc0ZoNm5uVGtjTUpPQ0xBdThoaUE4STdNUzZLRUZ1VEZqM3lHT3R1SGtaWmpNUHM2N1Y3T0pCUDl5dGZOZm9oYTZxVURXWm1JOHJDNERkYUJ6X0xJdk5RS2VBY3pteHpuaEhQWGNpY1VKM0R6MVVjRzNUUExsZUdrOUdmenE1ZWtoR2luTUlObG9nV1NjN3FncHM3N2vSAcMBQVVfeXFMT0M3ZExReFBKdUwwSFd4bjdCc0lwRk5iTUpiR2lqOGtRQ3M0Skg1ZnNGaDZublRrY01KT0NMQXU4aGlBOEk3TVM2S0VGdVRGajN5R090dUhrWlpqTVBzNjdWN09KQlA5eXRmTmZvaGE2cVVEV1ptSThyQzREZGFCel9MSXZOUUtlQWN6bXh6bmhIUFhjaWNVSjNEejFVY0czVFBMbGVHazlHZnpxNWVraEdpbk1JTmxvZ1dTYzdxZ3BzNzdr?oc=5"
+   },
+   {
+    "source": "Know Startup",
+    "title": "Epicure Robotics Raises $1M Pre-Seed, Targets 1,000 Kiosks",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaTNQTjRMM19qOWNySUg2Z0tvOFU2cDRKMFlkMDBYTy01WC10MXFPNmV6b09XLUxlWTVXQ214Y0VYcU1sYlNPSFc1Wm4yYVBFYUdnczlxUHprY2dkMXowUzlRZkktc1h2WXZLb3M4LVZaRE1lZkxLbjhmclhTZWI4T1dfaUZuMDQ?oc=5"
    }
   ]
  },
@@ -4070,6 +4218,16 @@
     "source": "Analytics India Magazine",
     "title": "UNMANND Secures $5 Mn to Scale its Drone Defence Systems",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzl1ekpsa3ZJVG95X29PMEQ5V09UX3pscnl5YVVZaXlNa3Bkb2dlYkw3aldySUdWS0RUZUdmUHlPNEpqSU9SWFZjS3loYjhTeXpHRUk5dW83eTExNWZVRkpDeUpLelJva21vNFZMaFpoSURKNmE5MUFFVW1RSE9Bd3R0a0JfM3hWRkxpcTV6SmJ1VjVFSXB4QQ?oc=5"
+   },
+   {
+    "source": "OECD AI Policy Observatory",
+    "title": "UNMANND Raises $5 Million to Advance Autonomous Defence Drones",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MWXp5eG9JYnJ5Zl95N1JDQm96VUlYNXZfRnVhV2xxbkhVUkdmSUhEVmdhMGF5dFp2TXZPVnZwWFJnZGZJdzRSekdsbkxUaGx5TzNjNl9vMA?oc=5"
+   },
+   {
+    "source": "CIOL",
+    "title": "UNMANND Raises $5 Million to Scale Indigenous Defence Technology",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWM3UWdqX2RXU3ZXMUdOcTlKajVXY0N0TmVDalFCYXlWbERNVDZJYVpiVDNwdTgzd01ZSF9zQ2Z1WXFEekQ1WWlwVFRtbVhRcklxNWk2YkhNcjdxdWx6My1QN2pPNVNOS0xMZTFpQTE2YTB5S2s1U2VfcHRGYlNEWFVnN3ZISUJXQ1ZjbmV4RnMxR25rTEVFb2k1QUV0YTdnbFFDY3puazBRQzNRUDQ4T0p4dG14djc3TXpn0gG7AUFVX3lxTE5xYzdRZ2pfZFdTdlcxR05xOUpqNVdjQ3ROZUNqUUJheVZsRE1UNklhWmJUM3B1ODN3TVlIX3NDZnVZcUR6RDVZaXBUVG1tWFFySXE1aTZiSE1yN3F1bHozLVA3ak81U05LTExlMWlBMTZhMHlLazVTZV9wdEZiU0RYVWc3dkhJQldDVmNuZXhGczFHbmtMRUVvaTVBRXRhN2dsUUNjem5rMFFDM1FQNDhPSnh0bXh2NzdNemc?oc=5"
    }
   ]
  },
