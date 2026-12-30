@@ -1,5 +1,47 @@
 [
  {
+  "id": "fangoralparent|acquisition|2026-12-30",
+  "date": "2026-12-30T12:03:51+05:30",
+  "company": "Fang Oral parent",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Honasa",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Honasa",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Honasa to acquire additional 26% stake in Fang Oral parent, take majority control",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Honasa to acquire additional 26% stake in Fang Oral parent, take majority control",
+    "link": "https://entrackr.com/snippets/honasa-to-acquire-additional-26-stake-in-fang-oral-parent-take-majority-control-12962929"
+   }
+  ]
+ },
+ {
+  "id": "smartschoolvaluedatrs169cr|acquisition|2026-12-30",
+  "date": "2026-12-30T11:30:00+05:30",
+  "company": "SmartSchool valued at Rs 169 cr",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Physicswallah",
+  "amount_usd_m": 19.2,
+  "amount_text": "Rs 169 cr",
+  "lead": "Physicswallah",
+  "advisor": null,
+  "sector": "Edtech",
+  "headline": "Physicswallah to acquire 26 pc stake in SmartSchool valued at Rs 169 cr",
+  "coverage": [
+   {
+    "source": "cfo.economictimes.indiatimes.com",
+    "title": "Physicswallah to acquire 26 pc stake in SmartSchool valued at Rs 169 cr",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWklTRm9iTWVxR05CRkk3WUpnWEtINDktUGxCY1NWaTZRcS1ySnRfbFVXaTUyU3o4a1Ftc1JpcVlTWExmRnpBcEZjZzdqa3JqbmoyNF9EZ25sNEk4WTNUVGVZNjFleDVLaHZnd1lza0Y0bHJMZ0E4STZlTFRkdU9TMFl5U1RVUV81T0NJbDJSN3ZKdzNGQkxXd0JRMTVBRzBUM3RBY2tSU2NzU3d3elpsREJzS0VnSE9UNXBqN1ZiU2txSzlWeGQ4aEkwRlFYRnFmNlE2VXpIcE0xZVJPWUtNRdIB5gFBVV95cUxQSDd2WU1WaHlCVFAxLW55LUZhSW5XbjVhQXZaWTliVTRkMkx4VXgyNWhvTUM5VHR4WkJrZzRqTVBBbThINnlXQUttOE5WWkI4NWZaYkg1SFNWbWFURmpXNnNyS09kWXFXamV2dHJSb2l6Q01YTElhLTRSQkp5R3NOSHVrVHhiUnVtNnFCLU5BZEdRbHNib0J6Vk9yZG44b2k2NEVhMlJmLXRfY1dXMTVDVmgzTXk2Mmw4RmpUQUJVbTlDaGw4T0xmdFFMWkk3V2xBOGNWaG1WWF95Qmt0ZmFqM3dQNVlmUQ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "smartschool|acquisition|2026-12-29",
   "date": "2026-12-29T20:18:30+05:30",
   "company": "SmartSchool",
@@ -22,6 +64,11 @@
     "source": "YourStory",
     "title": "PhysicsWallah to acquire digital learning platform SmartSchool",
     "link": "https://yourstory.com/2026/12/physicswallah-to-acquire-digital-learning-platform-smartschool"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Physicswallah to acquire up to 65.85% stake in SmartSchool",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWk5TlpUcUMycDAweWZDYnQ4dzNqdTVHcGZaT0RZUzZMa21jMzJWRS1tRXJDZENoWnhya0NraGRkXzM3UGVaUndtemRnSG9YdGtqNGFxcHBPZXEwWk0zdUMyRDNUdExFZUVNSFBUcFB2VFNzSDdERjlzWWFTZFpnQkliUnpXRjVOekVzbFBLS1lwX01WaTdxSTBVMFJPRE0?oc=5"
    }
   ]
  },
@@ -4274,6 +4321,16 @@
     "source": "CIOL",
     "title": "UNMANND Raises $5 Million to Scale Indigenous Defence Technology",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWM3UWdqX2RXU3ZXMUdOcTlKajVXY0N0TmVDalFCYXlWbERNVDZJYVpiVDNwdTgzd01ZSF9zQ2Z1WXFEekQ1WWlwVFRtbVhRcklxNWk2YkhNcjdxdWx6My1QN2pPNVNOS0xMZTFpQTE2YTB5S2s1U2VfcHRGYlNEWFVnN3ZISUJXQ1ZjbmV4RnMxR25rTEVFb2k1QUV0YTdnbFFDY3puazBRQzNRUDQ4T0p4dG14djc3TXpn0gG7AUFVX3lxTE5xYzdRZ2pfZFdTdlcxR05xOUpqNVdjQ3ROZUNqUUJheVZsRE1UNklhWmJUM3B1ODN3TVlIX3NDZnVZcUR6RDVZaXBUVG1tWFFySXE1aTZiSE1yN3F1bHozLVA3ak81U05LTExlMWlBMTZhMHlLazVTZV9wdEZiU0RYVWc3dkhJQldDVmNuZXhGczFHbmtMRUVvaTVBRXRhN2dsUUNjem5rMFFDM1FQNDhPSnh0bXh2NzdNemc?oc=5"
+   },
+   {
+    "source": "TechGig",
+    "title": "Defence tech startup Unmannd raises $5 million for FURY interceptor deployment",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc3dneUdJOEdnZGZNSmpRd0p6VHM4dk1hR1ktNHBSVHdlU0c2djdFVC1iWko5alEyUndJc0FZRF9UaXBrSlhwcjlZeGgyOXFzMVAyc014bkh1eHR6VTF2ZjFRN096cThqVTQ4T0FUWFREV0Q1a3Q5a3NtWU9YeTlobWVRRHgxOEEyRlFUVlVnMks3Y0JsaUhIZmxlR3d3N1FLOGIxeWdaYUstSHhrWnlZcEpzeExGcnRpTkgtNExB0gHDAUFVX3lxTE5GeF9FVEs0eG1ERzgxT2lCVkVtVzJEWWpJeGpRX29SNktHYkdmeDZ0bDRkOTBURmFzNmdhQnZYVHVYaGJLajhtSHJBZ0ZGWVRUbGttTmhEN0NXMU0xT3Z2ZVNwUDNqMnVyVnF4U3N2eGEwelpyTTZXZVFQSnd3MzR0VlBNS1ZiZHJzdm9JTTlSY09iQllkVEZ2M09YU2t2SkwxR1ZEb3kxYVRDYTBJbDFGX2RwVUJSdmd0N2xMNHdyX2QtNA?oc=5"
+   },
+   {
+    "source": "digital terminal",
+    "title": "DefenceTech Startup UNMANND Raises $5 Million in Seed Funding Led by Accel",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzBuOXp0OUowSF93bU1BcXFHeFYzYVd3Mm9GOWx1TDMyY1hJcnhORTRoaVp2eHI5Y1lfT2Z5bXdoMjZ6YmpxcFB0RFNrUXNhX0QySTM3OEtadFlYR0FVd25qUXJLR0tqdlg5Z0hfd3RDRU1jUWtzTGp6dHk3U0VnU2lnZWZ6Rksyc1JOQllTdW10LVcwdUVabm5QRjVEaHdCcUhvVUROQjdBUTNp0gG6AUFVX3lxTFBIcVptVVVwTWpiMjF5Sm11ellxSDczd2pLdnFibmtIM3I0N2hCTGlYUFBFVEFMd20xV0VDUmNjZzVRZ1NjWVNtWlNZd0RYcWtiOF9LR0ZlS0JnT2NKSXpLeHc1RjBHdVBVNl9Rb0hFbTE5YmQyNnU1c1N2Y1RhTzR1YzVjaWZyVXo1THB5Z25GaXdTSml5WTNmNEV3T2NwTnhPRGFiVThhaHAwU1RBX01SZzRfUmc0X1RMUQ?oc=5"
    }
   ]
  },
