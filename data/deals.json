@@ -1,5 +1,56 @@
 [
  {
+  "id": "dvarai|preseed|2026-12-30",
+  "date": "2026-12-30T19:15:47+05:30",
+  "company": "Dvar AI",
+  "type": "Funding",
+  "round": "Pre Seed",
+  "amount_usd_m": 6.0,
+  "amount_text": "$6 Million",
+  "lead": "General Catalyst",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Dvar AI Raises $6 Million Pre-Seed Led By General Catalyst, Picus Capital",
+  "coverage": [
+   {
+    "source": "Bharat Fast",
+    "title": "Dvar AI Raises $6 Million Pre-Seed Led By General Catalyst, Picus Capital",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSWltRmstVUpWSHF0anBNSUx2dkZ6SEtHODh4dnRwbkptUVFwNUtvbXZjWEZqSFBiTWVMS081SE54VEVndFdrQjFlLS1RdzZ2NjNoelF6X1VlWWxBaE84MEF1RlR2NzZDTmpnY21yV3lvaVV3TllOWUwwZGsyTE5pTWU5YndIOGVBa3hvaklzXzl0dw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "fangoral|acquisition|2026-12-30",
+  "date": "2026-12-30T12:18:18+05:30",
+  "company": "Fang Oral",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Honasa Consumer",
+  "amount_usd_m": 9.66,
+  "amount_text": "Rs 85 crore",
+  "lead": "Honasa Consumer",
+  "advisor": null,
+  "sector": "Consumer",
+  "headline": "Honasa Consumer to acquire 26 pc additional stake in Fang Oral for Rs 85 crore, raise holding to 51 pc",
+  "coverage": [
+   {
+    "source": "ET Retail",
+    "title": "Honasa Consumer to acquire 26 pc additional stake in Fang Oral for Rs 85 crore, raise holding to 51 pc",
+    "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQZTFCUmVBOGNHY0NDcFRRT3U2RF9WMzBZS05SdHdtb3gzSWNyZjZNaUYybmJVYmZER2pQYWRQTi1XOXFoTVJtZi1ZdWp3cENGMmJ4T0gtRXVFNF9uY0t3QVdPbjNaWXVnVTdwdVdkOFU4VlRmMGlqakd3eGE1ajV4TS0xell5UUxiTlFuMlFaOUgzTHVHTWJTZElXTUpJZVRzOTItcHBJSWNvU1U3RWs4cUFmcmItLXFWRlIxS2FaNnBPLWJ2VUFmemJtV3hxdUxsU214aHMzeHJfNGpTN2FmZkxOcVFlMllja2U0R0MwYjUxc0JjYVA4b0NHR0hVODFlbkJrQlBnSGNPVWgwWG5QclhVeUgxZHBTSGxneWF4VUs1Q1RobnpjZUxJemxlNDhiSko3anA5TkhxZlh0V2fSAb4CQVVfeXFMUGUxQlJlQThjR2NDQ3BUUU91NkRfVjMwWUtOUnR3bW94M0ljcmY2TWlGMm5iVWJmREdqUGFkUE4tVzlxaE1SbWYtWXVqd3BDRjJieE9ILUV1RTRfbmNLd0FXT24zWll1Z1U3cHVXZDhVOFZUZjBpampHd3hhNWo1eE0tMXpZeVFMYk5RbjJRWjlIM0x1R01iU2RJV01KSWVUczkyLXBwSUljb1NVN0VrOHFBZnJiLS1xVkZSMUthWjZwTy1idlVBZnpibVd4cXVMbFNteGhzM3hyXzRqUzdhZmZMTnFRZTJZY2tlNEdDMGI1MXNCY2FQOG9DR0dIVTgxZW5Ca0JQZ0hjT1VoMFhuUHJYVXlIMWRwU0hsZ3lheFVLNUNUaG56Y2VMSXpsZTQ4YkpKN2pwOU5IcWZYdFdn?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Honasa Consumer to acquire majority stake in Fang Oral for Rs 85 crore",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcXAyaHNreGt3WmExRE5UV1VNZ0hzSGpEOHRrVjNrYkh5TWVscVlKMDdtd1JLM0tYbjVDWEU1dnZxczd5RzJHOE53OF84bWg2ZHFLSmRBMkpVU1MxZ0xfQ29nSmMwUV81NThRR0JLTzBSbDZHcElOZmZKemJ2dVdSOXliQzlnd2c4VnRZdkVMbnczR3U1aDlMMGwwQ2FJNEZGNnEyNW5TdFNrZHBQOWFhV1VKUlVIZDVQTzdwZ2xVU3pJNHVNejNFOUpZX3Q4aHpfLWpzd9IB2gFBVV95cUxOUXVKVWpPcTFJS0djVWE1ZVBkNXliYTN4S3NJY1ZPRGhhSkM4RXdpeFk5OHhnemR6ZWNDMDNlVFVFc2NPWXNqSmtSTW12MnhyMHdQWWtwY3VCSnZXQjJnUjI4ZHhrMmFuMldWZFY2NkxUdzRRaUVXVnNaZ0RLcEU1SWxleEh5T0g1akd1VGlNNHNmcU53QWFJMHVSckNWZEV1R29XUGxnS1J0NC04Z1FLdFZpaGVJcVRCNWRPbDBMQ1JoMTR4VkRILThDVDVNeFBsc2k2c043TUp6Zw?oc=5"
+   },
+   {
+    "source": "Moneycontrol.com",
+    "title": "Mamaearth parent Honasa to acquire majority stake in Fang Oral for Rs 85 crore",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYnQyYV8wNFFmX2RHc3dMeDhPMkNWODFNa1hZa0dwbU9KRUpkXzZPZ3JfSl9Sb3ZZM21XRm94S19fUVpaX21mVGUxMHFSeC1qOGpFcXFmZS14N2VXQ09vRVh3RHhleC1LUktkNllvVXJrM0RuOVo4b2ZLVGI0QVRzMzY4cjB6RGtlZTlrRHhralQwMXFQV3lZb0VCcWkwVHo4dEJTMW1sS2IxMGtBQTdMbjlETlVoU3R2em9yMnc3eDBTcTl2TUlHOEF2TllwVjF1aURibFRUOEhBUjTSAeABQVVfeXFMUFNvQWxsNXJiWEMzemNKN1VKYl8tRTJkSWJPQWxLZ2lFUWdaczBjaXB2am5KRGZfVlBpRlAtNElkTzVvcWtCRm1xQVNoOW9iX2wzWDBWQ1hmUjhIYW9xQ2VJV3EyZWFsNjk3a21KXzFXNTE2Tmx5c01BaEJPXy03bkNkbHN4M1pmRm1rR21pR1k4Ry02RTI1TDE0dk9tWGw0VmtmeVRGaVMtb0Q3OGJncFNfbTVVWmxMM1M2dHdPSFJCWjNZaXVxVUpkZWtUWTZhMEtnaDMyUHRET3VFN252bkY?oc=5"
+   }
+  ]
+ },
+ {
   "id": "fangoralparent|acquisition|2026-12-30",
   "date": "2026-12-30T12:03:51+05:30",
   "company": "Fang Oral parent",
@@ -90,6 +141,11 @@
     "source": "Entrackr",
     "title": "PhysicsWallah to acquire 65.85% stake in SmartSchool Education",
     "link": "https://entrackr.com/news/physicswallah-to-acquire-6585-stake-in-smartschool-education-12961296"
+   },
+   {
+    "source": "Indian Startup News",
+    "title": "Alakh Pandey's PhysicsWallah buys 65% stake in Noida-based SmartSchool Education",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYUVDcTA4ZjhVaGlrbzdwa2JyUEVGSGhzSG50ekp6aEZHbEhWcEwyX3RYZzU3d0ZqcEl5T2lrWG1yZTJNNjBCT3JzdUZqYzVsVExweS1tbnFKTGtULWR6ODY0LXh2UEM2YUFBUEJCZ1ZLd3dqdllINTk0dXZRaE9IeDh5NnhWUFlfQ3RwRW50YnBmSEQzb1ZNU3hZb3pIclJZZFdNMUV3alpwbnp3MC1QbmRTbURFVmhwdkpaQWNkZ9IBvwFBVV95cUxQYUVDcTA4ZjhVaGlrbzdwa2JyUEVGSGhzSG50ekp6aEZHbEhWcEwyX3RYZzU3d0ZqcEl5T2lrWG1yZTJNNjBCT3JzdUZqYzVsVExweS1tbnFKTGtULWR6ODY0LXh2UEM2YUFBUEJCZ1ZLd3dqdllINTk0dXZRaE9IeDh5NnhWUFlfQ3RwRW50YnBmSEQzb1ZNU3hZb3pIclJZZFdNMUV3alpwbnp3MC1QbmRTbURFVmhwdkpaQWNkZw?oc=5"
    }
   ]
  },
@@ -451,6 +507,11 @@
     "source": "Nikkei Asia",
     "title": "Japan's SMFG set to acquire India's Yes Bank",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2JuUjVRbHRWZ0xhSE9yNUV2Z2FITUFYUUVCMFMwVGJFTXM5X0xIYk9FamhjN0pmSTZDb2VTcDlWenpWQTZUeFBZOXVFX0Q1WUlTTkpiVUhOM1p4SUd6dHpMb21DSVlxWndZZ0pxa3UwdTZ2YUZQandQZXNiZEVMWGhZb2R4Ui1QZ2Ntc0RGWklIclpYSHlN?oc=5"
+   },
+   {
+    "source": "Fortune India",
+    "title": "Japan’s Sumitomo Mitsui Banking Corporation to acquire 62% stake in YES Bank",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc3dEVVhvY0I3RVBZNG5FLWlmZnJaT0JCdGlCY2UxQk5oTDRSV0ZlZUNDLTdHZzhOZk43dm1sRVVtMTJxWTZ2cWpLSEJEbGlSTFNvVHhEYXI1aHU3cmd6Q3NKRXBpV3QwUDdWNnZlNDhRNHh4emh2RlFHUEdPakRlTTcyWXYxdS1jU2RIcFpRZmlodmZJaERabjJjR3JmRFllbDhXRS1ibTNCYXU0cVptOGk5cGs5dnJpRm1sRjlxMXViTjhQT0JMUFNWa0dXNWJl0gHeAUFVX3lxTE94R09ZdWhROXpIbmJDYkpPdDlEcDdKWWYyVmVUZ0pXWElONWx6LWEzQ1BsVnNKOGF4OTJBcUZ5TEwyUkRWSGViUFEtMGlKQzNnZ1U5dV9PVHVjM1dTSlc1TjFwcmo0UXFzS1ZVMnRFT1Ezd3hGRzBzdU9rbjNWeEFyaDJpR084Mlp4bVpFb2k5U3liY2VZb0N1b2NJSmFwMGJlcVUyVk5ub21vRWVrRUJlSWdUdnUtODF5TjBZdnpSSVlUQThpWmFBYzQwUGk4Vll3THZsTkhiWU93OVp4UQ?oc=5"
    }
   ]
  },
