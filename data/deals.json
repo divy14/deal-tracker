@@ -1,5 +1,45 @@
 [
  {
+  "id": "procmart|debt|2026-12-31",
+  "date": "2026-12-31T11:09:26+05:30",
+  "company": "ProcMart",
+  "type": "Funding",
+  "round": "Debt",
+  "amount_usd_m": 5.68,
+  "amount_text": "Rs 50 Cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Logistics",
+  "headline": "Exclusive: ProcMart raises Rs 50 Cr from Fundamentum and Alteria Capital",
+  "coverage": [
+   {
+    "source": "Entrackr",
+    "title": "Exclusive: ProcMart raises Rs 50 Cr from Fundamentum and Alteria Capital",
+    "link": "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138"
+   }
+  ]
+ },
+ {
+  "id": "ipomarket|undisclosed|2026-12-31",
+  "date": "2026-12-31T03:23:00+05:30",
+  "company": "IPO market",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 0.0,
+  "amount_text": "Rs 1.97 lakh",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "India's IPO market raises record Rs 1.97 lakh crore in 2026 as investor participation broadens",
+  "coverage": [
+   {
+    "source": "India's News.Net",
+    "title": "India's IPO market raises record Rs 1.97 lakh crore in 2026 as investor participation broadens",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaThoZUhPbVM2N2lIb0N5LWFhaDAwYVZwRW9OUU1zNE9NN3NkeWdKT0tDQXBtbFBYWFRjZWtIMWNza3UwWGJUVXBrNW9JcmlTVzNzbkwxM2dDSDlySFl5Y1R4XzNuS3ViR2prcWgtUTZCS18wY3l1dFNVMndZMUc0dHlocFUtSm1VelBsczBpWkZuM0FrenVjQkE3ck9uOFVUSUZnbHN6QWxsTmRMR2FJTHRlN3hnYVFQbTFzSUM1cTJRS2hrUnhnQWxHVUNxQQ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "dvarai|preseed|2026-12-30",
   "date": "2026-12-30T19:15:47+05:30",
   "company": "Dvar AI",
@@ -410,6 +450,11 @@
     "source": "Business Connect Magazine",
     "title": "KleeNest Raises $2.4 Million To Expand Plant-Based Homecare Products In India",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jcWZMM2VXQmJPWFlWc0hucGY3akF3bWptRVpVZm5HT1Q1eTl6X1Z3Y3AwMEdoNWRsdUc4dWpIMEJFSzVtbGg3TjhjUHBNdUc2M0hPYVY5bWdESFFPRGNPSUNYYlJ0cUM2NWZXYjZNNG1PVmpCQnBRUkZVZ1dBZw?oc=5"
+   },
+   {
+    "source": "The Economic Times",
+    "title": "Homecare brand KleeNest raises $2.4 million from Sharrp Ventures, Sauce",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWUhGTUN4SjVlcDhFWmNkRklBQWRhVFNrZFJMVmJGVTd1RTQzajN1U1lQazlmNU1POFBRR3VKcGhFakY5Ti1sdFpqSWJkZnJhcFZ3TWFNaXg4anNhNlQ1SWxSbUt1YWFMQmVwRUpQNVZlNjdHVjZ5SDNoX2VUenlib25Lc1lDVUVlZFpxWTRISkozeVg3M0JsTTRfZUpYUnVaRkdDOFpZaUJmaHVFd0h3ODg3aXNRdmlId1RjVjdXMDdzWTNxVk5qc3hoRVFDVUgtLWfSAdcBQVVfeXFMTnVPejBiOEU4NUxWci1ENEEyVUdiMUZvN2RKWVZlSEVQZ1IzXzNhT1hkcjFRWmFpbFBlTWFvMF9ZMjVBRXVoLUZzNk1qNXdzamdJY2RRWngzVGNlbkh4OHpzenRKbktzaFhNNllqanpWWWV4OTVkRjNIbklUbE1FRWhkV296MFcyNmxFSkpUaTNYTHJJYjhSNXRtM2xCY0NXZlljVVVnLWxpa21KdUNzQkJmaGo4WW1yR1M1ZENhY01mSi1fdXBPeGtfVHV6SFpJNmtVbkpBNGs?oc=5"
    }
   ]
  },
