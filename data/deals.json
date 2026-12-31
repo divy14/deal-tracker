@@ -1,5 +1,25 @@
 [
  {
+  "id": "auxoai|seriesa|2026-12-31",
+  "date": "2026-12-31T19:53:53+05:30",
+  "company": "AuxoAI",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 20.7,
+  "amount_text": "$20.7 Mn",
+  "lead": "NTTVC",
+  "advisor": null,
+  "sector": "SaaS & AI",
+  "headline": "Forward deployed AI startup AuxoAI raises $20.7 Mn in Series A round led by NTTVC",
+  "coverage": [
+   {
+    "source": "Dailyhunt",
+    "title": "Forward deployed AI startup AuxoAI raises $20.7 Mn in Series A round led by NTTVC",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMm1UV3dvX3lUMnJCQkE3TXVyY29jbXhZbzV1VUFGWFRMU2hTZ1FxQmgwQVVLenNhcVJuSHRRSW8tVlR5bHZyNTVaanZfU0p1U3VXbldyYk5WU2ZqZnVqaklxb0F5WDJ4MzRtdHpoU0J6TkpCYWN0bnhXc2Rnb2plRkt2Rlp4ZUhEaDU4SndSTTFCTFBaLTFlMWxUYTJkU1pldUFwXzVCR2lBRjBqTkNCNXBJZHdjeGNEblpha2h6dEFYNFhrSVR6ZlBMQ0ltVHU3d1ZlQ1lkRnljYlpjYzJVbElMTkFnMUc5NmI5TExCLWo4Vkx0aHhvUXAxS0JXdzJfeHc?oc=5"
+   }
+  ]
+ },
+ {
   "id": "lisinc|undisclosed|2026-12-31",
   "date": "2026-12-31T19:00:00+05:30",
   "company": "LIS Technologies Inc.",
@@ -261,6 +281,26 @@
     "source": "Indian Startup Times",
     "title": "Telangana Secures Rs 1,600 Crore Central Incentive Under SASCI Scheme for AgriStack Implementation",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMnNzakJfVGxFSnlQbVhWSnptR3k2ejBYSmtWNUpSbW16YnJOU2tLeUdVZjRveVcwaFcxd0d6ZVh2MkxmUHRWclRHTVFuaVdsdTZzS2ZWV2NLd1llVTVOVjl3YUxpaGU2MUZGX3lPQWt0aDA2OTlqUGV3YVYtb0JwcVVtRE1zRXYxek54c3c0bEpvZFUtRTRWQWZIWWhCdHZTTU44aTJRVFl3SFlrdWJPcWpIVUY3UWxvazVKYldqTTI1N1V0U0duSDJOeTI5SFUyNFd6Vw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "moneymoon|seriesa|2026-12-29",
+  "date": "2026-12-29T16:20:34+05:30",
+  "company": "Moneymoon",
+  "type": "Funding",
+  "round": "Series A",
+  "amount_usd_m": 6.0,
+  "amount_text": "$6 Million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Fintech",
+  "headline": "Moneymoon Raises $6 Million Series A to Expand Peer-to-Peer Lending in Saudi Arabia",
+  "coverage": [
+   {
+    "source": "NewsBreak: Local News & Alerts",
+    "title": "Moneymoon Raises $6 Million Series A to Expand Peer-to-Peer Lending in Saudi Arabia",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVnBTcG1nOXNvczE2anhvOWNuRktDbWlrRVJmTGVDSlZlR0d2NHZjQ0tfMFAtVmE3YXZkbEJGeHVxVkV3RjVCRFpVa0lJTWFQZmtpZmRhWUJfQU1jUXE5cnNHY0xJN1FUYk9RY0ZONFphMFhCV2tqa3dFR1QzaEVSLVdMaGJXeWVLb1dGOS1kWFBWNUp1YlNMQ1huYTNPaTFObVNSd0JpZWdLZU5hbE43VFZOSHNKdGpxeVRLTW1fSkxyY0IxaDFGUUt1MUgwZkZya1BEQTFNa3dzMVZLM0pB?oc=5"
    }
   ]
  },
@@ -738,6 +778,11 @@
     "source": "Inc42",
     "title": "Tradomate Raises $2.5 Mn To Build Broking Business",
     "link": "https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/"
+   },
+   {
+    "source": "Inc42",
+    "title": "Tradomate Raises $2.5 Mn To Build Broking Business",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MbUhWUEpScV9ZcWVIU2t3ZjBEQjBINlMxclBaYlVVT1RjVTdhVTVBUjBwU2I0eUV3ZUFlQjNhWm9kRVlWamhHMm9tZkUzR1dLS2trd3l3dVV0dWZXRE1odzBtTUNlQkNSaXk3UzdsQS13TTVpZ1doUFkxcGVZQQ?oc=5"
    }
   ]
  },
