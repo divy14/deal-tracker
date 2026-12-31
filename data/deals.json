@@ -1,5 +1,55 @@
 [
  {
+  "id": "lisinc|undisclosed|2026-12-31",
+  "date": "2026-12-31T19:00:00+05:30",
+  "company": "LIS Technologies Inc.",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 21.4,
+  "amount_text": "$21.4M",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "LIS Technologies Inc. (LIS) Raises IPO Gross Proceeds to Approximately $21.4M",
+  "coverage": [
+   {
+    "source": "TradingView",
+    "title": "LIS Technologies Inc. (LIS) Raises IPO Gross Proceeds to Approximately $21.4M",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYnJZUGYxYk81ZzVaSVdpR2xQQ1o0M082SGFvTmNETU1GQUFBdV9EUTAtbXRITFNmdGY4NUozSWtFTGg3ZjVKcFRiR1hwTHJ3bXlYYnBXU0ktODh3RHdsN1Y5NTF4VHFaSXlvNE9HWmxSV2h4WUVYSEJwZFNsY1NPbFRkRGpfOERzUlVRRDZtNExZNDd4c0VvU09iOHg3ejE0U1RMYmdpUW9vWjJlaWhUM3lGYTAxZXY0blJldkhPaXhkd0NoUmRFam5BWjNlYjVn?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "drivers4me|preseriesa|2026-12-31",
+  "date": "2026-12-31T14:17:36+05:30",
+  "company": "Drivers4Me",
+  "type": "Funding",
+  "round": "Pre Series A",
+  "amount_usd_m": 2.0,
+  "amount_text": "$2 Mn",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Exclusive: Drivers4Me Raises $2 Mn To Scale Driver Booking Platform",
+  "coverage": [
+   {
+    "source": "Inc42",
+    "title": "Exclusive: Drivers4Me Raises $2 Mn To Scale Driver Booking Platform",
+    "link": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/"
+   },
+   {
+    "source": "Equitypandit",
+    "title": "Drivers4Me Raises $2 Million to Expand Platform Across India",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcVctc0pFZmhiMTdWaDNTU0FzTlE4Q3Iyc1RvTUh6NHNaS1JKWjk4VV9XTTBIY1ZuY2xtMnBTNG8xRlFvOEJpS29FamdPRkJpb3JKc3NBXzNLTGNra0x0NGVsRmltc19hSWZZbzFqZzVtUHd3d003OXBoWVJvQTFHX2d6NzJlMTRBcWU1NDFLWDZnclE?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Drivers4Me Raises $2 Million, About Rs 18 Crore, In Pre-Series A Round",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN2JsS0hkTWVlYmxZa0NKMHIzLW1QT3hfNEM3RUFjSllSR1IxZ085eHUwbExSSDluWHF1SWcyQWVnQ1hVQWQ3UnFmS1VhT1J1UVpjYjZTQUIwR1Z3czN1RWItUU5FMGJXV2dGVjRXd2JGMFRleHFNNGpPdDFiY3pxYmVRdmpjWm1XT015MkNTcUl1eVZ1dFJSRw?oc=5"
+   }
+  ]
+ },
+ {
   "id": "procmart|debt|2026-12-31",
   "date": "2026-12-31T11:09:26+05:30",
   "company": "ProcMart",
@@ -16,6 +66,11 @@
     "source": "Entrackr",
     "title": "Exclusive: ProcMart raises Rs 50 Cr from Fundamentum and Alteria Capital",
     "link": "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "ProcMart Raises Rs 50 Crore From Fundamentum And Alteria At Rs 1,235 Crore Valuation",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUkpabE5aRXVZOGhHZllJbXZMYnphd3NlQVJLQ05Qa3dqc2Y0LUxBUEZlb0Etay1XXzFUbjhsM1hlT253QW1YWVRVNnpmcS0zUEx1UWlQeDhjTVgxa0d0MS1tMjF5b1FMSGJNUk5tV3o4Q0xhV1JNb0dlc0hiQUI1Zl9DX3JFemlOemk2SjN4ZXE1WEFN?oc=5"
    }
   ]
  },
@@ -304,6 +359,11 @@
     "source": "Indian Startup Times",
     "title": "Ant Group-Backed Robbyant Raises $840 Million in Series A Funding to Advance Embodied AI Technology",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXI3QkY1ZXpBUjhWU3kyZ19Ga2NiTWNObnIzS2QyWGo3ZU52WnQ4T05NajhIbGtyYTE0NmZ0N0puaGlIbmowYWVHYnZsNG0zSUtrNkU4ZnhWSVdfWkRnSWhmdlRIRWVfX1JKdzhValVjZmZTbjZMQkZNdnVWYUZIcGxzQkNtZTBOQTFzbVZXSTE1S0xpN3p6dFByN1RFdmRhblZvYkFUY1M3SW1Ka1dHeDFuM1hpYXYxaW1fYl9BQjAzUU55TEpSZ2R5QjBsTlowQXVOOVln?oc=5"
+   },
+   {
+    "source": "Reuters",
+    "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5"
    }
   ]
  },
@@ -455,6 +515,11 @@
     "source": "The Economic Times",
     "title": "Homecare brand KleeNest raises $2.4 million from Sharrp Ventures, Sauce",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWUhGTUN4SjVlcDhFWmNkRklBQWRhVFNrZFJMVmJGVTd1RTQzajN1U1lQazlmNU1POFBRR3VKcGhFakY5Ti1sdFpqSWJkZnJhcFZ3TWFNaXg4anNhNlQ1SWxSbUt1YWFMQmVwRUpQNVZlNjdHVjZ5SDNoX2VUenlib25Lc1lDVUVlZFpxWTRISkozeVg3M0JsTTRfZUpYUnVaRkdDOFpZaUJmaHVFd0h3ODg3aXNRdmlId1RjVjdXMDdzWTNxVk5qc3hoRVFDVUgtLWfSAdcBQVVfeXFMTnVPejBiOEU4NUxWci1ENEEyVUdiMUZvN2RKWVZlSEVQZ1IzXzNhT1hkcjFRWmFpbFBlTWFvMF9ZMjVBRXVoLUZzNk1qNXdzamdJY2RRWngzVGNlbkh4OHpzenRKbktzaFhNNllqanpWWWV4OTVkRjNIbklUbE1FRWhkV296MFcyNmxFSkpUaTNYTHJJYjhSNXRtM2xCY0NXZlljVVVnLWxpa21KdUNzQkJmaGo4WW1yR1M1ZENhY01mSi1fdXBPeGtfVHV6SFpJNmtVbkpBNGs?oc=5"
+   },
+   {
+    "source": "ET Retail",
+    "title": "KleeNest raises $2.4 million in seed round led by Sharrp Ventures to scale homecare business",
+    "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOQzh2ZUxqVDJfSnp3Y3BUaVB3V3ZNdUp3LXhMNjhQR3dMdjc5bjhPQ2RTa0xPM19ZX2FEZ2hDRW9xa2w2anVvRWhhWDJpQm1NMWlmMGNSd0taZmg3b0MwUDg5NWVBRlR5NGZpSTZXVUNMYUhmUTRmX1JYMDJkVXhRRTlsMWpKTkQ4WUJEQVVaTWVQQjVnY0F0d2hHNm9zMTlhMXFRT0V5OUJVa2RhdjFaaGE5M0JlcHBaM0paT0hCWEVhaWw3TUYzdTBCalpTYkR1ekg1eXZDYkdqR2pCcElJM2pYVzBNSS13dzN2NjBRVUpOYmtNWmp4N0NqaGxicGhOZzFvWHlENU5SN1BCN2tHTjFXUmhRb19jTVVTa1NVQVlRUDBOUVF5QW5yQdIBsAJBVV95cUxQRWNsTFZac1k2ZTRjUFF2anZuVTNMNWdzNUJocFEwbE5tUktEN1lhaE5nekJ2d0FQdUpMbTk4VmNXc2VVWDBKd29xLVFOTnpZbUNYNE9fSkQ5UUgwN3VkcnRRNEZwOGJmWk1qYy1SbERxNWVZQ1BvTmwwMmlZLU5SYkVKU202RGpPbTV0U1FUd0Nsd2R3Z2FjX21wMERsU01MRFhsRWhEcGgxUVdGby01cXZfam96LW51ZWtsQXM1OS0yT2Y5VDRGQjZTREVmUFp6Q0pLVkRYTnM3bVBPOFE3cE9vOWk3amR0enhHc0F5c1ZBN0hSZUgtSUcxVmI0TnFXbHdrUkQzSzlFQXlOYmU4VUhSTURETGtyd19rbmdDMExsX1FsNmptQk14UGJ6Q0g0?oc=5"
    }
   ]
  },
@@ -668,6 +733,11 @@
     "source": "CXO Digitalpulse",
     "title": "Tradomate Secures $2.5 Million Seed Funding Led by Roots Ventures to Expand Stockbroking and AI-Powered Trading Capabilities.",
     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNnc4M3J2TTh6Ynk5bHhNQmowd19IMXhPR2NFaUpKazJFYWpFRU1zZW9GWXgyQjYzYlk2ZzdZT3gtdTRSb3RDTGdIYWY2VHF5bmJwSHhVZGtVdTRWRl9CV014dWxQTVZuZlZ2OVl1UVhFelFxYXQyYy1FU00yTmpyMUZWc3lUenhETzlFbWNhcmhPNDVhOUI2TDJsd2V1V1ZWUXozTmVwYVQtVURWX1hqMDNfLTNReXJjQ3cxS3JQeTQ2bGthNWE5UUo3SDdwT0E2OXB5czgwQWJTVmxXZFVYcVV0SXk1bm5BbjQ5Qw?oc=5"
+   },
+   {
+    "source": "Inc42",
+    "title": "Tradomate Raises $2.5 Mn To Build Broking Business",
+    "link": "https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/"
    }
   ]
  },
@@ -938,7 +1008,7 @@
   "amount_text": "Rs 20 crore",
   "lead": "Aavishkaar Capital",
   "advisor": null,
-  "sector": "Other",
+  "sector": "Consumer",
   "headline": "Specialty chemicals startup Atomgrid raises Rs 20 crore from Aavishkaar Capital",
   "coverage": [
    {
@@ -950,6 +1020,11 @@
     "source": "ET Chemicals",
     "title": "India's specialty chemicals startup Atomgrid raises ₹20 crore in funding led by Aavishkaar Capital",
     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSEM5V2dvMEd5eTFUR3JSdjR3Tzdhc1RtdjIzbWdQZmJ4WWVQSjBsRTA4VThkLTNVSHZOcXlFemhGZF9QMWdfZzNHblNJNkRiLWl5TVl4cVY0bWJYT1g3YUg1SFNvX0RwTnpyWmtWZzgwVWo5VmhhclZfTVF3ZzY1RnVBMGo1UlUxRUV6UTU0OEFLbUVXdFY4R3BIQ3pjWW9OVUNQUHBfZHU2OVM0R1E5QnBITTFhbXFGOXhobTJUeWZTOWg4blVLTGRwckNwLVM1R0pLZnI4LWp0dGg4YnVtNEZzNUdYVWxOM09xTlJIOTJRaFUycXltd0txOENfRHY3STRoOG44OFIzUdIBjwJBVV95cUxPc2ZGN0pPbUYtRzg5MFBhcTNxdGRoZW5FMmI0bEtLS1I3Z2VqbklKRnJteGd4S1REWjVtbHFmRkFSd0c4Vzd4ZDZ0el9iWWJLRGR0SzhiWWNjTVhqX3ptd2hXeUlCTExDMDNael9MNU9ubnNPMHg0RWlRS19jSHFPcUtNejBvMGYxdUlKQ3hwWHYxdTdZZzFPUU9FSVBlUlM1YU1ocHYzZmtyYkxucGhkaFpRV0ZCODBVaTNHUTVVXzZranduRURLN1hvWlpwWGNjTlFPWlN4c2dPdzQ1ZXVpSkJ4YVdQVlRaQl9IZi1ZaUQ1YnkzWXFrSUtnMXc5SnVyUFlvZFBOQzlyYmJXalh3?oc=5"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Specialty Chemicals Startup Atomgrid Gets Rs 20 Cr from Aavishkaar Capital",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT213WDlZTUM1LUNYbTRyeGR2d2U4TTBtb1ZtRFdBb0dFRU1QUl9vMHl3UVN2V1VLU2lhbjdnZEdWZnVpQ2kwWDNVYk9wTmtTR2NleGJqY2FYUmFNSVFDWTEwSTAxTnJ5Y1ZpazhrM0s2WnhRMDBYcE11R0J5ai1RRFhfQ3dwWURiRDgwUGZ0eERwajVwQWJQMWlfVnBBc1FYSHUtZEJITjlGVXR2aDNqd3hQZVRWTkRnX3pz?oc=5"
    }
   ]
  },
@@ -4437,6 +4512,11 @@
     "source": "digital terminal",
     "title": "DefenceTech Startup UNMANND Raises $5 Million in Seed Funding Led by Accel",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzBuOXp0OUowSF93bU1BcXFHeFYzYVd3Mm9GOWx1TDMyY1hJcnhORTRoaVp2eHI5Y1lfT2Z5bXdoMjZ6YmpxcFB0RFNrUXNhX0QySTM3OEtadFlYR0FVd25qUXJLR0tqdlg5Z0hfd3RDRU1jUWtzTGp6dHk3U0VnU2lnZWZ6Rksyc1JOQllTdW10LVcwdUVabm5QRjVEaHdCcUhvVUROQjdBUTNp0gG6AUFVX3lxTFBIcVptVVVwTWpiMjF5Sm11ellxSDczd2pLdnFibmtIM3I0N2hCTGlYUFBFVEFMd20xV0VDUmNjZzVRZ1NjWVNtWlNZd0RYcWtiOF9LR0ZlS0JnT2NKSXpLeHc1RjBHdVBVNl9Rb0hFbTE5YmQyNnU1c1N2Y1RhTzR1YzVjaWZyVXo1THB5Z25GaXdTSml5WTNmNEV3T2NwTnhPRGFiVThhaHAwU1RBX01SZzRfUmc0X1RMUQ?oc=5"
+   },
+   {
+    "source": "CXO Digitalpulse",
+    "title": "UNMANND Raises $5 Million to Accelerate Indigenous Counter-Drone Defence Capabilities.",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLTlCdVk3Yy1BRVVXSkIzcGthWlNVM2NtUTRwT2NaOVZWT2lVSTlqZ3dlRmJNY2VvemFHMTBvdjZoNkpBTUpVTkQ4c1BfR2NweHlVaVczdDlGSU04RGZfSFNfM3dBQVlldjVPbktpazR0Rl9RMXhNWF91cWRNOUhURVQ3VmI2c0ViS3VNdktpTmNHU1pGWkl4ejVHandyLXBZLWZ0WGZ2YXhHTnJKOUhaS2NOUFBWeS1x?oc=5"
    }
   ]
  },
