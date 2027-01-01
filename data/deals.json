@@ -1,5 +1,50 @@
 [
  {
+  "id": "zepto|preipo|2027-01-01",
+  "date": "2027-01-01T11:38:00+05:30",
+  "company": "Zepto",
+  "type": "Funding",
+  "round": "Pre IPO",
+  "amount_usd_m": 50.45,
+  "amount_text": "Rs 444 cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Zepto raises Rs 444 cr in pre-IPO round at 19% lower valuation",
+  "coverage": [
+   {
+    "source": "The Times of India",
+    "title": "Zepto raises Rs 444 cr in pre-IPO round at 19% lower valuation",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONUpBNG1sVkU2YnlJeTByR2RGSVRCcng3X0dXNHBWQVhlZUZiVUNfUVYzcTQwbGJlSjVCMVVxcHktcm1xZFZ4V29JbS1Ga1R2dzBEb1N6QTRudlQtOE9iNmsxX2xaWDdrTlNwRzMxTVlybWVxNHN5X0ZYXzR4VlpTbngyUXdibkhWX3pJOVZpTDY3VjB3TzV1OTBXbUNNUElGVkRIMFJmLXVTellWYng2dTdwZ0lKTEUya3NGVUg3MVNya21rY2czbi1weGNBaXNmeDJZRzJnTnJNSXBZSkx5N9IB5gFBVV95cUxQWk8tNENMMHc5eXFaWmU5UTB1ak9HNzdxeGhnSWkzVzU0TWpvbEZ3SGpMSVduNEd0VmUtN0pVTUhwdmhkeGhtN1JkNElDVDlSWlZ5VGU0UVp1VWhEZ01JUF81NVNSZG9CQXVSczJGemdVVVRTTUdURVk3Q3JYMUJRT0doMUNwLWhabFFnZWRUb2pwYllRVUg4YmV1MGpBeHdkdHJUazVQTUltSEhnREpBSWtPMkpkdEdEeFp5dGJTLWw0bTVRNkpKR2pGTHIzNW9pdG1MWEpnZFFsc2VxUG4xa2ZvcGFVUQ?oc=5"
+   },
+   {
+    "source": "Bharat Fast",
+    "title": "Zepto Raises Rs 444 Crore In Pre-IPO Placement",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaG9GeTFRYkFhMlBKUEtIWXlJVWFvRkxsdG1JN3pqVTcxYWZ2RGpsS0VZWmtoN2ZybFRHTTIwMWJJdmJGdzYxRHZPbDVqZ1VUUkZyOHdQd0dRRTF1X3pmVXVTcjJpNXEtMjVYNEV5MklRMHBHajNCU0x0SjU3U1NIckdCVWx5VTA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "bengaluru|undisclosed|2027-01-01",
+  "date": "2027-01-01T06:45:46+05:30",
+  "company": "Bengaluru",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 5200.0,
+  "amount_text": "$5.2B",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Bengaluru Raises $5.2B in 349 Deals, Mumbai Leads IPOs",
+  "coverage": [
+   {
+    "source": "shattered.io",
+    "title": "Bengaluru Raises $5.2B in 349 Deals, Mumbai Leads IPOs",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWnFMMGlKblRBSkRWZW5Xa0t1MWRxRlczUkY5SlBKT3VOc0o5b1paX25OMDlSVUFPbzlacXY3dVNaRVVFbVFQaFIzZTVCTG5SUDhpVEhMTVN3dXh2dkZyQUxuQnJyV19naElRakZxcFBTbnd2TFZLVXRpUGJPeHFNN2ZHendSRTNlZFRHMnc2cUE5Rzh4Vzhr?oc=5"
+   }
+  ]
+ },
+ {
   "id": "auxoai|seriesa|2026-12-31",
   "date": "2026-12-31T19:53:53+05:30",
   "company": "AuxoAI",
@@ -783,6 +828,11 @@
     "source": "Inc42",
     "title": "Tradomate Raises $2.5 Mn To Build Broking Business",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MbUhWUEpScV9ZcWVIU2t3ZjBEQjBINlMxclBaYlVVT1RjVTdhVTVBUjBwU2I0eUV3ZUFlQjNhWm9kRVlWamhHMm9tZkUzR1dLS2trd3l3dVV0dWZXRE1odzBtTUNlQkNSaXk3UzdsQS13TTVpZ1doUFkxcGVZQQ?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Tradomate Raises $2.5 Mn Led By Roots Ventures To Expand Stockbroking Business",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONUJQSzgyU2dfY0w3SEs0c3A2dWNwLV9UZDdkYXlleWFISTNydS1FNS1OZlBQejM2b1dzSV90bmszT2RFcElmYVFXZ1hsT2xmcXJkZUN3dm5sMEVXSm5sZWhjTno5NTBFa1JCUWdIcDhfRVMzMldySmtSTHVocGpOa2Q0UlR5akFyQVZZY0JqcE9xZk1pUVl3cXRYTzdZV09PdXB5dDlrOU9qcXdnbXU0TTFmcXkxT24tN3c?oc=5"
    }
   ]
  },
@@ -2157,6 +2207,11 @@
     "source": "Dealroom",
     "title": "Colombia's Motai raises $110M seed round for motorcycle finance",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeGFQWlg4N3NzMnhfa0lTR2lpX20tb0F0RVIwVmVuQUdGLVVKbTJGUXNqbVlGRXdJN2ZoNFBBa1AxX2RtWms2Z2stYmR2eWtOR1hiNFJrRnowNlVtUzVCamFta2p3QXdXZjFqX0FYS205SUtqdWVqTV9oM2swVUZNdTE5SVlqejZyWklxNjhGMGNwNTRiV0ltZ1dTWVM?oc=5"
+   },
+   {
+    "source": "NewsBreak: Local News & Alerts",
+    "title": "Motai Raises $110 Million to Finance Motorcycles for Gig Workers in Colombia",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRkRqMWFzdGFXM2dSdV92NU14U0dPNGY0WjlkNmtpNVNTTk1DSlhzZjlMOFpGTnVwejR0cmotRHd6aG55S0tmOTlIV2pnN2lBd1FrTnAwdlhlUzZzQ1ctVkt3R1BQZ3ZqRFBQX2dsN1JTdlhGbXgxTVZlc184T2dqdlh1QW04SnhocVNDaGwycHk3NUpPZFl5YzgzOHd1MTR4YklRdEQ5RWZCSC1sOGZZN3VyekNNY255eHNWeUFJNUFTVnI4SG9hMGtYU1ExdnJxTHZRRDdR?oc=5"
    }
   ]
  },
@@ -2373,6 +2428,11 @@
     "source": "Indian Retailer",
     "title": "{Funding Alert} Kharesiya Brands Secures Rs 20 Cr to Expand Consumer Brand Portfolio",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZVpzcnBDU2dpZzB6V1BKbWxiWmZBZHB0N1JFRzQ4VVZqUGRRQk95WHZfT3gyOFdkbXpkdG5aZjFkbWN2SGpPQTdzWHRnOW52NUNJdUU0ZmpfSnljbnhkTlEwMWJBOVRGanpHY3VnTkR2bXk1SUpoMnVUdUhvd0dqdVJ1NEdUSmtIeFZOT2ZvZnF5RGJTTlVsVEpJVzdMcFJUc3p3TnNZOHpMX282VVp1OA?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Kharesiya Brands Raises Rs 20 Cr In First Institutional Funding Round",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZVItSDh1cVBkMlFEdEtlNjdXVzhJcFZYWHFhM2RUZUxDNEZVNEY1UDlPZ011OXBEZVZIcWdpaWJOdzd6bm9WQlh6NU5ZLVEzaDdNa0pHOWZjQTQ4UVBhSnJpbjZLWF9jaWhPbmEwVllxWHo0ZDFFbURxVjg4VDVfTWVLSE8xUlJHZ2FOYThEd08tQkRuSHU5aWI1N2dTbXVPUUhXVjk5LVpUSFV1YTRF?oc=5"
    }
   ]
  },
