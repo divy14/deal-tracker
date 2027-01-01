@@ -1,5 +1,47 @@
 [
  {
+  "id": "couchcommerce|acquisition|2027-01-01",
+  "date": "2027-01-01T21:42:40+05:30",
+  "company": "Couch Commerce",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Honasa Consumer",
+  "amount_usd_m": 9.66,
+  "amount_text": "₹85 crore",
+  "lead": "Honasa Consumer",
+  "advisor": null,
+  "sector": "B2B & Commerce",
+  "headline": "Honasa Consumer acquires additional 26% stake in Couch Commerce for ₹85 crore",
+  "coverage": [
+   {
+    "source": "Business Upturn",
+    "title": "Honasa Consumer acquires additional 26% stake in Couch Commerce for ₹85 crore",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRkQxOGl4dlI1SjdGZWZjMlZoRUduRG0zclZNRTktYVl2Z1dfbTJRWUVkQmZXdTF2WGs4X082cHpyQ1JsNThEQkhYMFBjZ2J2cTExY0Y5Z3JQQm40bk9kVTR1YWxPNVVaRm1iYk9RQXd5ek9MMldnWkNMek5XN054X1YwUU1DTXBkWU1NWTZESTUwbGp0a3k4OXZOQmVRaVJqYXA2XzlRbWdiUzNTZ3VmR2Q3NDY?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "germanairbussupplierdeharde|acquisition|2027-01-01",
+  "date": "2027-01-01T16:15:07+05:30",
+  "company": "German Airbus supplier Deharde",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Raymond set",
+  "amount_usd_m": null,
+  "amount_text": null,
+  "lead": "Raymond set",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "India’s Raymond set to acquire German Airbus supplier Deharde in a €10 million deal",
+  "coverage": [
+   {
+    "source": "Startup Pedia",
+    "title": "India’s Raymond set to acquire German Airbus supplier Deharde in a €10 million deal",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNenc4UFVVN0dpSktHUnlKcUVpb2p1V0NMR2pNeDB6Nko4cExBZUg5bDF6V0pBNExyd1gxN3QzUFo1dnVYMkRkS0xzcUloTWpXZ2lYYW4xeHdzM2pXcGNNVENkODNfT0xaR2NrcFZHYlRKcGxSMFJ3cVl3YkNKMXpWWFgzbnFzSlNoWG1VVUUxS2xWdWJRUjVzaXpfNWZRaXRRNjFBNWtYcFAzSDRqLU5JRVJ3?oc=5"
+   }
+  ]
+ },
+ {
   "id": "zepto|preipo|2027-01-01",
   "date": "2027-01-01T11:38:00+05:30",
   "company": "Zepto",
@@ -9,7 +51,7 @@
   "amount_text": "Rs 444 cr",
   "lead": null,
   "advisor": null,
-  "sector": "Other",
+  "sector": "Fintech",
   "headline": "Zepto raises Rs 444 cr in pre-IPO round at 19% lower valuation",
   "coverage": [
    {
@@ -21,6 +63,56 @@
     "source": "Bharat Fast",
     "title": "Zepto Raises Rs 444 Crore In Pre-IPO Placement",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaG9GeTFRYkFhMlBKUEtIWXlJVWFvRkxsdG1JN3pqVTcxYWZ2RGpsS0VZWmtoN2ZybFRHTTIwMWJJdmJGdzYxRHZPbDVqZ1VUUkZyOHdQd0dRRTF1X3pmVXVTcjJpNXEtMjVYNEV5MklRMHBHajNCU0x0SjU3U1NIckdCVWx5VTA?oc=5"
+   },
+   {
+    "source": "Entrackr",
+    "title": "Zepto raises Rs 444 Cr in pre-IPO placement, allots shares to 10 investors",
+    "link": "https://entrackr.com/news/zepto-raises-rs-444-cr-in-pre-ipo-placement-allots-shares-to-10-investors-12975298"
+   },
+   {
+    "source": "Inc42",
+    "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
+    "link": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/"
+   },
+   {
+    "source": "YourStory",
+    "title": "Zepto raises Rs 444 Cr in pre-IPO placement, to trim fresh issue",
+    "link": "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook"
+   },
+   {
+    "source": "Free Press Kashmir",
+    "title": "Zepto raises Rs 444 crore in pre-IPO placement, fresh issue size to shrink",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORU0zc3lkYVhyZGZmZmlqUDR0Rm4xOTBPdWRkbDV3SFpZS0NGNUVMRV8wMGhNbmhIYXpObDZtc2p6bDljUXFDaGZFbDBNaVFibGJ2aVRlbVJUVUJRaV9pY2JDYjdNWlhPbUlTX0Q5TVR2LXJRSjJpYkpFTjNZWkdkbHdMQTZIbW5Jc0tRcDdLdV9LT3BISXBaeGY3ell3dy1ORnFlemltLVNaaUlpbEFRM1ZCMHVxd9IBuwFBVV95cUxQV0c3cjlmVGxzZnFxQVQ0T0RnSkxuMHNuNjlfZnY3RzlKZDJlUmxmQkNuVTYwT29FQXNQR3pTYkxDakFUQ3ZfZG5EZzdqaTNIVFNFMHgzQ3p5cVBzT2E1MkpLeklIUjhTUWdVWHVLSjZoaEozQVk5M1cySGdkejQ0TE01NTRkTVduWmplY2tDVFE1azQtTVoxdnpxOVlRS0J1SHpVbzV4bjZWRUhZbUQ0djJEZzBuc2w1YjRr?oc=5"
+   },
+   {
+    "source": "BW Disrupt",
+    "title": "Zepto Raises Rs 444.36 Cr In First Tranche Of Pre-IPO Placement",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ2RZUllQVVpUNWRGVkNwcC1ka2tWaHVDSUpSZkp4V0Y0TlpYVkFCclhaeFdGekV0OE81TzdCaEJQTGl2RndjZTlWTi1NN2RLcUlma0ZCbGtJRDJ3UjVJYnp0b2dxRFZUOWlhOFR0amVJV1d4dFNsSDJ0dW5SeERMVEhiUEFRbERLeWdjMG5tcE05Tlh1QU54Z1BXQUJ2NzdXejExV2QyZw?oc=5"
+   },
+   {
+    "source": "Inshorts",
+    "title": "Zepto raises ₹444 crore ahead of IPO | Zepto deferred its IPO in July | Inshorts",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQy1TVVo0RTdKczFTLTh0dW5MTkEyZXpMYXRyZVV1ZEJremFoUmhzUTR1N3A0RURBcjZNeHZEaC1yOGJGZDB2QWNoX3U2T2lDVTV3MklRYjRFZXd3R2FvTlhUSF91cFdWeE1QaVFNYmpmZExlMDJGVE8zLU9mX1hwWl9kalFZMFItMXlF0gGLAUFVX3lxTFBDLVNVWjRFN0pzMVMtOHR1bkxOQTJlekxhdHJlVXVkQmt6YWhSaHNRNHU3cDRFREFyNk14dkRoLXI4YkZkMHZBY2hfdTZPaUNVNXcySVFiNEVld3dHYW9OWFRIX3VwV1Z4TVBpUU1iamZkTGUwMkZUTzMtT2ZfWHBaX2RqUVkwUi0xeUU?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "coflomedical|undisclosed|2027-01-01",
+  "date": "2027-01-01T08:07:13+05:30",
+  "company": "CoFlo Medical",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 6.0,
+  "amount_text": "$6 Million",
+  "lead": null,
+  "advisor": null,
+  "sector": "Logistics",
+  "headline": "MIT Professor’s CoFlo Medical Raises $6 Million to Advance High-Dose Injectable Drug Delivery Technology",
+  "coverage": [
+   {
+    "source": "INDIA New England News",
+    "title": "MIT Professor’s CoFlo Medical Raises $6 Million to Advance High-Dose Injectable Drug Delivery Technology",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLTJMbWdZX1NJc0M3TUpxOUV3d2s4NjJLME1HYk1ZdmdxTHJzTk9ZUkNTYUZwMTNVcUJNZ29iSkpIRVoydWRfYzdvekNyRmh1b0tsV1dIejFXc2x0dHhhQVJPaWdTSGxGaG5LOW9qbTlxaXBYaWcwLTZ5MElMS3ZVcGtjVmU1ZXFxSFBtTDZsZ2dwOHJKdG9pN2JncFNna0VWejFGMzlxM1BKMm5uR2pHc25fdTdoWmVQYVJDYkJGcnp2QXFSSE1SX3hQVQ?oc=5"
    }
   ]
  },
@@ -136,6 +228,11 @@
     "source": "Bharat Fast",
     "title": "ProcMart Raises Rs 50 Crore From Fundamentum And Alteria At Rs 1,235 Crore Valuation",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUkpabE5aRXVZOGhHZllJbXZMYnphd3NlQVJLQ05Qa3dqc2Y0LUxBUEZlb0Etay1XXzFUbjhsM1hlT253QW1YWVRVNnpmcS0zUEx1UWlQeDhjTVgxa0d0MS1tMjF5b1FMSGJNUk5tV3o4Q0xhV1JNb0dlc0hiQUI1Zl9DX3JFemlOemk2SjN4ZXE1WEFN?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "ProcMart Raises Rs 50 Crore from Fundamentum, Alteria Capital",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeE9qYlZFNlZpdk93a2xNVG11ZmktallTamJQNHVuc0tfMEZHUUJtT2RZbnR0ZG5aNHVacW4yMGwzeTVIWjVfRFhBd014TFdhbUdlNUFlSmM0bUhBWkdHREpLb2tZZ1RUMEY0WFd2RzRrVTI3ZlJUNTVUNU42LTRjWW1XeGI1bk0tWG9ISVU1a3JkQXIxRW9PRTVLOFRkS1lVNUVqbHFzNF9wUWE4WnFfUWdRZGhBTkQyakVLNmhGb1oxRW9DMnBKbQ?oc=5"
    }
   ]
  },
@@ -605,6 +702,11 @@
     "source": "ET Retail",
     "title": "KleeNest raises $2.4 million in seed round led by Sharrp Ventures to scale homecare business",
     "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOQzh2ZUxqVDJfSnp3Y3BUaVB3V3ZNdUp3LXhMNjhQR3dMdjc5bjhPQ2RTa0xPM19ZX2FEZ2hDRW9xa2w2anVvRWhhWDJpQm1NMWlmMGNSd0taZmg3b0MwUDg5NWVBRlR5NGZpSTZXVUNMYUhmUTRmX1JYMDJkVXhRRTlsMWpKTkQ4WUJEQVVaTWVQQjVnY0F0d2hHNm9zMTlhMXFRT0V5OUJVa2RhdjFaaGE5M0JlcHBaM0paT0hCWEVhaWw3TUYzdTBCalpTYkR1ekg1eXZDYkdqR2pCcElJM2pYVzBNSS13dzN2NjBRVUpOYmtNWmp4N0NqaGxicGhOZzFvWHlENU5SN1BCN2tHTjFXUmhRb19jTVVTa1NVQVlRUDBOUVF5QW5yQdIBsAJBVV95cUxQRWNsTFZac1k2ZTRjUFF2anZuVTNMNWdzNUJocFEwbE5tUktEN1lhaE5nekJ2d0FQdUpMbTk4VmNXc2VVWDBKd29xLVFOTnpZbUNYNE9fSkQ5UUgwN3VkcnRRNEZwOGJmWk1qYy1SbERxNWVZQ1BvTmwwMmlZLU5SYkVKU202RGpPbTV0U1FUd0Nsd2R3Z2FjX21wMERsU01MRFhsRWhEcGgxUVdGby01cXZfam96LW51ZWtsQXM1OS0yT2Y5VDRGQjZTREVmUFp6Q0pLVkRYTnM3bVBPOFE3cE9vOWk3amR0enhHc0F5c1ZBN0hSZUgtSUcxVmI0TnFXbHdrUkQzSzlFQXlOYmU4VUhSTURETGtyd19rbmdDMExsX1FsNmptQk14UGJ6Q0g0?oc=5"
+   },
+   {
+    "source": "SMEStreet",
+    "title": "KleeNest Raises $2.4 Million in Seed Round Led by Sharrp Ventures",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0ZRZmVnYXg2YndnTlJMNk1XdzVSdkxoTGtoZEtTTWNtb19fR3Y1YWdXNUVRUVZDRW1HNVJVU2NqcDRCenZxV3Y0aVpTbF9PMG5JQ2hESnBVUzlQVlI4RVY5OHVvdERUS1BiZkJoU2VMTWZYYkFOT2cwaldHN0RTWHpmRXcxa1lSblVsZGVHRDJtWVB2RGxF0gGXAUFVX3lxTE93RlFmZWdheDZid2dOUkw2TVd3NVJ2TGhMa2hkS1NNY21vX19HdjVhZ1c1RVFRVkNFbUc1UlVTY2pwNEJ6dnFXdjRpWlNsX08wbklDaERKcFVTOVBWUjhFVjk4dW90RFRLUGJmQmhTZUxNZlhiQU5PZzBqV0c3RFNYemZFdzFrWVJuVWxkZUdEMm1ZUHZEbEU?oc=5"
    }
   ]
  },
@@ -1295,7 +1397,7 @@
   "amount_text": "Rs 82 Crore",
   "lead": "Mirae Asset Venture Investments",
   "advisor": null,
-  "sector": "Other",
+  "sector": "Consumer",
   "headline": "Atomberg Innovation Raises Rs 82 Crore From Mirae Asset, Jungle Ventures",
   "coverage": [
    {
@@ -1322,6 +1424,11 @@
     "source": "Dailyhunt",
     "title": "Atomberg Innovation raises Rs 82 crore ahead of its AC compressor JV with Voltas",
     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONE9YTjhaU1NNS041bmN5eXhpaVZSRUFiMms4YUhwVG1DLTgzdVBJZGJuaXNyOXB4a1ZURWZDdTkyZlNTcnhLU0xCdmZ3d09LdEVReUdtOWF2TE10cHBUSHVCbmJsWDdaeGpNREZHR2xQVjhjUUY5dEtCMmtmbENUQTFEZGM5ZjUtUmJfb0ZfQWJraUE4TmYtWVF5OXhUSzBKZ1NJUFpsOGdpbU5BbXZuSENFV3B5SzdSWHlScUdpV3JZcXFiNk5ZVUNCZkNGS2VRd2FqczFOdlNBWjA0eC0wWFVuLXU4cFZvYWVzcjlZVVA4a0hJYVoxTE9IRjhGTU5NanpZVlRlbw?oc=5"
+   },
+   {
+    "source": "Indian Retailer",
+    "title": "{Funding Alert} Atomberg Innovation Secures Rs 82 Cr Funding to Expand Components Business",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSlMwek9uRHpBWjh6Y0FvSm84SlpQTHJnc280eXVPcnlNeHRfdTNMZDZiR3V4WWxHSzllbnYzQUNENUt5U2VzdlR6SDBLMU1IYmVYNjkxSW1XZEZldk1rOWJFa1lJakVraDQzdXg3Y1F1T25LZW1BY1JMREdNOVVZY3NvRzh0WG9EOE9lb241NEY2eFMzeVRWSUdadktXMG95VmJGRTl2QVlCUmMyQ0syWDBwdnNqakNZbHFkSW1R?oc=5"
    }
   ]
  },
@@ -1619,6 +1726,11 @@
     "source": "BW Disrupt",
     "title": "Mainrōse Raises Rs 15 Cr From Unilever Ventures To Expand Beyond Fragrances",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT3dIWWJOZmFSOU4tRG5UT2FvZ2xoQ1RQQXRxbWlObDE2WFVfc3V2ellsZkltd3A3SXpyZnZzYXdVMG5WVlk1am85TlZCTy1oUl9GTjB4Zzg2NFozd1hwZkQ1SVgyR3RPN0xPbGRycnVlMFNpNURnQTZtRG50dWRnNlRZWDV6bjlUNl91MEI5UVQ3ZlgtWVdhVkpyWVB1ZU43eWpidUx6Zk4xLW5KS2ZwdWhGQXhhUFU?oc=5"
+   },
+   {
+    "source": "BeautyMatter",
+    "title": "Indian Fragrance Brand Mainrōse Lands $1.62 Million Seed Round",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVkVHaTVhT3hJNTRHY3JaRzZwWF9ES1B6N29TMUtxZm5mSjRIZDhRUG9VYm9QQlVKUkhDWGxOU2syZkxYcEhTeldRS2lHRXhmc2diQ28tc250TTNIU2JIVllHenFyWjVJX2RhUktmSmM0YXpJZ3lIekpyRzNzakZXQVZUN3FEMFdTemZJYkFhblRpUl8yaHdfaWo0VQ?oc=5"
    }
   ]
  },
@@ -3224,6 +3336,11 @@
     "source": "NewsAffinity",
     "title": "Sugar.fit Raises $17 Million Series B to Expand AI-Enabled Diabetes and Obesity Care in India",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ2ZBeEtLWEtIQXN2ajIyRmpXQ3BrNWxkN3VVT3ZRSmlvWGlJN3hvcDF1aFp5ZTREMlZValFnRC0zVl9WSlY2eXBlY1VyMG5CaTZyZzc1alluYnRxbEs0dUM4Nm4yUkpHQ2Q3MEctMVhZMzZpUER2Zlh6bUJWa0N0czlSUTRRUW5yZ2VjYXBlOHdHY2xJRVZxTTlQSHFONDRJNHZzclAtdFMxSEYtZ2dwcUR3dnJ3Qmc3YWc?oc=5"
+   },
+   {
+    "source": "Digital Health News",
+    "title": "Sugar.fit Raises $17M in Series B Funding to Expand AI-Driven Metabolic Care in India",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHdPZ2dnbGtvWVF4SGFnOTJqRGRHSnRBanBib1hpbUFZZlJDNGtOc1Bacnl1QXctZmVLNGdZVUZEeGdCOWFMZnVkeUY5bVl5eVNFRi1pVWtZd2JZLUpwTDZ5bEVKOGpDanN4SDZUaUJjMUlSUWZFUFdGQ2RSVUdSZnN2ZGw0UnRiOWtQRnA3cTFWWFlRT084N3hUS0RpY2dWcXBtQ2JNMWQyNnFXUllyYlN2aWlZZzZqTHc?oc=5"
    }
   ]
  },
