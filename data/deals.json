@@ -1,5 +1,66 @@
 [
  {
+  "id": "highspirit|acquisition|2027-01-02",
+  "date": "2027-01-02T16:12:52+05:30",
+  "company": "High Spirit",
+  "type": "M&A",
+  "round": "Acquisition",
+  "acquirer": "Style Baazar",
+  "amount_usd_m": 45.45,
+  "amount_text": "Rs 400 Crore",
+  "lead": "Style Baazar",
+  "advisor": null,
+  "sector": "Other",
+  "headline": "Style Baazar Buys Bag Maker High Spirit For Rs 400 Crore, Mostly In Shares",
+  "coverage": [
+   {
+    "source": "Bharat Fast",
+    "title": "Style Baazar Buys Bag Maker High Spirit For Rs 400 Crore, Mostly In Shares",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTU5WemtveEVzSFBhMkVBT0J5YVpEazREb2FUVWtmNnBWTmM4RG11MmdWSFJUMl8ySVRVZUJFSHlidkpEenIzcTJjOHZWVUVnb0RUNnNsT3k2cklrbXJ3SU93Vmt0U0V2M2l1OUN4eXNqWjZkODByRzFPd2llTkdQNmdRek9ZNUZUMGxMZ0pZaw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "quickcommerce|preipo|2027-01-02",
+  "date": "2027-01-02T14:43:00+05:30",
+  "company": "Quick commerce",
+  "type": "Funding",
+  "round": "Pre IPO",
+  "amount_usd_m": 50.45,
+  "amount_text": "₹444 cr",
+  "lead": null,
+  "advisor": null,
+  "sector": "B2B & Commerce",
+  "headline": "Zepto's pre-IPO fundraising begins: Quick commerce startup raises ₹444 cr from 10 investors - Who are they? Full list",
+  "coverage": [
+   {
+    "source": "Livemint",
+    "title": "Zepto's pre-IPO fundraising begins: Quick commerce startup raises ₹444 cr from 10 investors - Who are they? Full list",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVDA3T0k1dUQySVItYWg1Z1Ftc282UGZkQVN3ZFRqcU03VURWTHdaNEd5R1piTXBtTkpVV2NMdkJRTzNpeDk1eV9wdl9qb1IwMTF6UXhDWTlYNE15UDNkQmVrZzJkc0N1S1p5V2plN0VtREZON3k0TkJSbktLbTM4QmY3RkxRQlRxaFl4X2xVU1FuTGctd3I1dEZTOTRRenNuYXREN3I3M1I3RnpORUR0SlNvek5xSDREcVFUNzdIcjNFQ1czaDNsVllTeUl1TXZBUks3OFRHWk5JT0ZOblBybUF3cC13R2V0dW9DSXEwcUlXS0FZYUota0IwNml6dlXSAYQCQVVfeXFMTVVXNjF4bWZ4VUtkZHNOM196RlNzQm8xZ1N2VWFEeUF5VTdqcV80dy1ZcXVJM1dTdC1xWVZoSzZXWjUzSzQ5ZjdrSnJRWmIyQ3NjVEdmUlNWYmpfbWlPT19ZTWlKVHhobkYzcHJxdTlkRnBnaHdfNk5MNlZ6VjktWFM4d0FZekpyUklNcUpZaEdWdkJMd2ljb1ltYU9ST2UtTG05c2dUUVp3eGwwYXlJazZiZWhWMm10elNzWHFVVlQ3czQyZUZzNmNuRzRjSmg3cmxrOXY2eTE2MmdEMGZCMTBxVjFQSHVOckpwTzNKcEtzODVPUEdxakM5NjI1MzVMRUYyMVQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "pcjeweller|undisclosed|2027-01-02",
+  "date": "2027-01-02T12:17:46+05:30",
+  "company": "PC Jeweller",
+  "type": "Funding",
+  "round": "Undisclosed",
+  "amount_usd_m": 53.18,
+  "amount_text": "Rs 468 Crore",
+  "lead": null,
+  "advisor": null,
+  "sector": "Other",
+  "headline": "PC Jeweller Closes Rs 468 Crore QIP At Rs 12.74 With Five FPIs",
+  "coverage": [
+   {
+    "source": "Bharat Fast",
+    "title": "PC Jeweller Closes Rs 468 Crore QIP At Rs 12.74 With Five FPIs",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUFdnc2t5d0ZrUUZUX1lwb1YxVE9fYncxWFRzbXFNYjJMZnRzQzFjUjh6YnZSV2N2aGo3OW1mallfeElyc3ItLTBfRUpXNDdicy0yRjhjVE9YcVNNQW5raEJkQkUzSjV2Ukxub2kyMkN2RGFqbVd0X2ZCMTU0Rk4waFpVOW9rQQ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "couchcommerce|acquisition|2027-01-01",
   "date": "2027-01-01T21:42:40+05:30",
   "company": "Couch Commerce",
@@ -103,6 +164,16 @@
     "source": "Inc42",
     "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc2F6aGJfczZvV1R3cEhsb2dPQmdod0xCTFlKdFZXM2pCb2JLS3B3VWRtNlJ6R3BwOG5OaVhRa3VMTkdjdldYZlZ2ZkNpbWIxdUpfRjVBc2c4ZkFlb2ZzMGVnd0g1RGxDXzM1TG1JZUpfc1pYaGpKbFVDU1ZObThydTcyT0NlMTkxM1VPekh6ckxYQXM?oc=5"
+   },
+   {
+    "source": "Indian Startup Times",
+    "title": "Zepto Raises ₹444.36 Crore from 10 Investors in First Tranche of Pre-IPO Placement; Glade Brook Leads Investment",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZWRQQ1NzV3ByTGNKMGRKX1hfWXdnY3lYcktLRElrbTRSSVVEWms5RmVCdEV5amRNMVFvbmFsSVBYZHF6QzZhNVFibk5BWC1TNG9PYXZTY1FzWUc2eUpQMDliU0ZxaGN5dkdsUkVpVjM3THRDblpPQnZ1c1U4NVpTN3JhTElPX09GRS15QldnNmw2YzRDbjVUVFhWZ0IwZm1XRjhFNDNSVXVpX3czLTdzTS0xbUFnSVV1SkpPdE4wenNzc3BkX2dubXV0SW5EdTJfQjFaRFozQTRzbFZqOTgybnZCVEk5bS04aWdvdVl5Q1A5Zw?oc=5"
+   },
+   {
+    "source": "SiliconIndia",
+    "title": "Zepto Raises Rs 444.36 Crore in Pre-IPO Placement From 10 Investors",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTnpfUHR4elM5UEh3MUVNYi0wZGJqNURTM1FyRGJ2LXF6aFh6a1d0UXFEd0JIcXl6N3hPUjhSeHBlZC00VnVicHVXZXdIT1U0NmlWMzNpSjFINDNDRXdtWW5CaXMzQlJNNEJsTlBrM2g1ckNJYTc3VXQ2WjRWMHV1UEgtN1FMb0FDYnlhWHVmYVVhUFdYWXpJUm9YMy1aS0U1bGktbGpyaV9POHp0T0pIQ2JNcEE4RDdmOThKM01tN2lhUXhzQWJNdFlzZ1R5eUE?oc=5"
    }
   ]
  },
@@ -258,6 +329,11 @@
     "source": "Inc42",
     "title": "Exclusive: Drivers4Me Raises $2 Mn To Scale Driver Booking Platform",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYktiY1RfMVBSb0xCMXlNazZWU05zLXg4eFlFWHdwUWtpdURaOGQ4Nk9ucWwtaGxmdUx3SU5uR01lMjRhVk81MkVWd19FaXFqdTJLMW5wUXRpLWJQeWVlcUV1RGxLNnlZX0pfdWM3UFZZOFdZdWo5ZFpMLWd5YjBZcDgxRG1ZWnV5cV9rSXgtRk5oRGs?oc=5"
+   },
+   {
+    "source": "Dealroom",
+    "title": "Drivers4Me raises $2M to scale its driver booking platform",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaFNvNjBEb3VlUDFDcHZHSUJKeGNjVmFrSV9BVmd6TEdRS0JPOThDTXBCRXMwUU1nelotTVZlcE91YlRLQ20xVkc2cGl1RERjdzl0OHNqY2ZnSmFjRGtBOG93TmhxQlhHNUFxelRWZWFpUy1jVlZzNndaS2ZoV0syQzZRZ3FQU2J6RFNKS28wX2RPM1JiZlE?oc=5"
    }
   ]
  },
@@ -2439,6 +2515,11 @@
     "source": "Know Startup",
     "title": "Epicure Robotics Raises $1M Pre-Seed, Targets 1,000 Kiosks",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaTNQTjRMM19qOWNySUg2Z0tvOFU2cDRKMFlkMDBYTy01WC10MXFPNmV6b09XLUxlWTVXQ214Y0VYcU1sYlNPSFc1Wm4yYVBFYUdnczlxUHprY2dkMXowUzlRZkktc1h2WXZLb3M4LVZaRE1lZkxLbjhmclhTZWI4T1dfaUZuMDQ?oc=5"
+   },
+   {
+    "source": "D2c Insider Pulse",
+    "title": "Epicure Robotics Raises $1 Million to Scale Automated Smoothie Kiosk Network",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTTFXZWY5WmlnR1BfbEUybVhTcjg3TXJYbFJ3WE5CbW14Yy1vekhlVy1VcE5VbVpWaTJUeEpMdWV3S2NVc1Uzb3ViX2xyTV95cDJZTFNZdDRwaUY1dnp6MkNFYkxDOHJ2SFJKQVlTV2V0UEhkb2ZwT3RpZm1ZM2M4MDA1dllXM3gtRnJ2UlJ2TDNmbGhzSzdtcjY5bVFCOWhBMk0xd2J5T00?oc=5"
    }
   ]
  },
